@@ -1,0 +1,387 @@
+(footprint "HLK-LD2410S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Hi-Link HLK-LD2410S 24 GHz low-power human presence radar module, 20.0 x 20.0 mm, J2 1x5 2.54 mm straight THT header (antenna facing up)")
+	(tags "HLK-LD2410S 24GHz radar mmWave Hi-Link module THT 2.54mm")
+	(property "Reference" "REF**"
+		(at 0 -11.4 0)
+		(layer "F.SilkS")
+		(uuid "709910ef-4d9e-473b-8a74-6e4dfef35232")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "HLK-LD2410S"
+		(at 0 11.4 0)
+		(layer "F.Fab")
+		(uuid "d2dbc76b-b2d0-4bd6-b9f9-03cf3a92c415")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.hlktech.net/"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63643bb9-4cc8-4dbf-bb3e-eec4782f8abf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Hi-Link HLK-LD2410S 24 GHz presence sensor module, 20x20 mm, 1x5 2.54 mm THT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ef39636-e15e-4d37-a641-1863de7ea3b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.15 -8.5)
+		(end -10.15 8.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf4c3e8a-03f9-4baa-866b-8ebceb1ed998")
+	)
+	(fp_line
+		(start -10.15 -8.5)
+		(end -8.5 -10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e860aa1d-b7ec-42ee-93a6-a958a3a7236f")
+	)
+	(fp_line
+		(start -10.15 8.5)
+		(end -8.5 10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b299d63c-476c-4f83-9dba-80d13a49b401")
+	)
+	(fp_line
+		(start -8.5 -10.15)
+		(end 6.8 -10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8d157af-2d3f-4df3-83e4-a7eee1d6d794")
+	)
+	(fp_line
+		(start -8.5 10.15)
+		(end 8.5 10.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cafc4847-a79b-4af7-bdd3-037642ee9c99")
+	)
+	(fp_line
+		(start 8.5 10.15)
+		(end 10.15 8.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ad25bc3-6598-485b-a8ba-fdd3b0c28ad6")
+	)
+	(fp_line
+		(start 10.15 3.3)
+		(end 10.15 8.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "987cb1d7-c9e4-4949-a2a4-9d8a3a0e868e")
+	)
+	(fp_poly
+		(pts
+			(xy 6.2 1.28) (xy 6.2 2.28) (xy 7.1 1.78)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "28f95193-2fd9-457e-9fe0-026726c93c26")
+	)
+	(fp_rect
+		(start -10.5 -10.5)
+		(end 10.5 10.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "32ed787e-129f-4483-8948-c6ec192b8e76")
+	)
+	(fp_line
+		(start -10 8)
+		(end -10 -8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "719fc0d9-bb9a-4c7a-9a6d-6d815696ba2c")
+	)
+	(fp_line
+		(start -8 -10)
+		(end 8 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "24f6ea70-f424-4fe3-a2ef-c5b5b8cf85b6")
+	)
+	(fp_line
+		(start 8 10)
+		(end -8 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "199b0ddd-0013-48a6-91b5-69ba0f339b8b")
+	)
+	(fp_line
+		(start 10 -8)
+		(end 10 8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd65e4b6-b601-41c9-8ba6-ed029b12957c")
+	)
+	(fp_rect
+		(start -8.5 -8)
+		(end -2.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "54d06e22-5e7b-4d05-8f34-a80cd8fe884d")
+	)
+	(fp_rect
+		(start 2.5 4.2)
+		(end 8.5 8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3ede6a55-12d3-4557-ac50-0bbf6a9449e3")
+	)
+	(fp_arc
+		(start -10 -8)
+		(mid -9.414214 -9.414214)
+		(end -8 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a23391d-94ca-4198-a11a-18b2814d3df7")
+	)
+	(fp_arc
+		(start -8 10)
+		(mid -9.414214 9.414214)
+		(end -10 8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fa2995d7-9f1c-453e-bce7-6709f71e5eb5")
+	)
+	(fp_arc
+		(start 8 -10)
+		(mid 9.414214 -9.414214)
+		(end 10 -8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a788ec01-4eb0-49c4-a4a9-1c4e9db2286d")
+	)
+	(fp_arc
+		(start 10 8)
+		(mid 9.414214 9.414214)
+		(end 8 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9d8fc1f1-fa78-4ae2-97af-8a3df87f04cb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2 0 0)
+		(layer "F.Fab")
+		(uuid "1c9bffee-aced-49cf-877a-dce0a4732ae1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "ANTENNA UP"
+		(at -3.2 6.8 0)
+		(layer "F.Fab")
+		(uuid "6a721ca1-e8cb-42ca-9a9a-b8e4d19cf05d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OT2"
+		(at 4.7 -8.38 0)
+		(layer "F.Fab")
+		(uuid "3311e748-2fc6-4c3a-8609-e2536d1baa0c")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "RX"
+		(at 4.7 -5.84 0)
+		(layer "F.Fab")
+		(uuid "7945cbcf-41f5-4de5-9c9e-86061359c82a")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OT1"
+		(at 4.7 -3.3 0)
+		(layer "F.Fab")
+		(uuid "cae2dd8f-ddd2-40dc-808a-5d9656ae0b17")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 4.7 -0.76 0)
+		(layer "F.Fab")
+		(uuid "b1aedbc6-58bf-426e-92cd-b96a66e36a14")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "3V3"
+		(at 4.7 1.78 0)
+		(layer "F.Fab")
+		(uuid "eeb1c859-cf9f-4a64-aaf9-cdb140df8eff")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 8.38 1.78)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "64303a75-4219-4069-8809-8c4bab827a18")
+	)
+	(pad "2" thru_hole circle
+		(at 8.38 -0.76)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2ec2dc28-5a24-4e86-986b-92d48dce9387")
+	)
+	(pad "3" thru_hole circle
+		(at 8.38 -3.3)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "78a9dd9d-75b7-4ea3-95a5-7ef112ac1c27")
+	)
+	(pad "4" thru_hole circle
+		(at 8.38 -5.84)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fc42298d-8385-48c1-b5d4-d2ffb85741de")
+	)
+	(pad "5" thru_hole circle
+		(at 8.38 -8.38)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d20b0478-c4af-4d6e-a53c-10be410dddc9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/HLK-LD2410S.3dshapes/HLK-LD2410S.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

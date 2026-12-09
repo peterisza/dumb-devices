@@ -1,0 +1,60 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+C1,100nF 100V,|V| max,603.686,100,V,603.7,FAIL,S3_in_surge_+1kV_puon_notvs,
+C2,100nF 100V,|V| max,27.9619,100,V,28.0,PASS,S1_bus_surge_-500V_loadon_pes,
+C3,100nF 100V,|V| max,27.9782,100,V,28.0,PASS,S1_bus_surge_-500V_loadon_pes,
+C4,100nF 100V,|V| max,27.9782,100,V,28.0,PASS,S1_bus_surge_-500V_loadon_pes,
+C5,100nF 50V,|V| max,5.00555,50,V,10.0,PASS,S3_in_surge_+1kV_puon_notvs,
+C6,18pF,|V| max,0.00499862,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+C7,18pF,|V| max,0.00499862,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+C8,10uF 50V,|V| max,22.3204,50,V,44.6,PASS,S1_bus_surge_-500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,10uF 50V,|V| max,5.00555,50,V,10.0,PASS,S3_in_surge_+1kV_puon_notvs,10 uF on 5 V counted as 6 uF (DC bias)
+C10,4.7nF 50V,|V| max,26.5188,50,V,53.0,PASS,S1_bus_surge_+500V_loadoff_pes,
+C16,100nF 50V,|V| max,0.00499746,50,V,0.0,PASS,S3_in_surge_+1kV_puon_notvs,
+C17,100nF 50V,|V| max,5.00555,50,V,10.0,PASS,S3_in_surge_+1kV_puon_notvs,
+C21,220pF,|V| max,5.60091,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+C22,330pF,|V| max,23.7083,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D1,SMAJ26CA,Clamp |V| max,43.3126,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D1,SMAJ26CA,I peak,10.0322,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D1,SMAJ26CA,Peak power (sqrt-t rating),1539.18,4600.1,W,33.5,PASS,S3_in_surge_-1kV_puoff_tvs_cap140n_bus26,"E = 16.9 mJ, eq. width 7.6 us"
+D2,1N4148WS T4,Forward I peak,0.00186251,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D2,1N4148WS T4,Reverse V max,74.6597,100,V,74.7,PASS,S1_bus_surge_-500V_loadon_pes,
+D3,SMAJ26CA,Clamp |V| max,23.1171,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D3,SMAJ26CA,I peak,2.4009e-11,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D4,SMAJ26CA,Clamp |V| max,23.1171,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D4,SMAJ26CA,I peak,2.4009e-11,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D5,SMAJ26CA,Clamp |V| max,23.6737,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D5,SMAJ26CA,I peak,2.45649e-11,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D5,SMAJ26CA,Peak power (sqrt-t rating),998.024,3750.86,W,26.6,PASS,S2_data_surge_-1kV_idle,"E = 16.4 mJ, eq. width 11.4 us"
+D6,SMAJ26CA,Clamp |V| max,23.1171,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D6,SMAJ26CA,I peak,2.4009e-11,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D8,DSK110,Forward I peak,-1.35356e-06,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D8,DSK110,Forward I peak (pulse-scaled),7.38231,250,A,3.0,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.62 us width (max 10x)
+D8,DSK110,Reverse V max,83.2542,100,V,83.3,PASS,E1_esd_DATA_-8kV,
+D9,5.0SMDJ28CA,Clamp |V| max,24.002,,V,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D9,5.0SMDJ28CA,I peak,2.48928e-11,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11117.9,46615.3,W,23.9,PASS,S1_bus_surge_+500V_loadon_pes,"E = 185 mJ, eq. width 11.5 us"
+DST1,DSK110,DST1 I2t (A2s),0.00284187,2.6,A2s,0.1,PASS,S3_in_surge_+1kV_puon_steer,IFSM 25 A 8.3 ms half sine = 2.6 A2s
+DST2,DSK110,DST2 I2t (A2s),0.0026032,2.6,A2s,0.1,PASS,S3_in_surge_-1kV_puon_steer,IFSM 25 A 8.3 ms half sine = 2.6 A2s
+F2,1206T 3A63V,I2t in window,0.443867,1.5,A2s,29.6,PASS,S1_bus_surge_+500V_loadon_typ,limit = nominal melting I2t
+F2,1206T 3A63V,|I| peak,0.00887154,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+LED4,KT-0603R,Forward I peak,1.30229e-14,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,
+Q1,MMBT5401,|Ic| peak,0.0583277,0.6,A,9.7,PASS,S3_in_surge_-1kV_puon_notvs,
+Q1,MMBT5401,|Vce| max,41.0546,150,V,27.4,PASS,S3_in_surge_+1kV_puon_notvs,
+Q2,HL2310A,Id peak,0.00291901,10,A,0.0,PASS,S3_in_surge_+1kV_puon_notvs,100 ns average (instantaneous 0.00292 A); IDM 10 A (10 us) scaled by equal I2t to 106 us width (max 3x)
+Q2,HL2310A,Tj rise (Zth est.),7.43822e-07,90,K,0.0,PASS,H1_in1_to_24V_puon,"E = 2.42e-07 mJ, Ppk = 0 W; case 60 degC assumed"
+Q2,HL2310A,Vds max,55.1792,60,V,92.0,PASS,S1_bus_surge_+500V_loadoff_pes,
+Q2,HL2310A,Vgs max / min,4.94853,20,V,24.7,PASS,S3_in_surge_+1kV_puon_notvs,+4.9 / +4.9 V
+Q7,HL2310A,Id peak,7.38055,10,A,73.8,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.38 A); IDM 10 A (10 us) scaled by equal I2t to 15.6 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),14.3412,90,K,15.9,PASS,S2_data_surge_+1kV_idle,"E = 0.203 mJ, Ppk = 89 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,48.1226,60,V,80.2,PASS,S2_data_surge_+1kV_idle,
+Q7,HL2310A,Vgs max / min,6.59819,20,V,33.0,PASS,E1_esd_DATA_+8kV,+6.6 / -0.0 V
+R1,chip resistor 0603,R1 |V| max (V),581.124,78.6607,V,738.8,FAIL,S3_in_surge_-1kV_puon_notvs,short-time overload amplitude screen for a 0603 chip resistor (78.7 V; 31.5 V continuous working voltage)
+R5,chip resistor 0603,R5 |V| max (V),597.91,150,V,398.6,FAIL,S3_in_surge_+1kV_puon_notvs,short-time overload amplitude screen for a 0603 chip resistor (150 V; 75 V continuous working voltage)
+R14,chip resistor 0402,R14 |V| max (V),5.77663,100,V,5.8,PASS,S3_in_surge_+1kV_puon_notvs,short-time overload amplitude screen for a 0402 chip resistor (100 V; 50 V continuous working voltage)
+U7,LR8352A-T50,VIN below 0 V,0.00253838,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,LR8352A-T50,VIN max,22.3204,50,V,44.6,PASS,S1_bus_surge_-500V_loadon_pes,
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254271,0.0003,A,84.8,EXC,S2_data_surge_+1kV_tx,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00293178,0.003,A,97.7,EXC,S3_in_surge_+1kV_puon_notvs,to VDD pin 19 (IN1_MCU). Project limit 3 mA. Peak including junction charging 2.932 mA to VDD pin 19 (IN1_MCU)
+U8,PY32F002BF15P6TR,VDD max,5.00555,6,V,83.4,PASS,S3_in_surge_+1kV_puon_notvs,
+U10,0603L005/48AR,|I| peak,1.44547e-06,,A,,INFO,S3_in_surge_+0.5kV_puon_tvs,PTC taken as 6 ohm (not tripping in this window)
+U10,0603L005/48AR,|V| max,44.2931,48,V,92.3,PASS,S2_data_surge_+1kV_tx,Vmax applies in the tripped state

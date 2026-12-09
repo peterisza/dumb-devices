@@ -1,0 +1,413 @@
+* DATA common-mode, 10 m bus, 100 pF EUT-to-plane
+* Dumb Devices - shared simulation models (ngspice)
+* Status of every number: see lib/ratings.py (source column). Behavioural models
+* are written from datasheet figures; they are not vendor models.
+
+* ---------------------------------------------------------------- diodes
+.model DSK110   D(IS=2u N=1.08 RS=0.07 BV=110 IBV=10u CJO=60p M=0.45 VJ=0.5 TT=1n)
+.model D1N4148  D(IS=2.52n N=1.752 RS=0.568 BV=100 IBV=100u CJO=4p M=0.333 VJ=0.75 TT=4n)
+* generic 5 A SMC Schottky (SS54/SS56 class): 0.45 V at 1 A, 0.55 V at 5 A, 12 mOhm bulk (estimate)
+.model SS54_CLASS D(IS=1.6e-7 N=1.1 RS=0.012 BV=60 IBV=100u CJO=300p M=0.5 TT=1n)
+* SS56 at the datasheet maximum forward voltage (0.70 V at 5 A): same junction, larger bulk resistance
+* SS56 (Hongjiacheng C18199169, SMA, 60 V 5 A): fitted to the typical forward curve 0.41 V at 0.5 A, 0.44 V at 0.88 A, 0.59 V at 5 A
+.model SS56     D(IS=2.22e-5 N=1.545 RS=0.0196 BV=66 IBV=100u CJO=250p M=0.5 VJ=0.5 TT=1n)
+.model SS56MAX  D(IS=2.22e-5 N=1.545 RS=0.0416 BV=66 IBV=100u CJO=250p M=0.5 VJ=0.5 TT=1n)
+.model SS14     D(IS=30u N=1.05 RS=0.04 BV=45 IBV=100u CJO=110p M=0.5 TT=1n)
+.model SM4007   D(IS=7n N=1.8 RS=0.04 BV=1000 IBV=5u CJO=12p M=0.4 TT=3u)
+.model LEDR     D(IS=1e-19 N=1.9 RS=8 BV=5 IBV=10u CJO=20p)
+.model LEDIR    D(IS=1e-14 N=1.6 RS=3 BV=5 IBV=10u CJO=20p)
+.model BZT9V1   D(IS=1n N=1.2 RS=8 BV=9.1 IBV=5m CJO=60p)
+* ESD/clamp diode used inside IC pin models
+.model DCLAMP   D(IS=1e-14 N=1.05 RS=20 CJO=2p)
+
+* ------------------------------------------------- bidirectional TVS (anti-series)
+* Two anti-series junctions: clamp at about BV + 0.6 V, dynamic resistance 2*RS.
+* TYP = nominal V_BR; PES = maximum V_BR with the datasheet clamp voltage at I_PP.
+.subckt SMDJ28_TYP a k
+D1 a m DT1
+D2 k m DT1
+C1 a k 4n
+.model DT1 D(IS=1e-12 N=1.3 RS=0.0325 BV=32.15 IBV=1m)
+.ends
+.subckt SMDJ28_PES a k
+D1 a m DT2
+D2 k m DT2
+C1 a k 4n
+.model DT2 D(IS=1e-12 N=1.3 RS=0.052 BV=33.8 IBV=1m)
+.ends
+.subckt SMAJ26_TYP a k
+D1 a m DT3
+D2 k m DT3
+C1 a k 0.5n
+.model DT3 D(IS=1e-12 N=1.3 RS=0.4 BV=29.8 IBV=1m)
+.ends
+.subckt SMAJ26_PES a k
+D1 a m DT4
+D2 k m DT4
+C1 a k 0.5n
+.model DT4 D(IS=1e-12 N=1.3 RS=0.535 BV=31.3 IBV=1m)
+.ends
+.subckt SMBJ26_TYP a k
+D1 a m DT5
+D2 k m DT5
+C1 a k 0.8n
+.model DT5 D(IS=1e-12 N=1.3 RS=0.3 BV=29.8 IBV=1m)
+.ends
+.subckt SMBJ26_PES a k
+D1 a m DT6
+D2 k m DT6
+C1 a k 0.8n
+.model DT6 D(IS=1e-12 N=1.3 RS=0.355 BV=31.3 IBV=1m)
+.ends
+.subckt SMBJ28_TYP a k
+D1 a m DT7
+D2 k m DT7
+C1 a k 0.8n
+.model DT7 D(IS=1e-12 N=1.3 RS=0.3 BV=32.15 IBV=1m)
+.ends
+.subckt SMBJ28_PES a k
+D1 a m DT8
+D2 k m DT8
+C1 a k 0.8n
+.model DT8 D(IS=1e-12 N=1.3 RS=0.415 BV=33.8 IBV=1m)
+.ends
+
+* ------------------------------------------------------------- MOSFETs (VDMOS)
+* AONR62818: Kp sets the saturation current at Vgs = 5 V (estimate: ~120 A). AON7264E and HL2310A are fitted to their datasheet curves, see below); mtriode restores the datasheet Rds(on) at Vgs = 4.5 V.
+.model AONR62818_TYP VDMOS(Vto=1.8 Kp=23.4 mtriode=3.2 Rd=1.5m Rs=1m Rg=1.5 lambda=0.002 Cgs=2.2n Cgdmax=1.0n Cgdmin=25p a=0.4 Cjo=0.9n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=2m BV=88 tt=20n ksubthres=0.1)
+.model AONR62818_LOW VDMOS(Vto=1.3 Kp=26 mtriode=3.2 Rd=1.5m Rs=1m Rg=1.5 lambda=0.002 Cgs=2.2n Cgdmax=1.0n Cgdmin=25p a=0.4 Cjo=0.9n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=2m BV=88 tt=20n ksubthres=0.1)
+.model AONR62818_HIGH VDMOS(Vto=2.3 Kp=21 mtriode=3.2 Rd=1.5m Rs=1m Rg=1.5 lambda=0.002 Cgs=2.2n Cgdmax=1.0n Cgdmin=25p a=0.4 Cjo=0.9n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=2m BV=88 tt=20n ksubthres=0.1)
+* AON7264E fitted to the datasheet (AOS Rev 2.1, Oct 2023): output curves Fig. 1 and transfer curve Fig. 2 (within about 8 percent),
+* Rds(on) 10.4 mOhm at 4.5 V / 15 A (datasheet 10.3 typ), Rg 1.2 ohm. LOW / HIGH shift the threshold by -0.4 / +0.6 V
+* (datasheet VGS(th) 1.4 / 1.8 / 2.4 V).
+.model AON7264E_TYP VDMOS(Vto=2.499 Kp=485.1 mtriode=1.387 lambda=0.0489 theta=4.92 Rd=1m Rs=1m Rg=1.2 Cgs=1.0n Cgdmax=0.5n Cgdmin=15p a=0.4 Cjo=0.5n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=3m BV=66 tt=20n ksubthres=0.1)
+.model AON7264E_LOW VDMOS(Vto=2.099 Kp=485.1 mtriode=1.387 lambda=0.0489 theta=4.92 Rd=1m Rs=1m Rg=1.2 Cgs=1.0n Cgdmax=0.5n Cgdmin=15p a=0.4 Cjo=0.5n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=3m BV=66 tt=20n ksubthres=0.1)
+.model AON7264E_HIGH VDMOS(Vto=3.099 Kp=485.1 mtriode=1.387 lambda=0.0489 theta=4.92 Rd=1m Rs=1m Rg=1.2 Cgs=1.0n Cgdmax=0.5n Cgdmin=15p a=0.4 Cjo=0.5n m=0.5 Vj=0.8 Is=1e-11 N=1.05 Rb=3m BV=66 tt=20n ksubthres=0.1)
+* HL2310A fitted to the datasheet (Hongjiacheng Rev 2.1): transfer curve Fig. 2 (Vds = 5 V), output curves Fig. 1, Rds(on) 99 mOhm at 4.5 V / 2 A.
+* LOW / HIGH shift the threshold by -/+0.55 V (datasheet Vgs(th) 0.9 ... 2.0 V).
+.model HL2310A_TYP VDMOS(Vto=1.795 Kp=36.07 mtriode=0.853 lambda=0.108 theta=2.03 Rd=10m Rs=10m Rg=5 Cgs=220p Cgdmax=150p Cgdmin=18p a=0.4 Cjo=60p m=0.5 Vj=0.8 Is=1e-12 N=1.05 Rb=30m BV=66 tt=20n ksubthres=0.1)
+.model HL2310A_LOW VDMOS(Vto=1.245 Kp=36.07 mtriode=0.853 lambda=0.108 theta=2.03 Rd=10m Rs=10m Rg=5 Cgs=220p Cgdmax=150p Cgdmin=18p a=0.4 Cjo=60p m=0.5 Vj=0.8 Is=1e-12 N=1.05 Rb=30m BV=66 tt=20n ksubthres=0.1)
+.model HL2310A_HIGH VDMOS(Vto=2.345 Kp=36.07 mtriode=0.853 lambda=0.108 theta=2.03 Rd=10m Rs=10m Rg=5 Cgs=220p Cgdmax=150p Cgdmin=18p a=0.4 Cjo=60p m=0.5 Vj=0.8 Is=1e-12 N=1.05 Rb=30m BV=66 tt=20n ksubthres=0.1)
+.model HL2309 VDMOS(pchan Vto=-2.2 Kp=0.6 Rd=30m Rs=30m Rg=5 lambda=0.01 Cgs=340p Cgdmax=200p Cgdmin=25p a=0.4 Cjo=80p m=0.5 Vj=0.8 Is=1e-12 N=1.05 Rb=50m BV=66 tt=20n)
+
+* ---------------------------------------------------------------- BJTs
+.model MMBT3904 NPN(IS=6.7f XTI=3 EG=1.11 VAF=74 BF=180 NE=1.26 ISE=6.7f IKF=0.066 XTB=1.5 BR=4 NC=2 ISC=0 IKR=0 RC=1 CJC=3.6p MJC=0.3 VJC=0.75 FC=0.5 CJE=4.5p MJE=0.26 VJE=0.75 TR=239n TF=301p ITF=0.4 VTF=4 XTF=2 RB=10 BVCEO=40)
+.model MMBT5401 PNP(IS=21f BF=120 VAF=100 IKF=0.2 BR=5 RC=1 RB=10 CJC=6p CJE=20p TF=500p TR=50n)
+.model BCP53 PNP(IS=200f BF=110 VAF=80 IKF=1.0 ISE=50f NE=1.5 BR=10 RC=0.15 RB=3 RE=0.05 CJC=25p CJE=90p TF=1n TR=50n)
+
+* ------------------------------------------------- LR8352A-T50 LDO (behavioural)
+* in, out, gnd. 5.0 V, ~0.3 V dropout at light load (datasheet: 400 mV typ at 100 mA),
+* 4 uA quiescent (typ), 100 mA current limit (typ). LR8352 datasheet Dec-2024 REV.A.
+* Replaced the HT7150S-TD model (2.5 uA, 200 mA limit) on 20 Nov 2026.
+.subckt LR8352A in out gnd
+Bq in gnd I=4u*min(1,max(0,V(in,gnd)/0.5))
+Bpass in out I=max(0, min(0.1, (min(5.0, V(in,gnd)-0.3) - V(out,gnd))*2))
+Rbl out gnd 1Meg
+Rin in gnd 1Meg
+.ends
+
+* -------------------------------------------- LM393 half (behavioural, open collector)
+.subckt LM393H inp inn out vcc gnd
+Bo out gnd I=(V(inn,gnd) > V(inp,gnd)) ? min(0.016, max(0,V(out,gnd))/20) : 0
+* substrate diodes on the inputs (they start to conduct below about -0.6 V)
+Dsp gnd inp DCLAMP
+Dsn gnd inn DCLAMP
+Cp inp gnd 2p
+Cn inn gnd 2p
+Rq vcc gnd 12k
+.ends
+
+* -------------------------------------------- TLP175A photorelay (behavioural)
+* LED a-c; output d1-d2: 25 ohm typ (50 max) when IF > 1 mA; 60 V off-state,
+* body-diode breakdown of the back-to-back MOSFETs taken as about 66 V.
+.subckt TLP175A a c d1 d2 params: Ron=25
+D1 a x LEDIR
+Vsense x c 0
+Bout d1 d2 I=(abs(i(Vsense))>1m) ? V(d1,d2)/{Ron} : 1n*V(d1,d2)
+Cout d1 d2 10p
+Dz1 d1 m DZTLP
+Dz2 d2 m DZTLP
+.model DZTLP D(IS=1e-12 N=1.3 RS=2 BV=66 IBV=10u)
+.ends
+
+* Behavioural models of two ICs (written for this project from datasheet figures)
+
+* ------------------------------------------------------------ TPS26600 eFuse
+* Pins: in out shdn flt gnd imon. RTN is taken as equal to GND (positive bus).
+* State machine (all thresholds from TPS2660x SLVSDG2G, nominal):
+*   enable  = SHDN > 1.2 V, 14.9 V < IN < 32.6 V (UVLO filter 10 us, OVP 6 us)
+*   soft start: internal gate ramps at dVdT slew (2.5 V/ms with 47 nF)
+*   current limit ILIM, fast trip at IFAST after TFT, restart after TRST
+*   circuit breaker: TCB in limit -> off (retry after 0.54 s, beyond our windows)
+*   reverse comparator: blocks after TREV of OUT > IN
+.subckt TPS26600 in out shdn flt gnd imon params: ilim=2.14 ifast=4.0 tft=250n ron=0.15 slew=2.5e3 trst=0.93m tcb=4m trev=1.5u
+Vs in in2 0
+* --- supervisory filters (node = 1 V when the condition holds); 1 Meg x C
+Buv  0 uv  I=(((V(in,gnd)>14.9)&&(V(in,gnd)<32.6)) ? 1u : 0) - V(uv)*1u
+Cuv  uv 0 6p
+Bsh  0 sh  I=((V(shdn,gnd)>1.2) ? 1u : 0) - V(sh)*1u
+Csh  sh 0 1p
+* --- fast-trip timer (reaches 1 V after TFT above IFAST) and restart latch
+Bft  0 ft  I=(abs(i(Vs))>{ifast}) ? 1n/{tft} : -V(ft)*4n/{tft}
+Cft  ft 0 1n
+Blt  0 lt  I=(V(ft)>1) ? 1m*min(1,max(0,(1.05-V(lt))/0.05)) : -0.5n/{trst}*min(1,max(0,V(lt)/0.01))
+Clt  lt 0 1n
+* --- circuit-breaker timer and latch (retry 0.54 s is outside every window)
+Bcb  0 cb  I=(i(Vs)>0.95*{ilim}) ? 1n/{tcb} : -V(cb)*1n/10u
+Ccb  cb 0 1n
+Bcl  0 cl  I=(V(cb)>1) ? 1m*min(1,max(0,(1.05-V(cl))/0.05)) : 0
+Ccl  cl 0 1n
+* --- reverse comparator
+Brv  0 rv  I=(V(out,in)>0.01) ? 1n/{trev}*min(1,max(0,(2-V(rv))/0.1)) : -V(rv)*1n/100n
+Crv  rv 0 1n
+* --- enable and internal gate ramp (gate = highest OUT voltage allowed)
+Ben  en 0 V=((V(uv)>0.5)&&(V(sh)>0.5)&&(V(lt)<0.5)&&(V(cl)<0.5)&&(V(rv)<1)) ? 1 : 0
+Bg   0 g   I=(V(en)>0.5) ? 1n*{slew}*min(1,max(0,70-V(g))) : -V(g)*1n/50n
+Cg   g 0 1n
+* --- pass element
+Bpass in2 out I=(V(in2,out)>=0) ? min({ilim}, max(0, min(V(in2,gnd),V(g)) - V(out,gnd))/{ron})*min(1,max(0,V(g)/2)) : (((V(g)>V(out,gnd)+1)&&(V(rv)<1)) ? V(in2,out)/{ron} : 1n*V(in2,out))
+* --- outputs: FLT open drain (100 ohm), IMON 78.28 uA/A
+Bflt flt gnd I=((V(en)<0.5) || (i(Vs)>0.95*{ilim})) ? V(flt,gnd)/100 : 0
+Bimon gnd imon I=78.28u*max(0,i(Vs))*min(1,max(0,(5-V(imon,gnd))/0.5))
+Bq in gnd I=0.3m*min(1,max(0,V(in,gnd)/2))
+Cimon imon gnd 10p
+Rimon imon gnd 10Meg
+Cflt flt gnd 10p
+Rs1 uv 0 1G
+Rs2 sh 0 1G
+Rs3 ft 0 1G
+Rs4 lt 0 1G
+Rs5 cb 0 1G
+Rs6 cl 0 1G
+Rs7 rv 0 1G
+Rs8 g 0 1G
+.ends
+
+* ------------------------------------------------------------ AT8236 H-bridge
+* Pins: vm gnd in1 in2 vref out1 out2 lss.
+* Logic (DRV8870 truth table): 10 -> OUT1 high, 01 -> OUT2 high, 11 -> brake (both low), 00 -> coast.
+* Current regulation: LSS*10 > VREF -> brake for 25 us. OCP 7 A (1 us filter) -> all off 3 ms.
+* Ron 0.1 ohm per switch (datasheet: 0.2 ohm high + low side). Body diodes on every switch.
+.subckt AT8236 vm gnd in1 in2 vref out1 out2 lss
+Bl1 l1 0 V=V(in1,gnd)>2 ? 1 : 0
+Bl2 l2 0 V=V(in2,gnd)>2 ? 1 : 0
+* chop timer (1 V when chopping), set when the sense threshold is crossed
+Bch 0 ch I=(10*V(lss,gnd) > V(vref,gnd)) ? 1e-3*min(1,max(0,(1.05-V(ch))/0.05)) : -1n*0.5/25u*min(1,max(0,V(ch)/0.01))
+Cch ch 0 1n
+Rch ch 0 1G
+* OCP latch
+Vh1 vm h1 0
+Vh2 vm h2 0
+Vls1 lsa lss 0
+Vls2 lsb lss 0
+Boct 0 oct I=(max(max(abs(i(Vh1)),abs(i(Vh2))),max(abs(i(Vls1)),abs(i(Vls2))))>7) ? 1n/1u : -V(oct)*2n/1u
+Coct oct 0 1n
+Boc 0 oc I=(V(oct)>1) ? 1e-3*min(1,max(0,(1.05-V(oc))/0.05)) : -1n*0.5/3m*min(1,max(0,V(oc)/0.01))
+Coc oc 0 1n
+Roc oc 0 1G
+Buvl ok 0 V=(V(vm,gnd)>4.7)&&(V(oc)<0.5) ? 1 : 0
+* drive states
+Bhs1 ghs1 0 V=V(ok)*((V(l1)>0.5)&&(V(l2)<0.5)&&(V(ch)<0.5)&&(V(gls1s)<0.05))
+Bls1 gls1 0 V=V(ok)*((((V(l2)>0.5)&&(V(l1)<0.5)) || ((V(l1)>0.5)&&(V(l2)>0.5)) || ((V(ch)>0.5)&&((V(l1)>0.5)||(V(l2)>0.5))))&&(V(ghs1s)<0.05))
+Bhs2 ghs2 0 V=V(ok)*((V(l2)>0.5)&&(V(l1)<0.5)&&(V(ch)<0.5)&&(V(gls2s)<0.05))
+Bls2 gls2 0 V=V(ok)*((((V(l1)>0.5)&&(V(l2)<0.5)) || ((V(l1)>0.5)&&(V(l2)>0.5)) || ((V(ch)>0.5)&&((V(l1)>0.5)||(V(l2)>0.5))))&&(V(ghs2s)<0.05))
+* switches: 0.1 ohm, saturating at about 12 A (estimate);
+* gate drive smoothed over about 2 ns; each switch is driven only after the other switch of its
+* half-bridge has turned off (dead time about 6 ns)
+Rgh1 ghs1 ghs1s 1k
+Cgh1 ghs1s 0 2p
+Rgl1 gls1 gls1s 1k
+Cgl1 gls1s 0 2p
+Rgh2 ghs2 ghs2s 1k
+Cgh2 ghs2s 0 2p
+Rgl2 gls2 gls2s 1k
+Cgl2 gls2s 0 2p
+Bsh1 h1 out1 I=12*tanh(V(h1,out1)/1.2)*min(1,max(0,V(ghs1s))) + 1n*V(h1,out1)
+Bsl1 out1 lsa I=12*tanh(V(out1,lsa)/1.2)*min(1,max(0,V(gls1s))) + 1n*V(out1,lsa)
+Bsh2 h2 out2 I=12*tanh(V(h2,out2)/1.2)*min(1,max(0,V(ghs2s))) + 1n*V(h2,out2)
+Bsl2 out2 lsb I=12*tanh(V(out2,lsb)/1.2)*min(1,max(0,V(gls2s))) + 1n*V(out2,lsb)
+Dh1 out1 h1 DBODY
+Dl1 lsa out1 DBODY
+Dh2 out2 h2 DBODY
+Dl2 lsb out2 DBODY
+* VM clamp: none inside (abs max 40 V is checked outside)
+Rq vm gnd 8k
+Rs1 oct 0 1G
+.model DBODY D(IS=1e-12 N=1.05 RS=0.02 CJO=200p TT=30n)
+.ends
+
+* ------------------------------------------------------------ fuse that opens
+* Cold resistance r; melts when the integral of i^2 reaches i2t (nominal melting I2t),
+* then opens over about 5 us (arcing is not modelled; voltage is limited by the circuit).
+.subckt FUSEX a b params: r=0.025 i2t=2.33
+Vs a a2 0
+Bf a2 b I=V(a2,b)/{r}*min(1,max(0,(1.2-V(m))/0.2)) + 1n*V(a2,b)
+Bm 0 m I=1n*i(Vs)*i(Vs)/{i2t}*min(1,max(0,(1.3-V(m))/0.05))
+Cm m 0 1n
+Rm m 0 1G
+.ic v(m)=0
+.ends
+
+* LM393DR2G functional open-collector approximation for finite transient arcs.
+* Soft 4 mV decision and 150 mV power gating regularize the SPICE equations.
+* Input clamp parasitics and sink-current estimate are inherited from LM393H.
+.subckt LINE_LM393 inp inn out vcc gnd
+Bo out gnd I=min(0.016,max(0,V(out,gnd))/20)*0.25*(1+tanh((V(inn,gnd)-V(inp,gnd))/0.004))*(1+tanh((V(vcc,gnd)-1.9)/0.15))
+Dsp gnd inp DCLAMP
+Dsn gnd inn DCLAMP
+Cp inp gnd 2p
+Cn inn gnd 2p
+Rq vcc gnd 12k
+.ends LINE_LM393
+
+* R+O/Hongjiacheng ES2JW, LCSC C18199156, controller supply path.
+* Analytical room-temperature estimate fitted near 1.35 V at 1 A and 2.35 V at 10 A.
+* CJO estimates 35 pF at 4 V reverse. TT is an assumed recovery parameter,
+* not a conversion of the datasheet 35 ns test to a guaranteed SPICE fit.
+* BV is deliberately above the 600 V published blocking rating for diagnostic
+* measurements without simulated avalanche clipping. It is not a part rating.
+* Does not model guaranteed leakage, avalanche energy, or pulse survivability.
+.model ES2JW_EST D(IS=2p N=1.8 RS=.0993 BV=1500 IBV=1u CJO=82p M=.45 VJ=.7 TT=24n)
+
+CC31 c3_fet_g c3_fet_d 3.3e-10
+CC32 c3_net__c32_pad1_ c3_net__q8_b_ 1e-09
+CC33 c3_line3 0 4.7e-10
+CC34 c3_rail5 0 1e-07
+CC36 c3_rail5 0 1e-07
+CC37 c3_vref3 0 1e-07
+RCC38 c3_rail24 c_C38_m 0.005
+LCC38 c_C38_m c_C38_n 1e-09
+CC38 c_C38_n 0 1.3u
+RCC39 c3_vin5 c_C39_m 0.005
+LCC39 c_C39_m c_C39_n 1e-09
+CC39 c_C39_n 0 1.6u
+RCC40 c3_rail5 c_C40_m 0.005
+LCC40 c_C40_m c_C40_n 1e-09
+CC40 c_C40_n 0 6.0u
+DD12 c3_net__d12_a_ c3_tx D1N4148
+XD13 c3_data 0 SMBJ28_TYP
+DD14 c3_net__d14_a_ c3_fet_d DSK110
+XD15 0 c3_fused SMDJ28_TYP
+XF3 c3_input c3_fused FUSEX params: r=0.025 i2t=2.332
+MQ10 c3_fet_d c3_fet_g 0 HL2310A_TYP
+QQ8 c3_net__q8_c_pad2_ c3_net__q8_b_ c3_net__q8_e_ BCP53
+QQ9 c3_net__q8_b_ c3_net__q8_e_ c3_rail24 MMBT5401
+RR57 0 c3_net__q8_b_ 22000
+RR58 c3_net__c32_pad1_ c3_data 220
+RR59 c3_net__q8_e_ c3_rail24 33
+RR60 c3_net__d12_a_ c3_fet_g 1000
+RR61 c3_net__q8_c_pad2_ c3_net__r61_pad2_ 100
+RR62 c3_line3 c3_data 120000
+RR63 c3_net__r61_pad2_ c3_net__r63_pad2_ 100
+RR64 c3_net__r64_pad1_ c3_net__r64_pad2_ 100
+RR65 c3_net__r64_pad2_ c3_data 100
+RR66 0 c3_tx 22000
+RR67 c3_net__r63_pad2_ c3_net__r64_pad1_ 100
+RR68 0 c3_line3 13000
+RR69 c3_fet_d c3_rail24 200000
+RR70 c3_tx c3_fet_g 10000
+RR72 c3_rx c3_rail5 15000
+RR73 c3_line3 c3_rx 2e+06
+RR74 c3_vref3 c3_rail5 100000
+RR75 0 c3_vref3 18000
+RR76 c3_net__r76_pad1_ c3_rail24 1000
+RR77 c3_vin5 c3_net__r76_pad1_ 1000
+RR78 c3_net__r78_pad1_ c3_rail24 1000
+RR79 c3_vin5 c3_net__r78_pad1_ 1000
+RU12 c3_data c3_net__d14_a_ 6
+XU14A c3_line3 c3_vref3 c3_rx c3_rail5 0 LINE_LM393
+XU14B c3_vref3 0 c3_unconnected__u14_out_b_pad7_ c3_rail5 0 LINE_LM393
+XU15 c3_vin5 c3_rail5 0 LR8352A
+VD16sense c3_fused c3_supply_diode_anode 0
+DD16 c3_supply_diode_anode c3_rail24 ES2JW_EST
+Rleak3_c3_data c3_data 0 1G
+Rleak3_c3_fet_d c3_fet_d 0 1G
+Rleak3_c3_fet_g c3_fet_g 0 1G
+Rleak3_c3_fused c3_fused 0 1G
+Rleak3_c3_input c3_input 0 1G
+Rleak3_c3_line3 c3_line3 0 1G
+Rleak3_c3_net__c32_pad1_ c3_net__c32_pad1_ 0 1G
+Rleak3_c3_net__d12_a_ c3_net__d12_a_ 0 1G
+Rleak3_c3_net__d14_a_ c3_net__d14_a_ 0 1G
+Rleak3_c3_net__q8_b_ c3_net__q8_b_ 0 1G
+Rleak3_c3_net__q8_c_pad2_ c3_net__q8_c_pad2_ 0 1G
+Rleak3_c3_net__q8_e_ c3_net__q8_e_ 0 1G
+Rleak3_c3_net__r61_pad2_ c3_net__r61_pad2_ 0 1G
+Rleak3_c3_net__r63_pad2_ c3_net__r63_pad2_ 0 1G
+Rleak3_c3_net__r64_pad1_ c3_net__r64_pad1_ 0 1G
+Rleak3_c3_net__r64_pad2_ c3_net__r64_pad2_ 0 1G
+Rleak3_c3_net__r76_pad1_ c3_net__r76_pad1_ 0 1G
+Rleak3_c3_net__r78_pad1_ c3_net__r78_pad1_ 0 1G
+Rleak3_c3_rail24 c3_rail24 0 1G
+Rleak3_c3_rail5 c3_rail5 0 1G
+Rleak3_c3_rx c3_rx 0 1G
+Rleak3_c3_tx c3_tx 0 1G
+Rleak3_c3_unconnected__u14_out_b_pad7_ c3_unconnected__u14_out_b_pad7_ 0 1G
+Rleak3_c3_vin5 c3_vin5 0 1G
+Rleak3_c3_vref3 c3_vref3 0 1G
+DU13H c3_rx c3_rail5 DCLAMP
+DU13L 0 c3_rx DCLAMP
+CU13I c3_rx 0 3p
+RU13Q c3_rail5 0 1.7k
+BU13O c3_tx 0 I=V(c3_rail5,0) > 2.25 ? (V(c3_tx,0)-min(1,max(0,(V(command))))*V(c3_rail5,0))/50 : 0
+Vsup aep_s aeg 24
+Rsup aep_s aep 0.05
+Csup aep aeg 100u
+Rcm aeg pe 150
+Rpe pe 0 100Meg
+Cstray 0 pe 100p
+Vprobe_p aep_probe aep 0
+Vprobe_g aeg_probe aeg 0
+Vprobe_d aed_probe aed 0
+Cbus aed aeg 1000p
+Rnodes aed aeg 5.7k
+Vcmd command 0 PULSE(0 1 0.0003 1n 1n 0.0001 0.0002)
+Rcable_p0 c3_input cable_p0_mid 3.025m
+Lcable_p0 cable_p0_mid cable_p0 82.5n
+Ccable_p0 cable_p0 pe 1.25p
+Rcable_g0 0 cable_g0_mid 3.025m
+Lcable_g0 cable_g0_mid cable_g0 82.5n
+Ccable_g0 cable_g0 pe 1.25p
+Rcable_d0 c3_data cable_d0_mid 3.025m
+Lcable_d0 cable_d0_mid cable_d0 82.5n
+Ccable_d0 cable_d0 pe 1.25p
+Cwire0 cable_d0 cable_g0 25p
+Rcable_p1 cable_p0 cable_p1_mid 3.025m
+Lcable_p1 cable_p1_mid cable_p1 82.5n
+Ccable_p1 cable_p1 pe 1.25p
+Rcable_g1 cable_g0 cable_g1_mid 3.025m
+Lcable_g1 cable_g1_mid cable_g1 82.5n
+Ccable_g1 cable_g1 pe 1.25p
+Rcable_d1 cable_d0 cable_d1_mid 3.025m
+Lcable_d1 cable_d1_mid cable_d1 82.5n
+Ccable_d1 cable_d1 pe 1.25p
+Cwire1 cable_d1 cable_g1 25p
+Rcable_p2 cable_p1 cable_p2_mid 3.025m
+Lcable_p2 cable_p2_mid cable_p2 82.5n
+Ccable_p2 cable_p2 pe 1.25p
+Rcable_g2 cable_g1 cable_g2_mid 3.025m
+Lcable_g2 cable_g2_mid cable_g2 82.5n
+Ccable_g2 cable_g2 pe 1.25p
+Rcable_d2 cable_d1 cable_d2_mid 3.025m
+Lcable_d2 cable_d2_mid cable_d2 82.5n
+Ccable_d2 cable_d2 pe 1.25p
+Cwire2 cable_d2 cable_g2 25p
+Rcable_p3 cable_p2 cable_p3_mid 3.025m
+Lcable_p3 cable_p3_mid aep_probe 82.5n
+Ccable_p3 aep_probe pe 1.25p
+Rcable_g3 cable_g2 cable_g3_mid 3.025m
+Lcable_g3 cable_g3_mid aeg_probe 82.5n
+Ccable_g3 aeg_probe pe 1.25p
+Rcable_d3 cable_d2 cable_d3_mid 3.025m
+Lcable_d3 cable_d3_mid aed_probe 82.5n
+Ccable_d3 aed_probe pe 1.25p
+Cwire3 aed_probe aeg_probe 25p
+.options method=gear reltol=1e-3 abstol=1e-9 vntol=1e-5 itl4=60 chgtol=1e-15 savecurrents
+.tran 1e-08 0.0031 0 1e-07
+.control
+set filetype=binary
+run
+write run.raw v(aep_probe) v(aeg_probe) v(aed_probe) v(pe) v(c3_data) i(vprobe_p) i(vprobe_g) i(vprobe_d)
+quit
+.endc
+.end

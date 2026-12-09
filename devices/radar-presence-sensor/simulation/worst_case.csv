@@ -1,0 +1,54 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+3.3V rail,HLK-LD2410S,3.3 V dip below 3.3 V during the bus dip,0.173492,0.3,V,57.8,PASS,N2_dip_12V_20ms_burst,limit: the radar module needs at least 3.0 V (dip of at most 0.3 V)
+3.3V rail,HLK-LD2410S,3.3 V dip below 3.3 V during the radar bursts,0.517049,0.3,V,172.3,FAIL,N3_radar_burst_24V_ldo30us,"limit: the radar module needs at least 3.0 V, i.e. a dip of at most 0.3 V below the nominal 3.3 V"
+3.3V rail,HLK-LD2410S,3.3 V max,3.30575,3.6,V,91.8,PASS,N1_power_up_2.5Vms,limit: 3.6 V maximum supply of the radar module (operating range 3.0...3.6 V)
+3.3V rail,HLK-LD2410S,3.3 V maximum after the radar bursts,3.95408,3.6,V,109.8,FAIL,N3_radar_burst_24V_ldo30us,"limit: 3.6 V maximum supply of the radar module; the LDO cannot sink current, so the rail overshoots when a burst ends"
+C1,100nF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,
+C2,100nF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,
+C3,100nF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,
+C6,10pF,|V| max,0.138439,,V,,INFO,N1_power_up_2.5Vms,
+C7,10pF,|V| max,0.138439,,V,,INFO,N1_power_up_2.5Vms,
+C8,10uF 50V,|V| max,21.9237,50,V,43.8,PASS,S1_bus_surge_-500V_loadoff_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,10uF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,10 uF on 3.3 V counted as 7.5 uF (DC bias)
+C10,10uF 50V,|V| max,21.9237,50,V,43.8,PASS,S1_bus_surge_-500V_loadoff_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C11,10uF 50V,|V| max,21.9237,50,V,43.8,PASS,S1_bus_surge_-500V_loadoff_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C12,10uF 50V,|V| max,21.9237,50,V,43.8,PASS,S1_bus_surge_-500V_loadoff_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C13,10uF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,10 uF on 3.3 V counted as 7.5 uF (DC bias)
+C14,10uF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,10 uF on 3.3 V counted as 7.5 uF (DC bias)
+C15,10uF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,10 uF on 3.3 V counted as 7.5 uF (DC bias)
+C16,100nF 50V,|V| max,0.00330834,50,V,0.0,PASS,N3_radar_burst_24V_ldo30us,
+C17,100nF 50V,|V| max,3.95408,50,V,7.9,PASS,N3_radar_burst_24V_ldo30us,
+C21,330pF,|V| max,3.90295,,V,,INFO,N1_power_up_2.5Vms,
+C22,330pF,|V| max,23.7025,,V,,INFO,N1_power_up_2.5Vms,
+D2,1N4148WS T4,Forward I peak,0.0109191,,A,,INFO,N1_power_up_2.5Vms,
+D2,1N4148WS T4,Reverse V max,74.739,100,V,74.7,PASS,S1_bus_surge_-500V_loadoff_pes,
+D5,SMAJ26CA,Clamp |V| max,23.6658,,V,,INFO,N1_power_up_2.5Vms,
+D5,SMAJ26CA,I peak,2.4557e-11,,A,,INFO,N1_power_up_2.5Vms,
+D5,SMAJ26CA,Peak power (sqrt-t rating),989.793,3737.11,W,26.5,PASS,S2_data_surge_-1kV_idle,"E = 16.4 mJ, eq. width 11.5 us"
+D8,DSK110,Forward I peak,5.06634e-31,,A,,INFO,N1_power_up_2.5Vms,
+D8,DSK110,Forward I peak (pulse-scaled),7.35839,250,A,2.9,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.65 us width (max 10x)
+D8,DSK110,Reverse V max,83.2855,100,V,83.3,PASS,E1_esd_DATA_-8kV,
+D9,5.0SMDJ28CA,Clamp |V| max,23.9995,,V,,INFO,N1_power_up_2.5Vms,
+D9,5.0SMDJ28CA,I peak,2.48902e-11,,A,,INFO,N1_power_up_2.5Vms,
+D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11117,46583.2,W,23.9,PASS,S1_bus_surge_+500V_loadoff_pes,"E = 186 mJ, eq. width 11.5 us"
+F2,1206T 3A63V,I2t in window,0.443997,1.5,A2s,29.6,PASS,S1_bus_surge_+500V_loadoff_typ,limit = nominal melting I2t
+F2,1206T 3A63V,|I| peak,0.0109308,,A,,INFO,N1_power_up_2.5Vms,
+LED4,KT-0603R,Forward I peak,3.81911e-08,,A,,INFO,N1_power_up_2.5Vms,
+Q7,HL2310A,Id peak,7.35611,10,A,73.6,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.36 A); IDM 10 A (10 us) scaled by equal I2t to 15.7 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),13.6925,90,K,15.2,PASS,S2_data_surge_+1kV_idle,"E = 0.185 mJ, Ppk = 86 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,48.4912,60,V,80.8,PASS,S2_data_surge_+1kV_idle,
+Q7,HL2310A,Vgs max / min,6.55029,20,V,32.8,PASS,E1_esd_DATA_+8kV,+6.6 / -0.0 V
+U1,HLK-LD2410S,VDD max,3.95408,3.6,V,109.8,FAIL,N3_radar_burst_24V_ldo30us,"HLK-LD2410S user manual V1.2: supply 3.0...3.6 V (operating; no absolute maximum ratings are published), pins 0...3.3 V; pin current and ESD ratings not published: 5 mA and 2 kV HBM assumed (estimate)"
+U1,HLK-LD2410S,"pin clamp current, 10 us average",1.9383e-07,0.005,A,0.0,PASS,N1_power_up_2.5Vms,"HLK-LD2410S user manual V1.2: supply 3.0...3.6 V (operating; no absolute maximum ratings are published), pins 0...3.3 V; pin current and ESD ratings not published: 5 mA and 2 kV HBM assumed (estimate)"
+U1,HLK-LD2410S,"pin clamp current, ESD-scale peak (100 ns average)",2.47315e-07,1.33333,A,0.0,PASS,N1_power_up_2.5Vms,"limit = peak current of its 2000 V human-body-model rating (estimate); HLK-LD2410S user manual V1.2: supply 3.0...3.6 V (operating; no absolute maximum ratings are published), pins 0...3.3 V; pin current and ESD ratings not published: 5 mA and 2 kV HBM assumed (estimate)"
+U2,BH1730FVC,VDD max,3.95408,4.5,V,87.9,PASS,N3_radar_burst_24V_ldo30us,"ROHM BH1730FVC datasheet: VCC abs max 4.5 V, SDA/SCL/INT/DVI -0.3...7 V, SDA/INT sink 7 mA; ESD rating not published: 2 kV HBM assumed (estimate)"
+U2,BH1730FVC,"pin clamp current, 10 us average",3.72082e-09,0.007,A,0.0,PASS,N3_radar_burst_24V_ldo30us,"ROHM BH1730FVC datasheet: VCC abs max 4.5 V, SDA/SCL/INT/DVI -0.3...7 V, SDA/INT sink 7 mA; ESD rating not published: 2 kV HBM assumed (estimate)"
+U2,BH1730FVC,"pin clamp current, ESD-scale peak (100 ns average)",3.73057e-09,1.33333,A,0.0,PASS,N3_radar_burst_24V_ldo30us,"limit = peak current of its 2000 V human-body-model rating (estimate); ROHM BH1730FVC datasheet: VCC abs max 4.5 V, SDA/SCL/INT/DVI -0.3...7 V, SDA/INT sink 7 mA; ESD rating not published: 2 kV HBM assumed (estimate)"
+U3,PY32F003F18P6TR,Pin injection current max (normal),0.000245319,0.0003,A,81.8,EXC,S2_data_surge_+1kV_tx,from VSS pin 4 (RX). Project limit 0.3 mA. Peak including junction charging 0.2453 mA from VSS pin 4 (RX)
+U3,PY32F003F18P6TR,Pin injection current max (transient),0.00130752,0.003,A,43.6,EXC,P1_hot_plug_26V,to VDD pin 20 (TX_OFF). Project limit 3 mA. Peak including junction charging 1.26 mA to VDD pin 20 (TX_OFF)
+U3,PY32F003F18P6TR,VDD max,3.95408,6.25,V,63.3,PASS,N3_radar_burst_24V_ldo30us,
+U7,MST5633BTE,LDO input minimum during the radar bursts,3.48861,5,V,143.3,FAIL,N3_radar_burst_18V,Milestone MST56XXB p. 4 lists 5–60 V operating VIN. This is a regulation range check; the simulated rail below 5 V input is an extrapolation
+U7,MST5633BTE,VIN below 0 V,0.00252329,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,MST5633BTE,VIN max,21.9237,80,V,27.4,PASS,S1_bus_surge_-500V_loadoff_pes,
+U10,0603L005/48AR,|I| peak,1.47316e-06,,A,,INFO,N1_power_up_2.5Vms,PTC taken as 6 ohm (not tripping in this window)
+U10,0603L005/48AR,|V| max,44.1489,48,V,92.0,PASS,S2_data_surge_+1kV_tx,Vmax applies in the tripped state

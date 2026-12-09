@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HLK-LD2410S")(type "KiCad")(uri "${KIPRJMOD}/HLK-LD2410S.pretty")(options "")(descr "HLK-LD2410S 24 GHz presence sensor module"))
+)

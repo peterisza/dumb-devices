@@ -1,0 +1,130 @@
+* Heating valve H1, reduced power circuit, TI U7 model
+* U7 factory pin order per TI TPS26600_TRANS.TLD
+* Pin mapping: 10=IN, 12=OUT, 20=RTN, 8=board 0 V, 0=supply return
+* I(VINpin) positive into IN, I(VOUTpin) positive out of OUT
+* I(VD9) positive from panel 0 V through SS56 to OUT
+Vsource 1 0 DC 24
+Gsupply 1 2 VALUE={LIMIT(V(1,2)/0.01,-6,6)}
+Rsource 1 2 1k
+Csource 2 3 1000u IC=24
+Resr 3 0 30m
+Routsource 2 4 1m
+Rfeed 4 5 12.0667m
+Lfeed 5 6 325n
+Rreturn 0 7 12.0667m
+Lreturn 7 8 325n
+Rfuse 6 9 47m
+Cinput 9 8 500n
+CbusTVS 9 8 4n
+DTVS1 9 15 DTVS
+DTVS2 8 15 DTVS
+.model DTVS D(IS=1p N=1.3 RS=32.5m BV=32.15 IBV=1m)
+Vinpin 9 10 DC 0
+Voutpin 11 12 DC 0
+XU7 21 20 22 23 24 25 26 27 28 20 20 20 11 11 10 10 8 TPS26600_TRANS
+VGPIO 29 8 DC 5
+Rgpio 29 22 22.04k
+RSHDN 22 8 22k
+Rmode 23 20 1G
+Rnc0 25 20 1G
+Rnc1 26 20 1G
+RFLT 21 8 1G
+DFLT1 21 29 DIOCLAMP
+DFLT2 8 21 DIOCLAMP
+.model DIOCLAMP D(IS=1e-14 N=1.05 RS=20 CJO=2p)
+RILIM 24 20 5.6k
+CDVDT 27 20 47n
+RIMON 28 20 10k
+RADC 28 30 100k
+CADC 30 8 100n
+Routcap 12 13 5m
+Loutcap 13 14 1n
+Cout 14 8 3.5u
+Coutsmall 12 8 160n
+VD9 8 16 DC 0
+DD9 16 12 SS56
+.model SS56 D(IS=2.22e-5 N=1.545 RS=0.0196 BV=66 IBV=100u CJO=250p M=0.5 VJ=0.5 TT=1n)
+* Q1-Q4 portable substitute, calibrated to the original VDMOS deck.
+.model MCHAN NMOS(LEVEL=1 VTO=2.499 KP=59.5 RD=1m RS=1m LAMBDA=.0489 IS=1e-30)
+.model MBODY D(IS=1e-11 N=1.05 RS=.003 BV=66 IBV=1e-10 CJO=.5n M=.5 VJ=.8 TT=20n)
+Rreturnfuse 60 61 47m
+Rshunt 61 8 50m
+Rbp 61 62 10k
+* C22 (100 pF) and MCU input (5 pF); C22 is present in the KiCad schematic.
+Cbp 62 8 105p
+* COMP2 qualified trip (same delay law as the local baseline).
+Gqual 8 63 VALUE={0.5*(1+TANH((V(62,8)-.188)/.002))*1n/2.2u-0.5*(1-TANH((V(62,8)-.188)/.002))*V(63,8)*1n/.1u}
+Cqual 63 8 1n
+Rqual 63 8 1G
+Glatch 8 64 VALUE={IF(V(63,8)>1,.001*MIN(1,MAX(0,(1.05-V(64,8))/.05)),0)}
+Clatch 64 8 1n
+Rlatch 64 8 1G
+Ecmd 65 8 VALUE={IF(V(64,8)<.5,5,0)}
+Rpos1 12 71 0.241333
+Lpos1 71 70 3.5u
+Ract1 70 72 80
+Lneg1 72 111 3.5u
+Rneg1 111 73 0.241333
+Rgext1 65 74 1040
+Rpd1 74 8 51k
+Cgext1 74 8 22n
+Rgint1 74 75 1.2
+Mch1 73 75 60 60 MCHAN L=1u W=1u
+Dbody1 60 73 MBODY
+Cgs1 75 60 1n
+Cgd1 75 73 31p
+Coutch1 73 8 100n
+Rpos2 12 78 0.241333
+Lpos2 78 77 3.5u
+Ract2 77 79 80
+Lneg2 79 112 3.5u
+Rneg2 112 80 0.241333
+Rgext2 65 81 1040
+Rpd2 81 8 51k
+Cgext2 81 8 22n
+Rgint2 81 82 1.2
+Mch2 80 82 60 60 MCHAN L=1u W=1u
+Dbody2 60 80 MBODY
+Cgs2 82 60 1n
+Cgd2 82 80 31p
+Coutch2 80 8 100n
+Rpos3 12 85 0.241333
+Lpos3 85 84 3.5u
+Ract3 84 86 80
+Lneg3 86 113 3.5u
+Rneg3 113 87 0.241333
+Rgext3 65 88 1040
+Rpd3 88 8 51k
+Cgext3 88 8 22n
+Rgint3 88 89 1.2
+Mch3 87 89 60 60 MCHAN L=1u W=1u
+Dbody3 60 87 MBODY
+Cgs3 89 60 1n
+Cgd3 89 87 31p
+Coutch3 87 8 100n
+Rpos4 12 92 0.241333
+Lpos4 92 91 3.5u
+Ract4 91 93 80
+Lneg4 93 114 3.5u
+Rneg4 114 94 0.241333
+Rgext4 65 95 1040
+Rpd4 95 8 51k
+Cgext4 95 8 22n
+Rgint4 95 96 1.2
+Mch4 94 96 60 60 MCHAN L=1u W=1u
+Dbody4 60 94 MBODY
+Cgs4 96 60 1n
+Cgd4 96 94 31p
+Coutch4 94 8 100n
+* Fault across the actuator, at the end of the two 5 m leads.
+Vcommand 40 8 DC 0
++ PWL(0 0 20m 0 20.000001m 1)
+Sfault 70 41 40 8 SWSH
+.model SWSH VSWITCH(RON=1m ROFF=1G VON=0.6 VOFF=0.4)
+Vfault 41 42 DC 0
+Lfault 42 43 10n
+Rfault 43 72 10m
+.TRAN 500n 20.1m 19.99m UIC
+.PROBE V(12,20) V(12,8) V(10,8) V(22,20) I(VINpin) I(VOUTpin) I(VD9) I(VFAULT) V(64,8) V(75,60)
+.LIB "C:\TPS26600_TRANS.LIB"
+.END

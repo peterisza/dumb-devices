@@ -1,0 +1,87 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l3_s1_-500v_tx_typ
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c3_fet_g                                     0
+c3_fet_d                               22.5607
+c3_net__c32_pad1_                      20.8844
+c3_net__q8_b_                          22.1575
+c3_line3                               2.05842
+c3_rail5                               4.99809
+c3_vref3                              0.762409
+c3_rail24                              22.9652
+c_c38_m                                22.9652
+c_c38_n                                22.9652
+c3_vin5                                19.1202
+c_c39_m                                19.1202
+c_c39_n                                19.1202
+c_c40_m                                4.99809
+c_c40_n                                4.99809
+c3_net__d12_a_                               0
+c3_tx                                        0
+c3_data                                20.8844
+xd13.m                                 20.7609
+c3_net__d14_a_                         20.8844
+xd15.m                                 23.8711
+c3_fused                               23.9992
+c3_input                               23.9994
+xf3.a2                                 23.9994
+xf3.m                               6.4517e-24
+c3_net__q8_c_pad2_                     22.7939
+c3_net__q8_e_                           22.806
+c3_net__r61_pad2_                       22.412
+c3_net__r63_pad2_                      22.0301
+c3_net__r64_pad1_                      21.6482
+c3_net__r64_pad2_                      21.2663
+c3_rx                                  4.97613
+c3_net__r76_pad1_                      21.0427
+c3_net__r78_pad1_                      21.0427
+c3_unconnected__u14_out_b_pad7_               0
+c3_supply_diode_anode                  23.9992
+drive3                                       0
+sup3_s                                 23.9999
+ret3                              -6.04472e-05
+sup3_c                                 23.9999
+sup3_e                            -6.04472e-05
+sup3                                   23.9998
+cab3_nm                                      0
+datac3                                 20.8844
+cab3_dm                                20.8844
+dec3_m                                 23.9998
+sg_c                                  -403.024
+sg_x                              -5.69463e-06
+sg_ctl                                       0
+sg_y                              -5.52737e-06
+sg_o                              -5.52737e-06
+sg_g                                         0
+v.xf3.vs#branch                     0.00867334
+lsg#branch                         -2.4032e-07
+ldec3#branch                        0.00867337
+lcab3d#branch                      -0.00366394
+lcab3n#branch                      -0.00500943
+lcc40#branch                      -1.42109e-14
+lcc39#branch                       5.68434e-14
+lcc38#branch                      -1.13687e-13
+vsgret#branch                                0
+vsgctl#branch                                0
+vsup3#branch                       -0.00867337
+vdrive3#branch                               0
+vd16sense#branch                    0.00867332
+
+
+No. of Data Rows : 1145
+binary raw file "L3_S1_-500V_tx_typ.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

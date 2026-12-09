@@ -1,0 +1,80 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+C6,18pF,|V| max,0.00498786,,V,,INFO,N1_dc24_duty0,
+C7,18pF,|V| max,0.00498786,,V,,INFO,N1_dc24_duty0,
+C8,10uF 50V,|V| max,22.0059,50,V,44.0,PASS,S1_bus_surge_-500V_loadoff_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,10uF 50V,|V| max,4.9978,50,V,10.0,PASS,S2_data_surge_-1kV_idle,10 uF on 5 V counted as 6 uF (DC bias)
+C16,100nF 50V,|V| max,0.00499608,50,V,0.0,PASS,M3_24V_DATA_swapped,
+C17,100nF 50V,|V| max,4.9978,50,V,10.0,PASS,S2_data_surge_-1kV_idle,
+C21,220pF,|V| max,5.59956,,V,,INFO,N1_dc24_duty0,
+C22,330pF,|V| max,23.7083,,V,,INFO,N1_dc24_duty0,
+C100,10uF 50V,|V| max,28.2785,50,V,56.6,PASS,S3_24Viso_surge_-0.5kV_2ohm,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C105,100nF 50V,|V| max,28.2785,50,V,56.6,PASS,S3_24Viso_surge_-0.5kV_2ohm,
+C106,10uF 25V,|V| max,3.33779,25,V,13.4,PASS,P2_iso_hot_plug_dc26.4,10 uF on 5 V counted as 6 uF (DC bias)
+C107,100nF 50V,|V| max,3.33779,50,V,6.7,PASS,P2_iso_hot_plug_dc26.4,
+C108,100nF 50V,|V| max,4.9978,50,V,10.0,PASS,S2_data_surge_-1kV_idle,
+C109,100nF 50V,|V| max,3.32397,50,V,6.6,PASS,E2_esd_24Viso_-8kV,
+C110,100nF 50V,|V| max,3.32394,50,V,6.6,PASS,E2_esd_24Viso_-8kV,
+C111,10nF 50V,|V| max,21.1523,50,V,42.3,PASS,S3_OUT_surge_+1kV_42ohm,
+C112,100nF 50V,|V| max,53.4734,50,V,106.9,FAIL,S3_OUT_surge_+1kV_42ohm,
+C116,100nF 50V,|V| max,56.3136,50,V,112.6,EXPECTED,S3_24Viso_surge_+0.5kV_2ohm,follows the overloaded SMAJ40CA clamp at 2 ohm
+D2,1N4148WS T4,Forward I peak,0.00453604,,A,,INFO,N1_dc24_duty0,
+D2,1N4148WS T4,Reverse V max,73.9692,75,V,98.6,PASS,S1_bus_surge_-500V_loadon_pes,
+D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,N1_dc24_duty0,
+D5,SMAJ26CA,I peak,4.80845e-11,,A,,INFO,N1_dc24_duty0,
+D5,SMAJ26CA,Peak power (sqrt-t rating),996.577,3747.64,W,26.6,PASS,S2_data_surge_-1kV_idle,"E = 16.5 mJ, eq. width 11.4 us"
+D8,DSK110,Forward I peak,-1.43344e-06,,A,,INFO,N1_dc24_duty0,
+D8,DSK110,Forward I peak (pulse-scaled),7.40433,250,A,3.0,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.53 us width (max 10x)
+D8,DSK110,Reverse V max,83.4091,100,V,83.4,PASS,E1_esd_DATA_-8kV,
+D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,N1_dc24_duty0,
+D9,5.0SMDJ28CA,I peak,4.8737e-11,,A,,INFO,N1_dc24_duty0,
+D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11277.8,46575.6,W,24.2,PASS,S1_bus_surge_+500V_loadoff_pes,"E = 188 mJ, eq. width 11.5 us"
+D100,5.0SMDJ28CA,Clamp |V| max,23.9948,,V,,INFO,N1_dc24_duty0,
+D100,5.0SMDJ28CA,I peak,4.75582e-11,,A,,INFO,N1_dc24_duty0,
+D100,5.0SMDJ28CA,Peak power (sqrt-t rating),11368.5,50991,W,22.3,PASS,S3_24Viso_surge_+0.5kV_2ohm,"E = 158 mJ, eq. width 9.6 us"
+D101,M7,Forward I peak,0.0104806,,A,,INFO,N1_dc24_duty0,
+D101,M7,Forward I peak (pulse-scaled),0.346555,159.941,A,0.2,PASS,P2_iso_hot_plug_dc26.4,IFSM 30 A at 8.3 ms scaled by equal I2t to 146.01 us width (max 10x)
+D101,M7,Reverse V max,76.0934,1000,V,7.6,PASS,S3_24Viso_surge_-0.5kV_2ohm,
+D104a,BAT54S,Forward I peak,-1.25835e-09,,A,,INFO,N1_dc24_duty0,
+D104b,BAT54S,Forward I peak,-7.52228e-09,,A,,INFO,N1_dc24_duty0,
+D104a,BAT54S,Reverse V max,20.5472,30,V,68.5,PASS,S3_OUT_surge_+1kV_42ohm,
+D104b,BAT54S,Reverse V max,24.5598,30,V,81.9,PASS,P2_iso_hot_plug_dc26.4,
+D105,SMAJ26CA,Clamp |V| max,0.00333078,,V,,INFO,N1_dc24_duty0,
+D105,SMAJ40CA,D105 average power (W),7.20397e-10,0.5,W,0.0,PASS,H1_unpowered_out_to_26V,steady-state power of an SMA TVS: about 1 W on a good pad (est.); 0.5 W used as the limit
+D105,SMAJ26CA,I peak,5.46909e-13,,A,,INFO,N1_dc24_duty0,
+D105,SMAJ26CA,Peak power (sqrt-t rating),1040.11,3802.69,W,27.4,PASS,S3_OUT_surge_+1kV_42ohm,"E = 16.7 mJ, eq. width 11.1 us"
+F2,1206T3A63V,I2t in window,0.453804,2.33,A2s,19.5,PASS,S1_bus_surge_+500V_loadon_typ,limit = nominal melting I2t
+F2,1206T3A63V,|I| peak,0.00453758,,A,,INFO,N1_dc24_duty0,
+LED4,KT-0603R,Forward I peak,2.0031e-22,,A,,INFO,N1_dc24_duty0,
+Q7,HL2310A,Id peak,7.40049,10,A,74.0,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.4 A); IDM 10 A (10 us) scaled by equal I2t to 15.5 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),14.3987,90,K,16.0,PASS,S2_data_surge_+1kV_idle,"E = 0.204 mJ, Ppk = 88 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,48.1046,60,V,80.2,PASS,S2_data_surge_+1kV_idle,
+Q7,HL2310A,Vgs max / min,6.61883,20,V,33.1,PASS,E1_esd_DATA_+8kV,+6.6 / -0.0 V
+R100,chip resistor,R100 power (W),0.023267,0.175,W,13.3,PASS,H1_out_short_FS,"rated 0.25 W, 70 % used as the continuous limit (60 degC ambient)"
+R103,chip resistor,R103 power (W),0.111479,0.175,W,63.7,PASS,N2_dc26.4_FS,"rated 0.25 W, 70 % used as the continuous limit (60 degC ambient)"
+R108,chip resistor,R108 power (W),0.0857951,0.175,W,49.0,PASS,H1_out_to_26V_DC_dutyFS,"rated 0.25 W, 70 % used as the continuous limit (60 degC ambient)"
+R109,chip resistor,R109 power (W),0.0857954,0.175,W,49.0,PASS,H1_out_to_26V_DC_duty0,"rated 0.25 W, 70 % used as the continuous limit (60 degC ambient)"
+R112,chip resistor,R112 power (W),0.111479,0.175,W,63.7,PASS,N2_dc26.4_FS,"rated 0.25 W, 70 % used as the continuous limit (60 degC ambient)"
+U7,LR8352A-T50,VIN below 0 V,0.00253838,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,LR8352A-T50,VIN max,22.0059,50,V,44.0,PASS,S1_bus_surge_-500V_loadoff_pes,
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00025427,0.0003,A,84.8,EXC,S2_data_surge_+1kV_tx,from VSS pin 3 (RX). Project screening limit 0.3 mA
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00138621,0.003,A,46.2,EXC,P1_hot_plug_26V,to VDD pin 14 (TX_OFF). Project screening limit 3 mA
+U8,PY32F002BF15P6TR,VDD max,4.9978,6,V,83.3,PASS,S2_data_surge_-1kV_idle,
+U10,0603L005/48AR,|I| peak,1.40972e-06,,A,,INFO,N1_dc24_duty0,PTC taken as 6 ohm (not tripping in this window)
+U10,0603L005/48AR,|V| max,44.426,48,V,92.6,PASS,S2_data_surge_+1kV_tx,Vmax applies in the tripped state
+U100,CJ431,IKA max,0.017434,0.1,A,17.4,PASS,P2_iso_hot_plug_dc26.4,
+U100,CJ431,VKA max,3.33779,36,V,9.3,PASS,P2_iso_hot_plug_dc26.4,
+U101,"max(0, V(VREF_ISO,GND_ISO))",VDDA max,4.9978,6,V,83.3,PASS,S2_data_surge_-1kV_idle,
+U101,"max(0, V(VREF_ISO,GND_ISO))",VDDB max,3.33779,6,V,55.6,PASS,P2_iso_hot_plug_dc26.4,
+U101,"max(0, V(VREF_ISO,GND_ISO))",VI1 above VDDA,0.0584701,0.5,V,11.7,PASS,N4_load6.8k_dc20.4,
+U101,"max(0, V(VREF_ISO,GND_ISO))",VI1 below 0 V,6.48353e-05,0.5,V,0.0,PASS,P1_hot_plug_26V,min -0.00 V
+U101,"max(0, V(VREF_ISO,GND_ISO))",VI2 above VDDB,0,0.5,V,0.0,PASS,N1_dc24_duty0,
+U101,"max(0, V(VREF_ISO,GND_ISO))",VI2 below 0 V,0,0.5,V,0.0,PASS,N1_dc24_duty0,min 3.32 V
+U102,LM2904DR2G,Input pin 2 current below -0.3 V,0.00104765,0.05,A,2.1,PASS,S3_OUT_surge_+1kV_42ohm,min -0.71 V
+U102,LM2904DR2G,Input pin 2 max,6.59996,32,V,20.6,PASS,H1_out_to_26V_DC_dutyFS,
+U102,LM2904DR2G,Input pin 3 current below -0.3 V,2.33311e-07,0.05,A,0.0,PASS,N5_step_large_cload_10nF,min 0.25 V
+U102,LM2904DR2G,Input pin 3 max,3.32394,32,V,10.4,PASS,E2_esd_24Viso_-8kV,
+U102,LM2904DR2G,Output A pin diode to 0 V current peak,1.13843e-06,0.01,A,0.0,PASS,E2_esd_OUT_-8kV,ESD/substrate structure; 10 mA screening limit (est.)
+U102,LM2904DR2G,Output A pin diode to VCC current peak,2.91463e-06,0.01,A,0.0,PASS,E2_esd_OUT_+8kV,ESD/substrate structure; 10 mA screening limit (est.)
+U102,LM2904DR2G,Output A sink current peak,0,,A,,INFO,N1_dc24_duty0,internal limit 20 mA (model)
+U102,LM2904DR2G,Output A source current peak,4.0622e-07,,A,,INFO,N1_dc24_duty0,internal limit 30 mA (model)
+U102,LM2904DR2G,VCC max,28.2785,32,V,88.4,PASS,S3_24Viso_surge_-0.5kV_2ohm,

@@ -1,0 +1,113 @@
+ref,part,quantity,value,limit,unit,ratio,verdict,note,line,run
+U3,LM393DR2G,Input 3 below 0 V,0.6680631206827606,0.3,V,2.2268770689425357,FAIL,"Minimum -0.668 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",2,L2_S2_-1000V_tx
+U1,LM393DR2G,Input 3 below 0 V,0.6680631204420976,0.3,V,2.2268770681403254,FAIL,"Minimum -0.668 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",1,L1_S2_-1000V_tx
+C14,10uF 50V,|V| max,55.00807883485621,50.0,V,1.1001615766971242,FAIL,"1.3 µF effective capacitance assumption, 5 mΩ and 1 nH",2,L2_S1_+500V_tx_pes
+C10,10uF 50V,|V| max,55.008078532102,50.0,V,1.10016157064204,FAIL,"1.3 µF effective capacitance assumption, 5 mΩ and 1 nH",1,L1_S1_+500V_tx_pes
+U10,0603L005/48AR,|V| max,49.28110927456746,48.0,V,1.0266897765534888,FAIL,LUTE 48 V Vmax is paired with 40 A Imax. No separate short-pulse limit is specified.,2,L2_S2_+1000V_tx_ptc30ohm
+U11,0603L005/48AR,|V| max,49.281055395935205,48.0,V,1.0266886540819835,FAIL,LUTE 48 V Vmax is paired with 40 A Imax. No separate short-pulse limit is specified.,1,L1_S2_+1000V_tx_ptc30ohm
+C21,330pF,|V| max,48.37923614981962,50.0,V,0.9675847229963924,PASS,,1,L1_S1_+500V_idle_pes
+C20,330pF,|V| max,48.37923613671647,50.0,V,0.9675847227343294,PASS,,2,L2_S1_+500V_idle_pes
+Q3,BCP53-16,|Vce| max,72.16356286687704,80.0,V,0.902044535835963,PASS,,1,L1_S2_-1000V_tx
+Q2,BCP53-16,|Vce| max,72.16356261366201,80.0,V,0.9020445326707751,PASS,,2,L2_S2_-1000V_tx
+U6,CA-IS3721CLS,Supply max,4.998105984206216,6.0,V,0.8330176640343693,PASS,,1,L1_S2_-1000V_idle
+U5,CA-IS3721CLS,Supply max,4.99810598122089,6.0,V,0.8330176635368151,PASS,,2,L2_S2_-1000V_idle
+Q7,HL2310A,Vds max,48.38620183456007,60.0,V,0.8064366972426679,PASS,,1,L1_S1_+500V_idle_pes
+Q6,HL2310A,Vds max,48.386201819673374,60.0,V,0.8064366969945562,PASS,,2,L2_S1_+500V_idle_pes
+Q4,MMBT5401,|Ic| peak,0.470155708687426,0.6,A,0.7835928478123767,PASS,,2,L2_E1_data_-8kV
+Q5,MMBT5401,|Ic| peak,0.4701439029503418,0.6,A,0.783573171583903,PASS,,1,L1_E1_data_-8kV
+D10,DSK110,Reverse V max,76.30594438555167,100.0,V,0.7630594438555167,PASS,,1,L1_E1_data_-8kV
+D6,DSK110,Reverse V max,76.30424863343268,100.0,V,0.7630424863343268,PASS,,2,L2_E1_data_-8kV
+Q6,HL2310A,Id peak,7.2711034017654965,10.0,A,0.7271103401765496,PASS,100 ns average (instantaneous 7.27 A); IDM 10 A (10 us) scaled by equal I2t to 17 us width (max 3x),2,L2_S2_+1000V_tx
+Q7,HL2310A,Id peak,7.2711033972993775,10.0,A,0.7271103397299378,PASS,100 ns average (instantaneous 7.27 A); IDM 10 A (10 us) scaled by equal I2t to 17 us width (max 3x),1,L1_S2_+1000V_tx
+C8,10uF 50V,|V| max,26.738854260533994,50.0,V,0.5347770852106799,PASS,"1.6 µF effective capacitance assumption, 5 mΩ and 1 nH",1,L1_S1_+500V_idle_pes
+U7,LR8352A-T50,VIN max,26.738854260533994,50.0,V,0.5347770852106799,PASS,,1,L1_S1_+500V_idle_pes
+C12,10uF 50V,|V| max,26.738854258927006,50.0,V,0.5347770851785402,PASS,"1.6 µF effective capacitance assumption, 5 mΩ and 1 nH",2,L2_S1_+500V_idle_pes
+U8,LR8352A-T50,VIN max,26.738854258927006,50.0,V,0.5347770851785402,PASS,,2,L2_S1_+500V_idle_pes
+Q7,HL2310A,Vgs max / min,5.983414639161218,20.0,V,0.2991707319580609,PASS,+6.0 / -0.0 V,1,L1_E1_data_+8kV
+Q6,HL2310A,Vgs max / min,5.979140988744784,20.0,V,0.2989570494372392,PASS,+6.0 / -0.0 V,2,L2_E1_data_+8kV
+Q2,BCP53-16,|Ic| peak,0.43201491567707606,1.5,A,0.2880099437847174,PASS,,2,L2_M2_DATA_to_24V_30ohm_low
+Q3,BCP53-16,|Ic| peak,0.43196611711886296,1.5,A,0.2879774114125753,PASS,,1,L1_M2_DATA_to_24V_30ohm_low
+Q2,BCP53-16,End-of-short collector dissipation,0.242828723267393,1.0,W,0.242828723267393,PASS,"Last 100 µs mean; legacy 1 W static estimate, not measured thermal rating",2,L2_H1_DATA_to_0V
+Q3,BCP53-16,End-of-short collector dissipation,0.242828723214805,1.0,W,0.242828723214805,PASS,"Last 100 µs mean; legacy 1 W static estimate, not measured thermal rating",1,L1_H1_DATA_to_0V
+D5,5.0SMDJ28CA,Peak power (sqrt-t rating),11273.885858245125,47991.743581591996,W,0.23491302913548248,PASS,"E = 177 mJ, eq. width 10.9 us",2,L2_S1_+500V_tx_pes
+D2,5.0SMDJ28CA,Peak power (sqrt-t rating),11273.885630822548,47991.74292265304,W,0.2349130276221132,PASS,"E = 177 mJ, eq. width 10.9 us",1,L1_S1_+500V_tx_pes
+F1,1206T3A63V,I2t in window,0.4545426324583007,2.332,A2s,0.1949153655481564,PASS,limit = nominal melting I2t,1,L1_S1_+500V_tx_typ
+F2,1206T3A63V,I2t in window,0.4545426251282721,2.332,A2s,0.19491536240491944,PASS,limit = nominal melting I2t,2,L2_S1_+500V_tx_typ
+D4,SMBJ28CA,Peak power (sqrt-t rating),971.4261062962016,5284.853549621285,W,0.1838132499179309,PASS,"E = 18.1 mJ, eq. width 12.9 us",2,L2_S2_+1000V_idle_ptc30ohm
+D3,SMBJ28CA,Peak power (sqrt-t rating),971.4260526963643,5284.853404037503,W,0.18381324483933986,PASS,"E = 18.1 mJ, eq. width 12.9 us",1,L1_S2_+1000V_idle_ptc30ohm
+Q6,HL2310A,Tj rise (Zth est.),15.32715421816822,90.0,K,0.17030171353520243,PASS,"E = 0.262 mJ, Ppk = 87 W; case 60 degC assumed",2,L2_S2_+1000V_idle
+Q7,HL2310A,Tj rise (Zth est.),15.3271541417068,90.0,K,0.1703017126856311,PASS,"E = 0.262 mJ, Ppk = 87 W; case 60 degC assumed",1,L1_S2_+1000V_idle
+D7,ES2JW,Reverse V max,92.54694368796589,600.0,V,0.15424490614660982,PASS,600 V published blocking rating; analytical diode model,1,L1_S1_+500V_tx_pes
+D8,ES2JW,Reverse V max,92.54694249593149,600.0,V,0.15424490415988582,PASS,600 V published blocking rating; analytical diode model,2,L2_S1_+500V_tx_pes
+U1,LM393DR2G,Supply max,4.998105984206216,36.0,V,0.13883627733906156,PASS,,1,L1_S2_-1000V_idle
+U3,LM393DR2G,Supply max,4.99810598122089,36.0,V,0.13883627725613584,PASS,,2,L2_S2_-1000V_idle
+U3,LM393DR2G,Input 3 peak,4.112406276882522,36.0,V,0.11423350769118118,PASS,,2,L2_S2_+1000V_idle_ptc30ohm
+U1,LM393DR2G,Input 3 peak,4.112406276442004,36.0,V,0.11423350767894457,PASS,,1,L1_S2_+1000V_idle_ptc30ohm
+C18,100nF,|V| max,4.998105984206216,50.0,V,0.09996211968412431,PASS,,1,L1_S2_-1000V_idle
+C22,100nF,|V| max,4.998105984206216,50.0,V,0.09996211968412431,PASS,,1,L1_S2_-1000V_idle
+C9,10uF 50V,|V| max,4.998105984206216,50.0,V,0.09996211968412431,PASS,"6 µF effective capacitance assumption, 5 mΩ and 1 nH",1,L1_S2_-1000V_idle
+C13,10uF 50V,|V| max,4.99810598122089,50.0,V,0.0999621196244178,PASS,"6 µF effective capacitance assumption, 5 mΩ and 1 nH",2,L2_S2_-1000V_idle
+C19,100nF,|V| max,4.99810598122089,50.0,V,0.0999621196244178,PASS,,2,L2_S2_-1000V_idle
+C29,100nF,|V| max,4.99810598122089,50.0,V,0.0999621196244178,PASS,,2,L2_S2_-1000V_idle
+C26,470pF,|V| max,4.112406276882522,50.0,V,0.08224812553765044,PASS,,2,L2_S2_+1000V_idle_ptc30ohm
+C27,470pF,|V| max,4.112406276442004,50.0,V,0.08224812552884009,PASS,,1,L1_S2_+1000V_idle_ptc30ohm
+Q5,MMBT5401,|Vce| max,7.548113463103295,150.0,V,0.05032075642068863,PASS,,1,L1_E1_data_+8kV
+Q4,MMBT5401,|Vce| max,7.544151658852968,150.0,V,0.05029434439235312,PASS,,2,L2_E1_data_+8kV
+C24,1nF,|V| max,72.57420316359547,2000.0,V,0.03628710158179774,PASS,,2,L2_S2_-1000V_tx
+C25,1nF,|V| max,72.57420289611221,2000.0,V,0.03628710144805611,PASS,,1,L1_S2_-1000V_tx
+D9,1N4148WS,Reverse V max,2.933387141423372,100.0,V,0.029333871414233718,PASS,,2,L2_E1_data_-8kV
+D11,1N4148WS,Reverse V max,2.932709111175348,100.0,V,0.02932709111175348,PASS,,1,L1_E1_data_-8kV
+D6,DSK110,Forward I peak (pulse-scaled),7.272740267004992,250.0,A,0.02909096106801997,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 16.97 us width (max 10x),2,L2_S2_+1000V_tx
+D10,DSK110,Forward I peak (pulse-scaled),7.272740251039129,250.0,A,0.029090961004156514,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 16.97 us width (max 10x),1,L1_S2_+1000V_tx
+U6,CA-IS3721CLS,VI2 above VDDB,0.014296233302930061,0.5,V,0.028592466605860123,PASS,,1,L1_P1_hotplug_26V
+U5,CA-IS3721CLS,VI2 above VDDB,0.014296137351722527,0.5,V,0.028592274703445053,PASS,,2,L2_P1_hotplug_26V
+U3,LM393DR2G,Input 2 peak,0.7624087295292925,36.0,V,0.02117802026470257,PASS,,2,L2_M3_24V_DATA_swap
+U3,LM393DR2G,Input 5 peak,0.7624087295292925,36.0,V,0.02117802026470257,PASS,,2,L2_M3_24V_DATA_swap
+U1,LM393DR2G,Input 2 peak,0.7624087295292834,36.0,V,0.021178020264702318,PASS,,1,L1_M3_24V_DATA_swap
+U1,LM393DR2G,Input 5 peak,0.7624087295292834,36.0,V,0.021178020264702318,PASS,,1,L1_M3_24V_DATA_swap
+C30,100nF,|V| max,0.7624087295292925,50.0,V,0.01524817459058585,PASS,,2,L2_M3_24V_DATA_swap
+C23,100nF,|V| max,0.7624087295292834,50.0,V,0.015248174590585669,PASS,,1,L1_M3_24V_DATA_swap
+U7,LR8352A-T50,VIN below 0 V,5.029436260006131e-06,0.3,V,1.676478753335377e-05,PASS,min -0.00 V,1,L1_M1_reverse
+U8,LR8352A-T50,VIN below 0 V,5.029436257012697e-06,0.3,V,1.6764787523375658e-05,PASS,min -0.00 V,2,L2_M1_reverse
+U6,CA-IS3721CLS,VI2 below 0 V,9.809174614281456e-11,0.5,V,1.9618349228562912e-10,PASS,min -0.00 V,1,L1_M1_reverse
+U5,CA-IS3721CLS,VI2 below 0 V,9.809145878943938e-11,0.5,V,1.9618291757887876e-10,PASS,min -0.00 V,2,L2_M1_reverse
+U3,LM393DR2G,Supply below 0 V,7.868860346486606e-12,0.3,V,2.622953448828869e-11,PASS,,2,L2_M1_reverse
+U1,LM393DR2G,Supply below 0 V,7.868860244080155e-12,0.3,V,2.6229534146933852e-11,PASS,,1,L1_M1_reverse
+U5,CA-IS3721CLS,Supply below 0 V,7.868860346486606e-12,0.5,V,1.5737720692973212e-11,PASS,,2,L2_M1_reverse
+U6,CA-IS3721CLS,Supply below 0 V,7.868860244080155e-12,0.5,V,1.573772048816031e-11,PASS,,1,L1_M1_reverse
+U3,LM393DR2G,Input 2 below 0 V,1.2003162691108858e-12,0.3,V,4.00105423036962e-12,PASS,"Minimum -1.2e-12 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",2,L2_M1_reverse
+U3,LM393DR2G,Input 5 below 0 V,1.2003162691108858e-12,0.3,V,4.00105423036962e-12,PASS,"Minimum -1.2e-12 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",2,L2_M1_reverse
+U1,LM393DR2G,Input 2 below 0 V,1.2003162406913847e-12,0.3,V,4.001054135637949e-12,PASS,"Minimum -1.2e-12 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",1,L1_M1_reverse
+U1,LM393DR2G,Input 5 below 0 V,1.2003162406913847e-12,0.3,V,4.001054135637949e-12,PASS,"Minimum -1.2e-12 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",1,L1_M1_reverse
+D10,DSK110,Forward I peak,0.08644519392359959,,A,,INFO,,1,L1_E1_data_-8kV
+D11,1N4148WS,Forward I peak,0.005307843896636012,,A,,INFO,,1,L1_E1_data_+8kV
+D2,5.0SMDJ28CA,Clamp |V| max,56.18583600268926,,V,,INFO,,1,L1_S1_+500V_tx_pes
+D2,5.0SMDJ28CA,I peak,204.24002024549284,,A,,INFO,,1,L1_S1_+500V_tx_typ
+D3,SMBJ28CA,Clamp |V| max,58.75566590158593,,V,,INFO,,1,L1_E1_data_-8kV
+D3,SMBJ28CA,I peak,28.41199470766663,,A,,INFO,,1,L1_E1_data_-8kV
+F1,1206T3A63V,|I| peak,204.40276074577864,,A,,INFO,,1,L1_S1_+500V_tx_typ
+U11,0603L005/48AR,|I| peak,7.272740252673228,,A,,INFO,PTC taken as 6 ohm (not tripping in this window),1,L1_S2_+1000V_tx
+D7,ES2JW,Forward I peak,42.144970687824625,,A,,INFO,50 A rated for an 8.3 ms half-sine. Short-pulse limit unspecified.,1,L1_E1_input_+8kV
+D7,ES2JW,Forward I2t in window,0.001070139312607295,,A²s,,INFO,Descriptive only. No scaling of the 8.3 ms rating.,1,L1_P1_hotplug_26V
+U1,LM393DR2G,Input 3 negative clamp current,0.00036777170623307536,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,1,L1_S2_-1000V_tx
+U1,LM393DR2G,Input 2 negative clamp current,1.6422893799829038e-24,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,1,L1_M1_reverse
+U1,LM393DR2G,Input 5 negative clamp current,1.6422893799829038e-24,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,1,L1_M1_reverse
+U1,LM393DR2G,Input 6 peak,0.0,36.0,V,0.0,PASS,,1,L1_S1_+500V_idle_typ
+U1,LM393DR2G,Input 6 below 0 V,0.0,0.3,V,0.0,PASS,"Minimum 0 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",1,L1_S1_+500V_idle_typ
+U1,LM393DR2G,Input 6 negative clamp current,0.0,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,1,L1_S1_+500V_idle_typ
+D4,SMBJ28CA,Clamp |V| max,58.75329921065564,,V,,INFO,,2,L2_E1_data_-8kV
+D4,SMBJ28CA,I peak,28.402357532087642,,A,,INFO,,2,L2_E1_data_-8kV
+D5,5.0SMDJ28CA,Clamp |V| max,56.18583631036287,,V,,INFO,,2,L2_S1_+500V_tx_pes
+D5,5.0SMDJ28CA,I peak,204.2400146998827,,A,,INFO,,2,L2_S1_+500V_tx_typ
+D6,DSK110,Forward I peak,0.08656584705458399,,A,,INFO,,2,L2_E1_data_-8kV
+D9,1N4148WS,Forward I peak,0.005298707356789712,,A,,INFO,,2,L2_E1_data_+8kV
+F2,1206T3A63V,|I| peak,204.4027504063558,,A,,INFO,,2,L2_S1_+500V_tx_typ
+U10,0603L005/48AR,|I| peak,7.272740268639121,,A,,INFO,PTC taken as 6 ohm (not tripping in this window),2,L2_S2_+1000V_tx
+D8,ES2JW,Forward I peak,42.12957691750659,,A,,INFO,50 A rated for an 8.3 ms half-sine. Short-pulse limit unspecified.,2,L2_E1_input_+8kV
+D8,ES2JW,Forward I2t in window,0.001070139036596526,,A²s,,INFO,Descriptive only. No scaling of the 8.3 ms rating.,2,L2_P1_hotplug_26V
+U3,LM393DR2G,Input 3 negative clamp current,0.000367771709163208,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,2,L2_S2_-1000V_tx
+U3,LM393DR2G,Input 2 negative clamp current,9.610296004867605e-11,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,2,L2_E1_data_+8kV
+U3,LM393DR2G,Input 5 negative clamp current,9.610296004867605e-11,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,2,L2_E1_data_+8kV
+U3,LM393DR2G,Input 6 peak,0.0,36.0,V,0.0,PASS,,2,L2_S1_+500V_idle_typ
+U3,LM393DR2G,Input 6 below 0 V,0.0,0.3,V,0.0,PASS,"Minimum 0 V to local return, onsemi absolute limit −0.3 V. Input clamp uses a generic diode model.",2,L2_S1_+500V_idle_typ
+U3,LM393DR2G,Input 6 negative clamp current,6.113538088777868e-17,,A,,INFO,Estimated generic clamp current. Fitted onsemi part has no specified negative input-current exception.,2,L1L2_H3_DATA_short_floating

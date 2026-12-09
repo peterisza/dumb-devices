@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Isolated-0-10V")(type "KiCad")(uri "${KIPRJMOD}/Isolated-0-10V.pretty")(options "")(descr "Footprints for the isolated 0-10 V output"))
+)

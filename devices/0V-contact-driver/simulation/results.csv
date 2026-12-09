@@ -1,0 +1,1798 @@
+run,ref,part,quantity,value,limit,unit,percent_of_limit,verdict,note
+H1_contact_normal_load,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H1_contact_normal_load,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H1_contact_normal_load,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H1_contact_normal_load,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+H1_contact_normal_load,C21,220pF,|V| max,5.60081,,V,,INFO,
+H1_contact_normal_load,C22,330pF,|V| max,23.7084,,V,,INFO,
+H1_contact_normal_load,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H1_contact_normal_load,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H1_contact_normal_load,C8,10uF 50V,|V| max,19.4079,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H1_contact_normal_load,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H1_contact_normal_load,D2,1N4148WS T4,Reverse V max,-0.616431,100,V,0.6,PASS,
+H1_contact_normal_load,D2,1N4148WS T4,Forward I peak,0.00198776,,A,,INFO,
+H1_contact_normal_load,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H1_contact_normal_load,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+H1_contact_normal_load,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+H1_contact_normal_load,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+H1_contact_normal_load,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H1_contact_normal_load,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+H1_contact_normal_load,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+H1_contact_normal_load,D8,DSK110,Forward I peak,-1.43365e-06,,A,,INFO,
+H1_contact_normal_load,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+H1_contact_normal_load,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+H1_contact_normal_load,F1,BSMD0603C-0250T,I2t in window,1.18185e-07,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H1_contact_normal_load,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+H1_contact_normal_load,F2,1206T 3A63V,I2t in window,3.94123e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H1_contact_normal_load,F2,1206T 3A63V,|I| peak,0.00198928,,A,,INFO,
+H1_contact_normal_load,F3,BSMD0603C-0250T,I2t in window,2.25274e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H1_contact_normal_load,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H1_contact_normal_load,LED4,KT-0603R,Forward I peak,2.00361e-22,,A,,INFO,
+H1_contact_normal_load,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+H1_contact_normal_load,Q7,HL2310A,Vgs max / min,4.15555e-10,20,V,0.0,PASS,+0.0 / -0.0 V
+H1_contact_normal_load,Q7,HL2310A,Id peak,1.6461e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 996 us width (max 3x)
+H1_contact_normal_load,Q7,HL2310A,Tj rise (Zth est.),1.6504e-14,90,K,0.0,PASS,"E = 3.89e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+H1_contact_normal_load,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+H1_contact_normal_load,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H1_contact_normal_load,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+H1_contact_normal_load,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H1_contact_normal_load,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H1_contact_normal_load,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H1_contact_normal_load,U7,LR8352A-T50,VIN max,19.4079,50,V,38.8,PASS,
+H1_contact_normal_load,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H1_contact_normal_load,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H1_contact_normal_load,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.07749e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04077 mA to VDD pin 3 (RX)
+H1_contact_normal_load,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H2_contact_on_24V_supply_ron0.18,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H2_contact_on_24V_supply_ron0.18,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H2_contact_on_24V_supply_ron0.18,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H2_contact_on_24V_supply_ron0.18,C20,22nF 50V,|V| max,1.33132,50,V,2.7,PASS,
+H2_contact_on_24V_supply_ron0.18,C21,220pF,|V| max,5.60081,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,C22,330pF,|V| max,23.7084,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,C8,10uF 50V,|V| max,19.4079,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H2_contact_on_24V_supply_ron0.18,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H2_contact_on_24V_supply_ron0.18,D2,1N4148WS T4,Reverse V max,-0.616431,100,V,0.6,PASS,
+H2_contact_on_24V_supply_ron0.18,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,D6,SMAJ33CA,Clamp |V| max,23.9984,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,D6,SMAJ33CA,I peak,2.48891e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+H2_contact_on_24V_supply_ron0.18,D8,DSK110,Forward I peak,-1.43213e-06,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+H2_contact_on_24V_supply_ron0.18,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,F1,BSMD0603C-0250T,I2t in window,0.000569089,0.00046,A2s,123.7,EXPECTED,limit = nominal melting I2t; fuse OPENED in the simulation; the fuse opens: that is its job in this miswiring (it then has to be replaced)
+H2_contact_on_24V_supply_ron0.18,F1,BSMD0603C-0250T,|I| peak,7.80876,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,F2,1206T 3A63V,I2t in window,7.51111e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H2_contact_on_24V_supply_ron0.18,F2,1206T 3A63V,|I| peak,0.00198974,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,F3,BSMD0603C-0250T,I2t in window,4.29309e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H2_contact_on_24V_supply_ron0.18,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,LED4,KT-0603R,Forward I peak,4.58805e-16,,A,,INFO,
+H2_contact_on_24V_supply_ron0.18,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+H2_contact_on_24V_supply_ron0.18,Q7,HL2310A,Vgs max / min,1.09469e-06,20,V,0.0,PASS,+0.0 / -0.0 V
+H2_contact_on_24V_supply_ron0.18,Q7,HL2310A,Id peak,1.64613e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 1.9e+03 us width (max 3x)
+H2_contact_on_24V_supply_ron0.18,Q7,HL2310A,Tj rise (Zth est.),2.27834e-14,90,K,0.0,PASS,"E = 7.41e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+H2_contact_on_24V_supply_ron0.18,U1,GAQY212GSX,|V| output max,1.33132,60,V,2.2,PASS,
+H2_contact_on_24V_supply_ron0.18,U1,GAQY212GSX,Output current peak,7.39624,2,A,369.8,EXC,"limit = 2 A peak (100 ms, single pulse); continuous 1 A; the 2 A rating is for a 100 ms pulse; here the current flows for microseconds until F1 opens and is judged by the die thermal estimate"
+H2_contact_on_24V_supply_ron0.18,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+H2_contact_on_24V_supply_ron0.18,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H2_contact_on_24V_supply_ron0.18,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H2_contact_on_24V_supply_ron0.18,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H2_contact_on_24V_supply_ron0.18,U7,LR8352A-T50,VIN max,19.4079,50,V,38.8,PASS,
+H2_contact_on_24V_supply_ron0.18,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H2_contact_on_24V_supply_ron0.18,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H2_contact_on_24V_supply_ron0.18,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H2_contact_on_24V_supply_ron0.18,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H2_contact_on_24V_supply_ron0.18,U1,GAQY212GSX,"Tj peak, die model (degC)",52.2298,125,degC,41.8,PASS,"thermal.py: disc source on silicon, 1.0 mm2 per MOSFET and Ron 0.35 ohm (pessimistic estimates), start 50 degC; 125 degC assumed limit"
+H2_contact_on_24V_supply_ron0.18,U1,GAQY212GSX,Tj peak if the current lasted 10x longer (degC),62.327,125,degC,49.9,PASS,sensitivity: the peak current held flat for 10x the simulated pulse width (covers fuse arcing time and model error)
+H2_contact_on_24V_supply_ron0.35,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H2_contact_on_24V_supply_ron0.35,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H2_contact_on_24V_supply_ron0.35,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H2_contact_on_24V_supply_ron0.35,C20,22nF 50V,|V| max,2.46092,50,V,4.9,PASS,
+H2_contact_on_24V_supply_ron0.35,C21,220pF,|V| max,5.60081,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,C22,330pF,|V| max,23.7084,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,C8,10uF 50V,|V| max,19.4079,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H2_contact_on_24V_supply_ron0.35,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H2_contact_on_24V_supply_ron0.35,D2,1N4148WS T4,Reverse V max,-0.616431,100,V,0.6,PASS,
+H2_contact_on_24V_supply_ron0.35,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,D6,SMAJ33CA,Clamp |V| max,23.9984,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,D6,SMAJ33CA,I peak,2.48891e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+H2_contact_on_24V_supply_ron0.35,D8,DSK110,Forward I peak,-1.43218e-06,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+H2_contact_on_24V_supply_ron0.35,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,F1,BSMD0603C-0250T,I2t in window,0.000563984,0.00046,A2s,122.6,EXPECTED,limit = nominal melting I2t; fuse OPENED in the simulation; the fuse opens: that is its job in this miswiring (it then has to be replaced)
+H2_contact_on_24V_supply_ron0.35,F1,BSMD0603C-0250T,|I| peak,7.80893,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,F2,1206T 3A63V,I2t in window,7.50904e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H2_contact_on_24V_supply_ron0.35,F2,1206T 3A63V,|I| peak,0.00199143,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,F3,BSMD0603C-0250T,I2t in window,4.2919e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H2_contact_on_24V_supply_ron0.35,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,LED4,KT-0603R,Forward I peak,3.52898e-16,,A,,INFO,
+H2_contact_on_24V_supply_ron0.35,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+H2_contact_on_24V_supply_ron0.35,Q7,HL2310A,Vgs max / min,1.09352e-06,20,V,0.0,PASS,+0.0 / -0.0 V
+H2_contact_on_24V_supply_ron0.35,Q7,HL2310A,Id peak,1.64613e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 1.9e+03 us width (max 3x)
+H2_contact_on_24V_supply_ron0.35,Q7,HL2310A,Tj rise (Zth est.),2.27802e-14,90,K,0.0,PASS,"E = 7.41e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+H2_contact_on_24V_supply_ron0.35,U1,GAQY212GSX,|V| output max,2.46092,60,V,4.1,PASS,
+H2_contact_on_24V_supply_ron0.35,U1,GAQY212GSX,Output current peak,7.03121,2,A,351.6,EXC,"limit = 2 A peak (100 ms, single pulse); continuous 1 A; the 2 A rating is for a 100 ms pulse; here the current flows for microseconds until F1 opens and is judged by the die thermal estimate"
+H2_contact_on_24V_supply_ron0.35,U10,0603L005/48AR,|V| max,8.46145e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+H2_contact_on_24V_supply_ron0.35,U10,0603L005/48AR,|I| peak,1.41024e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H2_contact_on_24V_supply_ron0.35,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H2_contact_on_24V_supply_ron0.35,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H2_contact_on_24V_supply_ron0.35,U7,LR8352A-T50,VIN max,19.4079,50,V,38.8,PASS,
+H2_contact_on_24V_supply_ron0.35,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H2_contact_on_24V_supply_ron0.35,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H2_contact_on_24V_supply_ron0.35,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H2_contact_on_24V_supply_ron0.35,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H2_contact_on_24V_supply_ron0.35,U1,GAQY212GSX,"Tj peak, die model (degC)",52.1724,125,degC,41.7,PASS,"thermal.py: disc source on silicon, 1.0 mm2 per MOSFET and Ron 0.35 ohm (pessimistic estimates), start 50 degC; 125 degC assumed limit"
+H2_contact_on_24V_supply_ron0.35,U1,GAQY212GSX,Tj peak if the current lasted 10x longer (degC),61.1525,125,degC,48.9,PASS,sensitivity: the peak current held flat for 10x the simulated pulse width (covers fuse arcing time and model error)
+H3_contact_open_on_24VAC,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H3_contact_open_on_24VAC,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H3_contact_open_on_24VAC,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H3_contact_open_on_24VAC,C20,22nF 50V,|V| max,37.3348,50,V,74.7,PASS,
+H3_contact_open_on_24VAC,C21,220pF,|V| max,5.60081,,V,,INFO,
+H3_contact_open_on_24VAC,C22,330pF,|V| max,23.7095,,V,,INFO,
+H3_contact_open_on_24VAC,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC,C8,10uF 50V,|V| max,19.4087,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H3_contact_open_on_24VAC,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H3_contact_open_on_24VAC,D2,1N4148WS T4,Reverse V max,-0.616124,100,V,0.6,PASS,
+H3_contact_open_on_24VAC,D2,1N4148WS T4,Forward I peak,0.00199927,,A,,INFO,
+H3_contact_open_on_24VAC,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H3_contact_open_on_24VAC,D5,SMAJ26CA,I peak,4.35353e-11,,A,,INFO,
+H3_contact_open_on_24VAC,D6,SMAJ33CA,Clamp |V| max,37.3348,,V,,INFO,
+H3_contact_open_on_24VAC,D6,SMAJ33CA,I peak,3.82115e-11,,A,,INFO,
+H3_contact_open_on_24VAC,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H3_contact_open_on_24VAC,D7,SMAJ33CA,I peak,4.0169e-11,,A,,INFO,
+H3_contact_open_on_24VAC,D8,DSK110,Reverse V max,0.0537187,100,V,0.1,PASS,
+H3_contact_open_on_24VAC,D8,DSK110,Forward I peak,7.44372e-06,,A,,INFO,
+H3_contact_open_on_24VAC,D9,5.0SMDJ28CA,Clamp |V| max,24.023,,V,,INFO,
+H3_contact_open_on_24VAC,D9,5.0SMDJ28CA,I peak,4.42715e-11,,A,,INFO,
+H3_contact_open_on_24VAC,F1,BSMD0603C-0250T,I2t in window,1.33997e-09,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC,F1,BSMD0603C-0250T,|I| peak,0.000258841,,A,,INFO,
+H3_contact_open_on_24VAC,F2,1206T 3A63V,I2t in window,1.58235e-07,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC,F2,1206T 3A63V,|I| peak,0.00399894,,A,,INFO,
+H3_contact_open_on_24VAC,F3,BSMD0603C-0250T,I2t in window,9.04726e-17,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H3_contact_open_on_24VAC,LED4,KT-0603R,Forward I peak,9.82095e-17,,A,,INFO,
+H3_contact_open_on_24VAC,Q7,HL2310A,Vds max,23.7094,60,V,39.5,PASS,
+H3_contact_open_on_24VAC,Q7,HL2310A,Vgs max / min,0.00471206,20,V,0.0,PASS,+0.0 / -0.0 V
+H3_contact_open_on_24VAC,Q7,HL2310A,Id peak,1.8042e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.81e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3.33e+04 us width (max 3x)
+H3_contact_open_on_24VAC,Q7,HL2310A,Tj rise (Zth est.),1.0459e-13,90,K,0.0,PASS,"E = 1.56e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+H3_contact_open_on_24VAC,U1,GAQY212GSX,|V| output max,37.3348,60,V,62.2,PASS,
+H3_contact_open_on_24VAC,U1,GAQY212GSX,Output current peak,3.73348e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC,U10,0603L005/48AR,|V| max,4.48039e-05,48,V,0.0,PASS,Vmax applies in the tripped state
+H3_contact_open_on_24VAC,U10,0603L005/48AR,|I| peak,7.46732e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H3_contact_open_on_24VAC,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H3_contact_open_on_24VAC,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC,U7,LR8352A-T50,VIN max,19.4087,50,V,38.8,PASS,
+H3_contact_open_on_24VAC,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H3_contact_open_on_24VAC,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H3_contact_open_on_24VAC,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.07751e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.07771e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC,D6,SMAJ33CA,Average power over 2 cycles (W),7.18011e-10,1,W,0.0,PASS,repetitive every half-cycle; SMA package about 1 W steady state (estimate)
+H3_contact_open_on_24VAC_pes,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H3_contact_open_on_24VAC_pes,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H3_contact_open_on_24VAC_pes,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H3_contact_open_on_24VAC_pes,C20,22nF 50V,|V| max,37.3348,50,V,74.7,PASS,
+H3_contact_open_on_24VAC_pes,C21,220pF,|V| max,5.60081,,V,,INFO,
+H3_contact_open_on_24VAC_pes,C22,330pF,|V| max,23.7095,,V,,INFO,
+H3_contact_open_on_24VAC_pes,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC_pes,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC_pes,C8,10uF 50V,|V| max,19.4087,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H3_contact_open_on_24VAC_pes,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H3_contact_open_on_24VAC_pes,D2,1N4148WS T4,Reverse V max,-0.616124,100,V,0.6,PASS,
+H3_contact_open_on_24VAC_pes,D2,1N4148WS T4,Forward I peak,0.00199927,,A,,INFO,
+H3_contact_open_on_24VAC_pes,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H3_contact_open_on_24VAC_pes,D5,SMAJ26CA,I peak,4.35353e-11,,A,,INFO,
+H3_contact_open_on_24VAC_pes,D6,SMAJ33CA,Clamp |V| max,37.3348,,V,,INFO,
+H3_contact_open_on_24VAC_pes,D6,SMAJ33CA,I peak,3.82115e-11,,A,,INFO,
+H3_contact_open_on_24VAC_pes,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H3_contact_open_on_24VAC_pes,D7,SMAJ33CA,I peak,4.0169e-11,,A,,INFO,
+H3_contact_open_on_24VAC_pes,D8,DSK110,Reverse V max,0.0537187,100,V,0.1,PASS,
+H3_contact_open_on_24VAC_pes,D8,DSK110,Forward I peak,7.44375e-06,,A,,INFO,
+H3_contact_open_on_24VAC_pes,D9,5.0SMDJ28CA,Clamp |V| max,24.023,,V,,INFO,
+H3_contact_open_on_24VAC_pes,D9,5.0SMDJ28CA,I peak,4.42715e-11,,A,,INFO,
+H3_contact_open_on_24VAC_pes,F1,BSMD0603C-0250T,I2t in window,1.33997e-09,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_pes,F1,BSMD0603C-0250T,|I| peak,0.000258841,,A,,INFO,
+H3_contact_open_on_24VAC_pes,F2,1206T 3A63V,I2t in window,1.58235e-07,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_pes,F2,1206T 3A63V,|I| peak,0.00399894,,A,,INFO,
+H3_contact_open_on_24VAC_pes,F3,BSMD0603C-0250T,I2t in window,9.04726e-17,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_pes,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H3_contact_open_on_24VAC_pes,LED4,KT-0603R,Forward I peak,9.82095e-17,,A,,INFO,
+H3_contact_open_on_24VAC_pes,Q7,HL2310A,Vds max,23.7094,60,V,39.5,PASS,
+H3_contact_open_on_24VAC_pes,Q7,HL2310A,Vgs max / min,0.00471206,20,V,0.0,PASS,+0.0 / -0.0 V
+H3_contact_open_on_24VAC_pes,Q7,HL2310A,Id peak,1.8042e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.81e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3.33e+04 us width (max 3x)
+H3_contact_open_on_24VAC_pes,Q7,HL2310A,Tj rise (Zth est.),1.0459e-13,90,K,0.0,PASS,"E = 1.56e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+H3_contact_open_on_24VAC_pes,U1,GAQY212GSX,|V| output max,37.3348,60,V,62.2,PASS,
+H3_contact_open_on_24VAC_pes,U1,GAQY212GSX,Output current peak,3.73348e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC_pes,U10,0603L005/48AR,|V| max,4.48041e-05,48,V,0.0,PASS,Vmax applies in the tripped state
+H3_contact_open_on_24VAC_pes,U10,0603L005/48AR,|I| peak,7.46735e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H3_contact_open_on_24VAC_pes,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H3_contact_open_on_24VAC_pes,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC_pes,U7,LR8352A-T50,VIN max,19.4087,50,V,38.8,PASS,
+H3_contact_open_on_24VAC_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H3_contact_open_on_24VAC_pes,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H3_contact_open_on_24VAC_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.07751e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.07771e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC_pes,D6,SMAJ33CA,Average power over 2 cycles (W),7.18011e-10,1,W,0.0,PASS,repetitive every half-cycle; SMA package about 1 W steady state (estimate)
+H3_contact_open_on_24VAC_min,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+H3_contact_open_on_24VAC_min,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+H3_contact_open_on_24VAC_min,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+H3_contact_open_on_24VAC_min,C20,22nF 50V,|V| max,37.2335,50,V,74.5,PASS,
+H3_contact_open_on_24VAC_min,C21,220pF,|V| max,5.60081,,V,,INFO,
+H3_contact_open_on_24VAC_min,C22,330pF,|V| max,23.7095,,V,,INFO,
+H3_contact_open_on_24VAC_min,C6,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC_min,C7,18pF,|V| max,0.00499735,,V,,INFO,
+H3_contact_open_on_24VAC_min,C8,10uF 50V,|V| max,19.4087,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H3_contact_open_on_24VAC_min,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H3_contact_open_on_24VAC_min,D2,1N4148WS T4,Reverse V max,-0.616124,100,V,0.6,PASS,
+H3_contact_open_on_24VAC_min,D2,1N4148WS T4,Forward I peak,0.00199927,,A,,INFO,
+H3_contact_open_on_24VAC_min,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+H3_contact_open_on_24VAC_min,D5,SMAJ26CA,I peak,4.35353e-11,,A,,INFO,
+H3_contact_open_on_24VAC_min,D6,SMAJ33CA,Clamp |V| max,37.2335,,V,,INFO,
+H3_contact_open_on_24VAC_min,D6,SMAJ33CA,I peak,0.100224,,A,,INFO,
+H3_contact_open_on_24VAC_min,D6,SMAJ33CA,Peak power (sqrt-t rating),3.73168,315.893,W,1.2,PASS,"E = 8.67 mJ, eq. width 1603.4 us"
+H3_contact_open_on_24VAC_min,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+H3_contact_open_on_24VAC_min,D7,SMAJ33CA,I peak,4.0169e-11,,A,,INFO,
+H3_contact_open_on_24VAC_min,D8,DSK110,Reverse V max,0.0537187,100,V,0.1,PASS,
+H3_contact_open_on_24VAC_min,D8,DSK110,Forward I peak,7.44372e-06,,A,,INFO,
+H3_contact_open_on_24VAC_min,D9,5.0SMDJ28CA,Clamp |V| max,24.023,,V,,INFO,
+H3_contact_open_on_24VAC_min,D9,5.0SMDJ28CA,I peak,4.42715e-11,,A,,INFO,
+H3_contact_open_on_24VAC_min,F1,BSMD0603C-0250T,I2t in window,1.33922e-09,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_min,F1,BSMD0603C-0250T,|I| peak,0.000258841,,A,,INFO,
+H3_contact_open_on_24VAC_min,F2,1206T 3A63V,I2t in window,1.58235e-07,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_min,F2,1206T 3A63V,|I| peak,0.00399894,,A,,INFO,
+H3_contact_open_on_24VAC_min,F3,BSMD0603C-0250T,I2t in window,9.04726e-17,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+H3_contact_open_on_24VAC_min,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+H3_contact_open_on_24VAC_min,LED4,KT-0603R,Forward I peak,9.82095e-17,,A,,INFO,
+H3_contact_open_on_24VAC_min,Q7,HL2310A,Vds max,23.7094,60,V,39.5,PASS,
+H3_contact_open_on_24VAC_min,Q7,HL2310A,Vgs max / min,0.00471206,20,V,0.0,PASS,+0.0 / -0.0 V
+H3_contact_open_on_24VAC_min,Q7,HL2310A,Id peak,1.8042e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.81e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3.33e+04 us width (max 3x)
+H3_contact_open_on_24VAC_min,Q7,HL2310A,Tj rise (Zth est.),1.0459e-13,90,K,0.0,PASS,"E = 1.56e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+H3_contact_open_on_24VAC_min,U1,GAQY212GSX,|V| output max,37.2335,60,V,62.1,PASS,
+H3_contact_open_on_24VAC_min,U1,GAQY212GSX,Output current peak,3.72335e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC_min,U10,0603L005/48AR,|V| max,4.48039e-05,48,V,0.0,PASS,Vmax applies in the tripped state
+H3_contact_open_on_24VAC_min,U10,0603L005/48AR,|I| peak,7.46732e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+H3_contact_open_on_24VAC_min,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+H3_contact_open_on_24VAC_min,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+H3_contact_open_on_24VAC_min,U7,LR8352A-T50,VIN max,19.4087,50,V,38.8,PASS,
+H3_contact_open_on_24VAC_min,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+H3_contact_open_on_24VAC_min,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+H3_contact_open_on_24VAC_min,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.07751e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC_min,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.07771e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+H3_contact_open_on_24VAC_min,D6,SMAJ33CA,Average power over 2 cycles (W),0.216789,1,W,21.7,PASS,repetitive every half-cycle; SMA package about 1 W steady state (estimate)
+S3_contact_surge_+500V,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S3_contact_surge_+500V,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+S3_contact_surge_+500V,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S3_contact_surge_+500V,C20,22nF 50V,|V| max,57.6332,50,V,115.3,EXC,"a brief excursion above the 50 V operating rating, set by D6; Fenghua specifies a 125 V dielectric withstand test for this class of 50 V X7R MLCCs (1-5 s under the manufacturer test conditions)"
+S3_contact_surge_+500V,C21,220pF,|V| max,5.60081,,V,,INFO,
+S3_contact_surge_+500V,C22,330pF,|V| max,23.7084,,V,,INFO,
+S3_contact_surge_+500V,C6,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_+500V,C7,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_+500V,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_contact_surge_+500V,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_contact_surge_+500V,D2,1N4148WS T4,Reverse V max,-0.616433,100,V,0.6,PASS,
+S3_contact_surge_+500V,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+S3_contact_surge_+500V,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+S3_contact_surge_+500V,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+S3_contact_surge_+500V,D6,SMAJ33CA,Clamp |V| max,57.514,,V,,INFO,
+S3_contact_surge_+500V,D6,SMAJ33CA,I peak,9.64396,,A,,INFO,
+S3_contact_surge_+500V,D6,SMAJ33CA,Peak power (sqrt-t rating),554.663,3881.39,W,14.3,PASS,"E = 8.54 mJ, eq. width 10.6 us"
+S3_contact_surge_+500V,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_+500V,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_+500V,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+S3_contact_surge_+500V,D8,DSK110,Forward I peak,-1.4317e-06,,A,,INFO,
+S3_contact_surge_+500V,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_+500V,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_+500V,F1,BSMD0603C-0250T,I2t in window,6.75792e-07,0.00046,A2s,0.1,PASS,limit = nominal melting I2t
+S3_contact_surge_+500V,F1,BSMD0603C-0250T,|I| peak,1.58572,,A,,INFO,
+S3_contact_surge_+500V,F2,1206T 3A63V,I2t in window,1.14997e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_+500V,F2,1206T 3A63V,|I| peak,0.00198974,,A,,INFO,
+S3_contact_surge_+500V,F3,BSMD0603C-0250T,I2t in window,6.57247e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_+500V,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S3_contact_surge_+500V,LED4,KT-0603R,Forward I peak,2.62138e-17,,A,,INFO,
+S3_contact_surge_+500V,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+S3_contact_surge_+500V,Q7,HL2310A,Vgs max / min,1.59012e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_contact_surge_+500V,Q7,HL2310A,Id peak,1.64615e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 291 us width (max 3x)
+S3_contact_surge_+500V,Q7,HL2310A,Tj rise (Zth est.),8.91452e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_contact_surge_+500V,U1,GAQY212GSX,|V| output max,57.6332,60,V,96.1,PASS,
+S3_contact_surge_+500V,U1,GAQY212GSX,Output current peak,5.76332e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_+500V,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+S3_contact_surge_+500V,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S3_contact_surge_+500V,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S3_contact_surge_+500V,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_+500V,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+S3_contact_surge_+500V,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S3_contact_surge_+500V,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+S3_contact_surge_+500V,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_+500V,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_-500V,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S3_contact_surge_-500V,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+S3_contact_surge_-500V,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S3_contact_surge_-500V,C20,22nF 50V,|V| max,55.6837,50,V,111.4,EXC,"a brief excursion above the 50 V operating rating, set by D6; Fenghua specifies a 125 V dielectric withstand test for this class of 50 V X7R MLCCs (1-5 s under the manufacturer test conditions)"
+S3_contact_surge_-500V,C21,220pF,|V| max,5.60081,,V,,INFO,
+S3_contact_surge_-500V,C22,330pF,|V| max,23.7084,,V,,INFO,
+S3_contact_surge_-500V,C6,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_-500V,C7,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_-500V,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_contact_surge_-500V,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_contact_surge_-500V,D2,1N4148WS T4,Reverse V max,-0.616433,100,V,0.6,PASS,
+S3_contact_surge_-500V,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+S3_contact_surge_-500V,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+S3_contact_surge_-500V,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+S3_contact_surge_-500V,D6,SMAJ33CA,Clamp |V| max,55.719,,V,,INFO,
+S3_contact_surge_-500V,D6,SMAJ33CA,I peak,8.57965,,A,,INFO,
+S3_contact_surge_-500V,D6,SMAJ33CA,Peak power (sqrt-t rating),478.05,3782.17,W,12.6,PASS,"E = 7.75 mJ, eq. width 11.2 us"
+S3_contact_surge_-500V,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_-500V,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_-500V,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+S3_contact_surge_-500V,D8,DSK110,Forward I peak,-1.43154e-06,,A,,INFO,
+S3_contact_surge_-500V,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_-500V,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_-500V,F1,BSMD0603C-0250T,I2t in window,4.1837e-06,0.00046,A2s,0.9,PASS,limit = nominal melting I2t
+S3_contact_surge_-500V,F1,BSMD0603C-0250T,|I| peak,3.65372,,A,,INFO,
+S3_contact_surge_-500V,F2,1206T 3A63V,I2t in window,1.14997e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_-500V,F2,1206T 3A63V,|I| peak,0.00198967,,A,,INFO,
+S3_contact_surge_-500V,F3,BSMD0603C-0250T,I2t in window,6.57247e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_-500V,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S3_contact_surge_-500V,LED4,KT-0603R,Forward I peak,1.27061e-18,,A,,INFO,
+S3_contact_surge_-500V,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+S3_contact_surge_-500V,Q7,HL2310A,Vgs max / min,1.59012e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_contact_surge_-500V,Q7,HL2310A,Id peak,1.64615e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 291 us width (max 3x)
+S3_contact_surge_-500V,Q7,HL2310A,Tj rise (Zth est.),8.91452e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_contact_surge_-500V,U1,GAQY212GSX,|V| output max,55.6837,60,V,92.8,PASS,
+S3_contact_surge_-500V,U1,GAQY212GSX,Output current peak,5.56837e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_-500V,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+S3_contact_surge_-500V,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S3_contact_surge_-500V,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S3_contact_surge_-500V,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_-500V,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+S3_contact_surge_-500V,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S3_contact_surge_-500V,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+S3_contact_surge_-500V,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_-500V,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_+500V_closed,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S3_contact_surge_+500V_closed,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+S3_contact_surge_+500V_closed,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S3_contact_surge_+500V_closed,C20,22nF 50V,|V| max,1.77627,50,V,3.6,PASS,
+S3_contact_surge_+500V_closed,C21,220pF,|V| max,5.60081,,V,,INFO,
+S3_contact_surge_+500V_closed,C22,330pF,|V| max,23.7084,,V,,INFO,
+S3_contact_surge_+500V_closed,C6,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_+500V_closed,C7,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_+500V_closed,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_contact_surge_+500V_closed,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_contact_surge_+500V_closed,D2,1N4148WS T4,Reverse V max,-0.616433,100,V,0.6,PASS,
+S3_contact_surge_+500V_closed,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+S3_contact_surge_+500V_closed,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+S3_contact_surge_+500V_closed,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+S3_contact_surge_+500V_closed,D6,SMAJ33CA,Clamp |V| max,43.3635,,V,,INFO,
+S3_contact_surge_+500V_closed,D6,SMAJ33CA,I peak,1.30053,,A,,INFO,
+S3_contact_surge_+500V_closed,D6,SMAJ33CA,Peak power (sqrt-t rating),56.3955,2150.96,W,2.6,PASS,"E = 2.83 mJ, eq. width 34.6 us"
+S3_contact_surge_+500V_closed,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_+500V_closed,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_+500V_closed,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+S3_contact_surge_+500V_closed,D8,DSK110,Forward I peak,-1.43181e-06,,A,,INFO,
+S3_contact_surge_+500V_closed,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_+500V_closed,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_+500V_closed,F1,BSMD0603C-0250T,I2t in window,0.000556934,0.00046,A2s,121.1,FAIL,limit = nominal melting I2t; fuse OPENED in the simulation
+S3_contact_surge_+500V_closed,F1,BSMD0603C-0250T,|I| peak,9.86648,,A,,INFO,
+S3_contact_surge_+500V_closed,F2,1206T 3A63V,I2t in window,1.14933e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_+500V_closed,F2,1206T 3A63V,|I| peak,0.00198959,,A,,INFO,
+S3_contact_surge_+500V_closed,F3,BSMD0603C-0250T,I2t in window,6.56882e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_+500V_closed,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S3_contact_surge_+500V_closed,LED4,KT-0603R,Forward I peak,7.82934e-17,,A,,INFO,
+S3_contact_surge_+500V_closed,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+S3_contact_surge_+500V_closed,Q7,HL2310A,Vgs max / min,1.55e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_contact_surge_+500V_closed,Q7,HL2310A,Id peak,1.64614e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 290 us width (max 3x)
+S3_contact_surge_+500V_closed,Q7,HL2310A,Tj rise (Zth est.),8.91204e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_contact_surge_+500V_closed,U1,GAQY212GSX,|V| output max,1.77627,60,V,3.0,PASS,
+S3_contact_surge_+500V_closed,U1,GAQY212GSX,Output current peak,9.86815,2,A,493.4,EXC,"limit = 2 A peak (100 ms, single pulse); continuous 1 A; the 2 A rating is for a 100 ms pulse; this surge lasts tens of microseconds and is judged by the die thermal estimate"
+S3_contact_surge_+500V_closed,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+S3_contact_surge_+500V_closed,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S3_contact_surge_+500V_closed,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S3_contact_surge_+500V_closed,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_+500V_closed,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+S3_contact_surge_+500V_closed,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S3_contact_surge_+500V_closed,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+S3_contact_surge_+500V_closed,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_+500V_closed,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_+500V_closed,U1,GAQY212GSX,"Tj peak, die model (degC)",51.9982,125,degC,41.6,PASS,"thermal.py: disc source on silicon, 1.0 mm2 per MOSFET and Ron 0.35 ohm (pessimistic estimates), start 50 degC; 125 degC assumed limit"
+S3_contact_surge_+500V_closed,U1,GAQY212GSX,Tj peak if the current lasted 10x longer (degC),70.2466,125,degC,56.2,PASS,sensitivity: the peak current held flat for 10x the simulated pulse width (covers fuse arcing time and model error)
+S3_contact_surge_-500V_closed,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S3_contact_surge_-500V_closed,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+S3_contact_surge_-500V_closed,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S3_contact_surge_-500V_closed,C20,22nF 50V,|V| max,1.77236,50,V,3.5,PASS,
+S3_contact_surge_-500V_closed,C21,220pF,|V| max,5.60081,,V,,INFO,
+S3_contact_surge_-500V_closed,C22,330pF,|V| max,23.7084,,V,,INFO,
+S3_contact_surge_-500V_closed,C6,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_-500V_closed,C7,18pF,|V| max,0.00499735,,V,,INFO,
+S3_contact_surge_-500V_closed,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_contact_surge_-500V_closed,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_contact_surge_-500V_closed,D2,1N4148WS T4,Reverse V max,-0.616433,100,V,0.6,PASS,
+S3_contact_surge_-500V_closed,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+S3_contact_surge_-500V_closed,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+S3_contact_surge_-500V_closed,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+S3_contact_surge_-500V_closed,D6,SMAJ33CA,Clamp |V| max,43.2471,,V,,INFO,
+S3_contact_surge_-500V_closed,D6,SMAJ33CA,I peak,1.23328,,A,,INFO,
+S3_contact_surge_-500V_closed,D6,SMAJ33CA,Peak power (sqrt-t rating),53.3357,2031.34,W,2.6,PASS,"E = 3 mJ, eq. width 38.8 us"
+S3_contact_surge_-500V_closed,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_-500V_closed,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_-500V_closed,D8,DSK110,Reverse V max,0.0352445,100,V,0.0,PASS,
+S3_contact_surge_-500V_closed,D8,DSK110,Forward I peak,-1.43173e-06,,A,,INFO,
+S3_contact_surge_-500V_closed,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_contact_surge_-500V_closed,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+S3_contact_surge_-500V_closed,F1,BSMD0603C-0250T,I2t in window,0.000556797,0.00046,A2s,121.0,FAIL,limit = nominal melting I2t; fuse OPENED in the simulation
+S3_contact_surge_-500V_closed,F1,BSMD0603C-0250T,|I| peak,9.84462,,A,,INFO,
+S3_contact_surge_-500V_closed,F2,1206T 3A63V,I2t in window,1.14936e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_-500V_closed,F2,1206T 3A63V,|I| peak,0.00198959,,A,,INFO,
+S3_contact_surge_-500V_closed,F3,BSMD0603C-0250T,I2t in window,6.569e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S3_contact_surge_-500V_closed,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S3_contact_surge_-500V_closed,LED4,KT-0603R,Forward I peak,1.44003e-16,,A,,INFO,
+S3_contact_surge_-500V_closed,Q7,HL2310A,Vds max,23.7084,60,V,39.5,PASS,
+S3_contact_surge_-500V_closed,Q7,HL2310A,Vgs max / min,1.55e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_contact_surge_-500V_closed,Q7,HL2310A,Id peak,1.64614e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 290 us width (max 3x)
+S3_contact_surge_-500V_closed,Q7,HL2310A,Tj rise (Zth est.),8.91216e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_contact_surge_-500V_closed,U1,GAQY212GSX,|V| output max,1.77236,60,V,3.0,PASS,
+S3_contact_surge_-500V_closed,U1,GAQY212GSX,Output current peak,9.84646,2,A,492.3,EXC,"limit = 2 A peak (100 ms, single pulse); continuous 1 A; the 2 A rating is for a 100 ms pulse; this surge lasts tens of microseconds and is judged by the die thermal estimate"
+S3_contact_surge_-500V_closed,U10,0603L005/48AR,|V| max,8.45989e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+S3_contact_surge_-500V_closed,U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S3_contact_surge_-500V_closed,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S3_contact_surge_-500V_closed,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S3_contact_surge_-500V_closed,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+S3_contact_surge_-500V_closed,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S3_contact_surge_-500V_closed,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+S3_contact_surge_-500V_closed,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_-500V_closed,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S3_contact_surge_-500V_closed,U1,GAQY212GSX,"Tj peak, die model (degC)",51.986,125,degC,41.6,PASS,"thermal.py: disc source on silicon, 1.0 mm2 per MOSFET and Ron 0.35 ohm (pessimistic estimates), start 50 degC; 125 degC assumed limit"
+S3_contact_surge_-500V_closed,U1,GAQY212GSX,Tj peak if the current lasted 10x longer (degC),70.1607,125,degC,56.1,PASS,sensitivity: the peak current held flat for 10x the simulated pulse width (covers fuse arcing time and model error)
+E1_esd_K1_+8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_K1_+8kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_K1_+8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_K1_+8kV,C20,22nF 50V,|V| max,45.419,50,V,90.8,PASS,
+E1_esd_K1_+8kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_K1_+8kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_K1_+8kV,C6,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_+8kV,C7,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_+8kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_K1_+8kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_K1_+8kV,D2,1N4148WS T4,Reverse V max,-0.616434,100,V,0.6,PASS,
+E1_esd_K1_+8kV,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+E1_esd_K1_+8kV,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+E1_esd_K1_+8kV,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+E1_esd_K1_+8kV,D6,SMAJ33CA,Clamp |V| max,69.3398,,V,,INFO,
+E1_esd_K1_+8kV,D6,SMAJ33CA,I peak,19.0547,,A,,INFO,
+E1_esd_K1_+8kV,D6,SMAJ33CA,Peak power (sqrt-t rating),1308.31,12649.1,W,10.3,PASS,"E = 0.0536 mJ, eq. width 0.0 us"
+E1_esd_K1_+8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_+8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_+8kV,D8,DSK110,Reverse V max,0.035182,100,V,0.0,PASS,
+E1_esd_K1_+8kV,D8,DSK110,Forward I peak,-1.43223e-06,,A,,INFO,
+E1_esd_K1_+8kV,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_+8kV,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_+8kV,F1,BSMD0603C-0250T,I2t in window,3.90708e-06,0.00046,A2s,0.8,PASS,limit = nominal melting I2t
+E1_esd_K1_+8kV,F1,BSMD0603C-0250T,|I| peak,14.4646,,A,,INFO,
+E1_esd_K1_+8kV,F2,1206T 3A63V,I2t in window,1.1867e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_+8kV,F2,1206T 3A63V,|I| peak,0.00198937,,A,,INFO,
+E1_esd_K1_+8kV,F3,BSMD0603C-0250T,I2t in window,6.78233e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_+8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_K1_+8kV,LED4,KT-0603R,Forward I peak,3.94322e-17,,A,,INFO,
+E1_esd_K1_+8kV,Q7,HL2310A,Vds max,23.7083,60,V,39.5,PASS,
+E1_esd_K1_+8kV,Q7,HL2310A,Vgs max / min,1.51416e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+E1_esd_K1_+8kV,Q7,HL2310A,Id peak,1.64614e-16,18.2617,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3 us width (max 3x)
+E1_esd_K1_+8kV,Q7,HL2310A,Tj rise (Zth est.),9.05591e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_K1_+8kV,U1,GAQY212GSX,|V| output max,45.419,60,V,75.7,PASS,
+E1_esd_K1_+8kV,U1,GAQY212GSX,Output current peak,4.5419e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_+8kV,U10,0603L005/48AR,|V| max,8.45591e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_K1_+8kV,U10,0603L005/48AR,|I| peak,1.40932e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_K1_+8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_K1_+8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_+8kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_K1_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_K1_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_K1_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_-8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_K1_-8kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_K1_-8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_K1_-8kV,C20,22nF 50V,|V| max,30.8737,50,V,61.7,PASS,
+E1_esd_K1_-8kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_K1_-8kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_K1_-8kV,C6,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_-8kV,C7,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_-8kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_K1_-8kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_K1_-8kV,D2,1N4148WS T4,Reverse V max,-0.616434,100,V,0.6,PASS,
+E1_esd_K1_-8kV,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+E1_esd_K1_-8kV,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+E1_esd_K1_-8kV,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+E1_esd_K1_-8kV,D6,SMAJ33CA,Clamp |V| max,52.4156,,V,,INFO,
+E1_esd_K1_-8kV,D6,SMAJ33CA,I peak,8.82577,,A,,INFO,
+E1_esd_K1_-8kV,D6,SMAJ33CA,Peak power (sqrt-t rating),462.608,12649.1,W,3.7,PASS,"E = 0.00611 mJ, eq. width 0.0 us"
+E1_esd_K1_-8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_-8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_-8kV,D8,DSK110,Reverse V max,0.035182,100,V,0.0,PASS,
+E1_esd_K1_-8kV,D8,DSK110,Forward I peak,-1.43212e-06,,A,,INFO,
+E1_esd_K1_-8kV,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_-8kV,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_-8kV,F1,BSMD0603C-0250T,I2t in window,1.56547e-05,0.00046,A2s,3.4,PASS,limit = nominal melting I2t
+E1_esd_K1_-8kV,F1,BSMD0603C-0250T,|I| peak,24.2797,,A,,INFO,
+E1_esd_K1_-8kV,F2,1206T 3A63V,I2t in window,1.18663e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_-8kV,F2,1206T 3A63V,|I| peak,0.00198936,,A,,INFO,
+E1_esd_K1_-8kV,F3,BSMD0603C-0250T,I2t in window,6.78196e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_-8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_K1_-8kV,LED4,KT-0603R,Forward I peak,1.74696e-17,,A,,INFO,
+E1_esd_K1_-8kV,Q7,HL2310A,Vds max,23.7083,60,V,39.5,PASS,
+E1_esd_K1_-8kV,Q7,HL2310A,Vgs max / min,1.51416e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+E1_esd_K1_-8kV,Q7,HL2310A,Id peak,1.64614e-16,18.2622,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3 us width (max 3x)
+E1_esd_K1_-8kV,Q7,HL2310A,Tj rise (Zth est.),9.05567e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_K1_-8kV,U1,GAQY212GSX,|V| output max,30.8737,60,V,51.5,PASS,
+E1_esd_K1_-8kV,U1,GAQY212GSX,Output current peak,3.08737e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_-8kV,U10,0603L005/48AR,|V| max,8.45488e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_K1_-8kV,U10,0603L005/48AR,|I| peak,1.40915e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_K1_-8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_K1_-8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_-8kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_K1_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_K1_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_K1_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_+4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_K1_+4kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_K1_+4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_K1_+4kV,C20,22nF 50V,|V| max,41.1351,50,V,82.3,PASS,
+E1_esd_K1_+4kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_K1_+4kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_K1_+4kV,C6,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_+4kV,C7,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_+4kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_K1_+4kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_K1_+4kV,D2,1N4148WS T4,Reverse V max,-0.616434,100,V,0.6,PASS,
+E1_esd_K1_+4kV,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+E1_esd_K1_+4kV,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+E1_esd_K1_+4kV,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+E1_esd_K1_+4kV,D6,SMAJ33CA,Clamp |V| max,52.1821,,V,,INFO,
+E1_esd_K1_+4kV,D6,SMAJ33CA,I peak,6.78734,,A,,INFO,
+E1_esd_K1_+4kV,D6,SMAJ33CA,Peak power (sqrt-t rating),354.178,12649.1,W,2.8,PASS,"E = 0.0139 mJ, eq. width 0.0 us"
+E1_esd_K1_+4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_+4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_+4kV,D8,DSK110,Reverse V max,0.035182,100,V,0.0,PASS,
+E1_esd_K1_+4kV,D8,DSK110,Forward I peak,-1.43234e-06,,A,,INFO,
+E1_esd_K1_+4kV,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_+4kV,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_+4kV,F1,BSMD0603C-0250T,I2t in window,1.78829e-06,0.00046,A2s,0.4,PASS,limit = nominal melting I2t
+E1_esd_K1_+4kV,F1,BSMD0603C-0250T,|I| peak,9.01713,,A,,INFO,
+E1_esd_K1_+4kV,F2,1206T 3A63V,I2t in window,1.18665e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_+4kV,F2,1206T 3A63V,|I| peak,0.00198935,,A,,INFO,
+E1_esd_K1_+4kV,F3,BSMD0603C-0250T,I2t in window,6.78206e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_+4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_K1_+4kV,LED4,KT-0603R,Forward I peak,3.40809e-17,,A,,INFO,
+E1_esd_K1_+4kV,Q7,HL2310A,Vds max,23.7083,60,V,39.5,PASS,
+E1_esd_K1_+4kV,Q7,HL2310A,Vgs max / min,1.51416e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+E1_esd_K1_+4kV,Q7,HL2310A,Id peak,1.64614e-16,18.262,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3 us width (max 3x)
+E1_esd_K1_+4kV,Q7,HL2310A,Tj rise (Zth est.),9.05573e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_K1_+4kV,U1,GAQY212GSX,|V| output max,41.1351,60,V,68.6,PASS,
+E1_esd_K1_+4kV,U1,GAQY212GSX,Output current peak,4.11351e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_+4kV,U10,0603L005/48AR,|V| max,8.45594e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_K1_+4kV,U10,0603L005/48AR,|I| peak,1.40932e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_K1_+4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_K1_+4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_+4kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_K1_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_K1_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_K1_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_-4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_K1_-4kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_K1_-4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_K1_-4kV,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_K1_-4kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_K1_-4kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_K1_-4kV,C6,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_-4kV,C7,18pF,|V| max,0.00499735,,V,,INFO,
+E1_esd_K1_-4kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_K1_-4kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_K1_-4kV,D2,1N4148WS T4,Reverse V max,-0.616434,100,V,0.6,PASS,
+E1_esd_K1_-4kV,D2,1N4148WS T4,Forward I peak,0.00198782,,A,,INFO,
+E1_esd_K1_-4kV,D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,
+E1_esd_K1_-4kV,D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,
+E1_esd_K1_-4kV,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_-4kV,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_-4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_-4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_-4kV,D8,DSK110,Reverse V max,0.035182,100,V,0.0,PASS,
+E1_esd_K1_-4kV,D8,DSK110,Forward I peak,-1.43228e-06,,A,,INFO,
+E1_esd_K1_-4kV,D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_K1_-4kV,D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_K1_-4kV,F1,BSMD0603C-0250T,I2t in window,5.14188e-06,0.00046,A2s,1.1,PASS,limit = nominal melting I2t
+E1_esd_K1_-4kV,F1,BSMD0603C-0250T,|I| peak,14.2604,,A,,INFO,
+E1_esd_K1_-4kV,F2,1206T 3A63V,I2t in window,1.18632e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_-4kV,F2,1206T 3A63V,|I| peak,0.00198936,,A,,INFO,
+E1_esd_K1_-4kV,F3,BSMD0603C-0250T,I2t in window,6.78018e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_K1_-4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_K1_-4kV,LED4,KT-0603R,Forward I peak,2.38248e-17,,A,,INFO,
+E1_esd_K1_-4kV,Q7,HL2310A,Vds max,23.7083,60,V,39.5,PASS,
+E1_esd_K1_-4kV,Q7,HL2310A,Vgs max / min,1.51416e-06,20,V,0.0,PASS,+0.0 / +0.0 V
+E1_esd_K1_-4kV,Q7,HL2310A,Id peak,1.64614e-16,18.2646,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3 us width (max 3x)
+E1_esd_K1_-4kV,Q7,HL2310A,Tj rise (Zth est.),9.05447e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_K1_-4kV,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_K1_-4kV,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_-4kV,U10,0603L005/48AR,|V| max,8.45491e-06,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_K1_-4kV,U10,0603L005/48AR,|I| peak,1.40915e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_K1_-4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_K1_-4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_K1_-4kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_K1_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_K1_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_K1_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_K1_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadon_typ,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadon_typ,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadon_typ,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,C21,220pF,|V| max,5.62608,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C22,330pF,|V| max,33.0937,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C6,18pF,|V| max,0.00499826,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C7,18pF,|V| max,0.00499826,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C8,10uF 50V,|V| max,19.757,50,V,39.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_typ,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadon_typ,D2,1N4148WS T4,Reverse V max,55.4621,100,V,55.5,PASS,
+S1_bus_surge_+500V_loadon_typ,D2,1N4148WS T4,Forward I peak,0.0133309,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D5,SMAJ26CA,Clamp |V| max,30.7149,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D5,SMAJ26CA,I peak,0.0201503,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D8,DSK110,Reverse V max,2.48147,100,V,2.5,PASS,
+S1_bus_surge_+500V_loadon_typ,D8,DSK110,Forward I peak,0.00620509,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D9,5.0SMDJ28CA,Clamp |V| max,46.8013,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D9,5.0SMDJ28CA,I peak,202.045,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),9455.95,45257.4,W,20.9,PASS,"E = 167 mJ, eq. width 12.2 us"
+S1_bus_surge_+500V_loadon_typ,F1,BSMD0603C-0250T,I2t in window,7.00604e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_typ,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,F2,1206T 3A63V,I2t in window,0.442974,1.5,A2s,29.5,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_typ,F2,1206T 3A63V,|I| peak,201.955,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,F3,BSMD0603C-0250T,I2t in window,1.33543e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_typ,F3,BSMD0603C-0250T,|I| peak,4.75596e-08,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,LED4,KT-0603R,Forward I peak,1.17885e-14,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,Q7,HL2310A,Vds max,33.0939,60,V,55.2,PASS,
+S1_bus_surge_+500V_loadon_typ,Q7,HL2310A,Vgs max / min,1.54293,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_bus_surge_+500V_loadon_typ,Q7,HL2310A,Id peak,0.00446224,30,A,0.0,PASS,100 ns average (instantaneous 0.00468 A); IDM 10 A (10 us) scaled by equal I2t to 0.514 us width (max 3x)
+S1_bus_surge_+500V_loadon_typ,Q7,HL2310A,Tj rise (Zth est.),0.00415026,90,K,0.0,PASS,"E = 7.81e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_typ,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadon_typ,U10,0603L005/48AR,|V| max,0.0372302,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_bus_surge_+500V_loadon_typ,U10,0603L005/48AR,|I| peak,0.00620504,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_+500V_loadon_typ,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadon_typ,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN max,19.757,50,V,39.5,PASS,
+S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.33 V
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.90324e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09902 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.79072e-05,0.0003,A,32.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09791 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadon_pes,C16,100nF 50V,|V| max,0.00499735,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadon_pes,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadon_pes,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,C21,220pF,|V| max,5.62949,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C22,330pF,|V| max,35.4825,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C6,18pF,|V| max,0.0049982,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C7,18pF,|V| max,0.0049982,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C8,10uF 50V,|V| max,21.7994,50,V,43.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_pes,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadon_pes,D2,1N4148WS T4,Reverse V max,59.6968,100,V,59.7,PASS,
+S1_bus_surge_+500V_loadon_pes,D2,1N4148WS T4,Forward I peak,0.0168946,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D5,SMAJ26CA,Clamp |V| max,32.2152,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D5,SMAJ26CA,I peak,0.0190266,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D8,DSK110,Reverse V max,3.28897,100,V,3.3,PASS,
+S1_bus_surge_+500V_loadon_pes,D8,DSK110,Forward I peak,0.00600803,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D9,5.0SMDJ28CA,Clamp |V| max,55.9768,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D9,5.0SMDJ28CA,I peak,198.653,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11120,46587.1,W,23.9,PASS,"E = 186 mJ, eq. width 11.5 us"
+S1_bus_surge_+500V_loadon_pes,F1,BSMD0603C-0250T,I2t in window,7.00855e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_pes,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,F2,1206T 3A63V,I2t in window,0.425925,1.5,A2s,28.4,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_pes,F2,1206T 3A63V,|I| peak,198.667,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,F3,BSMD0603C-0250T,I2t in window,1.33591e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadon_pes,F3,BSMD0603C-0250T,|I| peak,4.76021e-08,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,LED4,KT-0603R,Forward I peak,5.36551e-15,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,Q7,HL2310A,Vds max,35.4856,60,V,59.1,PASS,
+S1_bus_surge_+500V_loadon_pes,Q7,HL2310A,Vgs max / min,1.53878,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_bus_surge_+500V_loadon_pes,Q7,HL2310A,Id peak,0.00418283,30,A,0.0,PASS,100 ns average (instantaneous 0.00442 A); IDM 10 A (10 us) scaled by equal I2t to 0.31 us width (max 3x)
+S1_bus_surge_+500V_loadon_pes,Q7,HL2310A,Tj rise (Zth est.),0.00243107,90,K,0.0,PASS,"E = 4.87e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_pes,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadon_pes,U10,0603L005/48AR,|V| max,0.0360484,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_bus_surge_+500V_loadon_pes,U10,0603L005/48AR,|I| peak,0.00600806,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_+500V_loadon_pes,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadon_pes,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN max,21.7994,50,V,43.6,PASS,
+S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.37 V
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111162,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000110379,0.0003,A,36.8,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1104 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadoff_typ,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,C21,220pF,|V| max,5.62601,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C22,330pF,|V| max,33.0938,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C6,18pF,|V| max,0.00499827,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C7,18pF,|V| max,0.00499827,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C8,10uF 50V,|V| max,19.7559,50,V,39.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_typ,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadoff_typ,D2,1N4148WS T4,Reverse V max,55.2793,100,V,55.3,PASS,
+S1_bus_surge_+500V_loadoff_typ,D2,1N4148WS T4,Forward I peak,0.0133346,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D5,SMAJ26CA,Clamp |V| max,30.7101,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D5,SMAJ26CA,I peak,0.0190229,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D8,DSK110,Reverse V max,2.48155,100,V,2.5,PASS,
+S1_bus_surge_+500V_loadoff_typ,D8,DSK110,Forward I peak,0.00561902,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D9,5.0SMDJ28CA,Clamp |V| max,46.808,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D9,5.0SMDJ28CA,I peak,202.151,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),9462.3,45564.3,W,20.8,PASS,"E = 165 mJ, eq. width 12.0 us"
+S1_bus_surge_+500V_loadoff_typ,F1,BSMD0603C-0250T,I2t in window,1.33594e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_typ,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,F2,1206T 3A63V,I2t in window,0.443983,1.5,A2s,29.6,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_typ,F2,1206T 3A63V,|I| peak,202.161,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,F3,BSMD0603C-0250T,I2t in window,1.33594e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_typ,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,LED4,KT-0603R,Forward I peak,5.22719e-15,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,Q7,HL2310A,Vds max,33.094,60,V,55.2,PASS,
+S1_bus_surge_+500V_loadoff_typ,Q7,HL2310A,Vgs max / min,1.5363,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_bus_surge_+500V_loadoff_typ,Q7,HL2310A,Id peak,0.0038385,30,A,0.0,PASS,100 ns average (instantaneous 0.00403 A); IDM 10 A (10 us) scaled by equal I2t to 0.38 us width (max 3x)
+S1_bus_surge_+500V_loadoff_typ,Q7,HL2310A,Tj rise (Zth est.),0.00291952,90,K,0.0,PASS,"E = 5.31e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_typ,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadoff_typ,U10,0603L005/48AR,|V| max,0.0337143,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_bus_surge_+500V_loadoff_typ,U10,0603L005/48AR,|I| peak,0.00561905,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_+500V_loadoff_typ,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN max,19.7559,50,V,39.5,PASS,
+S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.33 V
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.87158e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.79071e-05,0.0003,A,32.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09791 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadoff_pes,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,C21,220pF,|V| max,5.62949,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C22,330pF,|V| max,35.5145,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C6,18pF,|V| max,0.00499846,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C7,18pF,|V| max,0.00499846,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C8,10uF 50V,|V| max,21.7676,50,V,43.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_pes,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadoff_pes,D2,1N4148WS T4,Reverse V max,59.6703,100,V,59.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,D2,1N4148WS T4,Forward I peak,0.0169117,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D5,SMAJ26CA,Clamp |V| max,32.2152,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D5,SMAJ26CA,I peak,0.0190025,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D8,DSK110,Reverse V max,3.31995,100,V,3.3,PASS,
+S1_bus_surge_+500V_loadoff_pes,D8,DSK110,Forward I peak,0.00581881,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D9,5.0SMDJ28CA,Clamp |V| max,55.9768,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D9,5.0SMDJ28CA,I peak,198.654,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11120,46409.4,W,24.0,PASS,"E = 187 mJ, eq. width 11.6 us"
+S1_bus_surge_+500V_loadoff_pes,F1,BSMD0603C-0250T,I2t in window,1.33583e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_pes,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,F2,1206T 3A63V,I2t in window,0.426088,1.5,A2s,28.4,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_pes,F2,1206T 3A63V,|I| peak,198.667,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,F3,BSMD0603C-0250T,I2t in window,1.33583e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_+500V_loadoff_pes,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,LED4,KT-0603R,Forward I peak,5.28752e-15,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,Q7,HL2310A,Vds max,35.517,60,V,59.2,PASS,
+S1_bus_surge_+500V_loadoff_pes,Q7,HL2310A,Vgs max / min,1.5366,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_bus_surge_+500V_loadoff_pes,Q7,HL2310A,Id peak,0.00386412,30,A,0.0,PASS,100 ns average (instantaneous 0.00429 A); IDM 10 A (10 us) scaled by equal I2t to 0.276 us width (max 3x)
+S1_bus_surge_+500V_loadoff_pes,Q7,HL2310A,Tj rise (Zth est.),0.00207181,90,K,0.0,PASS,"E = 3.64e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_pes,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadoff_pes,U10,0603L005/48AR,|V| max,0.0349117,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_bus_surge_+500V_loadoff_pes,U10,0603L005/48AR,|I| peak,0.00581862,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_+500V_loadoff_pes,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN max,21.7676,50,V,43.5,PASS,
+S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.34 V
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111163,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000110379,0.0003,A,36.8,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1104 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadon_typ,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadon_typ,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadon_typ,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,C21,220pF,|V| max,5.62683,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C22,330pF,|V| max,33.0526,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C6,18pF,|V| max,0.00499825,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C7,18pF,|V| max,0.00499825,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C8,10uF 50V,|V| max,20.0355,50,V,40.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_typ,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadon_typ,D2,1N4148WS T4,Reverse V max,64.4556,100,V,64.5,PASS,
+S1_bus_surge_-500V_loadon_typ,D2,1N4148WS T4,Forward I peak,0.0076831,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D5,SMAJ26CA,Clamp |V| max,30.6838,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D5,SMAJ26CA,I peak,0.0137082,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D8,DSK110,Reverse V max,5.91802,100,V,5.9,PASS,
+S1_bus_surge_-500V_loadon_typ,D8,DSK110,Forward I peak,0.0126479,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D9,5.0SMDJ28CA,Clamp |V| max,45.052,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D9,5.0SMDJ28CA,I peak,175.283,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),7896.84,44073,W,17.9,PASS,"E = 147 mJ, eq. width 12.9 us"
+S1_bus_surge_-500V_loadon_typ,F1,BSMD0603C-0250T,I2t in window,7.00422e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_typ,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,F2,1206T 3A63V,I2t in window,0.332867,1.5,A2s,22.2,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_typ,F2,1206T 3A63V,|I| peak,175.28,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,F3,BSMD0603C-0250T,I2t in window,1.33509e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_typ,F3,BSMD0603C-0250T,|I| peak,4.76062e-08,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,LED4,KT-0603R,Forward I peak,2.7955e-14,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,Q7,HL2310A,Vds max,33.0527,60,V,55.1,PASS,
+S1_bus_surge_-500V_loadon_typ,Q7,HL2310A,Vgs max / min,1.5941,20,V,8.0,PASS,+1.6 / -0.2 V
+S1_bus_surge_-500V_loadon_typ,Q7,HL2310A,Id peak,0.0109574,22.2008,A,0.0,PASS,100 ns average (instantaneous 0.011 A); IDM 10 A (10 us) scaled by equal I2t to 2.03 us width (max 3x)
+S1_bus_surge_-500V_loadon_typ,Q7,HL2310A,Tj rise (Zth est.),0.040181,90,K,0.0,PASS,"E = 0.000621 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_typ,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadon_typ,U10,0603L005/48AR,|V| max,0.0758866,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_bus_surge_-500V_loadon_typ,U10,0603L005/48AR,|I| peak,0.0126478,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_-500V_loadon_typ,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadon_typ,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN max,20.0355,50,V,40.1,PASS,
+S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.40 V
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000101666,0.003,A,3.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1016 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.07764e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadon_pes,C16,100nF 50V,|V| max,0.00499735,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadon_pes,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadon_pes,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,C21,220pF,|V| max,5.63077,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C22,330pF,|V| max,34.8374,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C6,18pF,|V| max,0.0049982,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C7,18pF,|V| max,0.0049982,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C8,10uF 50V,|V| max,22.0687,50,V,44.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_pes,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadon_pes,D2,1N4148WS T4,Reverse V max,74.4179,100,V,74.4,PASS,
+S1_bus_surge_-500V_loadon_pes,D2,1N4148WS T4,Forward I peak,0.00775849,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D5,SMAJ26CA,Clamp |V| max,32.1953,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D5,SMAJ26CA,I peak,0.0151933,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D8,DSK110,Reverse V max,5.35956,100,V,5.4,PASS,
+S1_bus_surge_-500V_loadon_pes,D8,DSK110,Forward I peak,0.0137471,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D9,5.0SMDJ28CA,Clamp |V| max,52.9853,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D9,5.0SMDJ28CA,I peak,169.989,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),9006.92,44951.4,W,20.0,PASS,"E = 162 mJ, eq. width 12.4 us"
+S1_bus_surge_-500V_loadon_pes,F1,BSMD0603C-0250T,I2t in window,7.00786e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_pes,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,F2,1206T 3A63V,I2t in window,0.311018,1.5,A2s,20.7,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_pes,F2,1206T 3A63V,|I| peak,169.986,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,F3,BSMD0603C-0250T,I2t in window,1.33578e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadon_pes,F3,BSMD0603C-0250T,|I| peak,4.75984e-08,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,LED4,KT-0603R,Forward I peak,2.10405e-14,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,Q7,HL2310A,Vds max,34.8374,60,V,58.1,PASS,
+S1_bus_surge_-500V_loadon_pes,Q7,HL2310A,Vgs max / min,1.59737,20,V,8.0,PASS,+1.6 / -0.2 V
+S1_bus_surge_-500V_loadon_pes,Q7,HL2310A,Id peak,0.012048,21.7986,A,0.1,PASS,100 ns average (instantaneous 0.0121 A); IDM 10 A (10 us) scaled by equal I2t to 2.1 us width (max 3x)
+S1_bus_surge_-500V_loadon_pes,Q7,HL2310A,Tj rise (Zth est.),0.0417096,90,K,0.0,PASS,"E = 0.000762 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_pes,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadon_pes,U10,0603L005/48AR,|V| max,0.0824827,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_bus_surge_-500V_loadon_pes,U10,0603L005/48AR,|I| peak,0.0137471,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_-500V_loadon_pes,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN max,22.0687,50,V,44.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.42 V
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000116297,0.003,A,3.9,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1162 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.71073e-05,0.0003,A,19.0,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.05711 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadoff_typ,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,C21,220pF,|V| max,5.62674,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C22,330pF,|V| max,33.0527,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C6,18pF,|V| max,0.00499826,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C7,18pF,|V| max,0.00499826,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C8,10uF 50V,|V| max,20.0343,50,V,40.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_typ,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadoff_typ,D2,1N4148WS T4,Reverse V max,64.4555,100,V,64.5,PASS,
+S1_bus_surge_-500V_loadoff_typ,D2,1N4148WS T4,Forward I peak,0.00768325,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D5,SMAJ26CA,Clamp |V| max,30.6855,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D5,SMAJ26CA,I peak,0.0139962,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D8,DSK110,Reverse V max,5.91983,100,V,5.9,PASS,
+S1_bus_surge_-500V_loadoff_typ,D8,DSK110,Forward I peak,0.0127632,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D9,5.0SMDJ28CA,Clamp |V| max,45.0531,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D9,5.0SMDJ28CA,I peak,175.301,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),7897.84,44077.5,W,17.9,PASS,"E = 147 mJ, eq. width 12.9 us"
+S1_bus_surge_-500V_loadoff_typ,F1,BSMD0603C-0250T,I2t in window,1.33509e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_typ,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,F2,1206T 3A63V,I2t in window,0.332858,1.5,A2s,22.2,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_typ,F2,1206T 3A63V,|I| peak,175.298,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,F3,BSMD0603C-0250T,I2t in window,1.33509e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_typ,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,LED4,KT-0603R,Forward I peak,2.98317e-14,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,Q7,HL2310A,Vds max,33.0527,60,V,55.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,Q7,HL2310A,Vgs max / min,1.59474,20,V,8.0,PASS,+1.6 / -0.2 V
+S1_bus_surge_-500V_loadoff_typ,Q7,HL2310A,Id peak,0.0110534,22.6428,A,0.0,PASS,100 ns average (instantaneous 0.0111 A); IDM 10 A (10 us) scaled by equal I2t to 1.95 us width (max 3x)
+S1_bus_surge_-500V_loadoff_typ,Q7,HL2310A,Tj rise (Zth est.),0.0425121,90,K,0.0,PASS,"E = 0.000608 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_typ,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadoff_typ,U10,0603L005/48AR,|V| max,0.0765792,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_bus_surge_-500V_loadoff_typ,U10,0603L005/48AR,|I| peak,0.0127632,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_-500V_loadoff_typ,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN max,20.0343,50,V,40.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.39 V
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000101374,0.003,A,3.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1013 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.1844e-05,0.0003,A,13.9,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04184 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadoff_pes,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,C17,100nF 50V,|V| max,4.99905,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,C21,220pF,|V| max,5.6307,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C22,330pF,|V| max,34.8375,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C6,18pF,|V| max,0.00499845,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C7,18pF,|V| max,0.00499845,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C8,10uF 50V,|V| max,22.0374,50,V,44.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_pes,C9,10uF 50V,|V| max,4.99905,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadoff_pes,D2,1N4148WS T4,Reverse V max,74.3853,100,V,74.4,PASS,
+S1_bus_surge_-500V_loadoff_pes,D2,1N4148WS T4,Forward I peak,0.00777441,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D5,SMAJ26CA,Clamp |V| max,32.1955,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D5,SMAJ26CA,I peak,0.0151068,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D8,DSK110,Reverse V max,5.36196,100,V,5.4,PASS,
+S1_bus_surge_-500V_loadoff_pes,D8,DSK110,Forward I peak,0.0135451,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D9,5.0SMDJ28CA,Clamp |V| max,52.9865,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D9,5.0SMDJ28CA,I peak,170.001,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),9007.77,44958.3,W,20.0,PASS,"E = 161 mJ, eq. width 12.4 us"
+S1_bus_surge_-500V_loadoff_pes,F1,BSMD0603C-0250T,I2t in window,1.33618e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_pes,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,F2,1206T 3A63V,I2t in window,0.310884,1.5,A2s,20.7,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_pes,F2,1206T 3A63V,|I| peak,169.998,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,F3,BSMD0603C-0250T,I2t in window,1.33618e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S1_bus_surge_-500V_loadoff_pes,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,LED4,KT-0603R,Forward I peak,1.91903e-14,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,Q7,HL2310A,Vds max,34.8375,60,V,58.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,Q7,HL2310A,Vgs max / min,1.59632,20,V,8.0,PASS,+1.6 / -0.3 V
+S1_bus_surge_-500V_loadoff_pes,Q7,HL2310A,Id peak,0.0118395,22.4375,A,0.1,PASS,100 ns average (instantaneous 0.0119 A); IDM 10 A (10 us) scaled by equal I2t to 1.99 us width (max 3x)
+S1_bus_surge_-500V_loadoff_pes,Q7,HL2310A,Tj rise (Zth est.),0.0385267,90,K,0.0,PASS,"E = 0.000713 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_pes,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadoff_pes,U10,0603L005/48AR,|V| max,0.0812702,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_bus_surge_-500V_loadoff_pes,U10,0603L005/48AR,|I| peak,0.013545,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_bus_surge_-500V_loadoff_pes,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN max,22.0374,50,V,44.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.39 V
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.99905,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000115998,0.003,A,3.9,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1159 mA to VDD pin 3 (RX)
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),8.83982e-05,0.0003,A,29.5,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.0884 mA to VDD pin 3 (RX)
+S2_data_surge_+1kV_idle,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S2_data_surge_+1kV_idle,C17,100nF 50V,|V| max,4.99911,50,V,10.0,PASS,
+S2_data_surge_+1kV_idle,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S2_data_surge_+1kV_idle,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S2_data_surge_+1kV_idle,C21,220pF,|V| max,5.65732,,V,,INFO,
+S2_data_surge_+1kV_idle,C22,330pF,|V| max,47.519,,V,,INFO,
+S2_data_surge_+1kV_idle,C6,18pF,|V| max,0.00500016,,V,,INFO,
+S2_data_surge_+1kV_idle,C7,18pF,|V| max,0.00500016,,V,,INFO,
+S2_data_surge_+1kV_idle,C8,10uF 50V,|V| max,19.4092,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_idle,C9,10uF 50V,|V| max,4.99911,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_+1kV_idle,D2,1N4148WS T4,Reverse V max,-0.616389,100,V,0.6,PASS,
+S2_data_surge_+1kV_idle,D2,1N4148WS T4,Forward I peak,0.00198856,,A,,INFO,
+S2_data_surge_+1kV_idle,D5,SMAJ26CA,Clamp |V| max,51.9214,,V,,INFO,
+S2_data_surge_+1kV_idle,D5,SMAJ26CA,I peak,18.0067,,A,,INFO,
+S2_data_surge_+1kV_idle,D5,SMAJ26CA,Peak power (sqrt-t rating),934.934,3583.72,W,26.1,PASS,"E = 16.9 mJ, eq. width 12.5 us"
+S2_data_surge_+1kV_idle,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S2_data_surge_+1kV_idle,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S2_data_surge_+1kV_idle,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S2_data_surge_+1kV_idle,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S2_data_surge_+1kV_idle,D8,DSK110,Reverse V max,65.6979,100,V,65.7,PASS,
+S2_data_surge_+1kV_idle,D8,DSK110,Forward I peak (pulse-scaled),2.49117,250,A,1.0,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 1.69 us width (max 10x)
+S2_data_surge_+1kV_idle,D9,5.0SMDJ28CA,Clamp |V| max,24.0013,,V,,INFO,
+S2_data_surge_+1kV_idle,D9,5.0SMDJ28CA,I peak,2.4892e-11,,A,,INFO,
+S2_data_surge_+1kV_idle,F1,BSMD0603C-0250T,I2t in window,3.44632e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_idle,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S2_data_surge_+1kV_idle,F2,1206T 3A63V,I2t in window,1.11747e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_idle,F2,1206T 3A63V,|I| peak,0.00205237,,A,,INFO,
+S2_data_surge_+1kV_idle,F3,BSMD0603C-0250T,I2t in window,6.5691e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_idle,F3,BSMD0603C-0250T,|I| peak,4.75878e-08,,A,,INFO,
+S2_data_surge_+1kV_idle,LED4,KT-0603R,Forward I peak,9.90048e-14,,A,,INFO,
+S2_data_surge_+1kV_idle,Q7,HL2310A,Vds max,48.0347,60,V,80.1,PASS,
+S2_data_surge_+1kV_idle,Q7,HL2310A,Vgs max / min,2.00382,20,V,10.0,PASS,+2.0 / -0.1 V
+S2_data_surge_+1kV_idle,Q7,HL2310A,Id peak,2.47701,24.1979,A,10.2,PASS,100 ns average (instantaneous 2.49 A); IDM 10 A (10 us) scaled by equal I2t to 1.71 us width (max 3x)
+S2_data_surge_+1kV_idle,Q7,HL2310A,Tj rise (Zth est.),14.263,90,K,15.8,PASS,"E = 0.202 mJ, Ppk = 87 W; case 60 degC assumed"
+S2_data_surge_+1kV_idle,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S2_data_surge_+1kV_idle,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_+1kV_idle,U10,0603L005/48AR,|V| max,14.9463,48,V,31.1,PASS,Vmax applies in the tripped state
+S2_data_surge_+1kV_idle,U10,0603L005/48AR,|I| peak,2.49105,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S2_data_surge_+1kV_idle,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S2_data_surge_+1kV_idle,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_+1kV_idle,U7,LR8352A-T50,VIN max,19.4092,50,V,38.8,PASS,
+S2_data_surge_+1kV_idle,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,VDD max,4.99911,6,V,83.3,PASS,
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000274604,0.003,A,9.2,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.2746 mA to VDD pin 3 (RX)
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254249,0.0003,A,84.7,EXC,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2542 mA from VSS pin 3 (RX)
+S2_data_surge_+1kV_tx,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S2_data_surge_+1kV_tx,C17,100nF 50V,|V| max,4.99907,50,V,10.0,PASS,
+S2_data_surge_+1kV_tx,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S2_data_surge_+1kV_tx,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S2_data_surge_+1kV_tx,C21,220pF,|V| max,5.64941,,V,,INFO,
+S2_data_surge_+1kV_tx,C22,330pF,|V| max,4.98981,,V,,INFO,
+S2_data_surge_+1kV_tx,C6,18pF,|V| max,0.00499888,,V,,INFO,
+S2_data_surge_+1kV_tx,C7,18pF,|V| max,0.00499888,,V,,INFO,
+S2_data_surge_+1kV_tx,C8,10uF 50V,|V| max,19.4069,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_tx,C9,10uF 50V,|V| max,4.99907,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_+1kV_tx,D2,1N4148WS T4,Reverse V max,-0.616425,100,V,0.6,PASS,
+S2_data_surge_+1kV_tx,D2,1N4148WS T4,Forward I peak,0.00199089,,A,,INFO,
+S2_data_surge_+1kV_tx,D5,SMAJ26CA,Clamp |V| max,45.8885,,V,,INFO,
+S2_data_surge_+1kV_tx,D5,SMAJ26CA,I peak,12.3998,,A,,INFO,
+S2_data_surge_+1kV_tx,D5,SMAJ26CA,Peak power (sqrt-t rating),569.008,3656.41,W,15.6,PASS,"E = 9.87 mJ, eq. width 12.0 us"
+S2_data_surge_+1kV_tx,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S2_data_surge_+1kV_tx,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S2_data_surge_+1kV_tx,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S2_data_surge_+1kV_tx,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S2_data_surge_+1kV_tx,D8,DSK110,Reverse V max,33.9299,100,V,33.9,PASS,
+S2_data_surge_+1kV_tx,D8,DSK110,Forward I peak (pulse-scaled),7.37405,250,A,2.9,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.65 us width (max 10x)
+S2_data_surge_+1kV_tx,D9,5.0SMDJ28CA,Clamp |V| max,24.0049,,V,,INFO,
+S2_data_surge_+1kV_tx,D9,5.0SMDJ28CA,I peak,2.48956e-11,,A,,INFO,
+S2_data_surge_+1kV_tx,F1,BSMD0603C-0250T,I2t in window,3.44349e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_tx,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S2_data_surge_+1kV_tx,F2,1206T 3A63V,I2t in window,1.29012e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_tx,F2,1206T 3A63V,|I| peak,0.00224229,,A,,INFO,
+S2_data_surge_+1kV_tx,F3,BSMD0603C-0250T,I2t in window,6.56371e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_+1kV_tx,F3,BSMD0603C-0250T,|I| peak,4.75604e-08,,A,,INFO,
+S2_data_surge_+1kV_tx,LED4,KT-0603R,Forward I peak,3.44949e-14,,A,,INFO,
+S2_data_surge_+1kV_tx,Q7,HL2310A,Vds max,0.708319,60,V,1.2,PASS,
+S2_data_surge_+1kV_tx,Q7,HL2310A,Vgs max / min,5.40459,20,V,27.0,PASS,+5.4 / +4.9 V
+S2_data_surge_+1kV_tx,Q7,HL2310A,Id peak,7.37116,10,A,73.7,PASS,100 ns average (instantaneous 7.37 A); IDM 10 A (10 us) scaled by equal I2t to 15.7 us width (max 3x)
+S2_data_surge_+1kV_tx,Q7,HL2310A,Tj rise (Zth est.),1.86526,90,K,2.1,PASS,"E = 0.0825 mJ, Ppk = 5 W; case 60 degC assumed"
+S2_data_surge_+1kV_tx,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S2_data_surge_+1kV_tx,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_+1kV_tx,U10,0603L005/48AR,|V| max,44.2417,48,V,92.2,PASS,Vmax applies in the tripped state
+S2_data_surge_+1kV_tx,U10,0603L005/48AR,|I| peak,7.37362,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S2_data_surge_+1kV_tx,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S2_data_surge_+1kV_tx,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_+1kV_tx,U7,LR8352A-T50,VIN max,19.4069,50,V,38.8,PASS,
+S2_data_surge_+1kV_tx,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.40 V
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,VDD max,4.99907,6,V,83.3,PASS,
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000264391,0.003,A,8.8,EXC,from VSS pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.2644 mA from VSS pin 3 (RX)
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254271,0.0003,A,84.8,EXC,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
+S2_data_surge_-1kV_idle,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S2_data_surge_-1kV_idle,C17,100nF 50V,|V| max,4.99906,50,V,10.0,PASS,
+S2_data_surge_-1kV_idle,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S2_data_surge_-1kV_idle,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S2_data_surge_-1kV_idle,C21,220pF,|V| max,5.63345,,V,,INFO,
+S2_data_surge_-1kV_idle,C22,330pF,|V| max,33.8216,,V,,INFO,
+S2_data_surge_-1kV_idle,C6,18pF,|V| max,0.00499869,,V,,INFO,
+S2_data_surge_-1kV_idle,C7,18pF,|V| max,0.00499869,,V,,INFO,
+S2_data_surge_-1kV_idle,C8,10uF 50V,|V| max,19.4121,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_idle,C9,10uF 50V,|V| max,4.99906,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_-1kV_idle,D2,1N4148WS T4,Reverse V max,-0.616225,100,V,0.6,PASS,
+S2_data_surge_-1kV_idle,D2,1N4148WS T4,Forward I peak,0.00199166,,A,,INFO,
+S2_data_surge_-1kV_idle,D5,SMAJ26CA,Clamp |V| max,52.6835,,V,,INFO,
+S2_data_surge_-1kV_idle,D5,SMAJ26CA,I peak,18.7156,,A,,INFO,
+S2_data_surge_-1kV_idle,D5,SMAJ26CA,Peak power (sqrt-t rating),986.001,3730.33,W,26.4,PASS,"E = 16.4 mJ, eq. width 11.5 us"
+S2_data_surge_-1kV_idle,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S2_data_surge_-1kV_idle,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S2_data_surge_-1kV_idle,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S2_data_surge_-1kV_idle,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S2_data_surge_-1kV_idle,D8,DSK110,Reverse V max,74.1958,100,V,74.2,PASS,
+S2_data_surge_-1kV_idle,D8,DSK110,Forward I peak,0.0014229,,A,,INFO,
+S2_data_surge_-1kV_idle,D9,5.0SMDJ28CA,Clamp |V| max,24.0076,,V,,INFO,
+S2_data_surge_-1kV_idle,D9,5.0SMDJ28CA,I peak,2.48983e-11,,A,,INFO,
+S2_data_surge_-1kV_idle,F1,BSMD0603C-0250T,I2t in window,3.44708e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_idle,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S2_data_surge_-1kV_idle,F2,1206T 3A63V,I2t in window,1.10638e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_idle,F2,1206T 3A63V,|I| peak,0.00273365,,A,,INFO,
+S2_data_surge_-1kV_idle,F3,BSMD0603C-0250T,I2t in window,6.57054e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_idle,F3,BSMD0603C-0250T,|I| peak,4.76076e-08,,A,,INFO,
+S2_data_surge_-1kV_idle,LED4,KT-0603R,Forward I peak,3.24212e-14,,A,,INFO,
+S2_data_surge_-1kV_idle,Q7,HL2310A,Vds max,33.8217,60,V,56.4,PASS,
+S2_data_surge_-1kV_idle,Q7,HL2310A,Vgs max / min,1.81846,20,V,9.1,PASS,+1.3 / -1.8 V
+S2_data_surge_-1kV_idle,Q7,HL2310A,Id peak,1.58434e-05,30,A,0.0,PASS,100 ns average (instantaneous 1.66e-05 A); IDM 10 A (10 us) scaled by equal I2t to 0.506 us width (max 3x)
+S2_data_surge_-1kV_idle,Q7,HL2310A,Tj rise (Zth est.),2.28308e-05,90,K,0.0,PASS,"E = 2.97e-07 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_-1kV_idle,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S2_data_surge_-1kV_idle,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_-1kV_idle,U10,0603L005/48AR,|V| max,0.0225726,48,V,0.0,PASS,Vmax applies in the tripped state
+S2_data_surge_-1kV_idle,U10,0603L005/48AR,|I| peak,0.0037621,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S2_data_surge_-1kV_idle,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S2_data_surge_-1kV_idle,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_-1kV_idle,U7,LR8352A-T50,VIN max,19.4121,50,V,38.8,PASS,
+S2_data_surge_-1kV_idle,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,VDD max,4.99906,6,V,83.3,PASS,
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000434412,0.003,A,14.5,EXC,from VSS pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.4338 mA from VSS pin 3 (RX)
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000115465,0.0003,A,38.5,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1155 mA to VDD pin 3 (RX)
+S2_data_surge_-1kV_tx,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+S2_data_surge_-1kV_tx,C17,100nF 50V,|V| max,4.999,50,V,10.0,PASS,
+S2_data_surge_-1kV_tx,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S2_data_surge_-1kV_tx,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+S2_data_surge_-1kV_tx,C21,220pF,|V| max,2.64347,,V,,INFO,
+S2_data_surge_-1kV_tx,C22,330pF,|V| max,4.98981,,V,,INFO,
+S2_data_surge_-1kV_tx,C6,18pF,|V| max,0.00499672,,V,,INFO,
+S2_data_surge_-1kV_tx,C7,18pF,|V| max,0.00499672,,V,,INFO,
+S2_data_surge_-1kV_tx,C8,10uF 50V,|V| max,19.4066,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_tx,C9,10uF 50V,|V| max,4.999,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_-1kV_tx,D2,1N4148WS T4,Reverse V max,-0.616322,100,V,0.6,PASS,
+S2_data_surge_-1kV_tx,D2,1N4148WS T4,Forward I peak,0.00199322,,A,,INFO,
+S2_data_surge_-1kV_tx,D5,SMAJ26CA,Clamp |V| max,53.2009,,V,,INFO,
+S2_data_surge_-1kV_tx,D5,SMAJ26CA,I peak,19.1972,,A,,INFO,
+S2_data_surge_-1kV_tx,D5,SMAJ26CA,Peak power (sqrt-t rating),1021.31,4739.85,W,21.5,PASS,"E = 10.5 mJ, eq. width 7.1 us"
+S2_data_surge_-1kV_tx,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+S2_data_surge_-1kV_tx,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+S2_data_surge_-1kV_tx,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+S2_data_surge_-1kV_tx,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+S2_data_surge_-1kV_tx,D8,DSK110,Reverse V max,53.2046,100,V,53.2,PASS,
+S2_data_surge_-1kV_tx,D8,DSK110,Forward I peak (pulse-scaled),1.39997,156.083,A,0.9,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 106.47 us width (max 10x)
+S2_data_surge_-1kV_tx,D9,5.0SMDJ28CA,Clamp |V| max,24.0096,,V,,INFO,
+S2_data_surge_-1kV_tx,D9,5.0SMDJ28CA,I peak,2.49003e-11,,A,,INFO,
+S2_data_surge_-1kV_tx,F1,BSMD0603C-0250T,I2t in window,3.44471e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_tx,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+S2_data_surge_-1kV_tx,F2,1206T 3A63V,I2t in window,1.2958e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_tx,F2,1206T 3A63V,|I| peak,0.00294463,,A,,INFO,
+S2_data_surge_-1kV_tx,F3,BSMD0603C-0250T,I2t in window,6.56602e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+S2_data_surge_-1kV_tx,F3,BSMD0603C-0250T,|I| peak,4.75604e-08,,A,,INFO,
+S2_data_surge_-1kV_tx,LED4,KT-0603R,Forward I peak,8.71662e-15,,A,,INFO,
+S2_data_surge_-1kV_tx,Q7,HL2310A,Vds max,0.134988,60,V,0.2,PASS,
+S2_data_surge_-1kV_tx,Q7,HL2310A,Vgs max / min,5.01374,20,V,25.1,PASS,+5.0 / +5.0 V
+S2_data_surge_-1kV_tx,Q7,HL2310A,Id peak,1.4001,10,A,14.0,PASS,100 ns average (instantaneous 1.4 A); IDM 10 A (10 us) scaled by equal I2t to 106 us width (max 3x)
+S2_data_surge_-1kV_tx,Q7,HL2310A,Tj rise (Zth est.),0.182136,90,K,0.2,PASS,"E = 0.0201 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_-1kV_tx,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+S2_data_surge_-1kV_tx,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_-1kV_tx,U10,0603L005/48AR,|V| max,8.39981,48,V,17.5,PASS,Vmax applies in the tripped state
+S2_data_surge_-1kV_tx,U10,0603L005/48AR,|I| peak,1.39997,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S2_data_surge_-1kV_tx,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+S2_data_surge_-1kV_tx,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+S2_data_surge_-1kV_tx,U7,LR8352A-T50,VIN max,19.4066,50,V,38.8,PASS,
+S2_data_surge_-1kV_tx,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.40 V
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,VDD max,4.999,6,V,83.3,PASS,
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000424232,0.003,A,14.1,EXC,from VSS pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.4242 mA from VSS pin 3 (RX)
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.01794e-05,0.0003,A,13.4,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04018 mA to VDD pin 3 (RX)
+E1_esd_DATA_+8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_DATA_+8kV,C17,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+E1_esd_DATA_+8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_DATA_+8kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_DATA_+8kV,C21,220pF,|V| max,5.63784,,V,,INFO,
+E1_esd_DATA_+8kV,C22,330pF,|V| max,27.7157,,V,,INFO,
+E1_esd_DATA_+8kV,C6,18pF,|V| max,0.00499771,,V,,INFO,
+E1_esd_DATA_+8kV,C7,18pF,|V| max,0.00499771,,V,,INFO,
+E1_esd_DATA_+8kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+8kV,C9,10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_+8kV,D2,1N4148WS T4,Reverse V max,-0.616421,100,V,0.6,PASS,
+E1_esd_DATA_+8kV,D2,1N4148WS T4,Forward I peak,0.0019884,,A,,INFO,
+E1_esd_DATA_+8kV,D5,SMAJ26CA,Clamp |V| max,59.4794,,V,,INFO,
+E1_esd_DATA_+8kV,D5,SMAJ26CA,I peak,25.0843,,A,,INFO,
+E1_esd_DATA_+8kV,D5,SMAJ26CA,Peak power (sqrt-t rating),1492,12649.1,W,11.8,PASS,"E = 0.0487 mJ, eq. width 0.0 us"
+E1_esd_DATA_+8kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_DATA_+8kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_DATA_+8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_DATA_+8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_DATA_+8kV,D8,DSK110,Reverse V max,0.0715761,100,V,0.1,PASS,
+E1_esd_DATA_+8kV,D8,DSK110,Forward I peak (pulse-scaled),5.42753,250,A,2.2,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 0.03 us width (max 10x)
+E1_esd_DATA_+8kV,D9,5.0SMDJ28CA,Clamp |V| max,24.001,,V,,INFO,
+E1_esd_DATA_+8kV,D9,5.0SMDJ28CA,I peak,2.48917e-11,,A,,INFO,
+E1_esd_DATA_+8kV,F1,BSMD0603C-0250T,I2t in window,3.55746e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+8kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_DATA_+8kV,F2,1206T 3A63V,I2t in window,1.16412e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+8kV,F2,1206T 3A63V,|I| peak,0.00206402,,A,,INFO,
+E1_esd_DATA_+8kV,F3,BSMD0603C-0250T,I2t in window,6.78094e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_DATA_+8kV,LED4,KT-0603R,Forward I peak,1.52775e-11,,A,,INFO,
+E1_esd_DATA_+8kV,Q7,HL2310A,Vds max,30.6161,60,V,51.0,PASS,
+E1_esd_DATA_+8kV,Q7,HL2310A,Vgs max / min,6.25553,20,V,31.3,PASS,+6.3 / -0.0 V
+E1_esd_DATA_+8kV,Q7,HL2310A,Id peak,2.44738,30,A,8.2,PASS,100 ns average (instantaneous 5.27 A); IDM 10 A (10 us) scaled by equal I2t to 0.141 us width (max 3x)
+E1_esd_DATA_+8kV,Q7,HL2310A,Tj rise (Zth est.),2.46309,90,K,2.7,PASS,"E = 0.00929 mJ, Ppk = 144 W; case 60 degC assumed"
+E1_esd_DATA_+8kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_DATA_+8kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_+8kV,U10,0603L005/48AR,|V| max,31.4273,48,V,65.5,PASS,Vmax applies in the tripped state
+E1_esd_DATA_+8kV,U10,0603L005/48AR,|I| peak,5.23788,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_DATA_+8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_DATA_+8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_+8kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_DATA_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000147364,0.003,A,4.9,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.3511 mA to VDD pin 14 (TX_OFF)
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),7.27886e-05,0.0003,A,24.3,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.07279 mA to VDD pin 3 (RX)
+E1_esd_DATA_-8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_DATA_-8kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_DATA_-8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_DATA_-8kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_DATA_-8kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_DATA_-8kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_DATA_-8kV,C6,18pF,|V| max,0.00499738,,V,,INFO,
+E1_esd_DATA_-8kV,C7,18pF,|V| max,0.00499738,,V,,INFO,
+E1_esd_DATA_-8kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-8kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_-8kV,D2,1N4148WS T4,Reverse V max,-0.615022,100,V,0.6,PASS,
+E1_esd_DATA_-8kV,D2,1N4148WS T4,Forward I peak,0.00204604,,A,,INFO,
+E1_esd_DATA_-8kV,D5,SMAJ26CA,Clamp |V| max,65.255,,V,,INFO,
+E1_esd_DATA_-8kV,D5,SMAJ26CA,I peak,30.4482,,A,,INFO,
+E1_esd_DATA_-8kV,D5,SMAJ26CA,Peak power (sqrt-t rating),1986.89,12649.1,W,15.7,PASS,"E = 0.0662 mJ, eq. width 0.0 us"
+E1_esd_DATA_-8kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_DATA_-8kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_DATA_-8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_DATA_-8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_DATA_-8kV,D8,DSK110,Reverse V max,83.3061,100,V,83.3,PASS,
+E1_esd_DATA_-8kV,D8,DSK110,Forward I peak,0.00972166,,A,,INFO,
+E1_esd_DATA_-8kV,D9,5.0SMDJ28CA,Clamp |V| max,24.1176,,V,,INFO,
+E1_esd_DATA_-8kV,D9,5.0SMDJ28CA,I peak,2.50082e-11,,A,,INFO,
+E1_esd_DATA_-8kV,F1,BSMD0603C-0250T,I2t in window,3.55693e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-8kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_DATA_-8kV,F2,1206T 3A63V,I2t in window,1.01956e-10,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-8kV,F2,1206T 3A63V,|I| peak,0.0113651,,A,,INFO,
+E1_esd_DATA_-8kV,F3,BSMD0603C-0250T,I2t in window,6.77993e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_DATA_-8kV,LED4,KT-0603R,Forward I peak,1.35957e-12,,A,,INFO,
+E1_esd_DATA_-8kV,Q7,HL2310A,Vds max,23.7083,60,V,39.5,PASS,
+E1_esd_DATA_-8kV,Q7,HL2310A,Vgs max / min,4.28393,20,V,21.4,PASS,+0.3 / -4.3 V
+E1_esd_DATA_-8kV,Q7,HL2310A,Id peak,5.59255e-14,30,A,0.0,PASS,100 ns average (instantaneous 5.69e-14 A); IDM 10 A (10 us) scaled by equal I2t to 0.39 us width (max 3x)
+E1_esd_DATA_-8kV,Q7,HL2310A,Tj rise (Zth est.),1.13714e-13,90,K,0.0,PASS,"E = 8.92e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_DATA_-8kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_DATA_-8kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_-8kV,U10,0603L005/48AR,|V| max,3.69255,48,V,7.7,PASS,Vmax applies in the tripped state
+E1_esd_DATA_-8kV,U10,0603L005/48AR,|I| peak,0.615424,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_DATA_-8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_DATA_-8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_-8kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_DATA_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.3849 mA from VSS pin 14 (TX_OFF)
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_DATA_+4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_DATA_+4kV,C17,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+E1_esd_DATA_+4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_DATA_+4kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_DATA_+4kV,C21,220pF,|V| max,5.63011,,V,,INFO,
+E1_esd_DATA_+4kV,C22,330pF,|V| max,27.5278,,V,,INFO,
+E1_esd_DATA_+4kV,C6,18pF,|V| max,0.00499769,,V,,INFO,
+E1_esd_DATA_+4kV,C7,18pF,|V| max,0.00499769,,V,,INFO,
+E1_esd_DATA_+4kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+4kV,C9,10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_+4kV,D2,1N4148WS T4,Reverse V max,-0.616421,100,V,0.6,PASS,
+E1_esd_DATA_+4kV,D2,1N4148WS T4,Forward I peak,0.00198839,,A,,INFO,
+E1_esd_DATA_+4kV,D5,SMAJ26CA,Clamp |V| max,45.6494,,V,,INFO,
+E1_esd_DATA_+4kV,D5,SMAJ26CA,I peak,12.1709,,A,,INFO,
+E1_esd_DATA_+4kV,D5,SMAJ26CA,Peak power (sqrt-t rating),555.592,12649.1,W,4.4,PASS,"E = 0.0183 mJ, eq. width 0.0 us"
+E1_esd_DATA_+4kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_DATA_+4kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_DATA_+4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_DATA_+4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_DATA_+4kV,D8,DSK110,Reverse V max,0.0764221,100,V,0.1,PASS,
+E1_esd_DATA_+4kV,D8,DSK110,Forward I peak (pulse-scaled),3.03765,250,A,1.2,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 0.04 us width (max 10x)
+E1_esd_DATA_+4kV,D9,5.0SMDJ28CA,Clamp |V| max,24.001,,V,,INFO,
+E1_esd_DATA_+4kV,D9,5.0SMDJ28CA,I peak,2.48917e-11,,A,,INFO,
+E1_esd_DATA_+4kV,F1,BSMD0603C-0250T,I2t in window,3.55689e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+4kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_DATA_+4kV,F2,1206T 3A63V,I2t in window,1.16494e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+4kV,F2,1206T 3A63V,|I| peak,0.00206428,,A,,INFO,
+E1_esd_DATA_+4kV,F3,BSMD0603C-0250T,I2t in window,6.77984e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_+4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_DATA_+4kV,LED4,KT-0603R,Forward I peak,1.14816e-11,,A,,INFO,
+E1_esd_DATA_+4kV,Q7,HL2310A,Vds max,29.8068,60,V,49.7,PASS,
+E1_esd_DATA_+4kV,Q7,HL2310A,Vgs max / min,5.16645,20,V,25.8,PASS,+5.2 / -0.0 V
+E1_esd_DATA_+4kV,Q7,HL2310A,Id peak,1.62495,30,A,5.4,PASS,100 ns average (instantaneous 2.99 A); IDM 10 A (10 us) scaled by equal I2t to 0.125 us width (max 3x)
+E1_esd_DATA_+4kV,Q7,HL2310A,Tj rise (Zth est.),1.55673,90,K,1.7,PASS,"E = 0.00597 mJ, Ppk = 81 W; case 60 degC assumed"
+E1_esd_DATA_+4kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_DATA_+4kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_+4kV,U10,0603L005/48AR,|V| max,17.9772,48,V,37.5,PASS,Vmax applies in the tripped state
+E1_esd_DATA_+4kV,U10,0603L005/48AR,|I| peak,2.9962,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_DATA_+4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_DATA_+4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_+4kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_DATA_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00011367,0.003,A,3.8,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.2249 mA from VSS pin 14 (TX_OFF)
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),7.12123e-05,0.0003,A,23.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.07121 mA to VDD pin 3 (RX)
+E1_esd_DATA_-4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_DATA_-4kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_DATA_-4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_DATA_-4kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_DATA_-4kV,C21,220pF,|V| max,5.60081,,V,,INFO,
+E1_esd_DATA_-4kV,C22,330pF,|V| max,23.7083,,V,,INFO,
+E1_esd_DATA_-4kV,C6,18pF,|V| max,0.00499738,,V,,INFO,
+E1_esd_DATA_-4kV,C7,18pF,|V| max,0.00499738,,V,,INFO,
+E1_esd_DATA_-4kV,C8,10uF 50V,|V| max,19.4077,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-4kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_-4kV,D2,1N4148WS T4,Reverse V max,-0.615022,100,V,0.6,PASS,
+E1_esd_DATA_-4kV,D2,1N4148WS T4,Forward I peak,0.00204603,,A,,INFO,
+E1_esd_DATA_-4kV,D5,SMAJ26CA,Clamp |V| max,48.7711,,V,,INFO,
+E1_esd_DATA_-4kV,D5,SMAJ26CA,I peak,23.8758,,A,,INFO,
+E1_esd_DATA_-4kV,D5,SMAJ26CA,Peak power (sqrt-t rating),1072.34,12649.1,W,8.5,PASS,"E = 0.027 mJ, eq. width 0.0 us"
+E1_esd_DATA_-4kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_DATA_-4kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_DATA_-4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_DATA_-4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_DATA_-4kV,D8,DSK110,Reverse V max,67.5125,100,V,67.5,PASS,
+E1_esd_DATA_-4kV,D8,DSK110,Forward I peak,0.00988471,,A,,INFO,
+E1_esd_DATA_-4kV,D9,5.0SMDJ28CA,Clamp |V| max,24.1176,,V,,INFO,
+E1_esd_DATA_-4kV,D9,5.0SMDJ28CA,I peak,2.50082e-11,,A,,INFO,
+E1_esd_DATA_-4kV,F1,BSMD0603C-0250T,I2t in window,3.55627e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-4kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_DATA_-4kV,F2,1206T 3A63V,I2t in window,1.00513e-10,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-4kV,F2,1206T 3A63V,|I| peak,0.0113637,,A,,INFO,
+E1_esd_DATA_-4kV,F3,BSMD0603C-0250T,I2t in window,6.77867e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_DATA_-4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_DATA_-4kV,LED4,KT-0603R,Forward I peak,1.15083e-12,,A,,INFO,
+E1_esd_DATA_-4kV,Q7,HL2310A,Vds max,23.7112,60,V,39.5,PASS,
+E1_esd_DATA_-4kV,Q7,HL2310A,Vgs max / min,3.35865,20,V,16.8,PASS,+0.3 / -3.4 V
+E1_esd_DATA_-4kV,Q7,HL2310A,Id peak,5.61873e-14,30,A,0.0,PASS,100 ns average (instantaneous 5.72e-14 A); IDM 10 A (10 us) scaled by equal I2t to 0.386 us width (max 3x)
+E1_esd_DATA_-4kV,Q7,HL2310A,Tj rise (Zth est.),1.13561e-13,90,K,0.0,PASS,"E = 8.9e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_DATA_-4kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_DATA_-4kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_-4kV,U10,0603L005/48AR,|V| max,2.34259,48,V,4.9,PASS,Vmax applies in the tripped state
+E1_esd_DATA_-4kV,U10,0603L005/48AR,|I| peak,0.390431,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_DATA_-4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_DATA_-4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_DATA_-4kV,U7,LR8352A-T50,VIN max,19.4077,50,V,38.8,PASS,
+E1_esd_DATA_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.0777e-05,0.003,A,1.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.2364 mA from VSS pin 14 (TX_OFF)
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.0777e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04078 mA to VDD pin 3 (RX)
+E1_esd_24V_+8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_24V_+8kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_24V_+8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_24V_+8kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_24V_+8kV,C21,220pF,|V| max,5.61384,,V,,INFO,
+E1_esd_24V_+8kV,C22,330pF,|V| max,26.3837,,V,,INFO,
+E1_esd_24V_+8kV,C6,18pF,|V| max,0.00499756,,V,,INFO,
+E1_esd_24V_+8kV,C7,18pF,|V| max,0.00499756,,V,,INFO,
+E1_esd_24V_+8kV,C8,10uF 50V,|V| max,19.4116,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+8kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_+8kV,D2,1N4148WS T4,Reverse V max,24.5345,100,V,24.5,PASS,
+E1_esd_24V_+8kV,D2,1N4148WS T4,Forward I peak,0.00927869,,A,,INFO,
+E1_esd_24V_+8kV,D5,SMAJ26CA,Clamp |V| max,26.6384,,V,,INFO,
+E1_esd_24V_+8kV,D5,SMAJ26CA,I peak,2.75258e-11,,A,,INFO,
+E1_esd_24V_+8kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_24V_+8kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_24V_+8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_24V_+8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_24V_+8kV,D8,DSK110,Reverse V max,0.0351704,100,V,0.0,PASS,
+E1_esd_24V_+8kV,D8,DSK110,Forward I peak,0.00242285,,A,,INFO,
+E1_esd_24V_+8kV,D9,5.0SMDJ28CA,Clamp |V| max,38.4956,,V,,INFO,
+E1_esd_24V_+8kV,D9,5.0SMDJ28CA,I peak,35.0399,,A,,INFO,
+E1_esd_24V_+8kV,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),1348.88,158114,W,0.9,PASS,"E = 0.0451 mJ, eq. width 0.0 us"
+E1_esd_24V_+8kV,F1,BSMD0603C-0250T,I2t in window,3.55739e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+8kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_24V_+8kV,F2,1206T 3A63V,I2t in window,2.14306e-05,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+8kV,F2,1206T 3A63V,|I| peak,31.4045,,A,,INFO,
+E1_esd_24V_+8kV,F3,BSMD0603C-0250T,I2t in window,6.7808e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_24V_+8kV,LED4,KT-0603R,Forward I peak,1.31195e-14,,A,,INFO,
+E1_esd_24V_+8kV,Q7,HL2310A,Vds max,26.4973,60,V,44.2,PASS,
+E1_esd_24V_+8kV,Q7,HL2310A,Vgs max / min,0.989592,20,V,4.9,PASS,+1.0 / -0.0 V
+E1_esd_24V_+8kV,Q7,HL2310A,Id peak,4.125e-08,30,A,0.0,PASS,100 ns average (instantaneous 7.03e-08 A); IDM 10 A (10 us) scaled by equal I2t to 0.124 us width (max 3x)
+E1_esd_24V_+8kV,Q7,HL2310A,Tj rise (Zth est.),5.03494e-08,90,K,0.0,PASS,"E = 1.26e-10 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_+8kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_24V_+8kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_+8kV,U10,0603L005/48AR,|V| max,0.0145254,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_24V_+8kV,U10,0603L005/48AR,|I| peak,0.00242089,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_24V_+8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_24V_+8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_+8kV,U7,LR8352A-T50,VIN max,19.4116,50,V,38.8,PASS,
+E1_esd_24V_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),6.47169e-05,0.003,A,2.2,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.06472 mA to VDD pin 3 (RX)
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.27245e-05,0.0003,A,20.9,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06272 mA to VDD pin 3 (RX)
+E1_esd_24V_-8kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_24V_-8kV,C17,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+E1_esd_24V_-8kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_24V_-8kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_24V_-8kV,C21,220pF,|V| max,5.61683,,V,,INFO,
+E1_esd_24V_-8kV,C22,330pF,|V| max,26.9945,,V,,INFO,
+E1_esd_24V_-8kV,C6,18pF,|V| max,0.0049976,,V,,INFO,
+E1_esd_24V_-8kV,C7,18pF,|V| max,0.0049976,,V,,INFO,
+E1_esd_24V_-8kV,C8,10uF 50V,|V| max,19.4101,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-8kV,C9,10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_-8kV,D2,1N4148WS T4,Reverse V max,56.8231,100,V,56.8,PASS,
+E1_esd_24V_-8kV,D2,1N4148WS T4,Forward I peak,0.00804047,,A,,INFO,
+E1_esd_24V_-8kV,D5,SMAJ26CA,Clamp |V| max,27.619,,V,,INFO,
+E1_esd_24V_-8kV,D5,SMAJ26CA,I peak,2.85053e-11,,A,,INFO,
+E1_esd_24V_-8kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_24V_-8kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_24V_-8kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_24V_-8kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_24V_-8kV,D8,DSK110,Reverse V max,0.0713051,100,V,0.1,PASS,
+E1_esd_24V_-8kV,D8,DSK110,Forward I peak,0.00217557,,A,,INFO,
+E1_esd_24V_-8kV,D9,5.0SMDJ28CA,Clamp |V| max,38.153,,V,,INFO,
+E1_esd_24V_-8kV,D9,5.0SMDJ28CA,I peak,37.1947,,A,,INFO,
+E1_esd_24V_-8kV,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),1419.09,158114,W,0.9,PASS,"E = 0.101 mJ, eq. width 0.0 us"
+E1_esd_24V_-8kV,F1,BSMD0603C-0250T,I2t in window,3.55772e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-8kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_24V_-8kV,F2,1206T 3A63V,I2t in window,3.16182e-05,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-8kV,F2,1206T 3A63V,|I| peak,31.8138,,A,,INFO,
+E1_esd_24V_-8kV,F3,BSMD0603C-0250T,I2t in window,6.78144e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-8kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_24V_-8kV,LED4,KT-0603R,Forward I peak,1.08891e-14,,A,,INFO,
+E1_esd_24V_-8kV,Q7,HL2310A,Vds max,27.4411,60,V,45.7,PASS,
+E1_esd_24V_-8kV,Q7,HL2310A,Vgs max / min,1.36278,20,V,6.8,PASS,+1.4 / -0.1 V
+E1_esd_24V_-8kV,Q7,HL2310A,Id peak,0.000115455,30,A,0.0,PASS,100 ns average (instantaneous 0.000124 A); IDM 10 A (10 us) scaled by equal I2t to 0.152 us width (max 3x)
+E1_esd_24V_-8kV,Q7,HL2310A,Tj rise (Zth est.),0.000153914,90,K,0.0,PASS,"E = 5.99e-07 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-8kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_24V_-8kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_-8kV,U10,0603L005/48AR,|V| max,0.0130536,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_24V_-8kV,U10,0603L005/48AR,|I| peak,0.00217559,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_24V_-8kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_24V_-8kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_-8kV,U7,LR8352A-T50,VIN max,19.4101,50,V,38.8,PASS,
+E1_esd_24V_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.40 V
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),7.18785e-05,0.003,A,2.4,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.07188 mA to VDD pin 3 (RX)
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.70584e-05,0.0003,A,22.4,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06706 mA to VDD pin 3 (RX)
+E1_esd_24V_+4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_24V_+4kV,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+E1_esd_24V_+4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_24V_+4kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_24V_+4kV,C21,220pF,|V| max,5.61331,,V,,INFO,
+E1_esd_24V_+4kV,C22,330pF,|V| max,26.2575,,V,,INFO,
+E1_esd_24V_+4kV,C6,18pF,|V| max,0.00499755,,V,,INFO,
+E1_esd_24V_+4kV,C7,18pF,|V| max,0.00499755,,V,,INFO,
+E1_esd_24V_+4kV,C8,10uF 50V,|V| max,19.4097,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+4kV,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_+4kV,D2,1N4148WS T4,Reverse V max,19.9658,100,V,20.0,PASS,
+E1_esd_24V_+4kV,D2,1N4148WS T4,Forward I peak,0.00834539,,A,,INFO,
+E1_esd_24V_+4kV,D5,SMAJ26CA,Clamp |V| max,26.4999,,V,,INFO,
+E1_esd_24V_+4kV,D5,SMAJ26CA,I peak,2.73875e-11,,A,,INFO,
+E1_esd_24V_+4kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_24V_+4kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_24V_+4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_24V_+4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_24V_+4kV,D8,DSK110,Reverse V max,0.0351704,100,V,0.0,PASS,
+E1_esd_24V_+4kV,D8,DSK110,Forward I peak,0.00214631,,A,,INFO,
+E1_esd_24V_+4kV,D9,5.0SMDJ28CA,Clamp |V| max,36.7671,,V,,INFO,
+E1_esd_24V_+4kV,D9,5.0SMDJ28CA,I peak,15.6186,,A,,INFO,
+E1_esd_24V_+4kV,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),574.252,158114,W,0.4,PASS,"E = 0.0202 mJ, eq. width 0.0 us"
+E1_esd_24V_+4kV,F1,BSMD0603C-0250T,I2t in window,3.55838e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+4kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_24V_+4kV,F2,1206T 3A63V,I2t in window,5.72182e-06,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+4kV,F2,1206T 3A63V,|I| peak,15.6292,,A,,INFO,
+E1_esd_24V_+4kV,F3,BSMD0603C-0250T,I2t in window,6.78269e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_+4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_24V_+4kV,LED4,KT-0603R,Forward I peak,1.06259e-14,,A,,INFO,
+E1_esd_24V_+4kV,Q7,HL2310A,Vds max,26.3586,60,V,43.9,PASS,
+E1_esd_24V_+4kV,Q7,HL2310A,Vgs max / min,0.932387,20,V,4.7,PASS,+0.9 / -0.0 V
+E1_esd_24V_+4kV,Q7,HL2310A,Id peak,1.2582e-08,30,A,0.0,PASS,100 ns average (instantaneous 2.22e-08 A); IDM 10 A (10 us) scaled by equal I2t to 0.126 us width (max 3x)
+E1_esd_24V_+4kV,Q7,HL2310A,Tj rise (Zth est.),1.50089e-08,90,K,0.0,PASS,"E = 3.68e-11 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_+4kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_24V_+4kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_+4kV,U10,0603L005/48AR,|V| max,0.0128763,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_24V_+4kV,U10,0603L005/48AR,|I| peak,0.00214605,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_24V_+4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_24V_+4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_+4kV,U7,LR8352A-T50,VIN max,19.4097,50,V,38.8,PASS,
+E1_esd_24V_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),6.35348e-05,0.003,A,2.1,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.06353 mA to VDD pin 3 (RX)
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.18704e-05,0.0003,A,20.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06187 mA to VDD pin 3 (RX)
+E1_esd_24V_-4kV,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+E1_esd_24V_-4kV,C17,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+E1_esd_24V_-4kV,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+E1_esd_24V_-4kV,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+E1_esd_24V_-4kV,C21,220pF,|V| max,5.61579,,V,,INFO,
+E1_esd_24V_-4kV,C22,330pF,|V| max,26.7889,,V,,INFO,
+E1_esd_24V_-4kV,C6,18pF,|V| max,0.00499759,,V,,INFO,
+E1_esd_24V_-4kV,C7,18pF,|V| max,0.00499759,,V,,INFO,
+E1_esd_24V_-4kV,C8,10uF 50V,|V| max,19.4086,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-4kV,C9,10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_-4kV,D2,1N4148WS T4,Reverse V max,55.3552,100,V,55.4,PASS,
+E1_esd_24V_-4kV,D2,1N4148WS T4,Forward I peak,0.00788624,,A,,INFO,
+E1_esd_24V_-4kV,D5,SMAJ26CA,Clamp |V| max,27.3272,,V,,INFO,
+E1_esd_24V_-4kV,D5,SMAJ26CA,I peak,2.82139e-11,,A,,INFO,
+E1_esd_24V_-4kV,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+E1_esd_24V_-4kV,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+E1_esd_24V_-4kV,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+E1_esd_24V_-4kV,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+E1_esd_24V_-4kV,D8,DSK110,Reverse V max,0.0693189,100,V,0.1,PASS,
+E1_esd_24V_-4kV,D8,DSK110,Forward I peak,0.00214185,,A,,INFO,
+E1_esd_24V_-4kV,D9,5.0SMDJ28CA,Clamp |V| max,36.1101,,V,,INFO,
+E1_esd_24V_-4kV,D9,5.0SMDJ28CA,I peak,9.80022,,A,,INFO,
+E1_esd_24V_-4kV,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),353.887,158114,W,0.2,PASS,"E = 0.0594 mJ, eq. width 0.1 us"
+E1_esd_24V_-4kV,F1,BSMD0603C-0250T,I2t in window,3.5588e-10,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-4kV,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+E1_esd_24V_-4kV,F2,1206T 3A63V,I2t in window,1.3064e-05,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-4kV,F2,1206T 3A63V,|I| peak,15.8785,,A,,INFO,
+E1_esd_24V_-4kV,F3,BSMD0603C-0250T,I2t in window,6.7835e-21,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+E1_esd_24V_-4kV,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+E1_esd_24V_-4kV,LED4,KT-0603R,Forward I peak,1.02063e-14,,A,,INFO,
+E1_esd_24V_-4kV,Q7,HL2310A,Vds max,27.1483,60,V,45.2,PASS,
+E1_esd_24V_-4kV,Q7,HL2310A,Vgs max / min,1.33629,20,V,6.7,PASS,+1.3 / -0.1 V
+E1_esd_24V_-4kV,Q7,HL2310A,Id peak,6.69048e-05,30,A,0.0,PASS,100 ns average (instantaneous 7.31e-05 A); IDM 10 A (10 us) scaled by equal I2t to 0.128 us width (max 3x)
+E1_esd_24V_-4kV,Q7,HL2310A,Tj rise (Zth est.),8.65289e-05,90,K,0.0,PASS,"E = 2.82e-07 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-4kV,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+E1_esd_24V_-4kV,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_-4kV,U10,0603L005/48AR,|V| max,0.0128512,48,V,0.0,PASS,Vmax applies in the tripped state
+E1_esd_24V_-4kV,U10,0603L005/48AR,|I| peak,0.00214187,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+E1_esd_24V_-4kV,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+E1_esd_24V_-4kV,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+E1_esd_24V_-4kV,U7,LR8352A-T50,VIN max,19.4086,50,V,38.8,PASS,
+E1_esd_24V_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),6.92999e-05,0.003,A,2.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.0693 mA to VDD pin 3 (RX)
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.55122e-05,0.0003,A,21.8,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06551 mA to VDD pin 3 (RX)
+M1_reverse_polarity,C16,100nF 50V,|V| max,3.48905e-13,50,V,0.0,PASS,
+M1_reverse_polarity,C17,100nF 50V,|V| max,2.55707e-10,50,V,0.0,PASS,
+M1_reverse_polarity,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M1_reverse_polarity,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M1_reverse_polarity,C21,220pF,|V| max,0.0928749,,V,,INFO,
+M1_reverse_polarity,C22,330pF,|V| max,0.427228,,V,,INFO,
+M1_reverse_polarity,C6,18pF,|V| max,3.48946e-13,,V,,INFO,
+M1_reverse_polarity,C7,18pF,|V| max,3.48946e-13,,V,,INFO,
+M1_reverse_polarity,C8,10uF 50V,|V| max,0.00253838,50,V,0.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M1_reverse_polarity,C9,10uF 50V,|V| max,2.55707e-10,50,V,0.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M1_reverse_polarity,D2,1N4148WS T4,Reverse V max,25.9974,100,V,26.0,PASS,
+M1_reverse_polarity,D2,1N4148WS T4,Forward I peak,-2.54572e-09,,A,,INFO,
+M1_reverse_polarity,D5,SMAJ26CA,Clamp |V| max,0.311415,,V,,INFO,
+M1_reverse_polarity,D5,SMAJ26CA,I peak,1.28185e-12,,A,,INFO,
+M1_reverse_polarity,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M1_reverse_polarity,D6,SMAJ33CA,I peak,3.53938e-11,,A,,INFO,
+M1_reverse_polarity,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M1_reverse_polarity,D7,SMAJ33CA,I peak,3.53938e-11,,A,,INFO,
+M1_reverse_polarity,D8,DSK110,Reverse V max,-0.115087,100,V,0.1,PASS,
+M1_reverse_polarity,D8,DSK110,Forward I peak,0.000121072,,A,,INFO,
+M1_reverse_polarity,D9,5.0SMDJ28CA,Clamp |V| max,26,,V,,INFO,
+M1_reverse_polarity,D9,5.0SMDJ28CA,I peak,2.68882e-11,,A,,INFO,
+M1_reverse_polarity,F1,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M1_reverse_polarity,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+M1_reverse_polarity,F2,1206T 3A63V,I2t in window,1.63698e-11,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+M1_reverse_polarity,F2,1206T 3A63V,|I| peak,0.000127945,,A,,INFO,
+M1_reverse_polarity,F3,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M1_reverse_polarity,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+M1_reverse_polarity,LED4,KT-0603R,Forward I peak,-3.48526e-25,,A,,INFO,
+M1_reverse_polarity,Q7,HL2310A,Vds max,-0.427228,60,V,0.7,PASS,
+M1_reverse_polarity,Q7,HL2310A,Vgs max / min,3.68766e-10,20,V,0.0,PASS,+0.0 / -0.0 V
+M1_reverse_polarity,Q7,HL2310A,Id peak,2.26614e-13,10,A,0.0,PASS,100 ns average (instantaneous 2.27e-13 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M1_reverse_polarity,Q7,HL2310A,Tj rise (Zth est.),4.10252e-13,90,K,0.0,PASS,"E = 9.68e-14 mJ, Ppk = 0 W; case 60 degC assumed"
+M1_reverse_polarity,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M1_reverse_polarity,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M1_reverse_polarity,U10,0603L005/48AR,|V| max,0.000726433,48,V,0.0,PASS,Vmax applies in the tripped state
+M1_reverse_polarity,U10,0603L005/48AR,|I| peak,0.000121072,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+M1_reverse_polarity,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M1_reverse_polarity,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M1_reverse_polarity,U7,LR8352A-T50,VIN max,-0.00253838,50,V,0.0,PASS,
+M1_reverse_polarity,U7,LR8352A-T50,VIN below 0 V,0.00253838,0.3,V,0.8,PASS,min -0.00 V
+M1_reverse_polarity,U8,PY32F002BF15P6TR,VDD max,-2.55704e-10,6,V,0.0,PASS,
+M1_reverse_polarity,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.88502e-13,0.0003,A,0.0,PASS,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 3.885e-10 mA from VSS pin 3 (RX)
+M2_data_to_24V_tx_ptc3.8,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C21,220pF,|V| max,5.61103,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C22,330pF,|V| max,24.0109,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C6,18pF,|V| max,0.00499753,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C7,18pF,|V| max,0.00499753,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C8,10uF 50V,|V| max,19.4066,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc3.8,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M2_data_to_24V_tx_ptc3.8,D2,1N4148WS T4,Reverse V max,4.60033,100,V,4.6,PASS,
+M2_data_to_24V_tx_ptc3.8,D2,1N4148WS T4,Forward I peak,0.0036109,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D5,SMAJ26CA,Clamp |V| max,25.8473,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D5,SMAJ26CA,I peak,2.67357e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D8,DSK110,Reverse V max,0.824752,100,V,0.8,PASS,
+M2_data_to_24V_tx_ptc3.8,D8,DSK110,Forward I peak (pulse-scaled),5.86834,225.774,A,2.6,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 50.88 us width (max 10x)
+M2_data_to_24V_tx_ptc3.8,D9,5.0SMDJ28CA,Clamp |V| max,27.1847,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D9,5.0SMDJ28CA,I peak,2.80821e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,F1,BSMD0603C-0250T,I2t in window,3.44773e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc3.8,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,F2,1206T 3A63V,I2t in window,1.06722e-07,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc3.8,F2,1206T 3A63V,|I| peak,0.470269,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,F3,BSMD0603C-0250T,I2t in window,6.57179e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc3.8,F3,BSMD0603C-0250T,|I| peak,4.76574e-08,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,LED4,KT-0603R,Forward I peak,3.11954e-13,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,Q7,HL2310A,Vds max,25.1298,60,V,41.9,PASS,
+M2_data_to_24V_tx_ptc3.8,Q7,HL2310A,Vgs max / min,5.32533,20,V,26.6,PASS,+5.3 / -0.0 V
+M2_data_to_24V_tx_ptc3.8,Q7,HL2310A,Id peak,5.86319,10,A,58.6,PASS,100 ns average (instantaneous 5.87 A); IDM 10 A (10 us) scaled by equal I2t to 51 us width (max 3x)
+M2_data_to_24V_tx_ptc3.8,Q7,HL2310A,Tj rise (Zth est.),10.3031,90,K,11.4,PASS,"E = 0.282 mJ, Ppk = 42 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc3.8,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M2_data_to_24V_tx_ptc3.8,U10,0603L005/48AR,|V| max,22.2997,48,V,46.5,PASS,Vmax applies in the tripped state
+M2_data_to_24V_tx_ptc3.8,U10,0603L005/48AR,|I| peak,5.86834,,A,,INFO,PTC taken as 3.8 ohm (not tripping in this window)
+M2_data_to_24V_tx_ptc3.8,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M2_data_to_24V_tx_ptc3.8,U7,LR8352A-T50,VIN max,19.4066,50,V,38.8,PASS,
+M2_data_to_24V_tx_ptc3.8,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.64452e-09,0.003,A,0.0,PASS,to VDD pin 14 (TX_OFF). Project limit 3 mA. Peak including junction charging 0.002488 mA to VDD pin 14 (TX_OFF)
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.8615e-05,0.0003,A,19.5,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.05861 mA to VDD pin 3 (RX)
+M2_data_to_24V_tx_ptc30,C16,100nF 50V,|V| max,0.00499734,50,V,0.0,PASS,
+M2_data_to_24V_tx_ptc30,C17,100nF 50V,|V| max,4.99902,50,V,10.0,PASS,
+M2_data_to_24V_tx_ptc30,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M2_data_to_24V_tx_ptc30,C20,22nF 50V,|V| max,0.00196077,50,V,0.0,PASS,
+M2_data_to_24V_tx_ptc30,C21,220pF,|V| max,5.60429,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C22,330pF,|V| max,23.9996,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C6,18pF,|V| max,0.0049974,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C7,18pF,|V| max,0.0049974,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C8,10uF 50V,|V| max,19.4066,50,V,38.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc30,C9,10uF 50V,|V| max,4.99902,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M2_data_to_24V_tx_ptc30,D2,1N4148WS T4,Reverse V max,-0.22454,100,V,0.2,PASS,
+M2_data_to_24V_tx_ptc30,D2,1N4148WS T4,Forward I peak,0.00390865,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D5,SMAJ26CA,Clamp |V| max,25.715,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D5,SMAJ26CA,I peak,2.66036e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D8,DSK110,Reverse V max,-0.000319539,100,V,0.0,PASS,
+M2_data_to_24V_tx_ptc30,D8,DSK110,Forward I peak (pulse-scaled),0.840455,239.911,A,0.4,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 45.06 us width (max 10x)
+M2_data_to_24V_tx_ptc30,D9,5.0SMDJ28CA,Clamp |V| max,27.7814,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D9,5.0SMDJ28CA,I peak,2.86767e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc30,F1,BSMD0603C-0250T,I2t in window,3.44654e-08,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc30,F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,
+M2_data_to_24V_tx_ptc30,F2,1206T 3A63V,I2t in window,3.45051e-08,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc30,F2,1206T 3A63V,|I| peak,0.337002,,A,,INFO,
+M2_data_to_24V_tx_ptc30,F3,BSMD0603C-0250T,I2t in window,6.5695e-19,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M2_data_to_24V_tx_ptc30,F3,BSMD0603C-0250T,|I| peak,4.76304e-08,,A,,INFO,
+M2_data_to_24V_tx_ptc30,LED4,KT-0603R,Forward I peak,2.20568e-13,,A,,INFO,
+M2_data_to_24V_tx_ptc30,Q7,HL2310A,Vds max,23.9996,60,V,40.0,PASS,
+M2_data_to_24V_tx_ptc30,Q7,HL2310A,Vgs max / min,5.04232,20,V,25.2,PASS,+5.0 / +0.0 V
+M2_data_to_24V_tx_ptc30,Q7,HL2310A,Id peak,0.831125,10,A,8.3,PASS,100 ns average (instantaneous 0.841 A); IDM 10 A (10 us) scaled by equal I2t to 46.1 us width (max 3x)
+M2_data_to_24V_tx_ptc30,Q7,HL2310A,Tj rise (Zth est.),0.943919,90,K,1.0,PASS,"E = 0.0173 mJ, Ppk = 5 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc30,U1,GAQY212GSX,|V| output max,0.00196077,60,V,0.0,PASS,
+M2_data_to_24V_tx_ptc30,U1,GAQY212GSX,Output current peak,0.0108932,2,A,0.5,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M2_data_to_24V_tx_ptc30,U10,0603L005/48AR,|V| max,25.2136,48,V,52.5,PASS,Vmax applies in the tripped state
+M2_data_to_24V_tx_ptc30,U10,0603L005/48AR,|I| peak,0.840454,,A,,INFO,PTC taken as 30 ohm (not tripping in this window)
+M2_data_to_24V_tx_ptc30,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M2_data_to_24V_tx_ptc30,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M2_data_to_24V_tx_ptc30,U7,LR8352A-T50,VIN max,19.4066,50,V,38.8,PASS,
+M2_data_to_24V_tx_ptc30,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 19.41 V
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,VDD max,4.99902,6,V,83.3,PASS,
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,Pin injection current max (transient),3.5618e-13,0.003,A,0.0,PASS,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.001659 mA to VDD pin 14 (TX_OFF)
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.61829e-05,0.0003,A,15.4,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04614 mA to VDD pin 3 (RX)
+M3_24V_DATA_swapped,C16,100nF 50V,|V| max,0.00499735,50,V,0.0,PASS,
+M3_24V_DATA_swapped,C17,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+M3_24V_DATA_swapped,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M3_24V_DATA_swapped,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M3_24V_DATA_swapped,C21,220pF,|V| max,5.61163,,V,,INFO,
+M3_24V_DATA_swapped,C22,330pF,|V| max,25.9607,,V,,INFO,
+M3_24V_DATA_swapped,C6,18pF,|V| max,0.00499735,,V,,INFO,
+M3_24V_DATA_swapped,C7,18pF,|V| max,0.00499735,,V,,INFO,
+M3_24V_DATA_swapped,C8,10uF 50V,|V| max,20.1848,50,V,40.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M3_24V_DATA_swapped,C9,10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M3_24V_DATA_swapped,D2,1N4148WS T4,Reverse V max,-0.615992,100,V,0.6,PASS,
+M3_24V_DATA_swapped,D2,1N4148WS T4,Forward I peak,0.00196901,,A,,INFO,
+M3_24V_DATA_swapped,D5,SMAJ26CA,Clamp |V| max,25.9999,,V,,INFO,
+M3_24V_DATA_swapped,D5,SMAJ26CA,I peak,6.42592e-11,,A,,INFO,
+M3_24V_DATA_swapped,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M3_24V_DATA_swapped,D6,SMAJ33CA,I peak,4.77789e-11,,A,,INFO,
+M3_24V_DATA_swapped,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M3_24V_DATA_swapped,D7,SMAJ33CA,I peak,4.77789e-11,,A,,INFO,
+M3_24V_DATA_swapped,D8,DSK110,Reverse V max,-0.0391931,100,V,0.0,PASS,
+M3_24V_DATA_swapped,D8,DSK110,Forward I peak,6.13519e-06,,A,,INFO,
+M3_24V_DATA_swapped,D9,5.0SMDJ28CA,Clamp |V| max,24.7389,,V,,INFO,
+M3_24V_DATA_swapped,D9,5.0SMDJ28CA,I peak,6.10448e-11,,A,,INFO,
+M3_24V_DATA_swapped,F1,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M3_24V_DATA_swapped,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+M3_24V_DATA_swapped,F2,1206T 3A63V,I2t in window,3.85323e-09,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+M3_24V_DATA_swapped,F2,1206T 3A63V,|I| peak,0.00196297,,A,,INFO,
+M3_24V_DATA_swapped,F3,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M3_24V_DATA_swapped,F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+M3_24V_DATA_swapped,LED4,KT-0603R,Forward I peak,1.44761e-19,,A,,INFO,
+M3_24V_DATA_swapped,Q7,HL2310A,Vds max,25.9607,60,V,43.3,PASS,
+M3_24V_DATA_swapped,Q7,HL2310A,Vgs max / min,3.64043e-09,20,V,0.0,PASS,+0.0 / -0.0 V
+M3_24V_DATA_swapped,Q7,HL2310A,Id peak,1.75856e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.76e-16 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M3_24V_DATA_swapped,Q7,HL2310A,Tj rise (Zth est.),1.93454e-14,90,K,0.0,PASS,"E = 4.57e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+M3_24V_DATA_swapped,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M3_24V_DATA_swapped,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M3_24V_DATA_swapped,U10,0603L005/48AR,|V| max,3.69671e-05,48,V,0.0,PASS,Vmax applies in the tripped state
+M3_24V_DATA_swapped,U10,0603L005/48AR,|I| peak,6.16119e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+M3_24V_DATA_swapped,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M3_24V_DATA_swapped,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M3_24V_DATA_swapped,U7,LR8352A-T50,VIN max,20.1848,50,V,40.4,PASS,
+M3_24V_DATA_swapped,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 20.18 V
+M3_24V_DATA_swapped,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+M3_24V_DATA_swapped,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.98651e-05,0.0003,A,20.0,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.05987 mA to VDD pin 3 (RX)
+M4_DATA_0V_swapped,C16,100nF 50V,|V| max,2.23716e-12,50,V,0.0,PASS,
+M4_DATA_0V_swapped,C17,100nF 50V,|V| max,1.63957e-09,50,V,0.0,PASS,
+M4_DATA_0V_swapped,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M4_DATA_0V_swapped,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+M4_DATA_0V_swapped,C21,220pF,|V| max,0.647472,,V,,INFO,
+M4_DATA_0V_swapped,C22,330pF,|V| max,0.0431227,,V,,INFO,
+M4_DATA_0V_swapped,C6,18pF,|V| max,2.23716e-12,,V,,INFO,
+M4_DATA_0V_swapped,C7,18pF,|V| max,2.23716e-12,,V,,INFO,
+M4_DATA_0V_swapped,C8,10uF 50V,|V| max,0.0923123,50,V,0.2,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M4_DATA_0V_swapped,C9,10uF 50V,|V| max,1.63957e-09,50,V,0.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M4_DATA_0V_swapped,D2,1N4148WS T4,Reverse V max,-0.262898,100,V,0.3,PASS,
+M4_DATA_0V_swapped,D2,1N4148WS T4,Forward I peak,8.31088e-07,,A,,INFO,
+M4_DATA_0V_swapped,D5,SMAJ26CA,Clamp |V| max,25.6431,,V,,INFO,
+M4_DATA_0V_swapped,D5,SMAJ26CA,I peak,2.65318e-11,,A,,INFO,
+M4_DATA_0V_swapped,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M4_DATA_0V_swapped,D6,SMAJ33CA,I peak,3.00931e-11,,A,,INFO,
+M4_DATA_0V_swapped,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+M4_DATA_0V_swapped,D7,SMAJ33CA,I peak,3.00931e-11,,A,,INFO,
+M4_DATA_0V_swapped,D8,DSK110,Reverse V max,25.6,100,V,25.6,PASS,
+M4_DATA_0V_swapped,D8,DSK110,Forward I peak,-1.99986e-06,,A,,INFO,
+M4_DATA_0V_swapped,D9,5.0SMDJ28CA,Clamp |V| max,0.356873,,V,,INFO,
+M4_DATA_0V_swapped,D9,5.0SMDJ28CA,I peak,1.34559e-12,,A,,INFO,
+M4_DATA_0V_swapped,F1,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M4_DATA_0V_swapped,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+M4_DATA_0V_swapped,F2,1206T 3A63V,I2t in window,8.02099e-15,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+M4_DATA_0V_swapped,F2,1206T 3A63V,|I| peak,2.84445e-06,,A,,INFO,
+M4_DATA_0V_swapped,F3,BSMD0603C-0250T,I2t in window,2.26182e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+M4_DATA_0V_swapped,F3,BSMD0603C-0250T,|I| peak,4.7559e-08,,A,,INFO,
+M4_DATA_0V_swapped,LED4,KT-0603R,Forward I peak,2.5432e-19,,A,,INFO,
+M4_DATA_0V_swapped,Q7,HL2310A,Vds max,-0.0431227,60,V,0.1,PASS,
+M4_DATA_0V_swapped,Q7,HL2310A,Vgs max / min,3.35515e-10,20,V,0.0,PASS,+0.0 / -0.0 V
+M4_DATA_0V_swapped,Q7,HL2310A,Id peak,1.09012e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.09e-16 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M4_DATA_0V_swapped,Q7,HL2310A,Tj rise (Zth est.),1.99199e-17,90,K,0.0,PASS,"E = 4.7e-18 mJ, Ppk = 0 W; case 60 degC assumed"
+M4_DATA_0V_swapped,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M4_DATA_0V_swapped,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M4_DATA_0V_swapped,U10,0603L005/48AR,|V| max,1.21544e-05,48,V,0.0,PASS,Vmax applies in the tripped state
+M4_DATA_0V_swapped,U10,0603L005/48AR,|I| peak,2.02573e-06,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+M4_DATA_0V_swapped,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+M4_DATA_0V_swapped,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+M4_DATA_0V_swapped,U7,LR8352A-T50,VIN max,0.0923123,50,V,0.2,PASS,
+M4_DATA_0V_swapped,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 0.09 V
+M4_DATA_0V_swapped,U8,PY32F002BF15P6TR,VDD max,-1.63956e-09,6,V,0.0,PASS,
+M4_DATA_0V_swapped,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000195601,0.0003,A,65.2,EXC,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1956 mA from VSS pin 3 (RX)
+P1_hot_plug_26V,C16,100nF 50V,|V| max,4.35207e-05,50,V,0.0,PASS,
+P1_hot_plug_26V,C17,100nF 50V,|V| max,3.35488,50,V,6.7,PASS,
+P1_hot_plug_26V,C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+P1_hot_plug_26V,C20,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+P1_hot_plug_26V,C21,220pF,|V| max,3.98257,,V,,INFO,
+P1_hot_plug_26V,C22,330pF,|V| max,25.6124,,V,,INFO,
+P1_hot_plug_26V,C6,18pF,|V| max,0.15759,,V,,INFO,
+P1_hot_plug_26V,C7,18pF,|V| max,0.15759,,V,,INFO,
+P1_hot_plug_26V,C8,10uF 50V,|V| max,3.65854,50,V,7.3,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+P1_hot_plug_26V,C9,10uF 50V,|V| max,3.35488,50,V,6.7,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+P1_hot_plug_26V,D2,1N4148WS T4,Reverse V max,-0.0069918,100,V,0.0,PASS,
+P1_hot_plug_26V,D2,1N4148WS T4,Forward I peak,0.0173286,,A,,INFO,
+P1_hot_plug_26V,D5,SMAJ26CA,Clamp |V| max,25.6026,,V,,INFO,
+P1_hot_plug_26V,D5,SMAJ26CA,I peak,2.64913e-11,,A,,INFO,
+P1_hot_plug_26V,D6,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+P1_hot_plug_26V,D6,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+P1_hot_plug_26V,D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,
+P1_hot_plug_26V,D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,
+P1_hot_plug_26V,D8,DSK110,Reverse V max,3.86293,100,V,3.9,PASS,
+P1_hot_plug_26V,D8,DSK110,Forward I peak (pulse-scaled),0.406614,250,A,0.2,PASS,IFSM 25 A at 8.3 ms scaled by equal I2t to 0.07 us width (max 10x)
+P1_hot_plug_26V,D9,5.0SMDJ28CA,Clamp |V| max,35.3807,,V,,INFO,
+P1_hot_plug_26V,D9,5.0SMDJ28CA,I peak,3.25949,,A,,INFO,
+P1_hot_plug_26V,D9,5.0SMDJ28CA,Peak power (sqrt-t rating),115.323,158114,W,0.1,PASS,"E = 0.00515 mJ, eq. width 0.0 us"
+P1_hot_plug_26V,F1,BSMD0603C-0250T,I2t in window,6.77704e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+P1_hot_plug_26V,F1,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,
+P1_hot_plug_26V,F2,1206T 3A63V,I2t in window,1.25081e-06,1.5,A2s,0.0,PASS,limit = nominal melting I2t
+P1_hot_plug_26V,F2,1206T 3A63V,|I| peak,2.10247,,A,,INFO,
+P1_hot_plug_26V,F3,BSMD0603C-0250T,I2t in window,6.77704e-18,0.00046,A2s,0.0,PASS,limit = nominal melting I2t
+P1_hot_plug_26V,F3,BSMD0603C-0250T,|I| peak,4.75601e-08,,A,,INFO,
+P1_hot_plug_26V,LED4,KT-0603R,Forward I peak,2.01759e-06,,A,,INFO,
+P1_hot_plug_26V,Q7,HL2310A,Vds max,25.6125,60,V,42.7,PASS,
+P1_hot_plug_26V,Q7,HL2310A,Vgs max / min,1.92601,20,V,9.6,PASS,+1.9 / -0.0 V
+P1_hot_plug_26V,Q7,HL2310A,Id peak,0.249871,30,A,0.8,PASS,100 ns average (instantaneous 0.412 A); IDM 10 A (10 us) scaled by equal I2t to 0.188 us width (max 3x)
+P1_hot_plug_26V,Q7,HL2310A,Tj rise (Zth est.),0.0338425,90,K,0.0,PASS,"E = 0.00116 mJ, Ppk = 1 W; case 60 degC assumed"
+P1_hot_plug_26V,U1,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+P1_hot_plug_26V,U1,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+P1_hot_plug_26V,U10,0603L005/48AR,|V| max,2.43955,48,V,5.1,PASS,Vmax applies in the tripped state
+P1_hot_plug_26V,U10,0603L005/48AR,|I| peak,0.406592,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+P1_hot_plug_26V,U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,
+P1_hot_plug_26V,U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+P1_hot_plug_26V,U7,LR8352A-T50,VIN max,3.65854,50,V,7.3,PASS,
+P1_hot_plug_26V,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,VDD max,3.35488,6,V,55.9,PASS,
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.0012139,0.003,A,40.5,EXC,to VDD pin 14 (TX_OFF). Project limit 3 mA. Peak including junction charging 1.22 mA to VDD pin 14 (TX_OFF)
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000101167,0.0003,A,33.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1012 mA to VDD pin 3 (RX)

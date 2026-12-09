@@ -1,0 +1,52 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+C6,18pF,|V| max,0.00499735,,V,,INFO,H1_contact_normal_load,
+C7,18pF,|V| max,0.00499735,,V,,INFO,H1_contact_normal_load,
+C8,10uF 50V,|V| max,22.0687,50,V,44.1,PASS,S1_bus_surge_-500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,10uF 50V,|V| max,4.99911,50,V,10.0,PASS,S2_data_surge_+1kV_idle,10 uF on 5 V counted as 6 uF (DC bias)
+C16,100nF 50V,|V| max,0.00499735,50,V,0.0,PASS,M3_24V_DATA_swapped,
+C17,100nF 50V,|V| max,4.99911,50,V,10.0,PASS,S2_data_surge_+1kV_idle,
+C19,22nF 50V,|V| max,23.9998,50,V,48.0,PASS,S1_bus_surge_+500V_loadoff_pes,
+C20,22nF 50V,|V| max,57.6332,50,V,115.3,EXC,S3_contact_surge_+500V,"a brief excursion above the 50 V operating rating, set by D6; Fenghua specifies a 125 V dielectric withstand test for this class of 50 V X7R MLCCs (1-5 s under the manufacturer test conditions)"
+C21,220pF,|V| max,5.60081,,V,,INFO,H1_contact_normal_load,
+C22,330pF,|V| max,23.7084,,V,,INFO,H1_contact_normal_load,
+D2,1N4148WS T4,Forward I peak,0.00198776,,A,,INFO,H1_contact_normal_load,
+D2,1N4148WS T4,Reverse V max,74.4179,100,V,74.4,PASS,S1_bus_surge_-500V_loadon_pes,
+D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,H1_contact_normal_load,
+D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,H1_contact_normal_load,
+D5,SMAJ26CA,Peak power (sqrt-t rating),986.001,3730.33,W,26.4,PASS,S2_data_surge_-1kV_idle,"E = 16.4 mJ, eq. width 11.5 us"
+D6,SMAJ33CA,Average power over 2 cycles (W),0.216789,1,W,21.7,PASS,H3_contact_open_on_24VAC_min,repetitive every half-cycle; SMA package about 1 W steady state (estimate)
+D6,SMAJ33CA,Clamp |V| max,0.0349452,,V,,INFO,H1_contact_normal_load,
+D6,SMAJ33CA,I peak,4.96905e-13,,A,,INFO,H1_contact_normal_load,
+D6,SMAJ33CA,Peak power (sqrt-t rating),554.663,3881.39,W,14.3,PASS,S3_contact_surge_+500V,"E = 8.54 mJ, eq. width 10.6 us"
+D7,SMAJ33CA,Clamp |V| max,23.9998,,V,,INFO,H1_contact_normal_load,
+D7,SMAJ33CA,I peak,2.48906e-11,,A,,INFO,H1_contact_normal_load,
+D8,DSK110,Forward I peak,-1.43365e-06,,A,,INFO,H1_contact_normal_load,
+D8,DSK110,Forward I peak (pulse-scaled),7.37405,250,A,2.9,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.65 us width (max 10x)
+D8,DSK110,Reverse V max,83.3061,100,V,83.3,PASS,E1_esd_DATA_-8kV,
+D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,H1_contact_normal_load,
+D9,5.0SMDJ28CA,I peak,2.48906e-11,,A,,INFO,H1_contact_normal_load,
+D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11120,46409.4,W,24.0,PASS,S1_bus_surge_+500V_loadoff_pes,"E = 187 mJ, eq. width 11.6 us"
+F1,BSMD0603C-0250T,I2t in window,0.000556934,0.00046,A2s,121.1,FAIL,S3_contact_surge_+500V_closed,limit = nominal melting I2t; fuse OPENED in the simulation
+F1,BSMD0603C-0250T,|I| peak,0.0108932,,A,,INFO,H1_contact_normal_load,
+F2,1206T 3A63V,I2t in window,0.443983,1.5,A2s,29.6,PASS,S1_bus_surge_+500V_loadoff_typ,limit = nominal melting I2t
+F2,1206T 3A63V,|I| peak,0.00198928,,A,,INFO,H1_contact_normal_load,
+F3,BSMD0603C-0250T,I2t in window,9.04726e-17,0.00046,A2s,0.0,PASS,H3_contact_open_on_24VAC_pes,limit = nominal melting I2t
+F3,BSMD0603C-0250T,|I| peak,4.75586e-08,,A,,INFO,H1_contact_normal_load,
+LED4,KT-0603R,Forward I peak,2.00361e-22,,A,,INFO,H1_contact_normal_load,
+Q7,HL2310A,Id peak,7.37116,10,A,73.7,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.37 A); IDM 10 A (10 us) scaled by equal I2t to 15.7 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),14.263,90,K,15.8,PASS,S2_data_surge_+1kV_idle,"E = 0.202 mJ, Ppk = 87 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,48.0347,60,V,80.1,PASS,S2_data_surge_+1kV_idle,
+Q7,HL2310A,Vgs max / min,6.25553,20,V,31.3,PASS,E1_esd_DATA_+8kV,+6.3 / -0.0 V
+U1,GAQY212GSX,Output current peak,9.86815,2,A,493.4,EXC,S3_contact_surge_+500V_closed,"limit = 2 A peak (100 ms, single pulse); continuous 1 A; the 2 A rating is for a 100 ms pulse; this surge lasts tens of microseconds and is judged by the die thermal estimate"
+U1,GAQY212GSX,Tj peak if the current lasted 10x longer (degC),70.2466,125,degC,56.2,PASS,S3_contact_surge_+500V_closed,sensitivity: the peak current held flat for 10x the simulated pulse width (covers fuse arcing time and model error)
+U1,GAQY212GSX,"Tj peak, die model (degC)",52.2298,125,degC,41.8,PASS,H2_contact_on_24V_supply_ron0.18,"thermal.py: disc source on silicon, 1.0 mm2 per MOSFET and Ron 0.35 ohm (pessimistic estimates), start 50 degC; 125 degC assumed limit"
+U1,GAQY212GSX,|V| output max,57.6332,60,V,96.1,PASS,S3_contact_surge_+500V,
+U2,GAQY212GSX,Output current peak,2.39998e-08,2,A,0.0,PASS,S1_bus_surge_+500V_loadoff_pes,"limit = 2 A peak (100 ms, single pulse); continuous 1 A"
+U2,GAQY212GSX,|V| output max,23.9998,60,V,40.0,PASS,S1_bus_surge_+500V_loadoff_pes,
+U7,LR8352A-T50,VIN below 0 V,0.00253838,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,LR8352A-T50,VIN max,22.0687,50,V,44.1,PASS,S1_bus_surge_-500V_loadon_pes,
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254271,0.0003,A,84.8,EXC,S2_data_surge_+1kV_tx,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.0012139,0.003,A,40.5,EXC,P1_hot_plug_26V,to VDD pin 14 (TX_OFF). Project limit 3 mA. Peak including junction charging 1.22 mA to VDD pin 14 (TX_OFF)
+U8,PY32F002BF15P6TR,VDD max,4.99911,6,V,83.3,PASS,S2_data_surge_+1kV_idle,
+U10,0603L005/48AR,|I| peak,1.40998e-06,,A,,INFO,H1_contact_normal_load,PTC taken as 6 ohm (not tripping in this window)
+U10,0603L005/48AR,|V| max,44.2417,48,V,92.2,PASS,S2_data_surge_+1kV_tx,Vmax applies in the tripped state

@@ -1,0 +1,106 @@
+{
+  "device": "2ch-bus-controller",
+  "kicad_version": "10.0.3",
+  "scope": "Current PCB connectivity and geometry audit. The transient model represents each isolated bus channel and its local isolator I/O. USB electrical signaling, host-side parasitics and enclosure performance are outside the model.",
+  "current_sources": {
+    "schematic_sha256": "baafa01391b5e7b98c164acca5904d79ce4b4dacd42a62b85002a7f691c6e2eb",
+    "pcb_sha256": "1d014d72b783e8f1f1eba7829a0fbf0f2391e0604c15e94fc1c0ac77e794c3d3",
+    "production_ipc_sha256": "d12259439f6c4b38f75d43bb44a12b5370dbcfec5e31ca58c337725a83425ec8"
+  },
+  "connectivity": {
+    "components": 104,
+    "nets": 84,
+    "pins": 284,
+    "differing_groups": 0,
+    "schematic_only_pins": 0,
+    "pcb_only_pins": 0
+  },
+  "fresh_ipc_matches_production_bytes": true,
+  "stored_transient_connectivity_metadata_matches_current_export": true,
+  "native_drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "layout": {
+    "board_thickness_mm": 1.6,
+    "usb_shell_clearance": {
+      "min_via_from_body_mm": 1.02,
+      "via_net": "D-",
+      "via_xy": [
+        130.36,
+        39.195
+      ],
+      "min_non_GNDD_front_track_from_body_mm": 1.020001,
+      "front_track_net": "D-",
+      "front_track_ends": [
+        [
+          130.16,
+          38.12
+        ],
+        [
+          131.16,
+          37.12
+        ]
+      ]
+    },
+    "usb_pair_method": "Shortest connected PCB centerline path from USB1 to U2, with nominal board thickness per used via span. Per-layer copper lengths and opposing GNDD samples describe all routed copper on each data net, including ESD branches.",
+    "usb_pair_geometry": {
+      "D-": {
+        "shortest_route_mm_with_via_spans": 16.623021,
+        "via_transitions_on_shortest_route": 1,
+        "vias_on_net": 1,
+        "copper_mm": {
+          "B.Cu": 6.572142,
+          "F.Cu": 13.090878
+        },
+        "centerline_without_opposing_GNDD_mm": {
+          "B.Cu": 1.611539,
+          "F.Cu": 2.623854
+        }
+      },
+      "D+": {
+        "shortest_route_mm_with_via_spans": 16.243157,
+        "via_transitions_on_shortest_route": 1,
+        "vias_on_net": 2,
+        "copper_mm": {
+          "B.Cu": 10.284752,
+          "F.Cu": 10.591736
+        },
+        "centerline_without_opposing_GNDD_mm": {
+          "B.Cu": 5.389412,
+          "F.Cu": 6.976883
+        }
+      },
+      "D_pair_absolute_length_delta_mm": 0.379864
+    },
+    "copper_separation": {
+      "F.Cu": {
+        "channel_to_channel_copper_mm": 2.000472,
+        "usb_to_isolated_copper_mm": 4.08,
+        "unfused_input_to_pour_mm": 2.025
+      },
+      "B.Cu": {
+        "channel_to_channel_copper_mm": 2.02,
+        "usb_to_isolated_copper_mm": 4.03,
+        "unfused_input_to_pour_mm": 2.025,
+        "unfused_input_distance_method": "F.Cu copper projected through the board"
+      }
+    },
+    "via_drill_to_paste_bounding_box_minimum_mm": 0.107249,
+    "via_drill_to_paste_overlap_count": 0,
+    "collector_pour_area_mm2_connected_to_tab": {
+      "Q2": {
+        "F.Cu": 55.779,
+        "B.Cu": 165.442,
+        "connected_vias": 10
+      },
+      "Q3": {
+        "F.Cu": 55.779,
+        "B.Cu": 165.442,
+        "connected_vias": 10
+      }
+    }
+  },
+  "scope_note": "The ES2JW substitution changed hidden PCB part fields. Pads, routing, filled copper, drill data and USB geometry are identical to the preceding layout."
+}

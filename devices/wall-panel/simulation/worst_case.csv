@@ -1,0 +1,54 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+5V rail,STCC4-D-R3,5 V ripple (peak to peak),0.331618,0.03,V,1105.4,EXPECTED,N3_buzzer_tone_4kHz_20V_during_CO2,"limit: 30 mV peak to peak supply ripple for the CO2 sensor (datasheet Table 3, specified unloaded; measured here with the board loaded); this run breaks the firmware rule on purpose: no buzzer during a CO2 measurement"
+5V rail,CY8CMBR3116,5 V rise time 0.5 -> 4.5 V (ms),6.58049,4,ms,164.5,EXC,N1_power_up_2.5Vms,"limit: the touch controller needs a power-up ramp of at least 1 V/ms (datasheet Table 9), i.e. 4 V in 4 ms or less; the firmware resets the touch controller through XRES (U2 pin 24, from PA0) once the 5 V rail is up"
+5V rail,GXHT30C,"5 V steepest rise (V/ms, 50 us window)",1.63328,20,V/ms,8.2,PASS,P1_hot_plug_26V,limit: 20 V/ms supply slew rate for the SHT3x family sensor (hardware reference section 3.2); CY8CMBR3116 allows up to 67 V/ms
+5V rail,LR8352A-T50,Lowest bus voltage with 5 V regulated (>= 4.9 V),19.7375,20,V,98.7,PASS,N2_supply_sag_max,target: the hardware reference states regulation down to a 20 V bus with the sensors staggered and LED4 off
+C1,100nF 50V,|V| max,5.87397,50,V,11.7,PASS,E1_sensor_port_5V_+8kV,
+C2,100nF 50V,|V| max,5.87397,50,V,11.7,PASS,E1_sensor_port_5V_+8kV,
+C3,2.2nF,|V| max,0.00122377,,V,,INFO,N1_power_up_2.5Vms,
+C4,100nF 50V,|V| max,1.80011,50,V,3.6,PASS,N1_power_up_2.5Vms,
+C5,1uF 50V,|V| max,5.87397,50,V,11.7,PASS,E1_sensor_port_5V_+8kV,
+C6,18pF,|V| max,0.192261,,V,,INFO,N1_power_up_2.5Vms,
+C7,18pF,|V| max,0.192261,,V,,INFO,N1_power_up_2.5Vms,
+C8,1uF 50V,|V| max,26.7608,50,V,53.5,PASS,S1_bus_surge_-500V_loadoff_pes,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+C9,10uF 25V,|V| max,5.87397,25,V,23.5,PASS,E1_sensor_port_5V_+8kV,10 uF on 5 V counted as 6 uF (DC bias)
+C10,100nF 50V,|V| max,5.87397,50,V,11.7,PASS,E1_sensor_port_5V_+8kV,
+C16,100nF 50V,|V| max,0.00500172,50,V,0.0,PASS,E1_sensor_port_5V_+8kV,
+C17,100nF 50V,|V| max,5.87397,50,V,11.7,PASS,E1_sensor_port_5V_+8kV,
+C21,220pF,|V| max,5.60084,,V,,INFO,N1_power_up_2.5Vms,
+C22,330pF,|V| max,23.7084,,V,,INFO,N1_power_up_2.5Vms,
+D2,1N4148WS T4,Forward I peak,0.00923121,,A,,INFO,N1_power_up_2.5Vms,
+D2,1N4148WS T4,Reverse V max,75.159,100,V,75.2,PASS,S1_bus_surge_-500V_loadoff_pes,
+D5,SMAJ26CA,Clamp |V| max,23.6731,,V,,INFO,N1_power_up_2.5Vms,
+D5,SMAJ26CA,I peak,2.45643e-11,,A,,INFO,N1_power_up_2.5Vms,
+D5,SMAJ26CA,Peak power (sqrt-t rating),984.468,3728.02,W,26.4,PASS,S2_data_surge_-1kV_idle,"E = 16.4 mJ, eq. width 11.5 us"
+D8,DSK110,Forward I peak,2.57475e-31,,A,,INFO,N1_power_up_2.5Vms,
+D8,DSK110,Forward I peak (pulse-scaled),5.34996,250,A,2.1,PASS,E1_esd_DATA_+8kV,IFSM 25 A at 8.3 ms scaled by equal I2t to 0.03 us width (max 10x)
+D8,DSK110,Reverse V max,83.3475,100,V,83.3,PASS,E1_esd_DATA_-8kV,
+D9,5.0SMDJ28CA,Clamp |V| max,23.9998,,V,,INFO,N1_power_up_2.5Vms,
+D9,5.0SMDJ28CA,I peak,2.48905e-11,,A,,INFO,N1_power_up_2.5Vms,
+D9,5.0SMDJ28CA,Peak power (sqrt-t rating),11118.3,46584,W,23.9,PASS,S1_bus_surge_+500V_loadoff_pes,"E = 186 mJ, eq. width 11.5 us"
+F2,1206T 3A63V,I2t in window,0.443988,1.5,A2s,29.6,PASS,S1_bus_surge_+500V_loadoff_typ,limit = nominal melting I2t
+F2,1206T 3A63V,|I| peak,0.00924284,,A,,INFO,N1_power_up_2.5Vms,
+LED4,KT-0603R,Forward I peak,4.99242e-08,,A,,INFO,N1_power_up_2.5Vms,
+Q7,HL2310A,Id peak,2.82903,22.5046,A,12.6,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 2.83 A); IDM 10 A (10 us) scaled by equal I2t to 1.97 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),16.1239,90,K,17.9,PASS,S2_data_surge_+1kV_tx,"E = 0.264 mJ, Ppk = 94 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,48.053,60,V,80.1,PASS,S2_data_surge_+1kV_idle,
+Q7,HL2310A,Vgs max / min,6.69384,20,V,33.5,PASS,E1_esd_DATA_+8kV,+6.7 / -0.0 V
+U1,GXHT30C,VDD max,5.87397,6,V,97.9,PASS,E1_sensor_port_5V_+8kV,"SHT3x-DIS datasheet (the GXHT30C is a pin-compatible copy): VDD -0.5...6 V, input current on any pin +/-100 mA, ESD HBM 4 kV"
+U1,GXHT30C,"pin clamp current, 10 us average",7.88809e-10,0.1,A,0.0,PASS,N3_buzzer_click_20V_during_CO2,"SHT3x-DIS datasheet (the GXHT30C is a pin-compatible copy): VDD -0.5...6 V, input current on any pin +/-100 mA, ESD HBM 4 kV"
+U1,GXHT30C,"pin clamp current, ESD-scale peak (100 ns average)",4.19046,2.66667,A,157.1,FAIL,E1_sensor_port_SDA_-8kV,"limit = peak current of its 4000 V human-body-model rating (estimate); SHT3x-DIS datasheet (the GXHT30C is a pin-compatible copy): VDD -0.5...6 V, input current on any pin +/-100 mA, ESD HBM 4 kV"
+U2,CY8CMBR3116,VDD max,5.87397,6,V,97.9,PASS,E1_sensor_port_5V_+8kV,"CY8CMBR3xxx datasheet 001-85330 Rev *G: VDD -0.5...6 V, 25 mA per GPIO, latch-up +/-140 mA, ESD HBM 2.2 kV"
+U2,CY8CMBR3116,"pin clamp current, 10 us average",7.05016e-10,0.025,A,0.0,PASS,N3_buzzer_click_20V_during_CO2,"CY8CMBR3xxx datasheet 001-85330 Rev *G: VDD -0.5...6 V, 25 mA per GPIO, latch-up +/-140 mA, ESD HBM 2.2 kV"
+U2,CY8CMBR3116,"pin clamp current, ESD-scale peak (100 ns average)",13.1196,1.46667,A,894.5,FAIL,E1_seam_CS0_+15kV,"limit = peak current of its 2200 V human-body-model rating (estimate); CY8CMBR3xxx datasheet 001-85330 Rev *G: VDD -0.5...6 V, 25 mA per GPIO, latch-up +/-140 mA, ESD HBM 2.2 kV"
+U3,STCC4-D-R3,VDD max,5.87397,5.8,V,101.3,FAIL,E1_sensor_port_5V_+8kV,"STCC4 datasheet (June 2025): VDD -0.3...5.8 V, pins -0.3...VDD+0.3 V, latch-up +/-100 mA (JESD78 test level, no continuous pin rating), ESD HBM 2 kV"
+U3,STCC4-D-R3,"pin clamp current, 10 us average",7.06367e-10,0.1,A,0.0,PASS,N3_buzzer_click_20V_during_CO2,"STCC4 datasheet (June 2025): VDD -0.3...5.8 V, pins -0.3...VDD+0.3 V, latch-up +/-100 mA (JESD78 test level, no continuous pin rating), ESD HBM 2 kV"
+U3,STCC4-D-R3,"pin clamp current, ESD-scale peak (100 ns average)",4.19046,1.33333,A,314.3,FAIL,E1_sensor_port_SDA_-8kV,"limit = peak current of its 2000 V human-body-model rating (estimate); STCC4 datasheet (June 2025): VDD -0.3...5.8 V, pins -0.3...VDD+0.3 V, latch-up +/-100 mA (JESD78 test level, no continuous pin rating), ESD HBM 2 kV"
+U7,LR8352A-T50,VIN below 0 V,0.00254345,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,LR8352A-T50,VIN max,26.7608,50,V,53.5,PASS,S1_bus_surge_-500V_loadoff_pes,
+U8,PY32F002BF15P6TR,PY32 buzzer pin current peak,9.27039,20,mA,46.4,PASS,N3_buzzer_click_20V,"limit: 20 mA output current per I/O (PY32F002B datasheet Table 5-2, absolute maximum)"
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254259,0.0003,A,84.8,EXC,S2_data_surge_+1kV_idle,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),10.1119,0.003,A,337062.2,FAIL,E1_sensor_port_SDA_+8kV,to VDD pin 11 (I2C_SDA). Project limit 3 mA. Peak including junction charging 1.011e+04 mA to VDD pin 11 (I2C_SDA)
+U8,PY32F002BF15P6TR,VDD max,5.87397,6,V,97.9,PASS,E1_sensor_port_5V_+8kV,
+U10,0603L005/48AR,|I| peak,1.42513e-06,,A,,INFO,N1_power_up_2.5Vms,PTC taken as 6 ohm (not tripping in this window)
+U10,0603L005/48AR,|V| max,31.6665,48,V,66.0,PASS,E1_esd_DATA_+8kV,Vmax applies in the tripped state

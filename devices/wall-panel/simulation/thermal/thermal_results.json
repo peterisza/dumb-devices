@@ -1,0 +1,117 @@
+{
+ "geometry": "rev2",
+ "power_W": {
+  "U7": 0.025559199999999997,
+  "R38": 0.0029584,
+  "R39": 0.0029584,
+  "D2": 0.001204,
+  "R10": 0.00228566738483636,
+  "R11": 0.000971408638555453,
+  "U8": 0.0055000000000000005,
+  "U2": 0.0029999999999999996
+ },
+ "total_W": 0.04443707602339181,
+ "cases": {
+  "base": {
+   "params": {
+    "h_front": 7.5,
+    "h_wall": 10.0,
+    "h_box": 6.0,
+    "k_header_z": 8.0,
+    "radiation": true
+   },
+   "U1 board under sensor": 0.7102669969071987,
+   "U1 chamber air above": 0.677533074760884,
+   "U3 board under sensor": 0.8488827661183039,
+   "hottest point": 6.399426488904115,
+   "faceplate mean": 0.272861655089392
+  },
+  "low_h": {
+   "params": {
+    "h_front": 5.0,
+    "h_wall": 5.0,
+    "h_box": 3.0,
+    "k_header_z": 8.0,
+    "radiation": true
+   },
+   "U1 board under sensor": 1.0327271719033115,
+   "U1 chamber air above": 0.9954629742813094,
+   "U3 board under sensor": 1.1780078719072207,
+   "hottest point": 6.766283969976536,
+   "faceplate mean": 0.4941528524601429
+  },
+  "high_h": {
+   "params": {
+    "h_front": 10.0,
+    "h_wall": 20.0,
+    "h_box": 10.0,
+    "k_header_z": 8.0,
+    "radiation": true
+   },
+   "U1 board under sensor": 0.547394980554649,
+   "U1 chamber air above": 0.5175421729008313,
+   "U3 board under sensor": 0.6799011675764735,
+   "hottest point": 6.197433054905454,
+   "faceplate mean": 0.17096270344452008
+  },
+  "no_radiation_inside": {
+   "params": {
+    "h_front": 7.5,
+    "h_wall": 10.0,
+    "h_box": 6.0,
+    "k_header_z": 8.0,
+    "radiation": false
+   },
+   "U1 board under sensor": 0.8983485766655576,
+   "U1 chamber air above": 0.8508316397669106,
+   "U3 board under sensor": 1.0704795173575339,
+   "hottest point": 6.755327003137178,
+   "faceplate mean": 0.27505050498653216
+  },
+  "header_poor": {
+   "params": {
+    "h_front": 7.5,
+    "h_wall": 10.0,
+    "h_box": 6.0,
+    "k_header_z": 1.0,
+    "radiation": true
+   },
+   "U1 board under sensor": 0.8678690480154422,
+   "U1 chamber air above": 0.8238760528498617,
+   "U3 board under sensor": 1.0276081044242904,
+   "hottest point": 6.75809278023764,
+   "faceplate mean": 0.23327658105201782
+  }
+ },
+ "contribution_at_U1_K": {
+  "U7": 0.3654815665614408,
+  "R38": 0.045708527414092974,
+  "R39": 0.04773317362197116,
+  "D2": 0.020747462468319322,
+  "R10": 0.04144968878227385,
+  "R11": 0.018133703022259574,
+  "U8": 0.10330089417830535,
+  "U2": 0.06771198083380858
+ },
+ "temperature_step": {
+  "room_only": {
+   "final_fraction": 0.3202156536341833,
+   "t63_s": 979.5878970931071,
+   "t90_s": 1866.8204314995357,
+   "value_at_30min": 0.2847129178780182,
+   "value_at_2h": 0.3202060350808766
+  },
+  "everything": {
+   "t63_s": 780.807116960539,
+   "t90_s": 1655.8178389485774,
+   "value_at_30min": 0.9195462620395963
+  }
+ },
+ "humidity_step": {
+  "t63_s": 107.39563142361963,
+  "t90_s": 243.81245935531638,
+  "U3_t63_s": 107.56611908695277,
+  "vent_cells": 7104
+ },
+ "rh_error_at_50pct": -2.1126637300242237
+}

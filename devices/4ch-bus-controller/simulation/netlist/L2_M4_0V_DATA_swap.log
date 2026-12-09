@@ -1,0 +1,76 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l2_m4_0v_data_swap
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c2_vin5                                3.94125
+c_c12_m                                3.94125
+c_c12_n                                3.94125
+c2_rail5                               3.63974
+c_c13_m                                3.63974
+c_c13_n                                3.63974
+c2_rail24                              6.97366
+c_c14_m                                6.97366
+c_c14_n                                6.97366
+c2_fet_g                                     0
+c2_fet_d                               6.57234
+c2_net__c24_pad1_                     -17.9492
+c2_net__q2_b_                          5.74293
+c2_line2                             -0.626115
+c2_vref2                              0.555205
+c2_data                               -17.9492
+xd4.m                                -0.100305
+xd5.m                                  7.96477
+c2_fused                               8.04954
+c2_net__d6_a_                         -17.9492
+c2_net__d9_a_                                0
+c2_tx                                        0
+c2_input                               8.05006
+xf2.a2                                 8.05006
+xf2.m                              3.70719e-23
+c2_net__q2_c_pad2_                    -9.20157
+c2_net__q2_e_                          6.39183
+c2_net__r1_pad1_                       5.45745
+c2_rx                               0.00484022
+c2_net__r3_pad1_                       5.45745
+c2_net__r46_pad2_                     -10.9511
+c2_net__r47_pad2_                     -12.7006
+c2_net__r48_pad2_                     -14.4502
+c2_net__r49_pad2_                     -16.1997
+c2_unconnected__u3_out_b_pad7_               0
+c2_supply_diode_anode                  8.04954
+sup2_s                                 8.05054
+ret2                                  -17.9495
+sup2_c                                 8.05033
+sup2_e                                -17.9495
+sup2                                   8.05031
+cab2_pm                                8.05006
+cab2_nm                               -17.9492
+datac2                            -3.79983e-05
+cab2_dm                                      0
+v.xf2.vs#branch                      0.0207908
+lcab2d#branch                      -0.00314902
+lcab2n#branch                       -0.0176418
+lcab2p#branch                        0.0207908
+lcc14#branch                        9.9476e-14
+lcc13#branch                      -1.06581e-14
+lcc12#branch                       1.06581e-14
+vsup2#branch                        -0.0207908
+vd8sense#branch                      0.0207908
+
+
+No. of Data Rows : 510
+binary raw file "L2_M4_0V_DATA_swap.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

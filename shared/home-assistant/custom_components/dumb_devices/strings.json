@@ -1,0 +1,140 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dumb Devices bus controller",
+        "description": "Choose the bus controller's USB serial port.",
+        "data": {
+          "port": "Serial port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No answer from a bus controller on this port. Is another program using it?"
+    },
+    "abort": {
+      "already_configured": "This controller is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Light settings",
+        "data": {
+          "brightness_mode": "Brightness",
+          "default_transition": "Default transition",
+          "split_outputs": "Two separate lamps",
+          "contact_timeout": "Contact relay: refresh timeout",
+          "pulse_length": "Contact relay: pulse length",
+          "sequence_before": "Contact relay advanced pulse: before",
+          "sequence_pulse": "Advanced pulse: pulse",
+          "sequence_after": "Advanced pulse: after"
+        },
+        "data_description": {
+          "brightness_mode": "Constant: the light output stays the same at every colour temperature. Brightest possible: full brightness uses both channels at 100 % in the middle of the range, so the middle is up to twice as bright as the ends.",
+          "default_transition": "Fade time when an action does not give one, for example the dashboard slider and toggle. An automation's own transition always wins. 0 = change at once.",
+          "split_outputs": "Drivers listed here drive a separate dimmable lamp on each output (up to 9 W each) instead of one tunable-white lamp. Each output then appears as its own light.",
+          "contact_timeout": "A contact relay switch that is on stays closed only while Home Assistant keeps refreshing it (every third of this time). If Home Assistant or the controller stops, the contact opens after this time.",
+          "pulse_length": "How long the \"Pulse contact\" buttons close the contact.",
+          "sequence_before": "The \"Advanced pulse\" buttons close one contact, wait this long, then pulse the other contact.",
+          "sequence_pulse": "How long the other contact stays closed.",
+          "sequence_after": "Time between the end of the pulse and opening the first contact."
+        }
+      }
+    }
+  },
+  "selector": {
+    "brightness_mode": {
+      "options": {
+        "constant": "Constant across colour temperatures",
+        "relative": "Brightest possible at each colour temperature"
+      }
+    }
+  },
+  "config_subentries": {
+    "legacy_light": {
+      "entry_type": "Legacy garden light",
+      "initiate_flow": {
+        "user": "Add legacy garden light"
+      },
+      "step": {
+        "user": {
+          "title": "Legacy garden light",
+          "data": {
+            "name": "Name",
+            "line": "Bus line",
+            "light_id": "Light ID"
+          },
+          "data_description": {
+            "light_id": "The light's position in the legacy frame (0-28), set when its firmware was built (LAMP_ADDRESS).",
+            "line": "The controller's bus line the light is connected to."
+          }
+        },
+        "reconfigure": {
+          "title": "Legacy garden light",
+          "data": {
+            "name": "Name",
+            "line": "Bus line",
+            "light_id": "Light ID"
+          },
+          "data_description": {
+            "light_id": "The light's position in the legacy frame (0-28), set when its firmware was built (LAMP_ADDRESS).",
+            "line": "The controller's bus line the light is connected to."
+          }
+        }
+      },
+      "error": {
+        "id_in_use": "Another legacy light on this line already has this ID."
+      },
+      "abort": {
+        "reconfigure_successful": "Saved."
+      }
+    }
+  },
+  "services": {
+    "pulse": {
+      "name": "Pulse contact",
+      "description": "Closes a contact relay contact for the given time, then opens it.",
+      "fields": {
+        "duration": {
+          "name": "Duration",
+          "description": "How long the contact stays closed (up to 65.5 s)."
+        }
+      }
+    },
+    "sequence": {
+      "name": "Contact sequence",
+      "description": "Closes this contact, waits, closes the other contact of the same relay for the pulse, waits, then opens this contact.",
+      "fields": {
+        "before": {
+          "name": "Before",
+          "description": "Time between closing this contact and the pulse."
+        },
+        "pulse": {
+          "name": "Pulse",
+          "description": "How long the other contact stays closed."
+        },
+        "after": {
+          "name": "After",
+          "description": "Time between the end of the pulse and opening this contact."
+        }
+      }
+    }
+  },
+  "issues": {
+    "latched": {
+      "title": "{name}: {error}",
+      "fix_flow": {
+        "step": {
+          "confirm": {
+            "title": "Reset {name}",
+            "description": "{name} reported {error}: it switched its outputs off and stays off until it is reset. Check the lamp and its wiring first. Reset restarts the device; its outputs start off, so switch it on again afterwards."
+          }
+        },
+        "abort": {
+          "not_sent": "The reset could not be sent: the bus controller is not connected or the device did not take it. Try again, or use the device's Reset button."
+        }
+      }
+    }
+  }
+}

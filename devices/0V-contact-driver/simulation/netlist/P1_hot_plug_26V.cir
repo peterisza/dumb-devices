@@ -1,0 +1,192 @@
+* P1_hot_plug_26V
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+* ---- board (generated from 0V-contact-driver.kicad_sch)
+CC16 NRST 0 1e-07
+CC17 n5V 0 1e-07
+CC19 N_U2_3 N_U2_4 2.2e-08
+CC20 N_U1_3 N_U1_4 2.2e-08
+CC21 RX 0 2.2e-10
+CC22 N_Q7_1 N_Q7_3 3.3e-10
+CC6 0 N_U8_6 1.8e-11
+CC7 0 N_U8_5 1.8e-11
+RCC8 N_U7_3 c_C8_m 0.005
+LCC8 c_C8_m c_C8_n 1e-09
+CC8 c_C8_n 0 3.5e-06
+RCC9 n5V c_C9_m 0.005
+LCC9 c_C9_m c_C9_n 1e-09
+CC9 c_C9_n 0 6e-06
+DD2 N_D2_2 N_U7_3 D1N4148
+XD5 DATA 0 SMAJ26_PES
+XD6 N_D6_2 N_U1_4 SMAJ33_PES
+XD7 N_D7_2 N_U2_4 SMAJ33_PES
+DD8 N_U10_2 N_Q7_3 DSK110
+XD9 VBUS 0 SMDJ28_PES
+XF1 N_U1_3 N_D6_2 FUSEX params: r=3.028 i2t=0.00046
+XF2 n24V_CONN VBUS FUSEX params: r=0.047 i2t=1.5
+XF3 N_U2_3 N_D7_2 FUSEX params: r=3.028 i2t=0.00046
+DLED4 LED N_LED4_2 LEDR
+MQ7 N_Q7_3 N_Q7_1 0 HL2310A_TYP
+RR10 RX DATA 120000
+RR11 0 RX 51000
+RR12 N_Q7_3 VBUS 200000
+RR13 0 TX_INV 22000
+RR25 N_U2_1 OUT2 270
+RR26 N_U2_2 OUTM 510
+RR33 TX_INV N_Q7_1 10000
+RR34 TX_OFF N_Q7_1 1000
+RR36 N_R36_1 OUT1 270
+RR37 0 N_LED4_2 4700
+RR38 N_R39_2 VBUS 1000
+RR39 N_D2_2 N_R39_2 1000
+XU1 N_U2_2 N_R36_1 N_U1_3 N_U1_4 GAQY212GSX params: Ron=0.18
+RU10 DATA N_U10_2 6
+XU2 N_U2_1 N_U2_2 N_U2_3 N_U2_4 GAQY212GSX params: Ron=0.18
+XU7 N_U7_3 n5V 0 LR8352A
+* U8 PY32F002B: clamp diodes on every I/O, driven pins through 40 ohm while running
+RU8load n5V 0 2.5k
+DU8_P1H OUTM n5V DCLAMP
+DU8_P1L 0 OUTM DCLAMP
+CU8_P1 OUTM 0 5p
+DU8_P2H OUT2 n5V DCLAMP
+DU8_P2L 0 OUT2 DCLAMP
+CU8_P2 OUT2 0 5p
+DU8_P3H RX n5V DCLAMP
+DU8_P3L 0 RX DCLAMP
+CU8_P3 RX 0 5p
+DU8_P4H NRST n5V DCLAMP
+DU8_P4L 0 NRST DCLAMP
+CU8_P4 NRST 0 5p
+DU8_P5H N_U8_5 n5V DCLAMP
+DU8_P5L 0 N_U8_5 DCLAMP
+CU8_P5 N_U8_5 0 5p
+DU8_P6H N_U8_6 n5V DCLAMP
+DU8_P6L 0 N_U8_6 DCLAMP
+CU8_P6 N_U8_6 0 5p
+DU8_P8H SWDIO n5V DCLAMP
+DU8_P8L 0 SWDIO DCLAMP
+CU8_P8 SWDIO 0 5p
+DU8_P10H N_U8_10 n5V DCLAMP
+DU8_P10L 0 N_U8_10 DCLAMP
+CU8_P10 N_U8_10 0 5p
+DU8_P11H N_U8_11 n5V DCLAMP
+DU8_P11L 0 N_U8_11 DCLAMP
+CU8_P11 N_U8_11 0 5p
+DU8_P12H N_U8_12 n5V DCLAMP
+DU8_P12L 0 N_U8_12 DCLAMP
+CU8_P12 N_U8_12 0 5p
+DU8_P13H TX_INV n5V DCLAMP
+DU8_P13L 0 TX_INV DCLAMP
+CU8_P13 TX_INV 0 5p
+BU8_P13 nU8_d13 0 V=min(0, V(n5V,0))
+BU8_S13 nU8_d13 TX_INV I=(V(n5V,0)>3.0) ? V(nU8_d13,TX_INV)/40 : 0
+DU8_P14H TX_OFF n5V DCLAMP
+DU8_P14L 0 TX_OFF DCLAMP
+CU8_P14 TX_OFF 0 5p
+BU8_O14 TX_OFF 0 I=((1) && (V(n5V,0)>3.0)) ? V(TX_OFF,0)/40 : 0
+DU8_P15H LED n5V DCLAMP
+DU8_P15L 0 LED DCLAMP
+CU8_P15 LED 0 5p
+BU8_P15 nU8_d15 0 V=min(0, V(n5V,0))
+BU8_S15 nU8_d15 LED I=(V(n5V,0)>3.0) ? V(nU8_d15,LED)/40 : 0
+DU8_P16H N_U8_16 n5V DCLAMP
+DU8_P16L 0 N_U8_16 DCLAMP
+CU8_P16 N_U8_16 0 5p
+DU8_P17H N_U8_17 n5V DCLAMP
+DU8_P17L 0 N_U8_17 DCLAMP
+CU8_P17 N_U8_17 0 5p
+DU8_P18H SWCLK n5V DCLAMP
+DU8_P18L 0 SWCLK DCLAMP
+CU8_P18 SWCLK 0 5p
+DU8_P19H N_U8_19 n5V DCLAMP
+DU8_P19L 0 N_U8_19 DCLAMP
+CU8_P19 N_U8_19 0 5p
+DU8_P20H OUT1 n5V DCLAMP
+DU8_P20L 0 OUT1 DCLAMP
+CU8_P20 OUT1 0 5p
+Rfl_DATA DATA 0 1G
+Rfl_FUSEX FUSEX 0 1G
+Rfl_LED LED 0 1G
+Rfl_NRST NRST 0 1G
+Rfl_N_D2_2 N_D2_2 0 1G
+Rfl_N_D6_2 N_D6_2 0 1G
+Rfl_N_D7_2 N_D7_2 0 1G
+Rfl_N_LED4_2 N_LED4_2 0 1G
+Rfl_N_Q7_1 N_Q7_1 0 1G
+Rfl_N_Q7_3 N_Q7_3 0 1G
+Rfl_N_R36_1 N_R36_1 0 1G
+Rfl_N_R39_2 N_R39_2 0 1G
+Rfl_N_U10_2 N_U10_2 0 1G
+Rfl_N_U1_3 N_U1_3 0 1G
+Rfl_N_U1_4 N_U1_4 0 1G
+Rfl_N_U2_1 N_U2_1 0 1G
+Rfl_N_U2_2 N_U2_2 0 1G
+Rfl_N_U2_3 N_U2_3 0 1G
+Rfl_N_U2_4 N_U2_4 0 1G
+Rfl_N_U7_3 N_U7_3 0 1G
+Rfl_N_U8_10 N_U8_10 0 1G
+Rfl_N_U8_11 N_U8_11 0 1G
+Rfl_N_U8_12 N_U8_12 0 1G
+Rfl_N_U8_16 N_U8_16 0 1G
+Rfl_N_U8_17 N_U8_17 0 1G
+Rfl_N_U8_19 N_U8_19 0 1G
+Rfl_N_U8_5 N_U8_5 0 1G
+Rfl_N_U8_6 N_U8_6 0 1G
+Rfl_OUT1 OUT1 0 1G
+Rfl_OUT2 OUT2 0 1G
+Rfl_OUTM OUTM 0 1G
+Rfl_RX RX 0 1G
+Rfl_SWCLK SWCLK 0 1G
+Rfl_SWDIO SWDIO 0 1G
+Rfl_TX_INV TX_INV 0 1G
+Rfl_TX_OFF TX_OFF 0 1G
+Rfl_VBUS VBUS 0 1G
+Rfl_c_C8_m c_C8_m 0 1G
+Rfl_c_C8_n c_C8_n 0 1G
+Rfl_c_C9_m c_C9_m 0 1G
+Rfl_c_C9_n c_C9_n 0 1G
+Rfl_n24V_CONN n24V_CONN 0 1G
+Rfl_n5V n5V 0 1G
+Rfl_nU8_d13 nU8_d13 0 1G
+Rfl_nU8_d15 nU8_d15 0 1G
+* ---- test bench: Hot plug onto a live 26 V bus through 1 m of cable, TVS PES
+* bus supply 26 V, 6 A limit, 1000 uF
+VSUP SUP_s supret 26
+BSUPL SUP_s SUP_c I=min(6, max(-6, V(SUP_s,SUP_c)/0.01))
+RSUPB SUP_s SUP_c 1k
+CSUP SUP_c SUP_e 0.001 IC=26
+RSUPE SUP_e supret 0.03
+RSUPO SUP_c sup24 1m
+BPU sup24 supdata I=max(0, min(0.0192, (V(sup24)-0.25-V(supdata))/515))
+Rsd supdata supret 100k
+Csd supdata supret 1n
+Rplugref supret 0 1G
+R_cw0 sup24 cw0_m 0.012
+L_cw0 cw0_m cw0_s 0.33u
+S_pl0 cw0_s n24V_CONN plctl 0 SWPL
+R_cw1 supdata cw1_m 0.012
+L_cw1 cw1_m cw1_s 0.33u
+S_pl1 cw1_s DATA plctl 0 SWPL
+R_cw2 supret cw2_m 0.012
+L_cw2 cw2_m cw2_s 0.33u
+S_pl2 cw2_s 0 plctl 0 SWPL
+Vplctl plctl 0 PWL(0 0 0.0001 0 0.000100001 1)
+.model SWPL SW(Ron=5m Roff=1G Vt=0.5 Vh=0.1)
+Vext1 ext1 x1ret 24
+Rext1 ext1 N_D6_2 2.2k
+Rx1 N_U1_4 x1ret 0.01
+Rx1fl x1ret 0 10Meg
+Vext2 ext2 x2ret 24
+Rext2 ext2 N_D7_2 2.2k
+Rx2 N_U2_4 x2ret 0.01
+Rx2fl x2ret 0 10Meg
+.save all @DU8_P1H[capcur] @DU8_P1L[capcur] @DU8_P2H[capcur] @DU8_P2L[capcur] @DU8_P3H[capcur] @DU8_P3L[capcur] @DU8_P4H[capcur] @DU8_P4L[capcur] @DU8_P5H[capcur] @DU8_P5L[capcur] @DU8_P6H[capcur] @DU8_P6L[capcur] @DU8_P8H[capcur] @DU8_P8L[capcur] @DU8_P10H[capcur] @DU8_P10L[capcur] @DU8_P11H[capcur] @DU8_P11L[capcur] @DU8_P12H[capcur] @DU8_P12L[capcur] @DU8_P13H[capcur] @DU8_P13L[capcur] @DU8_P14H[capcur] @DU8_P14L[capcur] @DU8_P15H[capcur] @DU8_P15L[capcur] @DU8_P16H[capcur] @DU8_P16L[capcur] @DU8_P17H[capcur] @DU8_P17L[capcur] @DU8_P18H[capcur] @DU8_P18L[capcur] @DU8_P19H[capcur] @DU8_P19L[capcur] @DU8_P20H[capcur] @DU8_P20L[capcur]
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=trap itl4=60 chgtol=1e-15
+.tran 1e-08 0.0031 0 2e-06
+.control
+set filetype=binary
+run
+write P1_hot_plug_26V.raw all
+
+.endc
+.end

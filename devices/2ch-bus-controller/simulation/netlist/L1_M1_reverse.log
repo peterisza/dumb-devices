@@ -1,0 +1,76 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l1_m1_reverse
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c1_rail24                         -5.03448e-06
+c_c10_m                           -5.03448e-06
+c_c10_n                           -5.03448e-06
+c1_rail5                          -7.86886e-12
+c1_fet_g                                     0
+c1_fet_d                          -4.45409e-07
+c1_vref1                          -1.20032e-12
+c1_net__c25_pad1_                   -1.248e-07
+c1_net__q3_b_                     -4.84812e-13
+c1_line1                          -1.21278e-08
+c1_vin5                           -5.02944e-06
+c_c8_m                            -5.02944e-06
+c_c8_n                            -5.02944e-06
+c_c9_m                            -7.86886e-12
+c_c9_n                            -7.86886e-12
+c1_net__d10_a_                    -1.24938e-07
+c1_net__d11_a_                               0
+c1_tx                                        0
+xd2.m                                -0.111774
+c1_fused                                   -26
+c1_data                             -1.248e-07
+xd3.m                             -6.24002e-08
+c1_input                                   -26
+xf1.a2                                     -26
+xf1.m                              5.83952e-35
+c1_net__q3_c_pad2_                  -1.248e-07
+c1_net__q3_e_                     -5.03448e-06
+c1_rx                             -9.80906e-11
+c1_net__r38_pad1_                 -5.03195e-06
+c1_net__r40_pad1_                 -5.03195e-06
+c1_net__r52_pad2_                   -1.248e-07
+c1_net__r53_pad2_                   -1.248e-07
+c1_net__r54_pad2_                   -1.248e-07
+c1_net__r55_pad2_                   -1.248e-07
+c1_unconnected__u1_out_b_pad7_               0
+c1_supply_diode_anode                      -26
+sup1_s                                     -26
+ret1                                6.2787e-10
+sup1_c                                     -26
+sup1_e                              6.2787e-10
+sup1                                       -26
+cab1_pm                                    -26
+cab1_nm                                      0
+datac1                              -1.248e-07
+cab1_dm                             -1.248e-07
+v.xf1.vs#branch                   -2.60549e-08
+lcab1d#branch                      2.20049e-11
+lcab1n#branch                      5.20333e-08
+lcab1p#branch                     -5.20547e-08
+lcc9#branch                       -5.16988e-26
+lcc8#branch                       -8.13152e-20
+lcc10#branch                       3.38813e-20
+vsup1#branch                        5.2055e-08
+vd7sense#branch                   -2.81375e-11
+
+
+No. of Data Rows : 510
+binary raw file "L1_M1_reverse.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

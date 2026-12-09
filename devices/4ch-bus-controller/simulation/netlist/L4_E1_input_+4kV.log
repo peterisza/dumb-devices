@@ -1,0 +1,83 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l4_e1_input_+4kv
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c4_fet_g                                     0
+c4_fet_d                                22.561
+c4_net__c42_pad1_                      20.8847
+c4_net__q11_c_                         22.1578
+c4_line4                               2.05845
+c4_rail5                               4.99809
+c4_vref4                              0.762409
+c4_rail24                              22.9655
+c_c48_m                                22.9655
+c_c48_n                                22.9655
+c4_vin5                                19.1205
+c_c49_m                                19.1205
+c_c49_n                                19.1205
+c_c50_m                                4.99809
+c_c50_n                                4.99809
+c4_data                                20.8847
+xd17.m                                 20.7612
+c4_net__d18_a_                         20.8847
+c4_net__d19_a_                               0
+c4_tx                                        0
+xd20.m                                 23.8715
+c4_fused                               23.9995
+c4_input                               23.9997
+xf4.a2                                 23.9997
+xf4.m                              6.45181e-24
+c4_net__q11_b_                         22.8063
+c4_net__q13_c_pad2_                    22.7942
+c4_net__r100_pad2_                      21.043
+c4_net__r101_pad1_                      21.043
+c4_net__r80_pad2_                      22.4123
+c4_net__r83_pad1_                      22.0304
+c4_net__r83_pad2_                      21.6485
+c4_net__r87_pad1_                      21.2666
+c4_rx                                  4.97613
+c4_unconnected__u18_out_b_pad7_               0
+c4_supply_diode_anode                  23.9995
+sup4_s                                 23.9999
+ret4                              -6.04474e-05
+sup4_c                                 23.9999
+sup4_e                            -6.04474e-05
+sup4                                   23.9998
+cab4_pm                                23.9997
+cab4_nm                           -6.77626e-21
+datac4                                 20.8847
+cab4_dm                                20.8847
+esd_c                                     4000
+esd_x                                  23.9997
+esd_ctl                                      0
+esd_y                                  23.9997
+v.xf4.vs#branch                     0.00867341
+lesd#branch                          3.976e-09
+lcab4d#branch                      -0.00366399
+lcab4n#branch                      -0.00500944
+lcab4p#branch                       0.00867343
+lcc50#branch                        4.9738e-14
+lcc49#branch                        1.7053e-13
+lcc48#branch                       2.84217e-14
+vesdctl#branch                               0
+vsup4#branch                       -0.00867343
+vd21sense#branch                    0.00867339
+
+ Reference value :  2.21447e-06
+ Reference value :  4.20997e-06
+No. of Data Rows : 6565
+binary raw file "L4_E1_input_+4kV.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

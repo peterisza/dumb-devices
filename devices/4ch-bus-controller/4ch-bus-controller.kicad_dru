@@ -1,0 +1,76 @@
+(version 1)
+
+# The keyed DORABO housings mate at 30.48 mm center spacing on the D4MG grid.
+# Keep their full individual courtyards for clearance to every other part.
+(rule "Allow the two interlocked terminal block courtyards to overlap"
+	(condition "(A.Reference == 'CN1' && B.Reference == 'CN2') || (A.Reference == 'CN2' && B.Reference == 'CN1')")
+	(constraint courtyard_clearance (min -1mm))
+)
+
+# Preserve the connector-side isolation from fills, including future routing.
+# The board rule areas also reserve the current copper envelope against same-net fills.
+(rule "2 mm zone clearance to connector 24 V inputs"
+    (condition "(A.Type == 'Zone' && B.NetName == '24V_IN_?') || (B.Type == 'Zone' && A.NetName == '24V_IN_?')")
+    (constraint clearance (min 2mm))
+)
+
+# Independent bus channels have separate supplies and ground returns.
+# Apply this clearance to copper between domains, including future routes and pours.
+(rule "2 mm between isolated channels 1 and 2"
+	(condition "(A.hasNetclass('Isolated Channel 1') && B.hasNetclass('Isolated Channel 2')) || (A.hasNetclass('Isolated Channel 2') && B.hasNetclass('Isolated Channel 1'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "2 mm between isolated channels 1 and 3"
+	(condition "(A.hasNetclass('Isolated Channel 1') && B.hasNetclass('Isolated Channel 3')) || (A.hasNetclass('Isolated Channel 3') && B.hasNetclass('Isolated Channel 1'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "2 mm between isolated channels 1 and 4"
+	(condition "(A.hasNetclass('Isolated Channel 1') && B.hasNetclass('Isolated Channel 4')) || (A.hasNetclass('Isolated Channel 4') && B.hasNetclass('Isolated Channel 1'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "2 mm between isolated channels 2 and 3"
+	(condition "(A.hasNetclass('Isolated Channel 2') && B.hasNetclass('Isolated Channel 3')) || (A.hasNetclass('Isolated Channel 3') && B.hasNetclass('Isolated Channel 2'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "2 mm between isolated channels 2 and 4"
+	(condition "(A.hasNetclass('Isolated Channel 2') && B.hasNetclass('Isolated Channel 4')) || (A.hasNetclass('Isolated Channel 4') && B.hasNetclass('Isolated Channel 2'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "2 mm between isolated channels 3 and 4"
+	(condition "(A.hasNetclass('Isolated Channel 3') && B.hasNetclass('Isolated Channel 4')) || (A.hasNetclass('Isolated Channel 4') && B.hasNetclass('Isolated Channel 3'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 1"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 1')) || (A.hasNetclass('Isolated Channel 1') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 2"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 2')) || (A.hasNetclass('Isolated Channel 2') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 3"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 3')) || (A.hasNetclass('Isolated Channel 3') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 4"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 4')) || (A.hasNetclass('Isolated Channel 4') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+# Use the housing outline with a 1 mm margin for the front layer.
+# The rule area keeps all separate vias clear of the housing.
+# Its plated connector pads and host-ground tracks are permitted on the front.
+(rule "USB1 housing margin for front tracks"
+    (layer "F.Cu")
+    (condition "A.NetName != 'GNDD' && A.intersectsArea('USB1 housing margin')")
+    (constraint disallow track)
+)

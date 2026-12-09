@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "WallPanel_Connectors")(type "KiCad")(uri "${KIPRJMOD}/WallPanel_Connectors.pretty")(options "")(descr "Wall Panel inter-board connectors"))
+)

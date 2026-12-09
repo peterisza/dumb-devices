@@ -1,0 +1,91 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l2_s1_-500v_tx_pes
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c2_vin5                                21.1159
+c_c12_m                                21.1159
+c_c12_n                                21.1159
+c2_rail5                               4.99809
+c_c13_m                                4.99809
+c_c13_n                                4.99809
+c2_rail24                              24.9629
+c_c14_m                                24.9629
+c_c14_n                                24.9629
+c2_fet_g                                     0
+c2_fet_d                                24.558
+c2_net__c24_pad1_                      22.7018
+c2_net__q2_b_                          24.1387
+c2_line2                               2.23504
+c2_vref2                              0.762409
+c2_data                                22.7019
+xd4.m                                  22.5943
+xd5.m                                  25.8874
+c2_fused                               25.9992
+c2_net__d6_a_                          22.7019
+c2_net__d9_a_                                0
+c2_tx                                        0
+c2_input                               25.9994
+xf2.a2                                 25.9994
+xf2.m                              6.94775e-24
+c2_net__q2_c_pad2_                     24.7776
+c2_net__q2_e_                          24.7897
+c2_net__r1_pad1_                       23.0394
+c2_rx                                  4.97745
+c2_net__r3_pad1_                       23.0394
+c2_net__r46_pad2_                      24.3624
+c2_net__r47_pad2_                      23.9473
+c2_net__r48_pad2_                      23.5321
+c2_net__r49_pad2_                       23.117
+c2_unconnected__u3_out_b_pad7_               0
+c2_supply_diode_anode                  25.9992
+drive2                                       0
+sup2_s                                 25.9999
+ret2                              -6.17223e-05
+sup2_c                                 25.9998
+sup2_e                            -6.17223e-05
+sup2                                   25.9998
+cab2_nm                                      0
+datac2                                 22.7018
+cab2_dm                                22.7019
+dec2_m                                 25.9998
+sg_c                                  -403.024
+sg_x                              -5.69463e-06
+sg_ctl                                       0
+sg_y                              -5.52737e-06
+sg_o                              -5.52737e-06
+sg_g                                         0
+v.xf2.vs#branch                     0.00909785
+lsg#branch                         -2.4032e-07
+ldec2#branch                        0.00909788
+lcab2d#branch                      -0.00398278
+lcab2n#branch                       -0.0051151
+lcc14#branch                       2.55795e-13
+lcc13#branch                       -4.9738e-14
+lcc12#branch                       3.97904e-13
+vsgret#branch                                0
+vsgctl#branch                                0
+vsup2#branch                       -0.00909788
+vdrive2#branch                               0
+vd8sense#branch                     0.00909783
+
+
+No. of Data Rows : 1140
+binary raw file "L2_S1_-500V_tx_pes.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed

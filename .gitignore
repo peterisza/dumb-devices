@@ -1,0 +1,28 @@
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+
+# KiCad local preferences, locks, caches and automatic backups
+*.kicad_prl
+~*.lck
+fp-info-cache
+_autosave-*
+*-backups/
+.history/
+
+# Build output
+build/
+_build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+__pycache__/
+*.py[co]
+node_modules/
+dist/
+
+# Simulation raw output
+*.raw

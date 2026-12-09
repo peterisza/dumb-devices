@@ -1,0 +1,56 @@
+{
+ "P0": {
+  "desc": "as designed today",
+  "total_mW": 44.43707602339181,
+  "U1": 1.0443208406251943,
+  "chamber_air": 0.9827498565163475,
+  "rh_t63_s": 71.31288088254341,
+  "rh_t90_s": 158.9841044633554
+ },
+ "P1": {
+  "desc": "proposal: U1 bottom right on slot island, power parts top left",
+  "total_mW": 44.43707602339181,
+  "U1": 0.6358216624163506,
+  "chamber_air": 0.6145760207886144
+ },
+ "P1b": {
+  "desc": "U1 bottom right on slot island, power parts where they are now",
+  "total_mW": 44.43707602339181,
+  "U1": 0.6955673693502518,
+  "chamber_air": 0.6791715470730512
+ },
+ "P2": {
+  "desc": "P1 + double chamber wall (1 mm / 1 mm air / 1 mm), slot under the gap",
+  "total_mW": 44.43707602339181,
+  "U1": 0.6826628502373537,
+  "chamber_air": 0.661703807576387
+ },
+ "P3": {
+  "desc": "P1 + throat 8 x 4.2 mm instead of 8 x 2.1 mm",
+  "total_mW": 44.43707602339181,
+  "U1": 0.6382976263178068,
+  "chamber_air": 0.6179547450764028,
+  "rh_t63_s": 80.10471485449253,
+  "rh_t90_s": 181.26896573481355
+ },
+ "P4": {
+  "desc": "P1 + MCU sleep between bus bytes (0.8 mA instead of 1.1 mA)",
+  "total_mW": 37.237076023391815,
+  "U1": 0.5352613720124122,
+  "chamber_air": 0.5174283999263468
+ },
+ "P5": {
+  "desc": "P1 + MCU stop mode, touch EMC off (5 V average 0.23 mA)",
+  "total_mW": 8.637076023391813,
+  "U1": 0.13071161904227782,
+  "chamber_air": 0.12523495079105154
+ },
+ "P6": {
+  "desc": "P1 + double wall + throat 4.2 mm",
+  "total_mW": 44.43707602339181,
+  "U1": 0.6860072324386279,
+  "chamber_air": 0.6664542615091642,
+  "rh_t63_s": 80.10471485449253,
+  "rh_t90_s": 181.26896573481355
+ }
+}

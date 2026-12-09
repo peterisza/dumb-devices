@@ -1,0 +1,8 @@
+* R+O/Hongjiacheng ES2JW, LCSC C18199156, controller supply path.
+* Analytical room-temperature estimate fitted near 1.35 V at 1 A and 2.35 V at 10 A.
+* CJO estimates 35 pF at 4 V reverse. TT is an assumed recovery parameter,
+* not a conversion of the datasheet 35 ns test to a guaranteed SPICE fit.
+* BV is deliberately above the 600 V published blocking rating for diagnostic
+* measurements without simulated avalanche clipping. It is not a part rating.
+* Does not model guaranteed leakage, avalanche energy, or pulse survivability.
+.model ES2JW_EST D(IS=2p N=1.8 RS=.0993 BV=1500 IBV=1u CJO=82p M=.45 VJ=.7 TT=24n)

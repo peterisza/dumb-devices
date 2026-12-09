@@ -1,0 +1,37 @@
+(version 1)
+
+# Preserve the connector-side 24 V pour clearance if these nets are rerouted.
+(rule "2 mm from unfused 24 V inputs to copper pours"
+    (condition "(A.Type == 'Zone' && (B.NetName == '24V_IN_1' || B.NetName == '24V_IN_2')) || (B.Type == 'Zone' && (A.NetName == '24V_IN_1' || A.NetName == '24V_IN_2'))")
+    (constraint clearance (min 2mm))
+)
+
+# Independent bus channels have separate supplies and ground returns.
+# Apply this clearance to copper between domains, including future routes and pours.
+(rule "2 mm between isolated channels 1 and 2"
+	(condition "(A.hasNetclass('Isolated Channel 1') && B.hasNetclass('Isolated Channel 2')) || (A.hasNetclass('Isolated Channel 2') && B.hasNetclass('Isolated Channel 1'))")
+	(constraint clearance (min 2mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 1"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 1')) || (A.hasNetclass('Isolated Channel 1') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+(rule "4 mm between USB domain and isolated channel 2"
+    (condition "(A.hasNetclass('USB domain') && B.hasNetclass('Isolated Channel 2')) || (A.hasNetclass('Isolated Channel 2') && B.hasNetclass('USB domain'))")
+    (constraint clearance (min 4mm))
+)
+
+# The USB1 outline includes 1 mm beyond the shell where it meets the board.
+(rule "USB1 shell margin excludes ungrounded front tracks"
+    (layer "F.Cu")
+    (condition "A.NetName != 'GNDD' && A.intersectsArea('USB1 body + 1 mm')")
+    (constraint disallow track)
+)
+
+(rule "USB1 shell margin excludes vias"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('USB1 body + 1 mm')")
+    (constraint disallow via)
+)

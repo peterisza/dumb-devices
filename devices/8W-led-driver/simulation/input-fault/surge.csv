@@ -1,0 +1,89 @@
+F2,case,supply_V,max_step_s,cold_ohm,nominal_A2s,peak_A,peak_drop_V,demand_A2s,percent_nominal
+Walter 1206T3A63V,S1_bus_surge_+500V_loadoff_pes,26,500n,0.025,2.332,1.96,0.049,4.3e-05,0.0
+Walter 1206T3A63V,S1_bus_surge_+500V_loadoff_typ,24,500n,0.025,2.332,204.821,5.121,0.477623,20.48
+Walter 1206T3A63V,S1_bus_surge_+500V_loadon_pes,26,500n,0.025,2.332,202.139,5.053,0.462945,19.85
+Walter 1206T3A63V,S1_bus_surge_+500V_loadon_typ,24,500n,0.025,2.332,205.08,5.127,0.479039,20.54
+Walter 1206T3A63V,S1_bus_surge_-500V_loadoff_pes,26,500n,0.025,2.332,1.992,0.05,4.6e-05,0.0
+Walter 1206T3A63V,S1_bus_surge_-500V_loadoff_typ,24,500n,0.025,2.332,183.611,4.59,0.377756,16.2
+Walter 1206T3A63V,S1_bus_surge_-500V_loadon_pes,26,500n,0.025,2.332,180.69,4.517,0.361443,15.5
+Walter 1206T3A63V,S1_bus_surge_-500V_loadon_typ,24,500n,0.025,2.332,183.382,4.585,0.37761,16.19
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_+500V_loadoff_pes,26,500n,0.047,1.5,1.943,0.091,4.1e-05,0.0
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_+500V_loadoff_typ,24,500n,0.047,1.5,202.632,9.524,0.465999,31.07
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_+500V_loadon_pes,26,500n,0.047,1.5,200.025,9.401,0.452103,30.14
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_+500V_loadon_typ,24,500n,0.047,1.5,202.906,9.537,0.467344,31.16
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_-500V_loadoff_pes,26,500n,0.047,1.5,1.973,0.093,4.5e-05,0.0
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_-500V_loadoff_typ,24,500n,0.047,1.5,181.737,8.542,0.368584,24.57
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_-500V_loadon_pes,26,500n,0.047,1.5,178.847,8.406,0.353006,23.53
+Hongda 1206T 3A63V C46628515 (fitted),S1_bus_surge_-500V_loadon_typ,24,500n,0.047,1.5,181.461,8.529,0.368479,24.57
+Schurter MGA 3410.0037 3A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0241,0.18,1.96,0.047,4.3e-05,0.02
+Schurter MGA 3410.0037 3A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0241,0.18,204.907,4.938,0.478118,265.62
+Schurter MGA 3410.0037 3A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0241,0.18,202.225,4.874,0.463398,257.44
+Schurter MGA 3410.0037 3A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0241,0.18,205.14,4.944,0.479515,266.4
+Schurter MGA 3410.0037 3A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0241,0.18,1.993,0.048,4.6e-05,0.03
+Schurter MGA 3410.0037 3A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0241,0.18,183.641,4.426,0.378122,210.07
+Schurter MGA 3410.0037 3A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0241,0.18,180.784,4.357,0.361817,201.01
+Schurter MGA 3410.0037 3A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0241,0.18,183.48,4.422,0.37799,209.99
+Littelfuse 470 2A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.1004,0.75625,1.904,0.191,3.9e-05,0.01
+Littelfuse 470 2A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.1004,0.75625,197.465,19.825,0.439939,58.17
+Littelfuse 470 2A,S1_bus_surge_+500V_loadon_pes,26,500n,0.1004,0.75625,194.973,19.575,0.427621,56.54
+Littelfuse 470 2A,S1_bus_surge_+500V_loadon_typ,24,500n,0.1004,0.75625,197.854,19.865,0.441315,58.36
+Littelfuse 470 2A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.1004,0.75625,1.933,0.194,4.2e-05,0.01
+Littelfuse 470 2A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.1004,0.75625,177.287,17.8,0.348045,46.02
+Littelfuse 470 2A,S1_bus_surge_-500V_loadon_pes,26,500n,0.1004,0.75625,174.667,17.537,0.334012,44.17
+Littelfuse 470 2A,S1_bus_surge_-500V_loadon_typ,24,500n,0.1004,0.75625,177.11,17.782,0.347935,46.01
+Littelfuse 451 1.5A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.063,0.853,1.931,0.122,4.1e-05,0.0
+Littelfuse 451 1.5A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.063,0.853,201.057,12.667,0.45789,53.68
+Littelfuse 451 1.5A,S1_bus_surge_+500V_loadon_pes,26,500n,0.063,0.853,198.543,12.508,0.444492,52.11
+Littelfuse 451 1.5A,S1_bus_surge_+500V_loadon_typ,24,100n,0.063,0.853,201.279,12.681,0.457991,53.69
+Littelfuse 451 1.5A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.063,0.853,1.962,0.124,4.4e-05,0.01
+Littelfuse 451 1.5A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.063,0.853,180.353,11.362,0.362189,42.46
+Littelfuse 451 1.5A,S1_bus_surge_-500V_loadon_pes,26,500n,0.063,0.853,177.601,11.189,0.347154,40.7
+Littelfuse 451 1.5A,S1_bus_surge_-500V_loadon_typ,24,500n,0.063,0.853,180.154,11.35,0.362075,42.45
+Littelfuse 451 1.6A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.058,1.06,1.935,0.112,4.1e-05,0.0
+Littelfuse 451 1.6A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.058,1.06,201.472,11.685,0.4604,43.43
+Littelfuse 451 1.6A,S1_bus_surge_+500V_loadon_pes,26,500n,0.058,1.06,199.004,11.542,0.446849,42.16
+Littelfuse 451 1.6A,S1_bus_surge_+500V_loadon_typ,24,500n,0.058,1.06,201.86,11.708,0.461781,43.56
+Littelfuse 451 1.6A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.058,1.06,1.965,0.114,4.5e-05,0.0
+Littelfuse 451 1.6A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.058,1.06,180.796,10.486,0.364145,34.35
+Littelfuse 451 1.6A,S1_bus_surge_-500V_loadon_pes,26,500n,0.058,1.06,177.98,10.323,0.348918,32.92
+Littelfuse 451 1.6A,S1_bus_surge_-500V_loadon_typ,24,500n,0.058,1.06,180.554,10.472,0.364023,34.34
+Littelfuse 454 2A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0625,8.2,1.932,0.121,4.1e-05,0.0
+Littelfuse 454 2A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0625,8.2,201.104,12.569,0.458143,5.59
+Littelfuse 454 2A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0625,8.2,198.444,12.403,0.444728,5.42
+Littelfuse 454 2A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0625,8.2,201.471,12.592,0.459519,5.6
+Littelfuse 454 2A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0625,8.2,1.962,0.123,4.4e-05,0.0
+Littelfuse 454 2A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0625,8.2,180.417,11.276,0.362383,4.42
+Littelfuse 454 2A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0625,8.2,177.657,11.104,0.347339,4.24
+Littelfuse 454 2A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0625,8.2,180.186,11.262,0.362268,4.42
+Littelfuse 451 2A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0367,0.53,1.951,0.072,4.2e-05,0.01
+Littelfuse 451 2A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0367,0.53,203.653,7.474,0.471383,88.94
+Littelfuse 451 2A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0367,0.53,200.905,7.373,0.457118,86.25
+Littelfuse 451 2A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0367,0.53,203.979,7.486,0.472759,89.2
+Littelfuse 451 2A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0367,0.53,1.982,0.073,4.6e-05,0.01
+Littelfuse 451 2A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0367,0.53,182.579,6.701,0.372812,70.34
+Littelfuse 451 2A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0367,0.53,179.696,6.595,0.356973,67.35
+Littelfuse 451 2A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0367,0.53,182.348,6.692,0.372659,70.31
+Littelfuse 451 2.5A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0286,1.029,1.957,0.056,4.2e-05,0.0
+Littelfuse 451 2.5A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0286,1.029,204.342,5.844,0.4757,46.23
+Littelfuse 451 2.5A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0286,1.029,201.776,5.771,0.461105,44.81
+Littelfuse 451 2.5A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0286,1.029,204.713,5.855,0.477094,46.36
+Littelfuse 451 2.5A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0286,1.029,1.989,0.057,4.6e-05,0.0
+Littelfuse 451 2.5A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0286,1.029,183.306,5.243,0.376216,36.56
+Littelfuse 451 2.5A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0286,1.029,180.43,5.16,0.360102,35.0
+Littelfuse 451 2.5A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0286,1.029,183.005,5.234,0.37606,36.55
+Littelfuse 451 3A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0227,1.65,1.961,0.045,4.3e-05,0.0
+Littelfuse 451 3A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0227,1.65,205.01,4.654,0.47886,29.02
+Littelfuse 451 3A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0227,1.65,202.233,4.591,0.464085,28.13
+Littelfuse 451 3A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0227,1.65,205.253,4.659,0.480277,29.11
+Littelfuse 451 3A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0227,1.65,1.994,0.045,4.6e-05,0.0
+Littelfuse 451 3A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0227,1.65,183.752,4.171,0.378718,22.95
+Littelfuse 451 3A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0227,1.65,180.897,4.106,0.362398,21.96
+Littelfuse 451 3A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0227,1.65,183.528,4.166,0.37862,22.95
+Littelfuse 476 3A,S1_bus_surge_+500V_loadoff_pes,26,500n,0.0277,1.66,1.958,0.054,4.2e-05,0.0
+Littelfuse 476 3A,S1_bus_surge_+500V_loadoff_typ,24,500n,0.0277,1.66,204.494,5.664,0.476188,28.69
+Littelfuse 476 3A,S1_bus_surge_+500V_loadon_pes,26,500n,0.0277,1.66,201.853,5.591,0.461585,27.81
+Littelfuse 476 3A,S1_bus_surge_+500V_loadon_typ,24,500n,0.0277,1.66,204.784,5.673,0.47757,28.77
+Littelfuse 476 3A,S1_bus_surge_-500V_loadoff_pes,26,500n,0.0277,1.66,1.99,0.055,4.6e-05,0.0
+Littelfuse 476 3A,S1_bus_surge_-500V_loadoff_typ,24,500n,0.0277,1.66,183.383,5.08,0.376597,22.69
+Littelfuse 476 3A,S1_bus_surge_-500V_loadon_pes,26,500n,0.0277,1.66,180.422,4.998,0.360397,21.71
+Littelfuse 476 3A,S1_bus_surge_-500V_loadon_typ,24,500n,0.0277,1.66,183.153,5.073,0.376503,22.68

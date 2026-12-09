@@ -1,0 +1,83 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l2_m2_data_to_24v_3.8ohm_high
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c2_vin5                                19.1205
+c_c12_m                                19.1205
+c_c12_n                                19.1205
+c2_rail5                               4.99809
+c_c13_m                                4.99809
+c_c13_n                                4.99809
+c2_rail24                              22.9655
+c_c14_m                                22.9655
+c_c14_n                                22.9655
+c2_fet_g                                     0
+c2_fet_d                                22.561
+c2_net__c24_pad1_                      20.8847
+c2_net__q2_b_                          22.1578
+c2_line2                               2.05845
+c2_vref2                              0.762409
+c2_data                                20.8847
+xd4.m                                  20.7612
+xd5.m                                  23.8715
+c2_fused                               23.9995
+c2_net__d6_a_                          20.8847
+c2_net__d9_a_                                0
+c2_tx                                        0
+c2_input                               23.9997
+xf2.a2                                 23.9997
+xf2.m                               6.4518e-24
+c2_net__q2_c_pad2_                     22.7942
+c2_net__q2_e_                          22.8063
+c2_net__r1_pad1_                        21.043
+c2_rx                                  4.97613
+c2_net__r3_pad1_                        21.043
+c2_net__r46_pad2_                      22.4123
+c2_net__r47_pad2_                      22.0304
+c2_net__r48_pad2_                      21.6485
+c2_net__r49_pad2_                      21.2666
+c2_unconnected__u3_out_b_pad7_               0
+c2_supply_diode_anode                  23.9995
+drive2                                       0
+sup2_s                                 23.9999
+ret2                              -6.04475e-05
+sup2_c                                 23.9999
+sup2_e                            -6.04475e-05
+sup2                                   23.9998
+cab2_pm                                23.9997
+cab2_nm                           -6.77626e-21
+datac2                                 20.8847
+cab2_dm                                20.8847
+sht_l                                  23.9998
+sht_ctl                                      0
+sht_r                                  23.9998
+v.xf2.vs#branch                     0.00867341
+lsht#branch                       -3.11509e-09
+lcab2d#branch                      -0.00366399
+lcab2n#branch                      -0.00500944
+lcab2p#branch                       0.00867343
+lcc14#branch                       2.84217e-13
+lcc13#branch                       7.10543e-15
+lcc12#branch                      -2.84217e-14
+vshtctl#branch                               0
+vsup2#branch                       -0.00867344
+vdrive2#branch                               0
+vd8sense#branch                     0.00867338
+
+
+No. of Data Rows : 1831
+binary raw file "L2_M2_DATA_to_24V_3.8ohm_high.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

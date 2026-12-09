@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "EasyEDA")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/EasyEDA.pretty")(options "")(descr "Bus controller semiconductor and protection footprints"))
+  (lib (name "BusController_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_Connectors.pretty")(options "")(descr "DORABO terminal block and XFCN debug header"))
+  (lib (name "BusController_MCU")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_MCU.pretty")(options "")(descr "WCH CH32X035G8U6 QFN-28 microcontroller"))
+  (lib (name "BusController_Passives")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_Passives.pretty")(options "")(descr "Manufacturer land patterns for bus controller passives"))
+)

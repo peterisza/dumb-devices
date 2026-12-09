@@ -1,0 +1,119 @@
+* L1_M2_DATA_to_24V_30ohm_low
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+.include ../models/comparator.lib
+.include ../models/es2jw.lib
+.include ../models/ldo.lib
+RCC10 c1_rail24 c_C10_m 0.005
+LCC10 c_C10_m c_C10_n 1e-09
+CC10 c_C10_n 0 1.3u
+CC18 c1_rail5 0 1e-07
+CC21 c1_fet_g c1_fet_d 3.3e-10
+CC22 c1_rail5 0 1e-07
+CC23 c1_vref1 0 1e-07
+CC25 c1_net__c25_pad1_ c1_net__q3_b_ 1e-09
+CC27 c1_line1 0 4.7e-10
+RCC8 c1_vin5 c_C8_m 0.005
+LCC8 c_C8_m c_C8_n 1e-09
+CC8 c_C8_n 0 1.6u
+RCC9 c1_rail5 c_C9_m 0.005
+LCC9 c_C9_m c_C9_n 1e-09
+CC9 c_C9_n 0 6.0u
+DD10 c1_net__d10_a_ c1_fet_d DSK110
+DD11 c1_net__d11_a_ c1_tx D1N4148
+XD2 0 c1_fused SMDJ28_PES
+XD3 c1_data 0 SMBJ28_PES
+XF1 c1_input c1_fused FUSEX params: r=0.025 i2t=2.332
+QQ3 c1_net__q3_c_pad2_ c1_net__q3_b_ c1_net__q3_e_ BCP53
+QQ5 c1_net__q3_b_ c1_net__q3_e_ c1_rail24 MMBT5401
+MQ7 c1_fet_d c1_fet_g 0 HL2310A_LOW
+RR16 c1_net__q3_e_ c1_rail24 33
+RR18 0 c1_net__q3_b_ 22000
+RR19 c1_net__c25_pad1_ c1_data 220
+RR20 c1_vref1 c1_rail5 100000
+RR21 0 c1_vref1 18000
+RR22 c1_rx c1_rail5 15000
+RR25 c1_line1 c1_rx 2e+06
+RR26 0 c1_line1 13000
+RR27 c1_fet_d c1_rail24 200000
+RR28 0 c1_tx 22000
+RR33 c1_net__d11_a_ c1_fet_g 1000
+RR34 c1_tx c1_fet_g 10000
+RR38 c1_net__r38_pad1_ c1_rail24 1000
+RR39 c1_vin5 c1_net__r38_pad1_ 1000
+RR40 c1_net__r40_pad1_ c1_rail24 1000
+RR51 c1_vin5 c1_net__r40_pad1_ 1000
+RR52 c1_net__q3_c_pad2_ c1_net__r52_pad2_ 100
+RR53 c1_net__r52_pad2_ c1_net__r53_pad2_ 100
+RR54 c1_net__r53_pad2_ c1_net__r54_pad2_ 100
+RR55 c1_net__r54_pad2_ c1_net__r55_pad2_ 100
+RR56 c1_net__r55_pad2_ c1_data 100
+RR9 c1_line1 c1_data 120000
+XU1A c1_line1 c1_vref1 c1_rx c1_rail5 0 LINE_LM393
+XU1B c1_vref1 0 c1_unconnected__u1_out_b_pad7_ c1_rail5 0 LINE_LM393
+RU11 c1_data c1_net__d10_a_ 30
+XU7 c1_vin5 c1_rail5 0 LINE_LR8352A
+VD7sense c1_fused c1_supply_diode_anode 0
+DD7 c1_supply_diode_anode c1_rail24 ES2JW_EST
+Rleak1_c1_data c1_data 0 1G
+Rleak1_c1_fet_d c1_fet_d 0 1G
+Rleak1_c1_fet_g c1_fet_g 0 1G
+Rleak1_c1_fused c1_fused 0 1G
+Rleak1_c1_input c1_input 0 1G
+Rleak1_c1_line1 c1_line1 0 1G
+Rleak1_c1_net__c25_pad1_ c1_net__c25_pad1_ 0 1G
+Rleak1_c1_net__d10_a_ c1_net__d10_a_ 0 1G
+Rleak1_c1_net__d11_a_ c1_net__d11_a_ 0 1G
+Rleak1_c1_net__q3_b_ c1_net__q3_b_ 0 1G
+Rleak1_c1_net__q3_c_pad2_ c1_net__q3_c_pad2_ 0 1G
+Rleak1_c1_net__q3_e_ c1_net__q3_e_ 0 1G
+Rleak1_c1_net__r38_pad1_ c1_net__r38_pad1_ 0 1G
+Rleak1_c1_net__r40_pad1_ c1_net__r40_pad1_ 0 1G
+Rleak1_c1_net__r52_pad2_ c1_net__r52_pad2_ 0 1G
+Rleak1_c1_net__r53_pad2_ c1_net__r53_pad2_ 0 1G
+Rleak1_c1_net__r54_pad2_ c1_net__r54_pad2_ 0 1G
+Rleak1_c1_net__r55_pad2_ c1_net__r55_pad2_ 0 1G
+Rleak1_c1_rail24 c1_rail24 0 1G
+Rleak1_c1_rail5 c1_rail5 0 1G
+Rleak1_c1_rx c1_rx 0 1G
+Rleak1_c1_tx c1_tx 0 1G
+Rleak1_c1_unconnected__u1_out_b_pad7_ c1_unconnected__u1_out_b_pad7_ 0 1G
+Rleak1_c1_vin5 c1_vin5 0 1G
+Rleak1_c1_vref1 c1_vref1 0 1G
+DU6H c1_rx c1_rail5 DCLAMP
+DU6L 0 c1_rx DCLAMP
+CU6I c1_rx 0 3p
+RU6Q c1_rail5 0 1.7k
+BU6O c1_tx 0 I=V(c1_rail5,0) > 2.25 ? (V(c1_tx,0)-min(1,max(0,(V(drive1,0))))*V(c1_rail5,0))/50 : 0
+Vdrive1 drive1 0 PWL(0 0 50u 0 50.1u 1 150u 1 150.1u 0)
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP1 SUP1_s ret1 24
+BSUP1L SUP1_s SUP1_c I=min(6, max(-6, V(SUP1_s,SUP1_c)/0.01))
+RSUP1B SUP1_s SUP1_c 1k
+CSUP1 SUP1_c SUP1_e 0.001 IC=24
+RSUP1E SUP1_e ret1 0.03
+RSUP1O SUP1_c sup1 1m
+* cable 1 m, 1.5 mm2
+RCAB1P sup1 CAB1_Pm 0.0120667
+LCAB1P CAB1_Pm c1_input 3.25e-07
+RCAB1N ret1 CAB1_Nm 0.0120667
+LCAB1N CAB1_Nm 0 3.25e-07
+RCAB1D datac1 CAB1_Dm 0.0120667
+LCAB1D CAB1_Dm c1_data 3.25e-07
+CCAB1D c1_data 0 1e-10
+Rnodes1 datac1 ret1 5.7k
+Cnodes1 datac1 ret1 3n
+SSHT c1_data SHT_l SHT_ctl 0 SWSH
+LSHT SHT_l SHT_r 1e-06
+RSHT SHT_r sup1 0.05
+VSHTctl SHT_ctl 0 PWL(0 0 0.0001 0 0.0001001 1)
+.model SWSH SW(Ron=1m Roff=1G Vt=0.5 Vh=-0.2)
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
+.tran 1e-07 0.0006 9.6e-05 5e-07
+.control
+set filetype=binary
+run
+write L1_M2_DATA_to_24V_30ohm_low.raw all
+quit
+.endc
+.end

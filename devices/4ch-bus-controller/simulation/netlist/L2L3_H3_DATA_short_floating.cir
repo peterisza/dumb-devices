@@ -1,0 +1,224 @@
+* L2L3_H3_DATA_short_floating
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+.include ../models/comparator.lib
+.include ../models/es2jw.lib
+.include ../models/ldo.lib
+RCC12 c2_vin5 c_C12_m 0.005
+LCC12 c_C12_m c_C12_n 1e-09
+CC12 c_C12_n 0 1.6u
+RCC13 c2_rail5 c_C13_m 0.005
+LCC13 c_C13_m c_C13_n 1e-09
+CC13 c_C13_n 0 6.0u
+RCC14 c2_rail24 c_C14_m 0.005
+LCC14 c_C14_m c_C14_n 1e-09
+CC14 c_C14_n 0 1.3u
+CC19 c2_rail5 0 1e-07
+CC20 c2_fet_g c2_fet_d 3.3e-10
+CC24 c2_net__c24_pad1_ c2_net__q2_b_ 1e-09
+CC26 c2_line2 0 4.7e-10
+CC29 c2_rail5 0 1e-07
+CC30 c2_vref2 0 1e-07
+XD4 c2_data 0 SMBJ28_PES
+XD5 0 c2_fused SMDJ28_PES
+DD6 c2_net__d6_a_ c2_fet_d DSK110
+DD9 c2_net__d9_a_ c2_tx D1N4148
+XF2 c2_input c2_fused FUSEX params: r=0.025 i2t=2.332
+QQ2 c2_net__q2_c_pad2_ c2_net__q2_b_ c2_net__q2_e_ BCP53
+QQ4 c2_net__q2_b_ c2_net__q2_e_ c2_rail24 MMBT5401
+MQ6 c2_fet_d c2_fet_g 0 HL2310A_TYP
+RR1 c2_net__r1_pad1_ c2_rail24 1000
+RR12 c2_net__q2_e_ c2_rail24 33
+RR13 c2_fet_d c2_rail24 200000
+RR14 0 c2_tx 22000
+RR15 0 c2_net__q2_b_ 22000
+RR17 c2_net__c24_pad1_ c2_data 220
+RR2 c2_vin5 c2_net__r1_pad1_ 1000
+RR23 c2_rx c2_rail5 15000
+RR24 c2_line2 c2_rx 2e+06
+RR3 c2_net__r3_pad1_ c2_rail24 1000
+RR31 c2_tx c2_fet_g 10000
+RR32 c2_net__d9_a_ c2_fet_g 1000
+RR4 c2_vin5 c2_net__r3_pad1_ 1000
+RR46 c2_net__q2_c_pad2_ c2_net__r46_pad2_ 100
+RR47 c2_net__r46_pad2_ c2_net__r47_pad2_ 100
+RR48 c2_net__r47_pad2_ c2_net__r48_pad2_ 100
+RR49 c2_net__r48_pad2_ c2_net__r49_pad2_ 100
+RR5 c2_vref2 c2_rail5 100000
+RR50 c2_net__r49_pad2_ c2_data 100
+RR6 0 c2_vref2 18000
+RR7 c2_line2 c2_data 120000
+RR8 0 c2_line2 13000
+RU10 c2_data c2_net__d6_a_ 6
+XU3A c2_line2 c2_vref2 c2_rx c2_rail5 0 LINE_LM393
+XU3B c2_vref2 0 c2_unconnected__u3_out_b_pad7_ c2_rail5 0 LINE_LM393
+XU8 c2_vin5 c2_rail5 0 LINE_LR8352A
+VD8sense c2_fused c2_supply_diode_anode 0
+DD8 c2_supply_diode_anode c2_rail24 ES2JW_EST
+Rleak2_c2_data c2_data 0 1G
+Rleak2_c2_fet_d c2_fet_d 0 1G
+Rleak2_c2_fet_g c2_fet_g 0 1G
+Rleak2_c2_fused c2_fused 0 1G
+Rleak2_c2_input c2_input 0 1G
+Rleak2_c2_line2 c2_line2 0 1G
+Rleak2_c2_net__c24_pad1_ c2_net__c24_pad1_ 0 1G
+Rleak2_c2_net__d6_a_ c2_net__d6_a_ 0 1G
+Rleak2_c2_net__d9_a_ c2_net__d9_a_ 0 1G
+Rleak2_c2_net__q2_b_ c2_net__q2_b_ 0 1G
+Rleak2_c2_net__q2_c_pad2_ c2_net__q2_c_pad2_ 0 1G
+Rleak2_c2_net__q2_e_ c2_net__q2_e_ 0 1G
+Rleak2_c2_net__r1_pad1_ c2_net__r1_pad1_ 0 1G
+Rleak2_c2_net__r3_pad1_ c2_net__r3_pad1_ 0 1G
+Rleak2_c2_net__r46_pad2_ c2_net__r46_pad2_ 0 1G
+Rleak2_c2_net__r47_pad2_ c2_net__r47_pad2_ 0 1G
+Rleak2_c2_net__r48_pad2_ c2_net__r48_pad2_ 0 1G
+Rleak2_c2_net__r49_pad2_ c2_net__r49_pad2_ 0 1G
+Rleak2_c2_rail24 c2_rail24 0 1G
+Rleak2_c2_rail5 c2_rail5 0 1G
+Rleak2_c2_rx c2_rx 0 1G
+Rleak2_c2_tx c2_tx 0 1G
+Rleak2_c2_unconnected__u3_out_b_pad7_ c2_unconnected__u3_out_b_pad7_ 0 1G
+Rleak2_c2_vin5 c2_vin5 0 1G
+Rleak2_c2_vref2 c2_vref2 0 1G
+DU5H c2_rx c2_rail5 DCLAMP
+DU5L 0 c2_rx DCLAMP
+CU5I c2_rx 0 3p
+RU5Q c2_rail5 0 1.7k
+BU5O c2_tx 0 I=V(c2_rail5,0) > 2.25 ? (V(c2_tx,0)-min(1,max(0,(0)))*V(c2_rail5,0))/50 : 0
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP2 SUP2_s ret2 24
+BSUP2L SUP2_s SUP2_c I=min(6, max(-6, V(SUP2_s,SUP2_c)/0.01))
+RSUP2B SUP2_s SUP2_c 1k
+CSUP2 SUP2_c SUP2_e 0.001 IC=24
+RSUP2E SUP2_e ret2 0.03
+RSUP2O SUP2_c sup2 1m
+* cable 1 m, 1.5 mm2
+RCAB2P sup2 CAB2_Pm 0.0120667
+LCAB2P CAB2_Pm c2_input 3.25e-07
+RCAB2N ret2 CAB2_Nm 0.0120667
+LCAB2N CAB2_Nm 0 3.25e-07
+RCAB2D datac2 CAB2_Dm 0.0120667
+LCAB2D CAB2_Dm c2_data 3.25e-07
+CCAB2D c2_data 0 1e-10
+Rnodes2 datac2 ret2 5.7k
+Cnodes2 datac2 ret2 3n
+CC31 c3_fet_g c3_fet_d 3.3e-10
+CC32 c3_net__c32_pad1_ c3_net__q8_b_ 1e-09
+CC33 c3_line3 c3_ground 4.7e-10
+CC34 c3_rail5 c3_ground 1e-07
+CC36 c3_rail5 c3_ground 1e-07
+CC37 c3_vref3 c3_ground 1e-07
+RCC38 c3_rail24 c_C38_m 0.005
+LCC38 c_C38_m c_C38_n 1e-09
+CC38 c_C38_n c3_ground 1.3u
+RCC39 c3_vin5 c_C39_m 0.005
+LCC39 c_C39_m c_C39_n 1e-09
+CC39 c_C39_n c3_ground 1.6u
+RCC40 c3_rail5 c_C40_m 0.005
+LCC40 c_C40_m c_C40_n 1e-09
+CC40 c_C40_n c3_ground 6.0u
+DD12 c3_net__d12_a_ c3_tx D1N4148
+XD13 c3_data c3_ground SMBJ28_PES
+DD14 c3_net__d14_a_ c3_fet_d DSK110
+XD15 c3_ground c3_fused SMDJ28_PES
+XF3 c3_input c3_fused FUSEX params: r=0.025 i2t=2.332
+MQ10 c3_fet_d c3_fet_g c3_ground HL2310A_TYP
+QQ8 c3_net__q8_c_pad2_ c3_net__q8_b_ c3_net__q8_e_ BCP53
+QQ9 c3_net__q8_b_ c3_net__q8_e_ c3_rail24 MMBT5401
+RR57 c3_ground c3_net__q8_b_ 22000
+RR58 c3_net__c32_pad1_ c3_data 220
+RR59 c3_net__q8_e_ c3_rail24 33
+RR60 c3_net__d12_a_ c3_fet_g 1000
+RR61 c3_net__q8_c_pad2_ c3_net__r61_pad2_ 100
+RR62 c3_line3 c3_data 120000
+RR63 c3_net__r61_pad2_ c3_net__r63_pad2_ 100
+RR64 c3_net__r64_pad1_ c3_net__r64_pad2_ 100
+RR65 c3_net__r64_pad2_ c3_data 100
+RR66 c3_ground c3_tx 22000
+RR67 c3_net__r63_pad2_ c3_net__r64_pad1_ 100
+RR68 c3_ground c3_line3 13000
+RR69 c3_fet_d c3_rail24 200000
+RR70 c3_tx c3_fet_g 10000
+RR72 c3_rx c3_rail5 15000
+RR73 c3_line3 c3_rx 2e+06
+RR74 c3_vref3 c3_rail5 100000
+RR75 c3_ground c3_vref3 18000
+RR76 c3_net__r76_pad1_ c3_rail24 1000
+RR77 c3_vin5 c3_net__r76_pad1_ 1000
+RR78 c3_net__r78_pad1_ c3_rail24 1000
+RR79 c3_vin5 c3_net__r78_pad1_ 1000
+RU12 c3_data c3_net__d14_a_ 6
+XU14A c3_line3 c3_vref3 c3_rx c3_rail5 c3_ground LINE_LM393
+XU14B c3_vref3 c3_ground c3_unconnected__u14_out_b_pad7_ c3_rail5 c3_ground LINE_LM393
+XU15 c3_vin5 c3_rail5 c3_ground LINE_LR8352A
+VD16sense c3_fused c3_supply_diode_anode 0
+DD16 c3_supply_diode_anode c3_rail24 ES2JW_EST
+Rleak3_c3_data c3_data c3_ground 1G
+Rleak3_c3_fet_d c3_fet_d c3_ground 1G
+Rleak3_c3_fet_g c3_fet_g c3_ground 1G
+Rleak3_c3_fused c3_fused c3_ground 1G
+Rleak3_c3_input c3_input c3_ground 1G
+Rleak3_c3_line3 c3_line3 c3_ground 1G
+Rleak3_c3_net__c32_pad1_ c3_net__c32_pad1_ c3_ground 1G
+Rleak3_c3_net__d12_a_ c3_net__d12_a_ c3_ground 1G
+Rleak3_c3_net__d14_a_ c3_net__d14_a_ c3_ground 1G
+Rleak3_c3_net__q8_b_ c3_net__q8_b_ c3_ground 1G
+Rleak3_c3_net__q8_c_pad2_ c3_net__q8_c_pad2_ c3_ground 1G
+Rleak3_c3_net__q8_e_ c3_net__q8_e_ c3_ground 1G
+Rleak3_c3_net__r61_pad2_ c3_net__r61_pad2_ c3_ground 1G
+Rleak3_c3_net__r63_pad2_ c3_net__r63_pad2_ c3_ground 1G
+Rleak3_c3_net__r64_pad1_ c3_net__r64_pad1_ c3_ground 1G
+Rleak3_c3_net__r64_pad2_ c3_net__r64_pad2_ c3_ground 1G
+Rleak3_c3_net__r76_pad1_ c3_net__r76_pad1_ c3_ground 1G
+Rleak3_c3_net__r78_pad1_ c3_net__r78_pad1_ c3_ground 1G
+Rleak3_c3_rail24 c3_rail24 c3_ground 1G
+Rleak3_c3_rail5 c3_rail5 c3_ground 1G
+Rleak3_c3_rx c3_rx c3_ground 1G
+Rleak3_c3_tx c3_tx c3_ground 1G
+Rleak3_c3_unconnected__u14_out_b_pad7_ c3_unconnected__u14_out_b_pad7_ c3_ground 1G
+Rleak3_c3_vin5 c3_vin5 c3_ground 1G
+Rleak3_c3_vref3 c3_vref3 c3_ground 1G
+DU13H c3_rx c3_rail5 DCLAMP
+DU13L c3_ground c3_rx DCLAMP
+CU13I c3_rx c3_ground 3p
+RU13Q c3_rail5 c3_ground 1.7k
+BU13O c3_tx c3_ground I=V(c3_rail5,c3_ground) > 2.25 ? (V(c3_tx,c3_ground)-min(1,max(0,(V(drive3,c3_ground))))*V(c3_rail5,c3_ground))/50 : 0
+Vdrive3 drive3 c3_ground PWL(0 0 50u 0 50.1u 1)
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP3 SUP3_s ret3 24
+BSUP3L SUP3_s SUP3_c I=min(6, max(-6, V(SUP3_s,SUP3_c)/0.01))
+RSUP3B SUP3_s SUP3_c 1k
+CSUP3 SUP3_c SUP3_e 0.001 IC=24
+RSUP3E SUP3_e ret3 0.03
+RSUP3O SUP3_c sup3 1m
+* cable 1 m, 1.5 mm2
+RCAB3P sup3 CAB3_Pm 0.0120667
+LCAB3P CAB3_Pm c3_input 3.25e-07
+RCAB3N ret3 CAB3_Nm 0.0120667
+LCAB3N CAB3_Nm c3_ground 3.25e-07
+RCAB3D datac3 CAB3_Dm 0.0120667
+LCAB3D CAB3_Dm c3_data 3.25e-07
+CCAB3D c3_data c3_ground 1e-10
+Rnodes3 datac3 ret3 5.7k
+Cnodes3 datac3 ret3 3n
+Vretprobe c3_ground peer_hook 0
+Rreference peer_hook 0 1G
+Cstray peer_hook 0 20p
+Sprecharge peer_hook 0 PRE_CTL 0 SWPRE
+VPRECTL PRE_CTL 0 PWL(0 1 75u 1 80u 0)
+.model SWPRE SW(Ron=10m Roff=1T Vt=0.5 Vh=-0.2)
+Vcross c2_data cross_probe 0
+SSHT cross_probe SHT_l SHT_ctl 0 SWSH
+LSHT SHT_l SHT_r 1e-08
+RSHT SHT_r c3_data 0.01
+VSHTctl SHT_ctl 0 PWL(0 0 0.0001 0 0.0001001 1)
+.model SWSH SW(Ron=1m Roff=1T Vt=0.5 Vh=-0.2)
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
+.tran 1e-07 0.0006 9.6e-05 5e-07
+.control
+set filetype=binary
+run
+write L2L3_H3_DATA_short_floating.raw all
+quit
+.endc
+.end

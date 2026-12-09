@@ -1,0 +1,52 @@
+{
+  "board": "4ch-bus-controller",
+  "line": 2,
+  "simulator": "ngspice-47 : Circuit level simulation program",
+  "connectivity": {
+    "schematic_sha256": "06a5d278b141f33a51c72bfde26c1f123ff63703461599d74013249a4e0a09d0",
+    "ipc_sha256": "a5a642e277d1eb43b5200c3585c7a1f2b45468d055def2b5b7f7ef39ff2183af",
+    "components": 201,
+    "nets": 138,
+    "pins": 516,
+    "differing_groups": 0,
+    "schematic_only_pins": 0,
+    "pcb_only_pins": 0
+  },
+  "model_sources_sha256": {
+    "shared/simulation/bus-controller/circuit.py": "9aba4849f4726d050c965d64c74451151662dc7e29aae75cd40b4258c85363f6",
+    "archive/test-bus-controller/simulation/models/models.lib": "c5d5ee864ad91612ae2a7e9fff965feb06c072b094cf6d7c1aeb967b6931f36d",
+    "archive/test-bus-controller/simulation/models/efuse_at8236.lib": "8433c8e1742f306e392a73b82393ae5ac00da08ff9eac7a718c0e27f74d8b0bc",
+    "shared/simulation/bus-controller/comparator.lib": "773751e542604b3ddc0563474841506bf5bd7255da5355b2f44d930308289583",
+    "shared/simulation/bus-controller/es2jw.lib": "ed6b34877b4345995a309d13c8437e3560d81b688ca9b7b34e7d5c53c197d56e"
+  },
+  "parts": {
+    "fuse": "F2",
+    "input_diode": "D8",
+    "data_tvs": "D4",
+    "ptc": "U10",
+    "ldo": "U8",
+    "comparator": "U3",
+    "isolator": "U5",
+    "fet": "Q6",
+    "pullup": "Q2",
+    "limit_transistor": "Q4",
+    "data_sink_diode": "D6",
+    "supply_tvs": "D5",
+    "connector": "CN1.4/5/6"
+  },
+  "short_model": {
+    "breakdown_v": 34.4,
+    "incremental_resistance_ohm": 0.03624059216371458,
+    "capacitance_nf": 4.0
+  },
+  "fuse_reference": {
+    "lcsc": "C354897",
+    "nominal_melting_i2t_a2s": 2.332,
+    "nominal_cold_resistance_ohm": 0.025
+  },
+  "worst_reservoir_cases": {
+    "long_nominal": "26V-pos500V-tx_asserted-long_nominal",
+    "long_high": "26V-pos500V-tx_asserted-long_high",
+    "short_analog_estimate": "26V-pos500V-idle-short_analog_estimate"
+  }
+}

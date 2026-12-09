@@ -1,0 +1,89 @@
+# Simulation method (shared by all Dumb Devices boards)
+
+The device's [simulation report](README.md) records its results and simulator version.
+
+## What is simulated
+
+Every circuit is generated directly from the device's KiCad schematic (`*.kicad_sch`) by `scripts/kisch.py`, which resolves wires, labels and power symbols into a netlist. Before simulating, that netlist is compared pin by pin with the PCB's IPC-D-356 netlist (`production/netlist.ipc`); the README states the result. Every resistor, capacitor, diode, TVS, fuse, PTC, transistor and IC on the bus side is in the simulation with its schematic value. The crystal, programming header and mounting holes are left out.
+
+The simulations run in ngspice batch mode. The Python scripts use NumPy and Matplotlib.
+
+## Test list (harmonised: the same IDs on every board)
+
+| ID | Test | Conditions |
+| --- | --- | --- |
+| S1 | Bus power surge | IEC 61000-4-5 combination wave, +/-500 V, 2 ohm, 24 V to 0 V through an 18 uF coupling capacitor, 1.5 mH decoupling to the supply. Outputs on and off; TVS nominal at 24 V and TVS at maximum breakdown at 26 V |
+| S2 | DATA surge | +/-1 kV, 42 ohm (40 ohm + 0.5 uF), DATA to 0 V; transmitter idle and on; TVS at maximum breakdown |
+| S3 | Output-port surge | +/-500 V (irrigation: +/-1 kV), 42 ohm, on one output wire to 0 V; output on and off |
+| E1 | ESD | IEC 61000-4-2 contact discharge, +/-4 kV and +/-8 kV, into every terminal type, return to bus 0 V (worst case for the board) |
+| H | Output faults | hard shorts at the terminals and at the far end of the load cable, with the FET at typical, low-threshold and high-threshold corners; double faults with the fast protection disabled; output wires shorted to 0 V and to the bus 24 V terminal |
+| M1 | Reverse polarity | bus 0 V on the 24 V terminal and +26 V on the 0 V terminal, steady state |
+| M2 | DATA shorted to +24 V while transmitting | firmware releases the transmitter after 50 us (the design rule); PTC at its minimum (3.8 ohm) and maximum (30 ohm) resistance |
+| M3 | 24 V and DATA wires swapped | steady state, 26 V supply |
+| M4 | DATA and 0 V wires swapped | steady state, 26 V supply |
+| P1 | Hot plug | onto a live 26 V bus through 1 m of cable, all parts starting unpowered, TVS at maximum breakdown |
+
+Every run starts from a DC operating point with the board powered (except P1 and the unpowered parts of M tests), and the fault or surge is applied at 100 us. In S1 with the outputs on, the rails are left free in the operating point so that the 1.5 mH decoupling inductor already carries the load current.
+
+Bus wiring in all tests: 26 V or 24 V supply with a 6 A current limit and 1000 uF output capacitance, 1 m of 3 x 1.5 mm2 cable (12 mOhm/m per wire, 0.65 uH/m loop, 100 pF/m DATA), and the bus controller's 20 mA pull-up on DATA (current source with a 515 ohm knee, from the project notes).
+
+## Generators
+
+Run `python3 scripts/bench.py` to check both polarities at 1, 100 and 250 µs firing delays. The switch isolates the storage capacitor until firing. Earlier tests lost about 45% of the voltage during a 100 µs delay. The revised network also fits the pulse durations and damps current reversal through an ideal diode and 1.5 Ω resistor.
+
+At 500 V the bare source gives 499.92 V open circuit and 250.11 A into a short. The front times, durations and 10.8% current undershoot satisfy the numerical waveform checks in [IEC 61000-4-5:2014](https://webstore.iec.ch/en/publication/61166), Table 2 and Figures 2–3. Coupling and load change the pulse at the device. These are simulations of differential surges. They do not establish conformity.
+
+The TVS model extrapolates fixed junction resistances and omits transient self-heating. The higher clamp case is a sensitivity estimate. Capacitor checks flag excursions above rated voltage even for short pulses. Dielectric proof tests use separate conditions.
+
+| Generator | Model | Check |
+| --- | --- | --- |
+| Surge, 2 ohm | 8 µF storage, 35 Ω shunt, 0.696 Ω series, 8.1 µH, 23 Ω and 31 nF at the output, reversal damping as above | bare voltage 1.22 / 50.14 µs, short current 7.95 / 20.18 µs, peak ratio 2.00 Ω |
+| Surge, 42 ohm | same generator + 40 ohm + 0.5 uF | |
+| ESD | 172 pF, 90 nH, 248 ohm | 3.9 A/kV peak, 0.7 ns rise, 2.0 A/kV at 30 ns, 1.0 A/kV at 60 ns into 2 ohm (standard: 3.75 / 2 / 1 A/kV) |
+
+## Part models (`models/`)
+
+| Part | Model | Source of the numbers |
+| --- | --- | --- |
+| AONR62818 | ngspice VDMOS. Kp sets the saturation current at Vgs = 5 V (estimate: about 120 A), mtriode restores Rds(on) at 4.5 V. Corners: typical, low threshold (more current), high threshold | Rds(on), capacitances, thresholds from the datasheet / project notes |
+| AON7264E | ngspice VDMOS fitted to the datasheet output and transfer curves (within about 8 %); corners shift the threshold by -0.4 / +0.6 V (VGS(th) 1.4 / 1.8 / 2.4 V) | AOS datasheet Rev 2.1 |
+| HL2310A | ngspice VDMOS fitted to the datasheet transfer and output curves (within about 15 % for Vgs 2...3.5 V); corners shift the threshold by +/-0.55 V | Hongjiacheng datasheet Rev 2.1 |
+| HL2309 (P-FET) | VDMOS | JLCPCB part data |
+| TVS 5.0SMDJ28CA, SMAJ26CA, SMBJ26CA, SMBJ28CA | two anti-series junctions. TYP and PES use estimated breakdown voltages and fixed series resistances | datasheet VBR and VC |
+| Diodes DSK110, 1N4148WS, SS14, SM4007, BZT52C9V1 | SPICE diode models | typical datasheet curves |
+| TPS26600 eFuse | behavioural: UVLO 14.9 V, OVP 32.6 V, soft start 2.5 V/ms, current limit 12 / R_ILIM(k), fast trip at about 1.87 x I_LIM after 250 ns, restart after 0.93 ms, 4 ms circuit breaker, reverse comparator 1.5 us, IMON 78.28 uA/A | TI SLVSDG2G, nominal timing values (the datasheet gives no maximums) |
+| AT8236 | behavioural H-bridge: 0.1 ohm per switch saturating at about 12 A (estimate; the datasheet gives a 6 A peak rating and 7 A OCP), body diodes, current regulation at VREF / (10 x R_ISEN) with 25 us off time, OCP at 7 A after about 1 us, 3 ms retry, UVLO 4.7 V | AT8236 datasheet |
+| TLP175A | LED + resistive output, 25 ohm (typ) / 50 ohm (max), 10 pF off | Toshiba datasheet |
+| LR8352A-T50 LDO | behavioural regulator, 5.0 V, 4 uA quiescent, 100 mA current limit (until 20 Nov 2026: HT7150S-TD, 2.5 uA, 200 mA) | LR8352 datasheet Dec-2024 REV.A (50 V input) |
+| LM393 | behavioural open-collector comparator with input substrate diodes | LM393 family |
+| CA-IS3721 | input clamps and a driven output | project notes |
+| PY32F002B | clamp diodes on every pin, driven pins through 40 ohm to at most VDD, pins released while the MCU is unpowered or in reset | estimate |
+| Fuses | resistance + I2t integrator: the fuse opens when the nominal melting I2t is reached (arcing not modelled) | Littelfuse 466 and Walter 1206T tables |
+| PTC 0603L005/48AR | fixed resistor (3.8 to 30 ohm); tripping is slower than every window simulated | project notes |
+| MLCCs | DC-bias derating: 1 uF 0603 at 24 V = 0.35 uF, 1 uF 0805 = 0.5 uF, 10 uF 50 V 0805 at 24 V = 3.5 uF, 10 uF on 5 V = 6 uF; 5 mOhm ESR, 1 nH ESL | typical curves |
+
+## How limits are judged (`scripts/checks.py`, ratings in `scripts/ratings.py`)
+
+| Part | Checks |
+| --- | --- |
+| MOSFETs | Vds against the rating (above it: the VDS spike rating where the datasheet gives one, otherwise avalanche energy against EAS), Vgs within +/-20 V, peak drain current averaged over 100 ns (so nanosecond capacitive spikes are not counted) against IDM (a 10 us rating; shorter pulses are allowed more by equal I2t, at most 3 x IDM), junction rise from the power pulse with Zth = K x sqrt(t) fitted to each part's 10 us SOA line (AONR62818 K = 25 K/W/sqrt(s), estimate fitted to the SOA; AON7264E K = 92, matching its datasheet single-pulse power and ZthJC curves between 10 and 100 us (extrapolated below 10 us); HL2310A K = 134 from its datasheet 100 us SOA line, which is about 2 x more conservative than its Fig. 9 transient thermal impedance), case at 60 degC, limit 150 degC |
+| Diodes | reverse voltage; forward peak against IFSM scaled to the pulse width by equal I2t (at most 10 x IFSM) |
+| TVS | peak power against the 10/1000 us rating scaled by sqrt(1000 us / pulse width) |
+| Capacitors | voltage against the rating written in the schematic value |
+| Fuses | I2t in the window against the nominal melting I2t |
+| TPS26600 | IN, OUT and IN-OUT voltages; IN-OUT beyond -60 V but within -70 V is reported as MARGINAL (the -70 V figure is a 10 ms, 25 degC rating only) |
+| AT8236 | VM <= 40 V, ISEN within -0.3...0.5 V, output peak <= 6 A |
+| LM393 | input current below -0.3 V (<= 50 mA) and inputs <= 36 V |
+| PY32F002B | VDD ≤ 6 V. Project screening limits for peak pin clamp current are 0.30 mA normally and 3.00 mA during rare transients. The 3.00 mA limit applies from the onset of a surge (S1–S3), ESD pulse (E1) or hot-plug event (P1) to the end of its stress window. Samples outside that window, and the full analysis windows for miswiring and shorts, use 0.30 mA. Clamp current within the applicable limit is reported as EXC when it exceeds 1 µA. Current above the limit is reported as FAIL. These limits are project criteria for the estimated MCU clamp model. The report has no manufacturer injection-current rating to compare against. |
+
+Checks named "below 0 V" or "reverse" report the magnitude of the negative voltage. Verdicts: PASS, FAIL, MARGINAL, AVALANCHE (above the voltage rating but within the avalanche energy rating), EXPECTED (a fuse opening where that is the designed outcome), EXC (accepted exception), INFO (no rating to compare with).
+
+## Not covered
+
+- Conducted and radiated emission, and RF immunity (no LISN or field models here).
+- PCB parasitics beyond 1 nH per large capacitor and 10 nH per external short.
+- Temperature dependence of parts, except through the FET threshold corners.
+- Long-term effects: PTC trip cycles, fuse ageing, repeated surges.
+- The USB side of the bus controller (isolated, not exposed to bus tests).
+- Arcing inside an opening fuse.
+- Firmware behaviour beyond what each test states (the fast hardware paths are modelled; slow firmware reactions are not relied on).

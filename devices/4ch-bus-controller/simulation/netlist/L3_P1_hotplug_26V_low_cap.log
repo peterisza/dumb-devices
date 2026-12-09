@@ -1,0 +1,76 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l3_p1_hotplug_26v_low_cap
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c3_fet_g                          3.84694e-155
+c3_fet_d                            0.00016237
+c3_net__c32_pad1_                  4.55839e-05
+c3_net__q8_b_                      1.76274e-10
+c3_line3                           4.42975e-06
+c3_rail5                           2.87414e-09
+c3_vref3                           4.38421e-10
+c3_rail24                            0.0018305
+c_c38_m                              0.0018305
+c_c38_n                              0.0018305
+c3_vin5                             0.00181417
+c_c39_m                             0.00181417
+c_c39_n                             0.00181417
+c_c40_m                            2.87414e-09
+c_c40_n                            2.87414e-09
+c3_net__d12_a_                    4.23166e-155
+c3_tx                            -1.77725e-159
+c3_data                            4.55839e-05
+xd13.m                             2.27994e-05
+c3_net__d14_a_                      4.5634e-05
+xd15.m                                0.410879
+c3_fused                              0.440422
+c3_input                              0.440422
+xf3.a2                                0.440422
+xf3.m                              5.41133e-35
+c3_net__q8_c_pad2_                 4.55839e-05
+c3_net__q8_e_                        0.0018305
+c3_net__r61_pad2_                  4.55839e-05
+c3_net__r63_pad2_                  4.55839e-05
+c3_net__r64_pad1_                  4.55839e-05
+c3_net__r64_pad2_                  4.55839e-05
+c3_rx                               3.5828e-08
+c3_net__r76_pad1_                   0.00182233
+c3_net__r78_pad1_                   0.00182233
+c3_unconnected__u14_out_b_pad7_               0
+c3_supply_diode_anode                 0.440422
+sup3_s                                      26
+ret3                              -3.08367e-10
+sup3_c                                      26
+sup3_e                            -3.08367e-10
+sup3                                        26
+cab3_nm                           -1.59195e-24
+plug_m                                      26
+plug_s                                      26
+plug_ctl                                     0
+v.xf3.vs#branch                    2.51192e-08
+lplug#branch                       2.55595e-08
+lcab3n#branch                     -2.55552e-08
+lcc40#branch                       4.96308e-23
+lcc39#branch                      -1.38778e-17
+lcc38#branch                       1.56125e-17
+vplugctl#branch                              0
+vsup3#branch                      -2.55552e-08
+vd16sense#branch                   2.46773e-08
+
+
+No. of Data Rows : 2388
+binary raw file "L3_P1_hotplug_26V_low_cap.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

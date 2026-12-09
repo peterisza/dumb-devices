@@ -1,0 +1,83 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l3_m2_data_to_24v_30ohm_low
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c3_fet_g                                     0
+c3_fet_d                                22.561
+c3_net__c32_pad1_                      20.8847
+c3_net__q8_b_                          22.1578
+c3_line3                               2.05845
+c3_rail5                               4.99809
+c3_vref3                              0.762409
+c3_rail24                              22.9655
+c_c38_m                                22.9655
+c_c38_n                                22.9655
+c3_vin5                                19.1205
+c_c39_m                                19.1205
+c_c39_n                                19.1205
+c_c40_m                                4.99809
+c_c40_n                                4.99809
+c3_net__d12_a_                               0
+c3_tx                                        0
+c3_data                                20.8847
+xd13.m                                 20.7612
+c3_net__d14_a_                         20.8848
+xd15.m                                 23.8715
+c3_fused                               23.9995
+c3_input                               23.9997
+xf3.a2                                 23.9997
+xf3.m                               6.4518e-24
+c3_net__q8_c_pad2_                     22.7942
+c3_net__q8_e_                          22.8063
+c3_net__r61_pad2_                      22.4123
+c3_net__r63_pad2_                      22.0304
+c3_net__r64_pad1_                      21.6485
+c3_net__r64_pad2_                      21.2666
+c3_rx                                  4.97613
+c3_net__r76_pad1_                       21.043
+c3_net__r78_pad1_                       21.043
+c3_unconnected__u14_out_b_pad7_               0
+c3_supply_diode_anode                  23.9995
+drive3                                       0
+sup3_s                                 23.9999
+ret3                              -6.04475e-05
+sup3_c                                 23.9999
+sup3_e                            -6.04475e-05
+sup3                                   23.9998
+cab3_pm                                23.9997
+cab3_nm                                      0
+datac3                                 20.8847
+cab3_dm                                20.8847
+sht_l                                  23.9998
+sht_ctl                                      0
+sht_r                                  23.9998
+v.xf3.vs#branch                     0.00867341
+lsht#branch                        -3.1151e-09
+lcab3d#branch                      -0.00366399
+lcab3n#branch                      -0.00500944
+lcab3p#branch                       0.00867343
+lcc40#branch                       7.10543e-15
+lcc39#branch                                 0
+lcc38#branch                      -2.84217e-13
+vshtctl#branch                               0
+vsup3#branch                       -0.00867344
+vdrive3#branch                               0
+vd16sense#branch                    0.00867338
+
+
+No. of Data Rows : 1362
+binary raw file "L3_M2_DATA_to_24V_30ohm_low.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

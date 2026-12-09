@@ -1,0 +1,12 @@
+F2,documented_DC_points,supply_max_V,prospective_max_A,rating_screen
+Walter 1206T3A63V,50 A at 63 V,26,176,insufficient evidence
+Hongda 1206T 3A63V C46628515 (fitted),50 A at 63 V,26,176,insufficient evidence
+Schurter MGA 3410.0037 3A,300 A at 125 V,26,176,covered
+Littelfuse 470 2A,300 A at 32 V,26,176,covered
+Littelfuse 451 1.5A,300 A at 32 V,26,176,covered
+Littelfuse 451 1.6A,300 A at 32 V,26,176,covered
+Littelfuse 454 2A,300 A at 32 V,26,176,covered
+Littelfuse 451 2A,300 A at 32 V,26,176,covered
+Littelfuse 451 2.5A,300 A at 32 V,26,176,covered
+Littelfuse 451 3A,300 A at 32 V,26,176,covered
+Littelfuse 476 3A,300 A at 125 V,26,176,covered

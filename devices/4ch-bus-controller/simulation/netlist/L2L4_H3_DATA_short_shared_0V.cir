@@ -1,0 +1,220 @@
+* L2L4_H3_DATA_short_shared_0V
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+.include ../models/comparator.lib
+.include ../models/es2jw.lib
+.include ../models/ldo.lib
+RCC12 c2_vin5 c_C12_m 0.005
+LCC12 c_C12_m c_C12_n 1e-09
+CC12 c_C12_n 0 1.6u
+RCC13 c2_rail5 c_C13_m 0.005
+LCC13 c_C13_m c_C13_n 1e-09
+CC13 c_C13_n 0 6.0u
+RCC14 c2_rail24 c_C14_m 0.005
+LCC14 c_C14_m c_C14_n 1e-09
+CC14 c_C14_n 0 1.3u
+CC19 c2_rail5 0 1e-07
+CC20 c2_fet_g c2_fet_d 3.3e-10
+CC24 c2_net__c24_pad1_ c2_net__q2_b_ 1e-09
+CC26 c2_line2 0 4.7e-10
+CC29 c2_rail5 0 1e-07
+CC30 c2_vref2 0 1e-07
+XD4 c2_data 0 SMBJ28_PES
+XD5 0 c2_fused SMDJ28_PES
+DD6 c2_net__d6_a_ c2_fet_d DSK110
+DD9 c2_net__d9_a_ c2_tx D1N4148
+XF2 c2_input c2_fused FUSEX params: r=0.025 i2t=2.332
+QQ2 c2_net__q2_c_pad2_ c2_net__q2_b_ c2_net__q2_e_ BCP53
+QQ4 c2_net__q2_b_ c2_net__q2_e_ c2_rail24 MMBT5401
+MQ6 c2_fet_d c2_fet_g 0 HL2310A_TYP
+RR1 c2_net__r1_pad1_ c2_rail24 1000
+RR12 c2_net__q2_e_ c2_rail24 33
+RR13 c2_fet_d c2_rail24 200000
+RR14 0 c2_tx 22000
+RR15 0 c2_net__q2_b_ 22000
+RR17 c2_net__c24_pad1_ c2_data 220
+RR2 c2_vin5 c2_net__r1_pad1_ 1000
+RR23 c2_rx c2_rail5 15000
+RR24 c2_line2 c2_rx 2e+06
+RR3 c2_net__r3_pad1_ c2_rail24 1000
+RR31 c2_tx c2_fet_g 10000
+RR32 c2_net__d9_a_ c2_fet_g 1000
+RR4 c2_vin5 c2_net__r3_pad1_ 1000
+RR46 c2_net__q2_c_pad2_ c2_net__r46_pad2_ 100
+RR47 c2_net__r46_pad2_ c2_net__r47_pad2_ 100
+RR48 c2_net__r47_pad2_ c2_net__r48_pad2_ 100
+RR49 c2_net__r48_pad2_ c2_net__r49_pad2_ 100
+RR5 c2_vref2 c2_rail5 100000
+RR50 c2_net__r49_pad2_ c2_data 100
+RR6 0 c2_vref2 18000
+RR7 c2_line2 c2_data 120000
+RR8 0 c2_line2 13000
+RU10 c2_data c2_net__d6_a_ 6
+XU3A c2_line2 c2_vref2 c2_rx c2_rail5 0 LINE_LM393
+XU3B c2_vref2 0 c2_unconnected__u3_out_b_pad7_ c2_rail5 0 LINE_LM393
+XU8 c2_vin5 c2_rail5 0 LINE_LR8352A
+VD8sense c2_fused c2_supply_diode_anode 0
+DD8 c2_supply_diode_anode c2_rail24 ES2JW_EST
+Rleak2_c2_data c2_data 0 1G
+Rleak2_c2_fet_d c2_fet_d 0 1G
+Rleak2_c2_fet_g c2_fet_g 0 1G
+Rleak2_c2_fused c2_fused 0 1G
+Rleak2_c2_input c2_input 0 1G
+Rleak2_c2_line2 c2_line2 0 1G
+Rleak2_c2_net__c24_pad1_ c2_net__c24_pad1_ 0 1G
+Rleak2_c2_net__d6_a_ c2_net__d6_a_ 0 1G
+Rleak2_c2_net__d9_a_ c2_net__d9_a_ 0 1G
+Rleak2_c2_net__q2_b_ c2_net__q2_b_ 0 1G
+Rleak2_c2_net__q2_c_pad2_ c2_net__q2_c_pad2_ 0 1G
+Rleak2_c2_net__q2_e_ c2_net__q2_e_ 0 1G
+Rleak2_c2_net__r1_pad1_ c2_net__r1_pad1_ 0 1G
+Rleak2_c2_net__r3_pad1_ c2_net__r3_pad1_ 0 1G
+Rleak2_c2_net__r46_pad2_ c2_net__r46_pad2_ 0 1G
+Rleak2_c2_net__r47_pad2_ c2_net__r47_pad2_ 0 1G
+Rleak2_c2_net__r48_pad2_ c2_net__r48_pad2_ 0 1G
+Rleak2_c2_net__r49_pad2_ c2_net__r49_pad2_ 0 1G
+Rleak2_c2_rail24 c2_rail24 0 1G
+Rleak2_c2_rail5 c2_rail5 0 1G
+Rleak2_c2_rx c2_rx 0 1G
+Rleak2_c2_tx c2_tx 0 1G
+Rleak2_c2_unconnected__u3_out_b_pad7_ c2_unconnected__u3_out_b_pad7_ 0 1G
+Rleak2_c2_vin5 c2_vin5 0 1G
+Rleak2_c2_vref2 c2_vref2 0 1G
+DU5H c2_rx c2_rail5 DCLAMP
+DU5L 0 c2_rx DCLAMP
+CU5I c2_rx 0 3p
+RU5Q c2_rail5 0 1.7k
+BU5O c2_tx 0 I=V(c2_rail5,0) > 2.25 ? (V(c2_tx,0)-min(1,max(0,(0)))*V(c2_rail5,0))/50 : 0
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP2 SUP2_s ret2 24
+BSUP2L SUP2_s SUP2_c I=min(6, max(-6, V(SUP2_s,SUP2_c)/0.01))
+RSUP2B SUP2_s SUP2_c 1k
+CSUP2 SUP2_c SUP2_e 0.001 IC=24
+RSUP2E SUP2_e ret2 0.03
+RSUP2O SUP2_c sup2 1m
+* cable 1 m, 1.5 mm2
+RCAB2P sup2 CAB2_Pm 0.0120667
+LCAB2P CAB2_Pm c2_input 3.25e-07
+RCAB2N ret2 CAB2_Nm 0.0120667
+LCAB2N CAB2_Nm 0 3.25e-07
+RCAB2D datac2 CAB2_Dm 0.0120667
+LCAB2D CAB2_Dm c2_data 3.25e-07
+CCAB2D c2_data 0 1e-10
+Rnodes2 datac2 ret2 5.7k
+Cnodes2 datac2 ret2 3n
+CC41 c4_fet_g c4_fet_d 3.3e-10
+CC42 c4_net__c42_pad1_ c4_net__q11_c_ 1e-09
+CC43 c4_line4 c4_ground 4.7e-10
+CC45 c4_rail5 c4_ground 1e-07
+CC46 c4_rail5 c4_ground 1e-07
+CC47 c4_vref4 c4_ground 1e-07
+RCC48 c4_rail24 c_C48_m 0.005
+LCC48 c_C48_m c_C48_n 1e-09
+CC48 c_C48_n c4_ground 1.3u
+RCC49 c4_vin5 c_C49_m 0.005
+LCC49 c_C49_m c_C49_n 1e-09
+CC49 c_C49_n c4_ground 1.6u
+RCC50 c4_rail5 c_C50_m 0.005
+LCC50 c_C50_m c_C50_n 1e-09
+CC50 c_C50_n c4_ground 6.0u
+XD17 c4_data c4_ground SMBJ28_PES
+DD18 c4_net__d18_a_ c4_fet_d DSK110
+DD19 c4_net__d19_a_ c4_tx D1N4148
+XD20 c4_ground c4_fused SMDJ28_PES
+XF4 c4_input c4_fused FUSEX params: r=0.025 i2t=2.332
+QQ11 c4_net__q11_c_ c4_net__q11_b_ c4_rail24 MMBT5401
+MQ12 c4_fet_d c4_fet_g c4_ground HL2310A_TYP
+QQ13 c4_net__q13_c_pad2_ c4_net__q11_c_ c4_net__q11_b_ BCP53
+RR100 c4_vin5 c4_net__r100_pad2_ 1000
+RR101 c4_net__r101_pad1_ c4_rail24 1000
+RR102 c4_vin5 c4_net__r101_pad1_ 1000
+RR80 c4_net__q13_c_pad2_ c4_net__r80_pad2_ 100
+RR81 c4_fet_d c4_rail24 200000
+RR82 c4_tx c4_fet_g 10000
+RR83 c4_net__r83_pad1_ c4_net__r83_pad2_ 100
+RR84 c4_net__c42_pad1_ c4_data 220
+RR85 c4_ground c4_net__q11_c_ 22000
+RR86 c4_ground c4_line4 13000
+RR87 c4_net__r87_pad1_ c4_data 100
+RR88 c4_line4 c4_data 120000
+RR89 c4_net__r80_pad2_ c4_net__r83_pad1_ 100
+RR90 c4_ground c4_tx 22000
+RR91 c4_net__r83_pad2_ c4_net__r87_pad1_ 100
+RR92 c4_net__q11_b_ c4_rail24 33
+RR93 c4_net__d19_a_ c4_fet_g 1000
+RR95 c4_rx c4_rail5 15000
+RR96 c4_line4 c4_rx 2e+06
+RR97 c4_vref4 c4_rail5 100000
+RR98 c4_ground c4_vref4 18000
+RR99 c4_net__r100_pad2_ c4_rail24 1000
+RU16 c4_data c4_net__d18_a_ 6
+XU18A c4_line4 c4_vref4 c4_rx c4_rail5 c4_ground LINE_LM393
+XU18B c4_vref4 c4_ground c4_unconnected__u18_out_b_pad7_ c4_rail5 c4_ground LINE_LM393
+XU19 c4_vin5 c4_rail5 c4_ground LINE_LR8352A
+VD21sense c4_fused c4_supply_diode_anode 0
+DD21 c4_supply_diode_anode c4_rail24 ES2JW_EST
+Rleak4_c4_data c4_data c4_ground 1G
+Rleak4_c4_fet_d c4_fet_d c4_ground 1G
+Rleak4_c4_fet_g c4_fet_g c4_ground 1G
+Rleak4_c4_fused c4_fused c4_ground 1G
+Rleak4_c4_input c4_input c4_ground 1G
+Rleak4_c4_line4 c4_line4 c4_ground 1G
+Rleak4_c4_net__c42_pad1_ c4_net__c42_pad1_ c4_ground 1G
+Rleak4_c4_net__d18_a_ c4_net__d18_a_ c4_ground 1G
+Rleak4_c4_net__d19_a_ c4_net__d19_a_ c4_ground 1G
+Rleak4_c4_net__q11_b_ c4_net__q11_b_ c4_ground 1G
+Rleak4_c4_net__q11_c_ c4_net__q11_c_ c4_ground 1G
+Rleak4_c4_net__q13_c_pad2_ c4_net__q13_c_pad2_ c4_ground 1G
+Rleak4_c4_net__r100_pad2_ c4_net__r100_pad2_ c4_ground 1G
+Rleak4_c4_net__r101_pad1_ c4_net__r101_pad1_ c4_ground 1G
+Rleak4_c4_net__r80_pad2_ c4_net__r80_pad2_ c4_ground 1G
+Rleak4_c4_net__r83_pad1_ c4_net__r83_pad1_ c4_ground 1G
+Rleak4_c4_net__r83_pad2_ c4_net__r83_pad2_ c4_ground 1G
+Rleak4_c4_net__r87_pad1_ c4_net__r87_pad1_ c4_ground 1G
+Rleak4_c4_rail24 c4_rail24 c4_ground 1G
+Rleak4_c4_rail5 c4_rail5 c4_ground 1G
+Rleak4_c4_rx c4_rx c4_ground 1G
+Rleak4_c4_tx c4_tx c4_ground 1G
+Rleak4_c4_unconnected__u18_out_b_pad7_ c4_unconnected__u18_out_b_pad7_ c4_ground 1G
+Rleak4_c4_vin5 c4_vin5 c4_ground 1G
+Rleak4_c4_vref4 c4_vref4 c4_ground 1G
+DU17H c4_rx c4_rail5 DCLAMP
+DU17L c4_ground c4_rx DCLAMP
+CU17I c4_rx c4_ground 3p
+RU17Q c4_rail5 c4_ground 1.7k
+BU17O c4_tx c4_ground I=V(c4_rail5,c4_ground) > 2.25 ? (V(c4_tx,c4_ground)-min(1,max(0,(V(drive4,c4_ground))))*V(c4_rail5,c4_ground))/50 : 0
+Vdrive4 drive4 c4_ground PWL(0 0 50u 0 50.1u 1)
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP4 SUP4_s ret4 24
+BSUP4L SUP4_s SUP4_c I=min(6, max(-6, V(SUP4_s,SUP4_c)/0.01))
+RSUP4B SUP4_s SUP4_c 1k
+CSUP4 SUP4_c SUP4_e 0.001 IC=24
+RSUP4E SUP4_e ret4 0.03
+RSUP4O SUP4_c sup4 1m
+* cable 1 m, 1.5 mm2
+RCAB4P sup4 CAB4_Pm 0.0120667
+LCAB4P CAB4_Pm c4_input 3.25e-07
+RCAB4N ret4 CAB4_Nm 0.0120667
+LCAB4N CAB4_Nm c4_ground 3.25e-07
+RCAB4D datac4 CAB4_Dm 0.0120667
+LCAB4D CAB4_Dm c4_data 3.25e-07
+CCAB4D c4_data c4_ground 1e-10
+Rnodes4 datac4 ret4 5.7k
+Cnodes4 datac4 ret4 3n
+Vretprobe c4_ground peer_hook 0
+Rreturn peer_hook 0 25m
+Vcross c2_data cross_probe 0
+SSHT cross_probe SHT_l SHT_ctl 0 SWSH
+LSHT SHT_l SHT_r 1e-08
+RSHT SHT_r c4_data 0.01
+VSHTctl SHT_ctl 0 PWL(0 0 0.0001 0 0.0001001 1)
+.model SWSH SW(Ron=1m Roff=1T Vt=0.5 Vh=-0.2)
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
+.tran 1e-07 0.0006 9.6e-05 5e-07
+.control
+set filetype=binary
+run
+write L2L4_H3_DATA_short_shared_0V.raw all
+quit
+.endc
+.end

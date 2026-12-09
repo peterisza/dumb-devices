@@ -1,0 +1,52 @@
+pulse:
+  target:
+    entity:
+      integration: dumb_devices
+      domain: switch
+  fields:
+    duration:
+      required: true
+      default: 0.5
+      selector:
+        number:
+          min: 0.001
+          max: 65.535
+          step: 0.001
+          unit_of_measurement: s
+          mode: box
+sequence:
+  target:
+    entity:
+      integration: dumb_devices
+      domain: switch
+  fields:
+    before:
+      required: true
+      default: 1
+      selector:
+        number:
+          min: 0
+          max: 65.535
+          step: 0.001
+          unit_of_measurement: s
+          mode: box
+    pulse:
+      required: true
+      default: 0.5
+      selector:
+        number:
+          min: 0
+          max: 65.535
+          step: 0.001
+          unit_of_measurement: s
+          mode: box
+    after:
+      required: true
+      default: 1
+      selector:
+        number:
+          min: 0
+          max: 65.535
+          step: 0.001
+          unit_of_measurement: s
+          mode: box

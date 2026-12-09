@@ -1,0 +1,54 @@
+(version 1)
+
+# U4's existing 3.50 mm pitch with 2.20 mm lands fixes this manufactured gap at 1.30 mm.
+# The 1.60 mm Unfused 24V net class continues to apply to all other copper pairs.
+(rule "U4 unfused terminal pad pitch"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U4' && B.Reference == 'U4' && ((A.Pad_Number == '1' && A.NetName == '24V_CONN' && B.Pad_Number == '2' && B.NetName == 'GND') || (A.Pad_Number == '2' && A.NetName == 'GND' && B.Pad_Number == '1' && B.NetName == '24V_CONN'))")
+    (constraint clearance (min 1.30mm)))
+
+# Restrict the front copper beneath each terminal section to that terminal's net.
+
+(rule "U4 terminal 1 - 24V_CONN only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 1') && A.NetName != '24V_CONN'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 2 - GND only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 2') && A.NetName != 'GND'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 3 - DATA only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 3') && A.NetName != 'DATA'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 4 - GND only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 4') && A.NetName != 'GND'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 5 - IN1 only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 5') && A.NetName != 'IN1'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 6 - IN2 only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 6') && A.NetName != 'IN2'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 7 - IN3 only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 7') && A.NetName != 'IN3'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+(rule "U4 terminal 8 - IN4 only"
+    (layer "F.Cu")
+    (condition "A.intersectsArea('U4 terminal 8') && A.NetName != 'IN4'")
+    (constraint disallow track via micro_via buried_via pad zone graphic))
+
+# Keep via annular rings clear of component lands, including on the same net.
+(rule "Via rings clear of pads"
+    (condition "(A.Type == 'Via' && B.Type == 'Pad') || (B.Type == 'Via' && A.Type == 'Pad')")
+    (constraint physical_clearance (min 0.025mm)))

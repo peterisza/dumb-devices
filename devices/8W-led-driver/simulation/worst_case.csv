@@ -1,0 +1,55 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+C6,18pF,|V| max,0.00836672,,V,,INFO,H1_short_lamp_terminals_typ,
+C7,18pF,|V| max,0.00836672,,V,,INFO,H1_short_lamp_terminals_typ,
+C8,10uF 50V,|V| max,25.7094,50,V,51.4,PASS,S1_bus_surge_-500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,10uF,|V| max,5.10682,,V,,INFO,H1_short_lamp_terminals_typ,10 uF on 5 V counted as 6 uF (DC bias)
+C10,10uF 50V,|V| max,55.8772,50,V,111.8,FAIL,S1_bus_surge_+500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C11,10uF 50V,|V| max,55.8772,50,V,111.8,FAIL,S1_bus_surge_+500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C15,100nF 50V,|V| max,5.18038,50,V,10.4,PASS,E1_esd_OUT_+8kV,
+C16,100nF 50V,|V| max,4.99998,50,V,10.0,PASS,H2_short_break_dead_low,
+C17,100nF 50V,|V| max,0.826227,50,V,1.7,PASS,H2_short_break_dead_low,
+C18,1nF,|V| max,1.06216,,V,,INFO,H1_short_lamp_terminals_typ,
+C19,1uF 50V,|V| max,55.792,50,V,111.6,FAIL,S1_bus_surge_+500V_loadon_pes,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+C20,330pF,|V| max,24.1078,,V,,INFO,H1_short_lamp_terminals_typ,
+C21,220pF,|V| max,5.60372,,V,,INFO,H1_short_lamp_terminals_typ,
+C23,2.2uF,|V| max,0.491807,,V,,INFO,H1_short_lamp_terminals_typ,
+C26,330pF,|V| max,28.7853,,V,,INFO,H1_short_lamp_terminals_typ,
+D1,5.0SMDJ28CA,Clamp |V| max,25.0323,,V,,INFO,H1_short_lamp_terminals_typ,
+D1,5.0SMDJ28CA,I peak,2.59217e-11,,A,,INFO,H1_short_lamp_terminals_typ,
+D1,5.0SMDJ28CA,Peak power (sqrt-t rating),11046.9,49356.1,W,22.4,PASS,S1_bus_surge_+500V_loadon_pes,"E = 164 mJ, eq. width 10.3 us"
+D2,1N4148WS,Forward I peak,0.00299231,,A,,INFO,H1_short_lamp_terminals_typ,
+D2,1N4148WS,Reverse V max,79.0455,100,V,79.0,PASS,S1_bus_surge_-500V_loadon_pes,
+D3,DSK110,Forward I peak,6.17004e-05,,A,,INFO,H1_short_lamp_terminals_typ,
+D3,DSK110,Forward I peak (pulse-scaled),5.62711,250,A,2.3,PASS,E1_esd_DATA_+8kV,IFSM 25 A at 8.3 ms scaled by equal I2t to 0.03 us width (max 10x)
+D3,DSK110,Reverse V max,84.1936,100,V,84.2,PASS,E1_esd_DATA_-8kV,
+D4,SMAJ26CA,Clamp |V| max,24.1704,,V,,INFO,H1_short_lamp_terminals_typ,
+D4,SMAJ26CA,I peak,2.65157e-11,,A,,INFO,H1_short_lamp_terminals_typ,
+D4,SMAJ26CA,Peak power (sqrt-t rating),1008.1,3767.57,W,26.8,PASS,S2_data_surge_-1kV_tx,"E = 16.5 mJ, eq. width 11.3 us"
+D5,SMAJ26CA,Clamp |V| max,34.7325,,V,,INFO,H1_short_lamp_terminals_typ,
+D5,SMAJ26CA,I peak,4.58551,,A,,INFO,H1_short_lamp_terminals_typ,
+D5,SMAJ26CA,Peak power (sqrt-t rating),1079.43,12649.1,W,8.5,PASS,E1_esd_OUT_+8kV,"E = 0.0485 mJ, eq. width 0.0 us"
+D8,1N4148WS,Forward I peak,0.0188753,,A,,INFO,H1_short_lamp_farend_typ,
+D8,1N4148WS,Forward I peak (pulse-scaled),5.99833,20,A,30.0,PASS,E1_esd_OUT_+8kV,IFSM 2 A at 0.001 ms scaled by equal I2t to 0.00 us width (max 10x)
+D8,1N4148WS,Reverse V max,23.9429,100,V,23.9,PASS,H4_out_to_0V,
+F2,1206T 3A63V,I2t in window,0.467192,1.5,A2s,31.1,PASS,S1_bus_surge_+500V_loadon_typ,limit = nominal melting I2t
+F2,1206T 3A63V,|I| peak,4.41422,,A,,INFO,H1_short_lamp_terminals_typ,
+F3,0466.750NRHF,I2t in window,0.0330245,0.0276,A2s,119.7,EXPECTED,H3_ledplus_to_0V,limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse)
+F3,0466.750NRHF,|I| peak,4.60988,,A,,INFO,H1_short_lamp_terminals_typ,
+LED4,KT-0603R,Forward I peak,1.0926e-07,,A,,INFO,H1_short_lamp_terminals_typ,
+Q1,MMBT3904-C20526,|Ic| peak,0.099616,0.2,A,49.8,PASS,H2_short_break_dead_low,
+Q1,MMBT3904-C20526,|Vce| max,4.99998,40,V,12.5,PASS,H2_short_break_dead_low,
+Q6,HL2310A,Id peak,2.83239,22.2836,A,12.7,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 2.84 A); IDM 10 A (10 us) scaled by equal I2t to 2.01 us width (max 3x)
+Q6,HL2310A,Tj rise (Zth est.),16.7453,90,K,18.6,PASS,S2_data_surge_+1kV_tx,"E = 0.267 mJ, Ppk = 96 W; case 60 degC assumed"
+Q6,HL2310A,Vds max,48.1023,60,V,80.2,PASS,S2_data_surge_+1kV_idle,
+Q6,HL2310A,Vgs max / min,6.16504,20,V,30.8,PASS,E1_esd_DATA_+8kV,+6.2 / -0.0 V
+Q7,HL2310A,Id peak,8.05354,10.5464,A,76.4,PASS,S3_lamp_surge_-500V_on,100 ns average (instantaneous 8.05 A); IDM 10 A (10 us) scaled by equal I2t to 8.99 us width (max 3x)
+Q7,HL2310A,Tj rise (Zth est.),85.156,90,K,94.6,PASS,H2_short_break_dead_low,"E = 7.29 mJ, Ppk = 283 W; case 60 degC assumed"
+Q7,HL2310A,Vds max,50.1643,60,V,83.6,PASS,E1_esd_OUT_+8kV,
+Q7,HL2310A,Vgs max / min,17.2933,20,V,86.5,PASS,H4_out_to_0V,+0.0 / -17.3 V
+U7,LR8352A-T50,VIN below 0 V,0.00253329,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
+U7,LR8352A-T50,VIN max,25.7094,50,V,51.4,PASS,S1_bus_surge_-500V_loadon_pes,
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254251,0.0003,A,84.8,EXC,S2_data_surge_+1kV_idle,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00131451,0.003,A,43.8,EXC,E1_esd_OUT_+8kV,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 1.313 mA to VDD pin 3 (RX)
+U8,PY32F002BF15P6TR,VDD max,5.18038,6,V,86.3,PASS,E1_esd_OUT_+8kV,
+U9,0603L005/48AR,|I| peak,6.16553e-05,,A,,INFO,H1_short_lamp_terminals_typ,PTC taken as 6 ohm (not tripping in this window)
+U9,0603L005/48AR,|V| max,31.9104,48,V,66.5,PASS,E1_esd_DATA_+8kV,Vmax applies in the tripped state

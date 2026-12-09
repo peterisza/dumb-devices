@@ -1,0 +1,129 @@
+* L4_S2_-1000V_idle
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+.include ../models/comparator.lib
+.include ../models/es2jw.lib
+.include ../models/ldo.lib
+CC41 c4_fet_g c4_fet_d 3.3e-10
+CC42 c4_net__c42_pad1_ c4_net__q11_c_ 1e-09
+CC43 c4_line4 0 4.7e-10
+CC45 c4_rail5 0 1e-07
+CC46 c4_rail5 0 1e-07
+CC47 c4_vref4 0 1e-07
+RCC48 c4_rail24 c_C48_m 0.005
+LCC48 c_C48_m c_C48_n 1e-09
+CC48 c_C48_n 0 1.3u
+RCC49 c4_vin5 c_C49_m 0.005
+LCC49 c_C49_m c_C49_n 1e-09
+CC49 c_C49_n 0 1.6u
+RCC50 c4_rail5 c_C50_m 0.005
+LCC50 c_C50_m c_C50_n 1e-09
+CC50 c_C50_n 0 6.0u
+XD17 c4_data 0 SMBJ28_PES
+DD18 c4_net__d18_a_ c4_fet_d DSK110
+DD19 c4_net__d19_a_ c4_tx D1N4148
+XD20 0 c4_fused SMDJ28_PES
+XF4 c4_input c4_fused FUSEX params: r=0.025 i2t=2.332
+QQ11 c4_net__q11_c_ c4_net__q11_b_ c4_rail24 MMBT5401
+MQ12 c4_fet_d c4_fet_g 0 HL2310A_TYP
+QQ13 c4_net__q13_c_pad2_ c4_net__q11_c_ c4_net__q11_b_ BCP53
+RR100 c4_vin5 c4_net__r100_pad2_ 1000
+RR101 c4_net__r101_pad1_ c4_rail24 1000
+RR102 c4_vin5 c4_net__r101_pad1_ 1000
+RR80 c4_net__q13_c_pad2_ c4_net__r80_pad2_ 100
+RR81 c4_fet_d c4_rail24 200000
+RR82 c4_tx c4_fet_g 10000
+RR83 c4_net__r83_pad1_ c4_net__r83_pad2_ 100
+RR84 c4_net__c42_pad1_ c4_data 220
+RR85 0 c4_net__q11_c_ 22000
+RR86 0 c4_line4 13000
+RR87 c4_net__r87_pad1_ c4_data 100
+RR88 c4_line4 c4_data 120000
+RR89 c4_net__r80_pad2_ c4_net__r83_pad1_ 100
+RR90 0 c4_tx 22000
+RR91 c4_net__r83_pad2_ c4_net__r87_pad1_ 100
+RR92 c4_net__q11_b_ c4_rail24 33
+RR93 c4_net__d19_a_ c4_fet_g 1000
+RR95 c4_rx c4_rail5 15000
+RR96 c4_line4 c4_rx 2e+06
+RR97 c4_vref4 c4_rail5 100000
+RR98 0 c4_vref4 18000
+RR99 c4_net__r100_pad2_ c4_rail24 1000
+RU16 c4_data c4_net__d18_a_ 6
+XU18A c4_line4 c4_vref4 c4_rx c4_rail5 0 LINE_LM393
+XU18B c4_vref4 0 c4_unconnected__u18_out_b_pad7_ c4_rail5 0 LINE_LM393
+XU19 c4_vin5 c4_rail5 0 LINE_LR8352A
+VD21sense c4_fused c4_supply_diode_anode 0
+DD21 c4_supply_diode_anode c4_rail24 ES2JW_EST
+Rleak4_c4_data c4_data 0 1G
+Rleak4_c4_fet_d c4_fet_d 0 1G
+Rleak4_c4_fet_g c4_fet_g 0 1G
+Rleak4_c4_fused c4_fused 0 1G
+Rleak4_c4_input c4_input 0 1G
+Rleak4_c4_line4 c4_line4 0 1G
+Rleak4_c4_net__c42_pad1_ c4_net__c42_pad1_ 0 1G
+Rleak4_c4_net__d18_a_ c4_net__d18_a_ 0 1G
+Rleak4_c4_net__d19_a_ c4_net__d19_a_ 0 1G
+Rleak4_c4_net__q11_b_ c4_net__q11_b_ 0 1G
+Rleak4_c4_net__q11_c_ c4_net__q11_c_ 0 1G
+Rleak4_c4_net__q13_c_pad2_ c4_net__q13_c_pad2_ 0 1G
+Rleak4_c4_net__r100_pad2_ c4_net__r100_pad2_ 0 1G
+Rleak4_c4_net__r101_pad1_ c4_net__r101_pad1_ 0 1G
+Rleak4_c4_net__r80_pad2_ c4_net__r80_pad2_ 0 1G
+Rleak4_c4_net__r83_pad1_ c4_net__r83_pad1_ 0 1G
+Rleak4_c4_net__r83_pad2_ c4_net__r83_pad2_ 0 1G
+Rleak4_c4_net__r87_pad1_ c4_net__r87_pad1_ 0 1G
+Rleak4_c4_rail24 c4_rail24 0 1G
+Rleak4_c4_rail5 c4_rail5 0 1G
+Rleak4_c4_rx c4_rx 0 1G
+Rleak4_c4_tx c4_tx 0 1G
+Rleak4_c4_unconnected__u18_out_b_pad7_ c4_unconnected__u18_out_b_pad7_ 0 1G
+Rleak4_c4_vin5 c4_vin5 0 1G
+Rleak4_c4_vref4 c4_vref4 0 1G
+DU17H c4_rx c4_rail5 DCLAMP
+DU17L 0 c4_rx DCLAMP
+CU17I c4_rx 0 3p
+RU17Q c4_rail5 0 1.7k
+BU17O c4_tx 0 I=V(c4_rail5,0) > 2.25 ? (V(c4_tx,0)-min(1,max(0,(0)))*V(c4_rail5,0))/50 : 0
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP4 SUP4_s ret4 24
+BSUP4L SUP4_s SUP4_c I=min(6, max(-6, V(SUP4_s,SUP4_c)/0.01))
+RSUP4B SUP4_s SUP4_c 1k
+CSUP4 SUP4_c SUP4_e 0.001 IC=24
+RSUP4E SUP4_e ret4 0.03
+RSUP4O SUP4_c sup4 1m
+* cable 1 m, 1.5 mm2
+RCAB4P sup4 CAB4_Pm 0.0120667
+LCAB4P CAB4_Pm c4_input 3.25e-07
+RCAB4N ret4 CAB4_Nm 0.0120667
+LCAB4N CAB4_Nm 0 3.25e-07
+RCAB4D datac4 CAB4_Dm 0.0120667
+LCAB4D CAB4_Dm c4_data 3.25e-07
+CCAB4D c4_data 0 1e-10
+Rnodes4 datac4 ret4 5.7k
+Cnodes4 datac4 ret4 3n
+* surge -1000 V 42ohm at 0.0001 s
+CSG SG_c 0 8e-06
+.ic v(SG_c)=-806.049
+RSG1 SG_x 0 35
+BSGrev SG_x 0 I=max(0,V(SG_x)/1.5)
+SSG SG_c SG_x SG_ctl 0 SWSG
+VSGctl SG_ctl 0 PWL(0 0 0.0001 0 0.000100001 1)
+RSG2 SG_x SG_y 0.696
+LSG SG_y SG_o 8.1e-06
+RSG3 SG_o 0 23
+CSGo SG_o 0 3.1e-08
+.model SWSG SW(Ron=1m Roff=1G Vt=0.5 Vh=0.1)
+VSGret 0 SG_g 0
+RSGk SG_o SG_k 40
+CSGk SG_k c4_data 0.5u
+RSGr SG_g 0 1m
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
+.tran 1e-09 0.0006 9.6e-05 5e-09
+.control
+set filetype=binary
+run
+write L4_S2_-1000V_idle.raw all
+quit
+.endc
+.end

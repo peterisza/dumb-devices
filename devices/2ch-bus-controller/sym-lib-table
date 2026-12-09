@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "EasyEDA")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/EasyEDA.kicad_sym")(options "")(descr "Bus controller components carried over from test-bus-controller"))
+  (lib (name "BusController_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_Connectors.kicad_sym")(options "")(descr "DORABO DB128V-5.08-6P-GN-S terminal block"))
+  (lib (name "BusController_MCU")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_MCU.kicad_sym")(options "")(descr "WCH CH32X035G8U6 QFN-28 microcontroller"))
+)

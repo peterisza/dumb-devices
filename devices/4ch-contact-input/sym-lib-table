@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Bus_Protection")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/Bus_Protection.kicad_sym")(options "")(descr "Bus protection components"))
+)

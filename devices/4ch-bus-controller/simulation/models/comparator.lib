@@ -1,0 +1,12 @@
+* LM393DR2G functional open-collector approximation for finite transient arcs.
+* Soft 4 mV decision and 150 mV power gating regularize the SPICE equations.
+* Input clamp parasitics and sink-current estimate are inherited from LM393H.
+* ngspice treats a node named gnd as global 0, even in a subcircuit.
+.subckt LINE_LM393 inp inn out vcc local_ref
+Bo out local_ref I=min(0.016,max(0,V(out,local_ref))/20)*0.25*(1+tanh((V(inn,local_ref)-V(inp,local_ref))/0.004))*(1+tanh((V(vcc,local_ref)-1.9)/0.15))
+Dsp local_ref inp DCLAMP
+Dsn local_ref inn DCLAMP
+Cp inp local_ref 2p
+Cn inn local_ref 2p
+Rq vcc local_ref 12k
+.ends LINE_LM393

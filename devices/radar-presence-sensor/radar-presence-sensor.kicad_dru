@@ -1,0 +1,14 @@
+(version 1)
+
+(rule "Unfused 24 V clearance"
+    (condition "A.NetName == '24V_CONN' || B.NetName == '24V_CONN'")
+    (constraint clearance (min 2.0mm)))
+
+# The fixed footprint land patterns need only these two pad-pair exceptions.
+(rule "U6 unfused terminal pad pitch"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U6' && B.Reference == 'U6' && ((A.Pad_Number == '1' && A.NetName == '24V_CONN' && B.Pad_Number == '2' && B.NetName == 'GND') || (A.Pad_Number == '2' && A.NetName == 'GND' && B.Pad_Number == '1' && B.NetName == '24V_CONN'))")
+    (constraint clearance (min 1.30mm)))
+
+(rule "F2 unfused fuse pad pitch"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'F2' && B.Reference == 'F2' && ((A.Pad_Number == '1' && A.NetName == '24V_CONN' && B.Pad_Number == '2' && B.NetName == 'VBUS') || (A.Pad_Number == '2' && A.NetName == 'VBUS' && B.Pad_Number == '1' && B.NetName == '24V_CONN'))")
+    (constraint clearance (min 1.71mm)))

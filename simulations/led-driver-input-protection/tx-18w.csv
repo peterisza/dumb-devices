@@ -1,0 +1,25 @@
+case,ref,part,quantity,value,limit,unit,ratio,verdict,note
+S2_data_surge_+1kV_idle,Q6,HL2310A,Vds max,48.09600389453672,60,V,0.8016000649089453,PASS,
+S2_data_surge_+1kV_idle,Q6,HL2310A,Vgs max / min,2.0027838622496095,20,V,0.10013919311248047,PASS,+2.0 / -0.1 V
+S2_data_surge_+1kV_idle,Q6,HL2310A,Id peak,2.4364067303564276,23.66497743720349,A,0.10295411169613775,PASS,100 ns average (instantaneous 2.44 A); IDM 10 A (10 us) scaled by equal I2t to 1.79 us width (max 3x)
+S2_data_surge_+1kV_idle,Q6,HL2310A,Tj rise (Zth est.),14.292575960576112,90.0,K,0.1588063995619568,PASS,"E = 0.204 mJ, Ppk = 89 W; case 60 degC assumed"
+S2_data_surge_+1kV_tx,Q6,HL2310A,Vds max,0.7099624618609542,60,V,0.011832707697682571,PASS,
+S2_data_surge_+1kV_tx,Q6,HL2310A,Vgs max / min,5.406386157870446,20,V,0.2703193078935223,PASS,+5.4 / +4.9 V
+S2_data_surge_+1kV_tx,Q6,HL2310A,Id peak,7.388379567237952,10.0,A,0.7388379567237953,PASS,100 ns average (instantaneous 7.39 A); IDM 10 A (10 us) scaled by equal I2t to 15.6 us width (max 3x)
+S2_data_surge_+1kV_tx,Q6,HL2310A,Tj rise (Zth est.),1.8644441599469412,90.0,K,0.02071604622163268,PASS,"E = 0.0825 mJ, Ppk = 5 W; case 60 degC assumed"
+S2_data_surge_-1kV_idle,Q6,HL2310A,Vds max,33.821566591022155,60,V,0.5636927765170359,PASS,
+S2_data_surge_-1kV_idle,Q6,HL2310A,Vgs max / min,1.8011859733279156,20,V,0.09005929866639578,PASS,+1.2 / -1.8 V
+S2_data_surge_-1kV_idle,Q6,HL2310A,Id peak,1.1903639165757608e-05,30.0,A,3.9678797219192025e-07,PASS,100 ns average (instantaneous 1.25e-05 A); IDM 10 A (10 us) scaled by equal I2t to 0.544 us width (max 3x)
+S2_data_surge_-1kV_idle,Q6,HL2310A,Tj rise (Zth est.),1.582900494931872e-05,90.0,K,1.75877832770208e-07,PASS,"E = 2.14e-07 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_-1kV_tx,Q6,HL2310A,Vds max,0.13496985812060147,60,V,0.002249497635343358,PASS,
+S2_data_surge_-1kV_tx,Q6,HL2310A,Vgs max / min,5.01368470907968,20,V,0.250684235453984,PASS,+5.0 / +5.0 V
+S2_data_surge_-1kV_tx,Q6,HL2310A,Id peak,1.3999120321342184,10.0,A,0.13999120321342184,PASS,100 ns average (instantaneous 1.4 A); IDM 10 A (10 us) scaled by equal I2t to 106 us width (max 3x)
+S2_data_surge_-1kV_tx,Q6,HL2310A,Tj rise (Zth est.),0.1820880567247699,90.0,K,0.002023200630275221,PASS,"E = 0.0201 mJ, Ppk = 0 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc3.8,Q6,HL2310A,Vds max,24.750716947287295,60,V,0.4125119491214549,PASS,
+M2_data_to_24V_tx_ptc3.8,Q6,HL2310A,Vgs max / min,5.333348980259549,20,V,0.26666744901297745,PASS,+5.3 / +0.0 V
+M2_data_to_24V_tx_ptc3.8,Q6,HL2310A,Id peak,5.856760311819217,10.0,A,0.5856760311819217,PASS,100 ns average (instantaneous 5.86 A); IDM 10 A (10 us) scaled by equal I2t to 51.4 us width (max 3x)
+M2_data_to_24V_tx_ptc3.8,Q6,HL2310A,Tj rise (Zth est.),9.991615828401073,90.0,K,0.11101795364890081,PASS,"E = 0.278 mJ, Ppk = 40 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc30,Q6,HL2310A,Vds max,23.989829261035926,60,V,0.3998304876839321,PASS,
+M2_data_to_24V_tx_ptc30,Q6,HL2310A,Vgs max / min,5.0426766137642325,20,V,0.2521338306882116,PASS,+5.0 / +0.0 V
+M2_data_to_24V_tx_ptc30,Q6,HL2310A,Id peak,0.8087933607145319,10.0,A,0.08087933607145319,PASS,100 ns average (instantaneous 0.827 A); IDM 10 A (10 us) scaled by equal I2t to 48.7 us width (max 3x)
+M2_data_to_24V_tx_ptc30,Q6,HL2310A,Tj rise (Zth est.),0.9323160891249545,90.0,K,0.010359067656943938,PASS,"E = 0.0171 mJ, Ppk = 5 W; case 60 degC assumed"

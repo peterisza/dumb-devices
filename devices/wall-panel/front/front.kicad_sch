@@ -1,0 +1,1684 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "72b4fe10-c37b-47e3-8892-04d4f99857e8")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Connector_Generic:Conn_01x10"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x10"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x10_1_1"
+				(rectangle
+					(start -1.27 11.43)
+					(end 1.27 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -12.573)
+					(end 0 -12.827)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x10")
+		(at 92.71 83.82 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6cafd91-0461-4736-8f02-ffbbc314cacb")
+		(property "Reference" "U1"
+			(at 84.074 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HX PM2.54-1x10P TP H8.5-ZQ"
+			(at 86.614 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "WallPanel_Connectors:Hanxia_PM2.54_1x10_SMD_TypeA"
+			(at 92.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C48641757.pdf"
+			(at 92.71 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10-pin female SMT socket, 2.54 mm pitch, type A"
+			(at 92.71 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia"
+			(at 92.71 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX PM2.54-1x10P TP H8.5-ZQ"
+			(at 92.71 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48641757"
+			(at 92.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ffe279ca-c9b9-440a-bca7-c93e86c25beb")
+		)
+		(pin "6"
+			(uuid "8d8d225f-cb99-4c22-95c8-cd2d2d857d46")
+		)
+		(pin "7"
+			(uuid "722b61c5-8a1d-4db0-8f1d-3489b26f0997")
+		)
+		(pin "4"
+			(uuid "d1752ff2-bd35-48fc-abec-274e669aff05")
+		)
+		(pin "1"
+			(uuid "38e6dedd-c365-4b33-9f26-bcb2d69cd7d9")
+		)
+		(pin "2"
+			(uuid "51cc47bc-0e14-4b79-a93c-d2d3f4e2379f")
+		)
+		(pin "3"
+			(uuid "07b053bd-bef0-4ad9-9bbe-59ad9c37de78")
+		)
+		(pin "9"
+			(uuid "fa03e234-251a-441d-be40-8081ff4b4be6")
+		)
+		(pin "8"
+			(uuid "f8554033-92df-44d3-9530-4116c9dc5e57")
+		)
+		(pin "10"
+			(uuid "8da84c9c-3669-4bb6-8e19-3a7cd54b4848")
+		)
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x10")
+		(at 175.26 83.82 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee0f753a-1788-4505-9f0a-434c1f8bd4df")
+		(property "Reference" "U2"
+			(at 166.624 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HX PM2.54-1x10P TP H8.5-ZQ"
+			(at 169.164 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "WallPanel_Connectors:Hanxia_PM2.54_1x10_SMD_TypeA"
+			(at 175.26 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C48641757.pdf"
+			(at 175.26 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10-pin female SMT socket, 2.54 mm pitch, type A"
+			(at 175.26 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia"
+			(at 175.26 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX PM2.54-1x10P TP H8.5-ZQ"
+			(at 175.26 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48641757"
+			(at 175.26 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "3715f293-ab33-4672-8d9d-766d072e7b16")
+		)
+		(pin "6"
+			(uuid "b952ab0b-0f59-42c2-b35a-8fab0491e4d0")
+		)
+		(pin "7"
+			(uuid "67fde094-8580-42bb-882e-bcb62bffbd5c")
+		)
+		(pin "4"
+			(uuid "079daa1e-2418-419e-b8b0-6a70ae09ed13")
+		)
+		(pin "1"
+			(uuid "1dcec3b5-c172-42b3-babb-3a0cc7948b5b")
+		)
+		(pin "2"
+			(uuid "807f42ef-f319-4f50-a84c-ad278ce91ef4")
+		)
+		(pin "3"
+			(uuid "25d3cabf-2f2a-4012-82b2-26cebf9d9de6")
+		)
+		(pin "9"
+			(uuid "cfd0077d-ba21-4d04-8faa-a665f435fad2")
+		)
+		(pin "8"
+			(uuid "7ae9f4cc-b270-4abc-95d0-501f68e3d2ce")
+		)
+		(pin "10"
+			(uuid "f08ac329-f283-49f6-81d0-df0a9879012b")
+		)
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 97.79 73.66) (xy 104.14 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b569d059-35f8-4d8f-a33d-6113b204e628")
+	)
+	(label "CS1"
+		(at 104.14 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44bb1e5a-33ff-4267-8d24-6b5ecb4db601")
+	)
+	(wire
+		(pts
+			(xy 97.79 76.20) (xy 109.22 76.20)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17f224d8-c8c4-4c2a-9bab-f87eefdeedde")
+	)
+	(label "CS0"
+		(at 104.14 76.20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8677b0d3-8c58-4857-8eee-eb4cb12d71ca")
+	)
+	(wire
+		(pts
+			(xy 97.79 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5cc19de-7da5-4b8f-857d-f615a991bae7")
+	)
+	(label "CS1"
+		(at 104.14 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0eb1bcba-5b06-439d-aff4-7248cac1c3eb")
+	)
+	(wire
+		(pts
+			(xy 97.79 81.28) (xy 109.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a54470-c4bb-4844-a137-a1acf8ca808b")
+	)
+	(label "CS2"
+		(at 104.14 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d9952e6-6a9a-4779-b0dc-4761555a70ca")
+	)
+	(wire
+		(pts
+			(xy 97.79 83.82) (xy 109.22 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758a366c-c236-43fa-a9ab-003cddc8df12")
+	)
+	(label "CS3"
+		(at 104.14 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e7e6a2d-4ff8-46c6-a3d7-39d6d9c09145")
+	)
+	(wire
+		(pts
+			(xy 97.79 86.36) (xy 109.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "261f2a8a-ddb5-406a-bd61-0bc47d176373")
+	)
+	(label "CS4"
+		(at 104.14 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5a8995d-ed3c-4087-abd2-411925cc85bc")
+	)
+	(wire
+		(pts
+			(xy 97.79 88.90) (xy 109.22 88.90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a588d0-e57c-4672-91a7-96d5d51b169d")
+	)
+	(label "CS5"
+		(at 104.14 88.90 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "821451d5-4427-4b14-8778-95969bd6dae3")
+	)
+	(wire
+		(pts
+			(xy 97.79 91.44) (xy 109.22 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "074059c9-eb6b-4ee9-9a37-5018ef371dff")
+	)
+	(label "CS6"
+		(at 104.14 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "399db41f-4dd8-4947-b959-d08e0f0085c1")
+	)
+	(wire
+		(pts
+			(xy 97.79 93.98) (xy 109.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8435e9fc-2d03-4386-84d3-277a1584ee3b")
+	)
+	(label "CS7"
+		(at 104.14 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e0c2e12-eb34-42a5-8463-3a8966007c3b")
+	)
+	(wire
+		(pts
+			(xy 97.79 96.52) (xy 104.14 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785c2edd-2815-4ec6-bebb-e18c6438f2d4")
+	)
+	(label "CS6"
+		(at 104.14 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7460e90a-d4d0-465c-a7ca-199d72caadee")
+	)
+	(wire
+		(pts
+			(xy 180.34 73.66) (xy 186.69 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81dacb8f-82ea-48e1-9c43-63848e651a3d")
+	)
+	(label "CS9"
+		(at 186.69 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43a89eed-126a-4406-bc33-73f9ae9534b4")
+	)
+	(wire
+		(pts
+			(xy 180.34 76.20) (xy 191.77 76.20)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e0be9ee-9a57-46c0-bbaf-84a003c06d33")
+	)
+	(label "CS8"
+		(at 186.69 76.20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "551c08e2-eb66-4414-9a7e-b9af8198fa6b")
+	)
+	(wire
+		(pts
+			(xy 180.34 78.74) (xy 191.77 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "156858be-ea90-4424-88df-ad24a9f74990")
+	)
+	(label "CS9"
+		(at 186.69 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8c93bac-2862-4841-b877-3215cff42cd1")
+	)
+	(wire
+		(pts
+			(xy 180.34 81.28) (xy 191.77 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "243896d3-774a-4610-ae6d-7537e191226a")
+	)
+	(label "CS10"
+		(at 186.69 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f20f1f0c-5efe-4fa9-a740-4ab08d36d1d6")
+	)
+	(wire
+		(pts
+			(xy 180.34 83.82) (xy 191.77 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8d87490-75ce-4ffd-a572-9378c678a9fc")
+	)
+	(label "CS11"
+		(at 186.69 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b1d7d63-7d3c-4c76-9bef-de27a87925b6")
+	)
+	(wire
+		(pts
+			(xy 180.34 86.36) (xy 191.77 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1b5386f-7b43-449f-86d8-44d7e28c8e8d")
+	)
+	(label "CS12"
+		(at 186.69 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd8d98f7-d89c-4848-9f57-af3382dea9c6")
+	)
+	(wire
+		(pts
+			(xy 180.34 88.90) (xy 191.77 88.90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cf39abb-e1e8-4d17-a9e9-9a00e80d97f1")
+	)
+	(label "CS13"
+		(at 186.69 88.90 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0976895d-0c08-4ab0-a4b3-42a7345a291f")
+	)
+	(wire
+		(pts
+			(xy 180.34 91.44) (xy 191.77 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "266674a7-dea5-464d-a59b-91f27347d9ac")
+	)
+	(label "CS14"
+		(at 186.69 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6d5d73e-e692-47d5-b133-3978e6144b82")
+	)
+	(wire
+		(pts
+			(xy 180.34 93.98) (xy 191.77 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f881c68-abdb-4d4e-982f-54bc29156348")
+	)
+	(label "CS15"
+		(at 186.69 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6aaea407-e03b-4b36-a332-3d47df63a156")
+	)
+	(wire
+		(pts
+			(xy 180.34 96.52) (xy 186.69 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d36db982-48a8-4e4d-97d2-9117a3705777")
+	)
+	(label "CS14"
+		(at 186.69 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b80a044-6072-4b0a-a67a-d3a4fb7cbd80")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 76.20 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "306ddb5b-5cd3-4cda-89c3-52e6dcc420af")
+		(property "Reference" "TP1"
+			(at 104.14 76.20 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 76.20 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "92b12645-dc72-495d-b298-964a144013e9"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1b5fc139-cde3-4685-83a1-03c515e6915a")
+		(property "Reference" "TP2"
+			(at 104.14 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "e310689f-75d5-47d7-980f-c1f1616eef57"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP2") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e71d6c19-cd99-415a-82cd-6a212452aa66")
+		(property "Reference" "TP3"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4f3ad148-4c46-44ab-aa78-7fd4e853c1f7"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP3") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 83.82 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0163001b-5f33-480c-a3f1-4373460673c3")
+		(property "Reference" "TP4"
+			(at 104.14 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "e9017617-8dc6-4909-b032-76df4cda869b"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP4") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "aaed59ae-1106-4e8b-bc59-7fdeb556781c")
+		(property "Reference" "TP5"
+			(at 104.14 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "27276f08-27f2-47a0-8ead-e0e62b274af9"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP5") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 88.90 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "20f377ff-983b-4e92-bca9-7414e8829da5")
+		(property "Reference" "TP6"
+			(at 104.14 88.90 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 88.90 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "471f5c2b-cd5f-4d72-86ac-b11136651246"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP6") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "da8ac1ad-3c1e-408a-a5dd-556643ed5c10")
+		(property "Reference" "TP7"
+			(at 104.14 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "934c7ac1-5d9e-426f-afa1-d642f84c4719"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP7") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 93.98 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "df011d2f-b5e6-4089-944d-ea7a603d94be")
+		(property "Reference" "TP8"
+			(at 104.14 93.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 104.14 93.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4d25d117-6b96-4a4f-9fb6-5e81369e5245"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP8") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 76.20 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f08c7fd5-2f6a-48fa-9507-6534e185f022")
+		(property "Reference" "TP9"
+			(at 186.69 76.20 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 76.20 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "24be23c9-441f-4201-8d2b-7183cbe8315f"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP9") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6db32327-0d7e-45d1-8b82-63bab1508c11")
+		(property "Reference" "TP10"
+			(at 186.69 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "c797ff65-2ea2-4d54-9e57-864cd2a8a7c0"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP10") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9e0f28cf-b040-41e8-9eec-be7825936a9f")
+		(property "Reference" "TP11"
+			(at 186.69 81.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 81.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "6d804241-34c7-4855-b865-e3a58cebe9cf"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP11") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 83.82 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f619004e-24d3-416c-94b4-ccc39dcd29f4")
+		(property "Reference" "TP12"
+			(at 186.69 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ab219341-9d67-40df-824a-2db6ad39135c"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP12") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "31c4f60e-e52f-41ef-b5f7-4cabb369bd24")
+		(property "Reference" "TP13"
+			(at 186.69 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d379343b-fd52-40de-a6be-b03a43d5125a"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP13") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 88.90 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e8450d67-e421-4129-a9dd-f0847d493058")
+		(property "Reference" "TP14"
+			(at 186.69 88.90 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 88.90 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "502634b6-1ff4-449c-8a80-5de037213c85"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP14") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3c7eadfd-5b78-4bb3-82ee-83b56e57a990")
+		(property "Reference" "TP15"
+			(at 186.69 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "151e268f-7415-4236-9b9f-7e944ebaef82"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP15") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 93.98 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "edd701e4-3f8c-49e5-a6e1-2a81f0f2ef1c")
+		(property "Reference" "TP16"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "Electrode"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "dda40fe7-e582-4bc7-b837-d8eecafc6bd6"))
+		(instances
+			(project "front"
+				(path "/72b4fe10-c37b-47e3-8892-04d4f99857e8" (reference "TP16") (unit 1))
+			)
+		)
+	)
+	(text "Front touch electrodes"
+		(at 88.9 62.23 0)
+		(effects (font (size 2.0 2.0)) (justify left))
+		(uuid "9dda5e63-6472-4a9a-a697-91cc058fae70")
+	)
+	(text "U1 mates with main U5"
+		(at 87.63 66.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "278abd66-b39a-4baa-83b4-f57fb29edf9b")
+	)
+	(text "U2 mates with main U4"
+		(at 170.18 66.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "f98324e8-6c7f-4ddc-84a2-260d99dbc357")
+	)
+	(text "TP1–TP16 are the etched F.Cu electrodes."
+		(at 88.9 104.14 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "d9cc1dc5-ce06-4fef-a088-a24659faefda")
+	)
+	(text "Column order from the room, top to bottom"
+		(at 88.9 109.22 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "2bd48220-e033-436f-b1d8-ee02c5c6d577")
+	)
+	(text "1    CS0 / CS2 / CS4 / CS6\n2    CS1 / CS3 / CS5 / CS7\n3    CS8 / CS10 / CS12 / CS14\n4    CS9 / CS11 / CS13 / CS15"
+		(at 88.9 116.84 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "3fd6b7dc-2fb7-4cbc-aa9f-ee192f418d1c")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

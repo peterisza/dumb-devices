@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>24 V open-collector transmission line</title>
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>Open-collector line</h1>
+        <p class="sub" id="page-sub">3×1.5 mm² PVC · DATA + 0 V · 18/23 mA pull-up to 24 V · 10 kbaud</p>
+        <nav class="tabs" aria-label="Pages">
+          <button type="button" id="tab-scope" class="tab on">Scope</button>
+          <button type="button" id="tab-sweep" class="tab">Length sweep</button>
+          <button type="button" id="tab-clock" class="tab">Clock sweep</button>
+          <button type="button" id="tab-pd" class="tab">Pull-down sweep</button>
+          <button type="button" id="tab-pu" class="tab">Pull-up sweep</button>
+          <button type="button" id="tab-slew" class="tab">Slew sweep</button>
+          <button type="button" id="tab-ptc" class="tab">PTC sweep</button>
+          <button type="button" id="tab-ser" class="tab">Series sweep</button>
+          <button type="button" id="tab-vol" class="tab">Ground offset sweep</button>
+          <button type="button" id="tab-offs" class="tab">Offset sweep</button>
+          <button type="button" id="tab-noise" class="tab">Noise sweep</button>
+          <button type="button" id="tab-taps" class="tab">Tap sweep</button>
+          <button type="button" id="tab-scan" class="tab">Scan</button>
+        </nav>
+      </div>
+      <div class="top-status">
+        <span id="run-status">Ready</span>
+        <button type="button" id="btn-run">Run</button>
+      </div>
+    </header>
+
+    <main id="page-scope" class="layout">
+      <section class="col controls">
+        <div id="schematic" class="schematic" aria-label="Cable schematic"></div>
+
+        <div class="row-2">
+          <label>
+            Controller
+            <span class="unit-field">
+              <input id="pos-ctl" type="number" min="0" step="1" />
+              <span>m</span>
+            </span>
+          </label>
+          <label>
+            Device
+            <span class="unit-field">
+              <input id="pos-dev" type="number" min="0" step="1" />
+              <span>m</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="row-2">
+          <label>
+            Cable
+            <select id="cable-preset">
+              <option value="pvc-1.5">3×1.5 mm² PVC</option>
+              <option value="pvc-0.75">3×0.75 mm² PVC</option>
+              <option value="pvc-2.5">3×2.5 mm² PVC</option>
+              <option value="pe-0.75">3×0.75 mm² PE</option>
+              <option value="custom" hidden>Custom</option>
+            </select>
+          </label>
+          <label>
+            Length
+            <span class="unit-field">
+              <input id="length" type="number" min="10" step="10" />
+              <span>m</span>
+            </span>
+          </label>
+        </div>
+
+        <fieldset class="seg">
+          <legend>Simulation</legend>
+          <div class="toggle" role="radiogroup" aria-label="Model">
+            <label><input type="radio" name="mode" value="simple" checked /> Simple (RC, no L)</label>
+            <label><input type="radio" name="mode" value="reflections" /> Reflections (RLC)</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="seg">
+          <legend>Transmitter</legend>
+          <div class="toggle" role="radiogroup" aria-label="Transmitter">
+            <label><input type="radio" name="tx" value="controller" checked /> Controller</label>
+            <label><input type="radio" name="tx" value="device" /> Device</label>
+          </div>
+          <p class="hint">Open-collector: <strong>0</strong> pulls DATA to 0 V, <strong>1</strong> releases the line. Duty cycle is how long a 0 keeps the transistor on; then it releases. 100% is a full-width 0. The pull-up stays at the controller and uses the current set below.</p>
+        </fieldset>
+
+        <label>
+          Bit sequence
+          <input id="bits" type="text" spellcheck="false" autocomplete="off" />
+        </label>
+
+        <div class="row-2">
+          <label>
+            Baud
+            <input id="baud" type="number" min="100" step="100" />
+          </label>
+          <label>
+            Duty cycle
+            <span class="unit-field">
+              <input id="duty" type="number" min="1" max="100" step="1" />
+              <span>%</span>
+            </span>
+          </label>
+        </div>
+        <label class="check">
+          <input id="discharged" type="checkbox" />
+          Start at 0 V
+        </label>
+
+        <details class="detect-panel" open>
+          <summary>UART detection test</summary>
+          <p class="detect-algo" id="detect-algo"></p>
+          <div class="row-2">
+            <label>
+              Clock error
+              <span class="unit-field">
+                <input id="clock-err" type="number" min="0" step="0.1" />
+                <span>±%</span>
+              </span>
+              <span class="hint">Each frame is +this or −this</span>
+            </label>
+            <label>
+              UART mid
+              <span class="unit-field">
+                <input id="uart-mid" type="number" min="1" step="0.5" />
+                <span>V</span>
+              </span>
+              <span class="hint">DATA voltage at pin VDD/2</span>
+            </label>
+          </div>
+          <label class="check">
+            <input id="uart-hyst" type="checkbox" checked />
+            Schmitt hysteresis
+          </label>
+          <div class="toggle" role="radiogroup" aria-label="Schmitt window">
+            <label><input type="radio" name="hystmode" value="nominal" checked /> 0.3 / 0.7 × VCC</label>
+            <label><input type="radio" name="hystmode" value="worst" /> Worst case 0.26 / 0.79 × VCC</label>
+            <label><input type="radio" name="hystmode" value="custom" /> Custom thresholds</label>
+          </div>
+          <div class="row-2">
+            <label>
+              Falling
+              <span class="unit-field">
+                <input id="hyst-vil" type="number" step="0.1" value="5.1" />
+                <span>V</span>
+              </span>
+              <span class="hint">0 when DATA falls through this</span>
+            </label>
+            <label>
+              Rising
+              <span class="unit-field">
+                <input id="hyst-vih" type="number" step="0.1" value="11.9" />
+                <span>V</span>
+              </span>
+              <span class="hint">1 when DATA rises through this</span>
+            </label>
+          </div>
+          <p class="hint">On: 0 below the falling threshold and 1 above the rising threshold. 0.3 / 0.7 is the original window. Worst case is 0.26×VCC and 0.79×VCC. Custom sets those two thresholds in DATA volts; they stay put when the UART mid changes. If falling is above rising, the lower number is the fall. Off: one threshold at the UART mid. The detection test and every sweep use this.</p>
+          <label class="check">
+            <input id="uart-py32" type="checkbox" checked />
+            PY32 UART
+          </label>
+          <p class="hint">On: 16× sample clock with a random phase, start-bit checks, and a 3-sample majority. Off: one sample in the middle of each bit, locked to the falling edge. The detection test and every sweep use this.</p>
+          <label>
+            Noise RMS
+            <span class="unit-field">
+              <input id="noise" type="number" min="0" step="1" />
+              <span>mV</span>
+            </span>
+            <span class="hint">Added to the simulated traces (visible on the scope). Every simulation replays the same noise sequence.</span>
+          </label>
+          <button type="button" id="btn-detect">Run detection test</button>
+          <p class="hint">Each case is decoded as UART 8N1. The GPIO / UART overlay is drawn on the scope. Payloads are 1–63 bytes. Click a result row to open that frame.</p>
+        </details>
+
+        <section class="advanced">
+          <h2 class="adv-title">Cable and circuit</h2>
+          <div class="adv-grid">
+            <label>Loop R <span class="unit-field"><input id="r-km" type="number" min="0" step="0.1" /><span>Ω/km</span></span></label>
+            <label>Loop L <span class="unit-field"><input id="l-uhm" type="number" min="0" step="0.01" /><span>µH/m</span></span></label>
+            <label>C′ <span class="unit-field"><input id="c-pfm" type="number" min="1" step="1" /><span>pF/m</span></span></label>
+            <label>tan δ <span class="unit-field"><input id="tan-d" type="number" min="0" step="0.001" /><span></span></span></label>
+            <label>Supply <span class="unit-field"><input id="vsup" type="number" min="1" step="1" /><span>V</span></span></label>
+            <label>Rail offset min <span class="unit-field"><input id="vsup-off-min" type="number" step="0.1" /><span>V</span></span></label>
+            <label>Rail offset max <span class="unit-field"><input id="vsup-off-max" type="number" step="0.1" /><span>V</span></span></label>
+            <label>R<sub>in</sub> <span class="unit-field"><input id="rin" type="number" min="1000" step="1000" /><span>Ω</span></span></label>
+            <label>Bus taps <span class="unit-field"><input id="tap-n" type="number" min="0" step="1" /><span></span></span></label>
+            <label>Tap R <span class="unit-field"><input id="tap-r" type="number" min="1000" step="1000" /><span>Ω</span></span></label>
+            <label class="check adv-check">
+              <input id="tap-drive" type="checkbox" />
+              Tap drive
+            </label>
+            <label>Tap V<sub>hi</sub> <span class="unit-field"><input id="tap-vhi" type="number" step="0.1" /><span>V</span></span></label>
+            <label>Tap V<sub>lo</sub> <span class="unit-field"><input id="tap-vlo" type="number" step="0.1" /><span>V</span></span></label>
+            <label>Tap f <span class="unit-field"><input id="tap-hz" type="number" min="0" step="100" /><span>Hz</span></span></label>
+            <label>Tap duty <span class="unit-field"><input id="tap-duty" type="number" min="0" max="100" step="5" /><span>%</span></span></label>
+            <label>C<sub>pin</sub> <span class="unit-field"><input id="cpin" type="number" min="0" step="10" /><span>pF</span></span></label>
+            <label class="check adv-check" title="120 kΩ / 51 kΩ on the receiving pin. The pin voltage is a 35.8 kΩ × C low-pass, drawn referred back to DATA.">
+              <input id="rx-filter" type="checkbox" checked />
+              RX filter
+            </label>
+            <label title="Capacitance across the RX pin. 220 pF with 35.8 kΩ is about 7.9 µs.">RX C <span class="unit-field"><input id="rx-c" type="number" min="0" step="10" /><span>pF</span></span></label>
+            <label>Segments <span class="unit-field"><input id="segments" type="number" readonly /><span>auto</span></span></label>
+          </div>
+          <p class="adv-sub">Transmitter</p>
+          <div class="adv-grid">
+            <label>V<sub>th</sub> 25 °C <span class="unit-field"><input id="vth25" type="number" min="0.5" max="2.5" step="0.1" /><span>V</span></span></label>
+            <label>T device <span class="unit-field"><input id="t-node" type="number" min="-40" max="85" step="1" /><span>°C</span></span></label>
+            <label>V<sub>CC</sub> <span class="unit-field"><input id="vcc" type="number" min="3" max="6" step="0.1" /><span>V</span></span></label>
+            <label>RC tol <span class="unit-field"><input id="rc-tol" type="number" min="0.5" max="1.5" step="0.01" /><span></span></span></label>
+            <label>C<sub>rss</sub> k <span class="unit-field"><input id="crss-k" type="number" min="0.4" max="2" step="0.05" /><span></span></span></label>
+            <label>C<sub>gs</sub> k <span class="unit-field"><input id="cgs-k" type="number" min="0.4" max="2" step="0.05" /><span></span></span></label>
+            <label>R<sub>PTC</sub> <span class="unit-field"><input id="rptc" type="number" min="0" step="0.1" /><span>Ω</span></span></label>
+            <label class="check adv-check" title="220 kΩ from the device's local rail to the drain. An idle drain climbs toward that rail, so the next fall starts later.">
+              <input id="keep-alive" type="checkbox" checked />
+              Keep-alive
+            </label>
+            <label title="DATA diode leakage at 25 °C. 0.1 µA matches SPICE. 0 µA gives the longest extra delay.">I leak 25 °C <span class="unit-field"><input id="ileak" type="number" min="0" step="0.01" value="0.1" /><span>µA</span></span></label>
+          </div>
+          <p class="adv-sub">Controller pull-up</p>
+          <div class="adv-grid">
+            <label>T controller <span class="unit-field"><input id="t-ctl" type="number" min="-20" max="85" step="1" /><span>°C</span></span></label>
+            <label>Cap tol <span class="unit-field"><input id="cap-tol" type="number" min="0.5" max="1.5" step="0.01" /><span></span></span></label>
+            <label>β <span class="unit-field"><input id="beta" type="number" min="20" step="10" /><span></span></span></label>
+            <label>I at 25 °C <span class="unit-field"><input id="ilim" type="number" min="1" step="0.1" /><span>mA</span></span></label>
+          </div>
+          <div class="adv-grid">
+            <label>GND offset min <span class="unit-field"><input id="vlow-min" type="number" step="0.1" /><span>V</span></span></label>
+            <label>GND offset max <span class="unit-field"><input id="vlow-max" type="number" step="0.1" /><span>V</span></span></label>
+            <label class="check adv-check">
+              <input id="ctl-near-supply" type="checkbox" />
+              Controller near supply
+            </label>
+            <label class="check adv-check">
+              <input id="body-diode" type="checkbox" />
+              Body diode
+            </label>
+            <label class="check adv-check">
+              <input id="tvs" type="checkbox" />
+              TVS
+            </label>
+          </div>
+          <p class="hint" id="fet-hint">The transmitter drain falls toward the ground offset after a dead time, at a voltage-dependent slope, then holds. DATA follows through a diode and the PTC. Release waits out its dead time, then the drain may rise no faster than its release slope or the controller slope cap. The pull-up current is min(I_limit, (V_supply − 0.25 − DATA) / 533 Ω). I_limit is the 25 °C value scaled by controller temperature. While DATA rises, that current is reduced so the controller slope stays under the cap; the first 1.75 V of a rise uses 2.05 V/µs. Keep-alive is 220 kΩ from the device rail to the drain. An idle drain climbs toward that rail minus 220 kΩ times the diode leakage, with a 136 µs time constant, so the next fall starts later. Uncheck it to compare. Ground offset and rail offset are still drawn together. The body diode and the TVS stay optional and off unless checked.</p>
+        </section>
+
+        <div id="metrics" class="metrics"></div>
+        <ul id="insights" class="insights"></ul>
+      </section>
+
+      <section class="col plots">
+        <div class="plot-head">
+          <h2>Voltage at the nodes</h2>
+          <div id="readout" class="readout">Move the cursor on the trace</div>
+        </div>
+        <div class="plot-wrap">
+          <canvas id="scope" class="plot"></canvas>
+          <div class="scope-legend" id="scope-legend" role="group" aria-label="Trace visibility">
+            <button type="button" class="legend-item on" data-trace="ctl" aria-pressed="true" title="Show or hide Controller">
+              <span class="legend-swatch ctl"></span>Controller
+            </button>
+            <button type="button" class="legend-item on" data-trace="dev" aria-pressed="true" title="Show or hide Device">
+              <span class="legend-swatch dev"></span>Device
+            </button>
+            <button type="button" class="legend-item on" data-trace="ideal" aria-pressed="true" title="Show or hide Ideal">
+              <span class="legend-swatch ideal"></span>Ideal
+            </button>
+            <button type="button" class="legend-item on" data-trace="tap" aria-pressed="true" title="Show or hide tap drive">
+              <span class="legend-swatch tap"></span>Tap drive
+            </button>
+            <button type="button" class="legend-item on" data-trace="gpio" aria-pressed="true" hidden title="Show or hide GPIO / UART">
+              <span class="legend-swatch gpio"></span>GPIO / UART
+            </button>
+          </div>
+        </div>
+        <div class="plot-head">
+          <h2>Voltage along the cable</h2>
+          <div class="play">
+            <button type="button" id="btn-play">Play</button>
+            <input id="scrub" type="range" min="0" max="1000" value="0" />
+          </div>
+        </div>
+        <canvas id="spatial" class="plot plot-sm"></canvas>
+        <div class="plot-head">
+          <h2 id="heatmap-title">Position vs time</h2>
+        </div>
+        <canvas id="heatmap" class="plot plot-heat"></canvas>
+        <div class="plot-head">
+          <h2>Detection results</h2>
+          <div id="detect-summary" class="readout">Not run</div>
+        </div>
+        <div id="detect-results" class="detect-results"></div>
+      </section>
+    </main>
+
+    <main id="page-sweep" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="sweep-settings">Uses the cable type, model, baud, UART clock error, noise from the Scope tab. Each capture draws 2–30 bus taps, and draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. Controller at 0 m, device at the far end. Each length runs the same captures through UART at every midpoint in the range below. A midpoint within 0.5 V of the original 150 kΩ/39 kΩ window is shown as that window. Length rows run from start to end in quadratic steps. The other boxes set that sweep's columns, spaced linearly.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass. One capture updates every cell in that length row, including cells that are already red. A cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong> — Reflections is much slower even with fewer cells.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="sweep-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="sweep-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="sweep-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>UART mid</legend>
+          <div class="range-row">
+            <label>Start V <input id="sweep-mid-start" type="number" step="any" value="1" /></label>
+            <label>End V <input id="sweep-mid-end" type="number" step="any" value="12" /></label>
+            <label>Steps <input id="sweep-mid-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-sweep">Run length sweep</button>
+        <p id="sweep-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="sweep-readout" class="readout">UART mid 1–11 V + 150/39 · failed/tried</div>
+        </div>
+        <p id="sweep-frame" class="frame-line"></p>
+        <div id="sweep-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-clock" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="clock-settings">Uses the cable type, model, baud, UART mid, noise from the Scope tab. Each capture draws 2–30 bus taps, and draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. Clock error is swept here across the range below; each frame draws one random sign and applies that magnitude to the UART baud. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps. The other boxes set that sweep's columns, spaced linearly.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass. One capture updates every cell in that length row, including cells that are already red. A cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong> — Reflections is much slower even with fewer cells.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="clock-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="clock-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="clock-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Clock error</legend>
+          <div class="range-row">
+            <label>Start % <input id="clock-err-start" type="number" min="0" step="any" value="0" /></label>
+            <label>End % <input id="clock-err-end" type="number" min="0" step="any" value="3" /></label>
+            <label>Steps <input id="clock-err-steps" type="number" min="1" step="1" value="7" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-clock">Run clock sweep</button>
+        <p id="clock-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="clock-readout" class="readout">UART ±0–3% (Scope mid) · failed/tried</div>
+        </div>
+        <p id="clock-frame" class="frame-line"></p>
+        <div id="clock-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-pd" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="pd-settings">Uses the cable type, model, baud, UART clock error, UART mid, and noise from the Scope tab. Each capture draws 2–30 bus taps. The column is the transmitter threshold at 25 °C. Each capture draws min, mid, or max for the other edge parameters. Each threshold is its own simulation. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every current, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="pd-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="pd-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="pd-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Pull-down</legend>
+          <div class="range-row">
+            <label>Start V <input id="pd-ma-start" type="number" min="0" step="any" value="0.9" /></label>
+            <label>End V <input id="pd-ma-end" type="number" min="0" step="any" value="2" /></label>
+            <label>Steps <input id="pd-ma-steps" type="number" min="1" step="1" value="5" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-pd">Run pull-down sweep</button>
+        <p id="pd-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="pd-readout" class="readout">UART 0.9–2 V · failed/tried</div>
+        </div>
+        <p id="pd-frame" class="frame-line"></p>
+        <div id="pd-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-pu" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="pu-settings">Uses the cable type, model, baud, UART clock error, UART mid, and noise from the Scope tab. Each capture draws 2–30 bus taps. The column is the pull-up current at 25 °C. Each capture draws min, mid, or max for the edge parameters, and controller temperature still scales that current. Each current is its own simulation. Controller at 0 m, device at the far end.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every current, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="pu-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="pu-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="pu-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Pull-up</legend>
+          <div class="range-row">
+            <label>Start mA <input id="pu-ma-start" type="number" min="0" step="any" value="10" /></label>
+            <label>End mA <input id="pu-ma-end" type="number" min="0" step="any" value="40" /></label>
+            <label>Steps <input id="pu-ma-steps" type="number" min="1" step="1" value="7" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-pu">Run pull-up sweep</button>
+        <p id="pu-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="pu-readout" class="readout">UART 10–40 mA · failed/tried</div>
+        </div>
+        <p id="pu-frame" class="frame-line"></p>
+        <div id="pu-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-slew" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="slew-settings">Uses the cable type, model, baud, UART clock error, UART mid, and noise from the Scope tab. Each capture draws 2–30 bus taps. Rows are the fast, typical, and slow transmitter stacks. Columns sweep the PTC. Each capture draws min, mid, or max for controller temperature, slope-cap tolerance, and pull-up gain. Each corner is its own simulation. Controller at 0 m, device at the far end.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every corner, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="slew-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="slew-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="slew-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>R PTC</legend>
+          <div class="range-row">
+            <label>Start Ω <input id="slew-ptc-start" type="number" min="0" step="any" value="3.8" /></label>
+            <label>End Ω <input id="slew-ptc-end" type="number" min="0" step="any" value="50" /></label>
+            <label>Steps <input id="slew-ptc-steps" type="number" min="1" step="1" value="3" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-slew">Run slew sweep</button>
+        <p id="slew-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="slew-readout" class="readout">Fast / Typical / Slow × 3.8, 26.9, 50 Ω · failed/tried</div>
+        </div>
+        <p id="slew-frame" class="frame-line"></p>
+        <div id="slew-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-ptc" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="ptc-settings">Uses the cable type, model, baud, UART clock error, UART mid, and noise from the Scope tab. Each capture draws 2–30 bus taps. The column is the PTC resistance. Each capture draws min, mid, or max for the other edge parameters. Each resistance is its own simulation. Controller at 0 m, device at the far end.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every resistance, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="ptc-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="ptc-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="ptc-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>R PTC</legend>
+          <div class="range-row">
+            <label>Start Ω <input id="ptc-ohm-start" type="number" min="0" step="any" value="30" /></label>
+            <label>End Ω <input id="ptc-ohm-end" type="number" min="0" step="any" value="100" /></label>
+            <label>Steps <input id="ptc-ohm-steps" type="number" min="1" step="1" value="8" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-ptc">Run PTC sweep</button>
+        <p id="ptc-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="ptc-readout" class="readout">PTC 30–100 Ω · failed/tried</div>
+        </div>
+        <p id="ptc-frame" class="frame-line"></p>
+        <div id="ptc-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-ser" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="ser-settings">Uses the cable type, model, baud, UART clock error, UART mid, and noise from the Scope tab. Each capture draws 2–30 bus taps. The column is the pull-up transistor gain. Each capture draws min, mid, or max for the other edge parameters. Each gain is its own simulation. Controller at 0 m, device at the far end.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every resistance, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="ser-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="ser-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="ser-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Pull-up gain β</legend>
+          <div class="range-row">
+            <label>Start <input id="ser-ohm-start" type="number" min="1" step="any" value="100" /></label>
+            <label>End <input id="ser-ohm-end" type="number" min="1" step="any" value="250" /></label>
+            <label>Steps <input id="ser-ohm-steps" type="number" min="1" step="1" value="4" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-ser">Run series sweep</button>
+        <p id="ser-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="ser-readout" class="readout">β 100–250 · failed/tried</div>
+        </div>
+        <p id="ser-frame" class="frame-line"></p>
+        <div id="ser-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-vol" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="vol-settings">Uses the cable type, model, pull-down mode, baud, UART clock error, UART mid, noise from the Scope tab. Each capture draws 2–30 bus taps, and draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. Ground offset is the FET source, swept across the range below. The rail offset stays at the middle of its Scope range, so each column is only the ground voltage. In quick mode the PTC drop sits on top of the ground voltage. Each ground offset is its own simulation. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps. The other boxes set that sweep's columns, spaced linearly.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every offset, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="vol-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="vol-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="vol-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Ground offset</legend>
+          <div class="range-row">
+            <label>Start V <input id="vol-off-start" type="number" step="any" value="0" /></label>
+            <label>End V <input id="vol-off-end" type="number" step="any" value="4" /></label>
+            <label>Steps <input id="vol-off-steps" type="number" min="1" step="1" value="9" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-vol">Run ground offset sweep</button>
+        <p id="vol-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="vol-readout" class="readout">Ground offset 0–4 V · failed/tried</div>
+        </div>
+        <p id="vol-frame" class="frame-line"></p>
+        <div id="vol-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-offs" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="offs-settings">Uses the cable type, model, pull-down mode, baud, UART clock error, UART mid, noise from the Scope tab. Each capture draws 2–30 bus taps, and draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. The columns are the allowed pairs of ground offset and rail offset, each at the minimum, the middle, or the maximum of the Scope ranges. With Controller near supply off, that is seven pairs: ground minimum with rail maximum, and ground maximum with rail minimum, are left out. With it on, that is four pairs: ground middle or maximum with rail maximum, and ground minimum or middle with rail middle. Rail minimum is left out. There is no offset range on this page. Each corner is its own simulation. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans stay inside each column: the green cells at the top and bottom of that column, and any green cell directly above or below a red cell in the same column. A red cell does not pull in the column beside it. A cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins its column's frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every corner, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="offs-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="offs-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="offs-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-offs">Run offset sweep</button>
+        <p id="offs-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="offs-readout" class="readout">7 corners · failed/tried</div>
+        </div>
+        <p id="offs-frame" class="frame-line"></p>
+        <div id="offs-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-noise" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="noise-settings">Uses the cable type, model, pull-down mode, baud, UART clock error, UART mid from the Scope tab. Each capture draws 2–30 bus taps, and draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. RMS noise is added to the simulated traces and swept across the range below. The Scope noise setting is not used. Each noise level is its own simulation. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps. The other boxes set that sweep's columns, spaced linearly.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every noise level, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="noise-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="noise-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="noise-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Noise</legend>
+          <div class="range-row">
+            <label>Start mV <input id="noise-mv-start" type="number" min="0" step="any" value="0" /></label>
+            <label>End mV <input id="noise-mv-end" type="number" min="0" step="any" value="1000" /></label>
+            <label>Steps <input id="noise-mv-steps" type="number" min="1" step="1" value="5" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-noise">Run noise sweep</button>
+        <p id="noise-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="noise-readout" class="readout">Noise 0–1000 mV · failed/tried</div>
+        </div>
+        <p id="noise-frame" class="frame-line"></p>
+        <div id="noise-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-taps" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Failure rate vs length</h2>
+        <p class="hint" id="taps-settings">Uses the cable type, model, pull-down mode, baud, UART clock error, UART mid, noise, and tap resistance from the Scope tab. The number of bus taps is swept across the range below. Each capture also draws min, mid, or max, independently, for Vth, device temperature, VCC, RC tolerance, Crss, Cgs, PTC, controller temperature, slope-cap tolerance, and pull-up gain. Each tap is that resistance, placed equally along the cable, so the parallel load is the resistance divided by the count. The Scope tap count is not used. This sweep keeps the tap count of its column. Each count is its own simulation. Controller at 0 m, device at the far end. Length rows run from start to end in quadratic steps. Tap counts are spaced linearly and rounded to whole taps.</p>
+        <p class="hint">Each pass keeps one 64-byte frame, shown above the table: 00, then FF, then 55, then AA, then a fresh random frame. Every tenth pass is a full 00, AA, 55, or FF, chosen at random. The first scan covers every cell. Later scans try each green edge or red-neighbor cell once with that pass; a cell already finished for this pass is not rolled again. The pass advances when a scan turns no new cell red. A cell that newly joins that frontier replays the saved frames it missed, and stops if one of them fails. The last cell whose result changed is outlined. Cells show failed/tried.</p>
+        <p class="hint">Start on <strong>Simple (RC)</strong>. This sweep resimulates every tap count, so it is much slower than the clock sweep.</p>
+        <fieldset class="seg sweep-range">
+          <legend>Length</legend>
+          <div class="range-row">
+            <label>Start m <input id="taps-len-start" type="number" min="0" step="any" value="1" /></label>
+            <label>End m <input id="taps-len-end" type="number" min="0" step="any" value="2000" /></label>
+            <label>Steps <input id="taps-len-steps" type="number" min="1" step="1" value="12" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="seg sweep-range">
+          <legend>Bus taps</legend>
+          <div class="range-row">
+            <label>Start <input id="taps-n-start" type="number" min="0" step="1" value="0" /></label>
+            <label>End <input id="taps-n-end" type="number" min="0" step="1" value="20" /></label>
+            <label>Steps <input id="taps-n-steps" type="number" min="1" step="1" value="5" /></label>
+          </div>
+        </fieldset>
+        <button type="button" id="btn-taps">Run tap sweep</button>
+        <p id="taps-status" class="hint">Not run</p>
+      </section>
+      <section class="sweep-plot">
+        <div class="plot-head">
+          <div id="taps-readout" class="readout">Taps 0–20 · 9.45 kΩ · failed/tried</div>
+        </div>
+        <p id="taps-frame" class="frame-line"></p>
+        <div id="taps-table" class="sweep-table"></div>
+      </section>
+    </main>
+
+    <main id="page-scan" class="sweep-page" hidden>
+      <section class="sweep-side">
+        <h2>Advanced scan</h2>
+        <fieldset class="seg sweep-range">
+          <legend>Start length</legend>
+          <label>Length <span class="unit-field"><input id="scan-start" type="number" min="10" step="any" value="1000" /><span>m</span></span></label>
+        </fieldset>
+        <button type="button" id="btn-scan">Start scan</button>
+        <p id="scan-status" class="hint">Not run</p>
+        <p class="hint" id="scan-settings">Starts at the length above. Each scenario draws a 64-byte frame and the usual capture parameters anywhere between their usual ends: transmitter, receiver, and controller ground rise from 0 to 2 V, and an RF allowance from −0.6 to +0.6 V. Ground offset is t − r + rf, and rail offset is −(c + r). Those two are computed and never tweaked on their own. Each scenario also picks whether the controller or the device transmits, ignoring the Scope transmitter setting. When the controller transmits, t equals c; when the device transmits, r equals c. With the controller near the supply, c stays at 0 V and the tied rise stays at 0 V too. The 25 °C pull-up current stays at the Scope value. Each scenario draws, and later tweaks, Vth from 0.9 to 2 V, device temperature from −40 to 85 °C, VCC from 4.8 to 5.2 V, RC tolerance from 0.94 to 1.06, Crss from 0.6 to 1.5, Cgs from 0.75 to 1.45, PTC from 3.8 to 50 Ω, controller temperature from 0 to 70 °C, slope-cap tolerance from 0.94 to 1.06, and pull-up gain from 100 to 250. Controller temperature scales the Scope current. Tap count, clock error, sample phase, and a UART mid shift of ±3% of the Scope value are drawn too. A passing frame gets a voltage margin on every UART bit. The smallest of those is the scenario margin. The scan keeps the five worst that sit far enough apart in those parameters. A different frame does not count as a different scenario. One is also skipped when its start-bit and stop-bit margin profile correlates at 0.85 or above with one already kept. Later passes start with 10 tweaks of the scenarios already kept, then 5 fully random scenarios, then 10 scenarios whose parameters sit only at an end of their range. UART mid is shifted by up to ±3% of the Scope value. A failure stops the pass, shortens the cable to 95%, rechecks the scenarios already kept, and starts the next pass. Each length keeps the scenario that limited it, including the one that failed and forced the cable shorter. Click a length or a scenario to see the receiver voltage, the detected level, and the UART sample points around that weak bit. Noise replays one fixed sequence on every simulation.</p>
+      </section>
+      <section class="sweep-plot scan-main">
+        <div id="scan-length" class="scan-length">1000 m</div>
+        <p id="scan-epoch" class="hint"></p>
+        <div id="scan-zoom-meta" class="scan-meta"></div>
+        <canvas id="scan-zoom" class="scan-zoom"></canvas>
+        <p id="scan-zoom-caption" class="scan-caption">Each length keeps the scenario that limited it. Click a row to see the receiver voltage, the detected level, and the sample points around the weak bit.</p>
+        <div class="scan-columns">
+          <div>
+            <h3 class="scan-h">By length</h3>
+            <div id="scan-winners" class="scan-list"></div>
+          </div>
+          <div>
+            <h3 class="scan-h">Candidates</h3>
+            <div id="scan-candidates" class="scan-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

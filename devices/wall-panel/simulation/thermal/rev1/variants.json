@@ -1,0 +1,62 @@
+{
+ "A_now": {
+  "desc": "as designed",
+  "U1_board": 1.0443208406251943,
+  "U1_air": 0.9999462119921745,
+  "chamber_air": 0.9827498565163475,
+  "slot_cells": 0,
+  "room_only_fraction": 0.33509333591105017
+ },
+ "B_mirror": {
+  "desc": "chamber, sensors and vents mirrored to the bottom right",
+  "U1_board": 0.9541931459000721,
+  "U1_air": 0.9093805736495794,
+  "chamber_air": 0.9168544915372163,
+  "slot_cells": 0,
+  "room_only_fraction": 0.33950724600239646,
+  "humidity_t63_s": 71.31288088254101,
+  "humidity_t90_s": 158.98410446337215
+ },
+ "C_now_keepout": {
+  "desc": "as designed, no copper pour on either layer around the chamber",
+  "U1_board": 0.9922499138768904,
+  "U1_air": 0.9536424963852645,
+  "chamber_air": 0.9383048292253384,
+  "slot_cells": 0,
+  "room_only_fraction": 0.3322420286015642
+ },
+ "D_now_island": {
+  "desc": "as designed, 1 mm slot around the chamber footprint, 2.5 mm bridge",
+  "U1_board": 0.828816665322673,
+  "U1_air": 0.8072052362836836,
+  "chamber_air": 0.79145493517954,
+  "slot_cells": 167,
+  "room_only_fraction": 0.32932975044458823
+ },
+ "E_mirror_island": {
+  "desc": "bottom right, 1 mm slot, 2.5 mm bridge",
+  "U1_board": 0.6955673693502518,
+  "U1_air": 0.676145843649399,
+  "chamber_air": 0.6791715470730512,
+  "slot_cells": 167,
+  "room_only_fraction": 0.32936884258262666,
+  "humidity_t63_s": 71.31288088254101,
+  "humidity_t90_s": 158.98410446337215
+ },
+ "F_mirror_island_wide": {
+  "desc": "bottom right, 2 mm slot, 2.5 mm bridge",
+  "U1_board": 0.6347339746636144,
+  "U1_air": 0.6197494152631253,
+  "chamber_air": 0.6231165657185009,
+  "slot_cells": 311,
+  "room_only_fraction": 0.32616464360292147
+ },
+ "G_mirror_detached": {
+  "desc": "bottom right, island not connected at all (air path only, limit case)",
+  "U1_board": 0.6763496691043739,
+  "U1_air": 0.658824948594986,
+  "chamber_air": 0.6666973370308872,
+  "slot_cells": 177,
+  "room_only_fraction": 0.32591515788028336
+ }
+}

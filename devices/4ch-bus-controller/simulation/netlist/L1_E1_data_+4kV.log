@@ -1,0 +1,83 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l1_e1_data_+4kv
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c1_rail24                              22.9655
+c_c10_m                                22.9655
+c_c10_n                                22.9655
+c1_rail5                               4.99809
+c1_fet_g                                     0
+c1_fet_d                                22.561
+c1_vref1                              0.762409
+c1_net__c25_pad1_                      20.8847
+c1_net__q3_b_                          22.1578
+c1_line1                               2.05845
+c1_vin5                                19.1205
+c_c8_m                                 19.1205
+c_c8_n                                 19.1205
+c_c9_m                                 4.99809
+c_c9_n                                 4.99809
+c1_net__d10_a_                         20.8847
+c1_net__d11_a_                               0
+c1_tx                                        0
+xd2.m                                  23.8715
+c1_fused                               23.9995
+c1_data                                20.8847
+xd3.m                                  20.7612
+c1_input                               23.9997
+xf1.a2                                 23.9997
+xf1.m                               6.4518e-24
+c1_net__q3_c_pad2_                     22.7942
+c1_net__q3_e_                          22.8063
+c1_rx                                  4.97613
+c1_net__r38_pad1_                       21.043
+c1_net__r40_pad1_                       21.043
+c1_net__r52_pad2_                      22.4123
+c1_net__r53_pad2_                      22.0304
+c1_net__r54_pad2_                      21.6485
+c1_net__r55_pad2_                      21.2666
+c1_unconnected__u1_out_b_pad7_               0
+c1_supply_diode_anode                  23.9995
+sup1_s                                 23.9999
+ret1                              -6.04474e-05
+sup1_c                                 23.9999
+sup1_e                            -6.04474e-05
+sup1                                   23.9998
+cab1_pm                                23.9997
+cab1_nm                                      0
+datac1                                 20.8847
+cab1_dm                                20.8847
+esd_c                                     4000
+esd_x                                  20.8847
+esd_ctl                                      0
+esd_y                                  20.8847
+v.xf1.vs#branch                     0.00867341
+lesd#branch                        3.97912e-09
+lcab1d#branch                      -0.00366399
+lcab1n#branch                      -0.00500944
+lcab1p#branch                       0.00867343
+lcc9#branch                        2.84217e-14
+lcc8#branch                        -1.7053e-13
+lcc10#branch                       2.84217e-13
+vesdctl#branch                               0
+vsup1#branch                       -0.00867343
+vd7sense#branch                     0.00867338
+
+ Reference value :  2.29910e-06
+ Reference value :  4.87910e-06
+No. of Data Rows : 6672
+binary raw file "L1_E1_data_+4kV.raw"
+ngspice-47 done
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed

@@ -1,0 +1,8 @@
+* LR8352A-T50 functional model with the archived model's electrical parameters.
+* Use an explicit local reference so the regulator can float with its bus line.
+.subckt LINE_LR8352A in out local_ref
+Bq in local_ref I=4u*min(1,max(0,V(in,local_ref)/0.5))
+Bpass in out I=max(0, min(0.1, (min(5.0, V(in,local_ref)-0.3) - V(out,local_ref))*2))
+Rbl out local_ref 1Meg
+Rin in local_ref 1Meg
+.ends LINE_LR8352A

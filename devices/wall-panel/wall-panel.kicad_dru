@@ -1,0 +1,28 @@
+(version 1)
+
+# Keep filled ground copper back from the high-impedance sensor routing.
+(rule "CapSense setback from ground pours"
+    (condition "(A.NetClass == 'CapSense' && B.Type == 'Zone' && B.NetName == 'GND') || (B.NetClass == 'CapSense' && A.Type == 'Zone' && A.NetName == 'GND')")
+    (constraint clearance (min 0.50mm)))
+
+(rule "CapSense trace width"
+    (condition "A.Type == 'Track' && A.NetClass == 'CapSense'")
+    (constraint track_width (min 0.1778mm)))
+
+(rule "Unfused 24V clearance"
+    (condition "A.NetName == '24V_CONN' || B.NetName == '24V_CONN'")
+    (constraint clearance (min 2mm)))
+
+# The manufactured pad pairs are the only exceptions to the unfused clearance.
+(rule "Unfused terminal pad pitch"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U6' && B.Reference == 'U6' && ((A.NetName == '24V_CONN' && B.NetName == 'GND') || (B.NetName == '24V_CONN' && A.NetName == 'GND'))")
+    (constraint clearance (min 1.30mm)))
+
+(rule "Unfused fuse pad pitch"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'F2' && B.Reference == 'F2' && ((A.NetName == '24V_CONN' && B.NetName == 'VBUS') || (B.NetName == '24V_CONN' && A.NetName == 'VBUS'))")
+    (constraint clearance (min 1.71mm)))
+
+# Keep separate solder lands where both surge clamps return to the same ground net.
+(rule "Protection diode ground pad spacing"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.NetName == 'GND' && B.NetName == 'GND' && ((A.Reference == 'D5' && B.Reference == 'D9') || (A.Reference == 'D9' && B.Reference == 'D5'))")
+    (constraint physical_clearance (min 0.25mm)))

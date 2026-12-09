@@ -1,0 +1,52 @@
+# Bus-controller simulation method
+
+## Circuit and fixture
+
+The runner uses native KiCad XML so differently named power symbols stay on separate nets. Before building the fixture it requires identical schematic and PCB IPC-D-356 pin membership and identical electrical net groups. The build traverses the actual per-line KiCad net classes and device pins, including the input fuse, supply TVS, ES2JW supply rectifier, 33 Ω current sense resistor and PNP pull-up, all five 100 Ω output resistors, the DATA TVS and PTC, the DSK110 DATA sink diode, the transmit FET, the comparator and its hysteresis, the isolated 5 V regulator, the capacitors and the bus-side isolator I/O. Only the local part of the isolator is modeled. The comparator and regulator subcircuits have explicit local return nodes. Ngspice treats `gnd` as global node 0. The CH32, USB and programmer side, physical traces, self-heating of TVS devices, and external equipment insulation are outside this model.
+
+Each fixture line has its own 24 V or 26 V source, 6 A model current limit, 1000 µF source capacitor, and dedicated return. The 1 m cable uses 12.1 mΩ and 0.325 µH per wire. The aggregate idle bus load represents 30 passive receiver taps as 5.7 kΩ and 3 nF, plus 100 pF for the fixture cable. A transmit-active case initializes in idle, then ramps the transmitter control at 50 µs, before the fault at 100 µs. The runner verifies the 5 V rail and each DATA state immediately before the fault. The S2 check records the FET gate voltage, comparator input and reference, DATA and receiver output. The 30 Ω transmitter cases can register a valid receiver low with DATA above 2 V, so S2 checks the actual modeled receiver threshold and output. Hot-plug cases verify a cold pre-trigger rail and a valid final 5 V rail.
+
+## Tests
+
+| ID | Fixture condition |
+| --- | --- |
+| S1 | ±500 V, 2 Ω combination wave on the 24 V terminal, relative to local return, with an 18 µF coupler and 1.5 mH supply decoupling. Idle and transmitting, at 24 V nominal or 26 V with the pessimistic TVS model. |
+| S2 | ±1 kV, 42 Ω signal-line combination wave on DATA relative to local return, with 40 Ω and 0.5 µF additional coupling. 24 V supply, idle and transmitting at an assumed 6 Ω and the published 30 Ω post-reflow/post-trip PTC resistance. |
+| E1 | ±4 kV and ±8 kV contact ESD estimates on DATA and 24 V, relative to their own line return. Applied after a 2 µs hold from the settled bias point. |
+| H1/H2 | DATA short to local 0 V or to the live 24 V source, with the transmitter idle. H1 also checks mean pull-up transistor dissipation over the final 100 µs against the legacy 1 W estimate. |
+| H3 | Every pair of bus lines shorted at DATA while one line transmits. The accidental shared-return fixture has a 25 mΩ ground bridge. The floating variant starts with equal return potentials, opens its preconditioning connection before the test, and retains an estimated 20 pF inter-domain capacitance plus a 1 GΩ numerical bleed. The runner compares the DATA and return currents at every sample after contact, with a 10 µA maximum residual. |
+| M1 | Reverse 26 V at the power input. The [DC leakage sweep](bench/reverse-polarity-leakage.csv) replaces the rectifier with a current source and checks VIN with both the fixture load and DATA disconnected. Typical current uses Figure 4 at 26 V, with log interpolation for 75 °C and 100 °C. Rated-voltage values are used as sensitivity inputs. |
+| M2 | Transmitting DATA shorted to live 24 V, modeled transmitter release after 50 µs, both 3.8 Ω and 30 Ω PTC assumptions and three HL2310A FET corners. The release time is a stimulus assumption, pending firmware and hardware validation. |
+| M3/M4 | Swap 24 V and DATA, or swap 0 V and DATA, with nominal 26 V applied and the same aggregate remote receiver termination. |
+| P1 | 26 V live cable connected to the initially unpowered board with return first, nominal and reduced effective protected-rail capacitance. A 100 ns finite contact closure regularizes the modeled switch. |
+
+The legacy bare combination generator reproduces 1.22 / 50.14 µs open-circuit voltage and 7.95 / 20.18 µs short-circuit current. The coupling network changes the terminal pulse. In the S2 fixture the directly connected 0.5 µF capacitor gives a negative recovery tail after the positive pulse. The bare-generator calibration does not establish that tail at the loaded device port. These numerical fixtures approximate differential surge and contact-discharge conditions. [IEC 61000-4-5 combination-wave reference](https://webstore.iec.ch/en/publication/61166)
+
+## Component limits and assumptions
+
+- The Walter 1206T 3 A fuse model uses 25 mΩ cold resistance and 2.332 A²s nominal melting integral. An I²t screen does not establish interruption performance, especially where a surge current differs from the rated DC breaking test. [Walter fuse series data](https://uploadcdn.oneyac.com/attachments/files/brand_pdf/walter/8D/DD/1206T3A63R.pdf#page=3)
+- The 5.0SMDJ28CA and SMBJ28CA use fitted, fixed anti-series avalanche models. Source capacitance, clamp voltage at fast edges, and self-heating are approximations. The S2 model uses the fitted DATA TVS’s 45.4 V maximum at 13.22 A on a 10/1000 µs pulse to estimate clamping on the 8/20 µs combination wave. The short-pulse curve is unverified. TVS power checks use the legacy square-root pulse-duration scaling estimate. [Fitted input TVS](https://www.lcsc.com/product-detail/C42371727.html) · [Fitted DATA TVS](https://www.lcsc.com/datasheet/C19077583.pdf)
+- The ES2JW (C18199156) uses a nominal analytical model. Reverse voltage is screened against its 600 V rating. Peak forward current and I²t are reported separately. The published 50 A, 8.3 ms half-sine rating does not qualify shorter pulses. The nominal model uses a fitted junction characteristic. The datasheet gives maximum reverse currents of 5 µA at 25 °C and 100 µA at 100 °C at the rated reverse voltage. [ES2JW datasheet](https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2407111401_hongjiacheng-ES2JW_C18199156.pdf)
+- The LUTE 0603L005/48AR is modeled as a fixed resistance over these short windows. The normal case uses 6 Ω. S2 also uses the 30 Ω published R1max, measured one hour after tripping or reflow. M2 uses both the 3.8 Ω initial minimum and 30 Ω. The voltage check uses the published 48 V Vmax paired with 40 A Imax, with no separate microsecond pulse limit in the data sheet. The model omits changes in resistance due to self-heating, tripping, or recovery. [LUTE series data](https://www.lcsc.com/datasheet/C7472513.pdf)
+- The fitted Murata 10 µF 50 V X5R parts use fixed 1.3 µF at the protected 24 V rail, 1.6 µF at the LDO input, and 6.0 µF at the 5 V rail. The protected-rail sensitivity case uses 0.8 µF. These are operating-point approximations to the bias curve, with 5 mΩ ESR and 1 nH ESL. All stresses are compared against the full part voltage rating. [Murata SimSurfing](https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM21BR61H106KE43%22%5D) · [DC-bias plot](https://media.ret.hu/datasheet/GRM21BR61H106KE43.pdf#page=3)
+- The LR8352A-T50 uses the legacy 5 V functional model. Its VIN screen uses 50 V positive and an assumed −0.3 V negative limit. The negative-voltage tolerance and reverse-mode input characteristics are unspecified in the regulator datasheet. [Fitted regulator](https://www.lcsc.com/datasheet/C51949441.pdf)
+- The HL2310A VDMOS model and PNP models use legacy curve fits. The comparator and isolator use behavioral switching, loading and clamps. The comparator has a finite transition for numerical stability and generic input clamp diodes. Each input is checked separately against the onsemi −0.3 V absolute negative input limit. Estimated clamp current is recorded for diagnosis without a pass/fail threshold. The manufacturer’s PSpice model excludes behavior outside the normal operating region, and the fitted part’s transient input clamp characteristic is unverified. The simplified isolator enables output only while its local rail is available. These models do not validate switching timing, failure states or internal damage. [HL2310A datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20251010/8A4F215A26D8E53EF9B39C17E852EAF7.pdf) · [onsemi LM393](https://www.onsemi.com/pdf/datasheet/lm393-d.pdf#page=2) · [onsemi PSpice model](https://www.onsemi.com/download/models/lib/lm393%20pspice%20model.lib) · [Chipanalog CA-IS372x](https://e.chipanalog.com/Public/Uploads/uploadfile/files/20240611/CAIS372xdatasheetVersion1.06en.pdf)
+
+`PASS` means a completed run stayed within the evaluated component limits. `FAIL` means one or more checked limits were exceeded. `REVIEW` means the checked limits held, and the ES2JW pulse rating or temperature-dependent reverse leakage remains unqualified. `INVALID` means that solver behavior, bias checks or current conservation prevented a defensible verdict. An invalid trace is kept for diagnosis, and is omitted from rated worst-case rows. None of these are laboratory or conformity results.
+
+## Reproduction
+
+Use ngspice 47. From this simulation folder, run a portable deck in its own directory so the relative library links resolve:
+
+```sh
+cd netlist
+ngspice -b 'L1_S1_+500V_idle_pes.cir'
+```
+
+Each deck writes its `.raw` trace in `netlist/` when replayed. Saved `.log` files contain the native runs. `waveforms/` contains sampled voltages for inspection. Limit checks are computed from the solver trace before downsampling. `runs.json` records per-case verdicts, the immutable schematic and PCB IPC hashes, and the simulator. The source runner is in `shared/simulation/bus-controller/` in the design repository.
+
+## PCB verification
+
+The current schematic and a fresh IPC-D-356 export from the current board agree on all pad connections. The [PCB audit](bench/usb-layout-equivalence.json) records the source hashes, USB routing geometry, and connector clearances. The circuit simulations cover the isolated bus-side components and test fixtures.
+
+The [DATA surge timestep sweep](bench/data-surge-timesteps.csv) replays the nominal 6 Ω S2 decks at 500 ns, 25 ns and 5 ns maximum steps. The requested output interval is one fifth of the maximum step. The sweep records the capacitor voltage and pull-up transistor collector current. The isolated 3.51 A result on 4-channel Q8 at 500 ns fell to 0.093 A at 25 ns and 0.068 A at 5 ns. The main S2 suite uses 5 ns maximum steps.

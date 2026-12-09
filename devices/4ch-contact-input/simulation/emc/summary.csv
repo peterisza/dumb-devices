@@ -1,0 +1,17 @@
+signal,case,worst_qp_margin_db,at_mhz,qp_dbu,worst_av_margin_db,at_mhz
+I bus 24 V wire,closed_nofix,5.7,0.150,34.3,29.3,0.150
+I bus 24 V wire,open_nofix,12.0,0.150,28.0,38.7,0.150
+I bus 24 V wire,closed,26.4,0.150,13.6,49.5,0.150
+I bus 24 V wire,open,26.6,0.150,13.4,50.3,0.150
+V AMN 24 V line,closed_nofix,-1.9,0.175,66.6,21.8,0.162
+V AMN 24 V line,open_nofix,4.1,0.220,58.7,29.7,0.238
+V AMN 24 V line,closed,18.8,0.162,46.6,42.0,0.150
+V AMN 24 V line,open,18.7,0.175,46.0,42.1,0.175
+I input cable 1,closed_nofix,16.8,0.150,23.2,40.3,0.150
+I input cable 1,open_nofix,45.9,1.023,-15.9,72.7,1.023
+I input cable 1,closed,48.8,0.150,-8.8,73.7,0.150
+I input cable 1,open,70.2,1.023,-40.2,97.1,1.023
+V IN1 (half = CM),closed_nofix,40.5,0.150,43.5,64.1,0.150
+V IN1 (half = CM),open_nofix,54.4,0.150,29.6,80.1,0.150
+V IN1 (half = CM),closed,72.4,0.150,11.6,97.3,0.150
+V IN1 (half = CM),open,77.2,0.150,6.8,102.7,0.150
