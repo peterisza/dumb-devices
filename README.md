@@ -15,8 +15,7 @@ all devices is coming soon.
 Design goals:
 
 - Low-cost, low-volume production at JLCPCB.
-- Designed to meet the EU requirements for CE marking (conformity not yet
-  assessed).
+- CE compliance (not yet assessed).
 - Home Assistant integration.
 
 > **Status: prototypes.** The designs are being evaluated and are not ready
