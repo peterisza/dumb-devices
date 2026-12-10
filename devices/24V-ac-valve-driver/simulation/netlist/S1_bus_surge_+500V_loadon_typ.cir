@@ -1,0 +1,272 @@
+* S1_bus_surge_+500V_loadon_typ
+.include ../models/models.lib
+.include ../models/efuse_at8236.lib
+* ---- board (generated from 24V-ac-valve-driver.kicad_sch)
+CC10 0 CURRENT_SENSE 1e-09
+CC13 VBUS 0 8e-08
+CC15 n5V 0 1e-07
+CC16 VPP 0 8e-08
+CC17 VPP 0 8e-08
+CC18 VPP 0 8e-08
+CC19 VPP 0 8e-08
+RCC2 VPP c_C2_m 0.08
+LCC2 c_C2_m c_C2_n 1.5e-08
+CC2 c_C2_n 0 0.00033
+CC20 VREF 0 1e-07
+CC21 VREF 0 1e-07
+CC22 VREF 0 1e-07
+CC23 VREF 0 1e-07
+RCC4 N_C4_1 c_C4_m 0.005
+LCC4 c_C4_m c_C4_n 1e-09
+CC4 c_C4_n 0 3.5e-06
+CC6 0 N_U8_6 1.25e-11
+CC7 0 N_U8_5 1.25e-11
+RCC8 N_C4_1 c_C8_m 0.005
+LCC8 c_C8_m c_C8_n 1e-09
+CC8 c_C8_n 0 3.5e-06
+RCC9 n5V c_C9_m 0.005
+LCC9 c_C9_m c_C9_n 1e-09
+CC9 c_C9_n 0 6e-06
+XD1 DATA 0 SMBJ26_TYP
+DD2 N_Q1_2 N_C4_1 SM4007
+XD3 VBUS 0 SMBJ26_TYP
+DD4 N_Q1_1 N_Q1_2 BZT9V1
+DD5 N_Q1_2 VPP SS14
+DLED1 LED2 N_R24_2 LEDR
+DLED2 LED2 N_R24_2 LEDR
+MQ1 VBUS N_Q1_1 N_Q1_2 HL2309
+MQ2 N_Q2_3 N_Q2_1 0 HL2310A_TYP
+RR10 N_Q2_3 DATA 22
+RR11 TX_INV 0 150000
+RR12 ISEN 0 0.1
+RR13 N_R13_1 n2_O2 22000
+RR14 N_R13_1 n2_O1 22000
+RR15 N_R13_1 n3_O2 22000
+RR16 N_R13_1 n3_O1 22000
+RR17 N_R13_1 n4_O2 22000
+RR18 N_R13_1 n4_O1 22000
+RR19 N_R13_1 0 8200
+RR2 VBUS_SENSE VBUS 150000
+RR20 CURRENT_SENSE ISEN 8200
+RR21 VREF n5V 39000
+RR22 0 VREF 8200
+RR23 N_R13_1 OUTPUT_SENSE 22000
+RR24 LED1 N_R24_2 2400
+RR3 0 VBUS_SENSE 8200
+RR4 0 N_Q1_1 150000
+RR5 N_R13_1 n1_O2 22000
+RR6 N_R13_1 n1_O1 22000
+RR7 RX N_U9_2 150000
+RR8 0 RX 39000
+RR9 TX_INV N_Q2_1 8200
+XU1 VPP 0 n1_IN1 n1_IN2 VREF n1_O1 n1_O2 ISEN AT8236
+.ic v(xu1.ch)=0 v(xu1.oct)=0 v(xu1.oc)=0
+XU2 VPP 0 n2_IN1 n2_IN2 VREF n2_O1 n2_O2 ISEN AT8236
+.ic v(xu2.ch)=0 v(xu2.oct)=0 v(xu2.oc)=0
+XU3 VPP 0 n3_IN1 n3_IN2 VREF n3_O1 n3_O2 ISEN AT8236
+.ic v(xu3.ch)=0 v(xu3.oct)=0 v(xu3.oc)=0
+XU5 VPP 0 n4_IN1 n4_IN2 VREF n4_O1 n4_O2 ISEN AT8236
+.ic v(xu5.ch)=0 v(xu5.oct)=0 v(xu5.oc)=0
+XU7 N_C4_1 n5V 0 LR8352A
+* U8 PY32F002B: clamp diodes on every I/O, driven pins through 40 ohm while running
+RU8load n5V 0 2.5k
+DU8_P1H n4_IN1 n5V DCLAMP
+DU8_P1L 0 n4_IN1 DCLAMP
+CU8_P1 n4_IN1 0 5p
+BU8_P1 nU8_d1 0 V=min(0, V(n5V,0))
+BU8_S1 nU8_d1 n4_IN1 I=(V(n5V,0)>3.0) ? V(nU8_d1,n4_IN1)/40 : 0
+DU8_P2H n4_IN2 n5V DCLAMP
+DU8_P2L 0 n4_IN2 DCLAMP
+CU8_P2 n4_IN2 0 5p
+BU8_P2 nU8_d2 0 V=min(0, V(n5V,0))
+BU8_S2 nU8_d2 n4_IN2 I=(V(n5V,0)>3.0) ? V(nU8_d2,n4_IN2)/40 : 0
+DU8_P3H LED1 n5V DCLAMP
+DU8_P3L 0 LED1 DCLAMP
+CU8_P3 LED1 0 5p
+BU8_P3 nU8_d3 0 V=min(0, V(n5V,0))
+BU8_S3 nU8_d3 LED1 I=(V(n5V,0)>3.0) ? V(nU8_d3,LED1)/40 : 0
+DU8_P4H NRST n5V DCLAMP
+DU8_P4L 0 NRST DCLAMP
+CU8_P4 NRST 0 5p
+DU8_P5H N_U8_5 n5V DCLAMP
+DU8_P5L 0 N_U8_5 DCLAMP
+CU8_P5 N_U8_5 0 5p
+DU8_P6H N_U8_6 n5V DCLAMP
+DU8_P6L 0 N_U8_6 DCLAMP
+CU8_P6 N_U8_6 0 5p
+DU8_P8H OUTPUT_SENSE n5V DCLAMP
+DU8_P8L 0 OUTPUT_SENSE DCLAMP
+CU8_P8 OUTPUT_SENSE 0 5p
+DU8_P10H TX_INV n5V DCLAMP
+DU8_P10L 0 TX_INV DCLAMP
+CU8_P10 TX_INV 0 5p
+BU8_P10 nU8_d10 0 V=min(0, V(n5V,0))
+BU8_S10 nU8_d10 TX_INV I=(V(n5V,0)>3.0) ? V(nU8_d10,TX_INV)/40 : 0
+DU8_P11H LED2 n5V DCLAMP
+DU8_P11L 0 LED2 DCLAMP
+CU8_P11 LED2 0 5p
+BU8_P11 nU8_d11 0 V=min(0, V(n5V,0))
+BU8_S11 nU8_d11 LED2 I=(V(n5V,0)>3.0) ? V(nU8_d11,LED2)/40 : 0
+DU8_P12H n1_IN1 n5V DCLAMP
+DU8_P12L 0 n1_IN1 DCLAMP
+CU8_P12 n1_IN1 0 5p
+BU8_P12 nU8_d12 0 V=min((time > 1e-6) ? 5 : 0, V(n5V,0))
+BU8_S12 nU8_d12 n1_IN1 I=(V(n5V,0)>3.0) ? V(nU8_d12,n1_IN1)/40 : 0
+DU8_P13H n1_IN2 n5V DCLAMP
+DU8_P13L 0 n1_IN2 DCLAMP
+CU8_P13 n1_IN2 0 5p
+BU8_P13 nU8_d13 0 V=min(0, V(n5V,0))
+BU8_S13 nU8_d13 n1_IN2 I=(V(n5V,0)>3.0) ? V(nU8_d13,n1_IN2)/40 : 0
+DU8_P14H CURRENT_SENSE n5V DCLAMP
+DU8_P14L 0 CURRENT_SENSE DCLAMP
+CU8_P14 CURRENT_SENSE 0 5p
+DU8_P15H VBUS_SENSE n5V DCLAMP
+DU8_P15L 0 VBUS_SENSE DCLAMP
+CU8_P15 VBUS_SENSE 0 5p
+DU8_P16H n2_IN1 n5V DCLAMP
+DU8_P16L 0 n2_IN1 DCLAMP
+CU8_P16 n2_IN1 0 5p
+BU8_P16 nU8_d16 0 V=min(0, V(n5V,0))
+BU8_S16 nU8_d16 n2_IN1 I=(V(n5V,0)>3.0) ? V(nU8_d16,n2_IN1)/40 : 0
+DU8_P17H n2_IN2 n5V DCLAMP
+DU8_P17L 0 n2_IN2 DCLAMP
+CU8_P17 n2_IN2 0 5p
+BU8_P17 nU8_d17 0 V=min(0, V(n5V,0))
+BU8_S17 nU8_d17 n2_IN2 I=(V(n5V,0)>3.0) ? V(nU8_d17,n2_IN2)/40 : 0
+DU8_P18H RX n5V DCLAMP
+DU8_P18L 0 RX DCLAMP
+CU8_P18 RX 0 5p
+DU8_P19H n3_IN1 n5V DCLAMP
+DU8_P19L 0 n3_IN1 DCLAMP
+CU8_P19 n3_IN1 0 5p
+BU8_P19 nU8_d19 0 V=min(0, V(n5V,0))
+BU8_S19 nU8_d19 n3_IN1 I=(V(n5V,0)>3.0) ? V(nU8_d19,n3_IN1)/40 : 0
+DU8_P20H n3_IN2 n5V DCLAMP
+DU8_P20L 0 n3_IN2 DCLAMP
+CU8_P20 n3_IN2 0 5p
+BU8_P20 nU8_d20 0 V=min(0, V(n5V,0))
+BU8_S20 nU8_d20 n3_IN2 I=(V(n5V,0)>3.0) ? V(nU8_d20,n3_IN2)/40 : 0
+Rfl_CURRENT_SENSE CURRENT_SENSE 0 1G
+Rfl_DATA DATA 0 1G
+Rfl_ISEN ISEN 0 1G
+Rfl_LED1 LED1 0 1G
+Rfl_LED2 LED2 0 1G
+Rfl_LR8352A LR8352A 0 1G
+Rfl_NRST NRST 0 1G
+Rfl_N_C4_1 N_C4_1 0 1G
+Rfl_N_Q1_1 N_Q1_1 0 1G
+Rfl_N_Q1_2 N_Q1_2 0 1G
+Rfl_N_Q2_1 N_Q2_1 0 1G
+Rfl_N_Q2_3 N_Q2_3 0 1G
+Rfl_N_R13_1 N_R13_1 0 1G
+Rfl_N_R24_2 N_R24_2 0 1G
+Rfl_N_U8_5 N_U8_5 0 1G
+Rfl_N_U8_6 N_U8_6 0 1G
+Rfl_N_U9_2 N_U9_2 0 1G
+Rfl_OUTPUT_SENSE OUTPUT_SENSE 0 1G
+Rfl_RX RX 0 1G
+Rfl_TX_INV TX_INV 0 1G
+Rfl_VBUS VBUS 0 1G
+Rfl_VBUS_SENSE VBUS_SENSE 0 1G
+Rfl_VPP VPP 0 1G
+Rfl_VREF VREF 0 1G
+Rfl_c_C2_m c_C2_m 0 1G
+Rfl_c_C2_n c_C2_n 0 1G
+Rfl_c_C4_m c_C4_m 0 1G
+Rfl_c_C4_n c_C4_n 0 1G
+Rfl_c_C8_m c_C8_m 0 1G
+Rfl_c_C8_n c_C8_n 0 1G
+Rfl_c_C9_m c_C9_m 0 1G
+Rfl_c_C9_n c_C9_n 0 1G
+Rfl_n1_IN1 n1_IN1 0 1G
+Rfl_n1_IN2 n1_IN2 0 1G
+Rfl_n1_O1 n1_O1 0 1G
+Rfl_n1_O2 n1_O2 0 1G
+Rfl_n2_IN1 n2_IN1 0 1G
+Rfl_n2_IN2 n2_IN2 0 1G
+Rfl_n2_O1 n2_O1 0 1G
+Rfl_n2_O2 n2_O2 0 1G
+Rfl_n3_IN1 n3_IN1 0 1G
+Rfl_n3_IN2 n3_IN2 0 1G
+Rfl_n3_O1 n3_O1 0 1G
+Rfl_n3_O2 n3_O2 0 1G
+Rfl_n4_IN1 n4_IN1 0 1G
+Rfl_n4_IN2 n4_IN2 0 1G
+Rfl_n4_O1 n4_O1 0 1G
+Rfl_n4_O2 n4_O2 0 1G
+Rfl_n5V n5V 0 1G
+Rfl_nU8_d1 nU8_d1 0 1G
+Rfl_nU8_d10 nU8_d10 0 1G
+Rfl_nU8_d11 nU8_d11 0 1G
+Rfl_nU8_d12 nU8_d12 0 1G
+Rfl_nU8_d13 nU8_d13 0 1G
+Rfl_nU8_d16 nU8_d16 0 1G
+Rfl_nU8_d17 nU8_d17 0 1G
+Rfl_nU8_d19 nU8_d19 0 1G
+Rfl_nU8_d2 nU8_d2 0 1G
+Rfl_nU8_d20 nU8_d20 0 1G
+Rfl_nU8_d3 nU8_d3 0 1G
+* ---- test bench: Bus surge +500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V
+Rfuse_in N_U9_3 VBUS 0.05
+Rfuse_data N_U9_2 DATA 0.05
+* bus supply 24 V, 6 A limit, 1000 uF
+VSUP SUP_s 0 24
+BSUPL SUP_s SUP_c I=min(6, max(-6, V(SUP_s,SUP_c)/0.01))
+RSUPB SUP_s SUP_c 1k
+CSUP SUP_c SUP_e 0.001 IC=24
+RSUPE SUP_e 0 0.03
+RSUPO SUP_c sup24 1m
+LDEC sup24 DEC_m 0.0015
+RDEC DEC_m N_U9_3 0.05
+* surge +500 V 2ohm at 0.0001 s
+CSG SG_c 0 8e-06
+.ic v(SG_c)=403.024
+RSG1 SG_x 0 35
+BSGrev SG_x 0 I=min(0,V(SG_x)/1.5)
+SSG SG_c SG_x SG_ctl 0 SWSG
+VSGctl SG_ctl 0 PWL(0 0 0.0001 0 0.000100001 1)
+RSG2 SG_x SG_y 0.696
+LSG SG_y SG_o 8.1e-06
+RSG3 SG_o 0 23
+CSGo SG_o 0 3.1e-08
+.model SWSG SW(Ron=1m Roff=1G Vt=0.5 Vh=0.1)
+VSGret 0 SG_g 0
+CSGk SG_o N_U9_3 18u
+RSGk SG_g 0 1m
+Ldpu dpu N_U9_2 1.5m
+BPU N_U9_3 dpu I=max(0, min(0.0192, (V(N_U9_3)-0.25-V(dpu))/515))
+RLV1A n1_O1 LV1A_m 3.62
+LLV1A LV1A_m vlv1a 7e-05
+Rv1 vlv1a vlv1m 30
+Lv1 vlv1m vlv1b 0.15
+Rv1b vlv1b n1_O2 0.01
+Cv1 vlv1a vlv1b 10n
+RLV2A n2_O1 LV2A_m 3.62
+LLV2A LV2A_m vlv2a 7e-05
+Rv2 vlv2a vlv2m 30
+Lv2 vlv2m vlv2b 0.15
+Rv2b vlv2b n2_O2 0.01
+Cv2 vlv2a vlv2b 10n
+RLV3A n3_O1 LV3A_m 3.62
+LLV3A LV3A_m vlv3a 7e-05
+Rv3 vlv3a vlv3m 30
+Lv3 vlv3m vlv3b 0.15
+Rv3b vlv3b n3_O2 0.01
+Cv3 vlv3a vlv3b 10n
+RLV4A n4_O1 LV4A_m 3.62
+LLV4A LV4A_m vlv4a 7e-05
+Rv4 vlv4a vlv4m 30
+Lv4 vlv4m vlv4b 0.15
+Rv4b vlv4b n4_O2 0.01
+Cv4 vlv4a vlv4b 10n
+.ic v(n5V)=5 v(VREF)=0.868
+.save all @DU8_P1H[capcur] @DU8_P1L[capcur] @DU8_P2H[capcur] @DU8_P2L[capcur] @DU8_P3H[capcur] @DU8_P3L[capcur] @DU8_P4H[capcur] @DU8_P4L[capcur] @DU8_P5H[capcur] @DU8_P5L[capcur] @DU8_P6H[capcur] @DU8_P6L[capcur] @DU8_P8H[capcur] @DU8_P8L[capcur] @DU8_P10H[capcur] @DU8_P10L[capcur] @DU8_P11H[capcur] @DU8_P11L[capcur] @DU8_P12H[capcur] @DU8_P12L[capcur] @DU8_P13H[capcur] @DU8_P13L[capcur] @DU8_P14H[capcur] @DU8_P14L[capcur] @DU8_P15H[capcur] @DU8_P15L[capcur] @DU8_P16H[capcur] @DU8_P16L[capcur] @DU8_P17H[capcur] @DU8_P17L[capcur] @DU8_P18H[capcur] @DU8_P18L[capcur] @DU8_P19H[capcur] @DU8_P19L[capcur] @DU8_P20H[capcur] @DU8_P20L[capcur]
+.options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
+.tran 5e-09 0.0007 0 5e-07
+.control
+set filetype=binary
+run
+write S1_bus_surge_+500V_loadon_typ.raw all
+
+.endc
+.end

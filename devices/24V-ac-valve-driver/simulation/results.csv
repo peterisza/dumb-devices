@@ -1,0 +1,2236 @@
+run,ref,part,quantity,value,limit,unit,percent_of_limit,verdict,note
+N1_normal_120Hz,C10,1nF,|V| max,0.0520674,,V,,INFO,
+N1_normal_120Hz,C13,100nF 50V,|V| max,24.0592,50,V,48.1,PASS,
+N1_normal_120Hz,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+N1_normal_120Hz,C16,100nF 50V,|V| max,25.5535,50,V,51.1,PASS,
+N1_normal_120Hz,C17,100nF 50V,|V| max,25.5535,50,V,51.1,PASS,
+N1_normal_120Hz,C18,100nF 50V,|V| max,25.5535,50,V,51.1,PASS,
+N1_normal_120Hz,C19,100nF 50V,|V| max,25.5535,50,V,51.1,PASS,
+N1_normal_120Hz,C2,ERS1HM331G13OT,|V| max,25.5535,50,V,51.1,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+N1_normal_120Hz,C20,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+N1_normal_120Hz,C21,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+N1_normal_120Hz,C22,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+N1_normal_120Hz,C23,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+N1_normal_120Hz,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4111,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+N1_normal_120Hz,C6,12.5pF,|V| max,0.00499376,,V,,INFO,
+N1_normal_120Hz,C7,12.5pF,|V| max,0.00499376,,V,,INFO,
+N1_normal_120Hz,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4111,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+N1_normal_120Hz,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+N1_normal_120Hz,D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,
+N1_normal_120Hz,D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,
+N1_normal_120Hz,D2,SM4007PL,Reverse V max,-0.535398,1000,V,0.1,PASS,
+N1_normal_120Hz,D2,SM4007PL,Forward I peak (pulse-scaled),0.334454,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.31 us width (max 10x)
+N1_normal_120Hz,D3,SMBJ26CA,Clamp |V| max,24.0592,,V,,INFO,
+N1_normal_120Hz,D3,SMBJ26CA,I peak,2.49498e-11,,A,,INFO,
+N1_normal_120Hz,D4,BZT52C9V1S,Forward I peak,-4.20653e-05,,A,,INFO,
+N1_normal_120Hz,D5,SS14,Reverse V max,1.55433,40,V,3.9,PASS,
+N1_normal_120Hz,D5,SS14,Forward I peak (pulse-scaled),0.670115,30,A,2.2,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 6879.19 us width (max 10x)
+N1_normal_120Hz,LED1,0805G,Forward I peak,4.70384e-16,,A,,INFO,
+N1_normal_120Hz,LED2,FC-2012HRK-620D,Forward I peak,4.70384e-16,,A,,INFO,
+N1_normal_120Hz,Q1,HL2309,Vds max,0.166604,60,V,0.3,PASS,
+N1_normal_120Hz,Q1,HL2309,Vgs max / min,8.98669,20,V,44.9,PASS,-9.0 / -9.0 V
+N1_normal_120Hz,Q1,HL2309,Id peak,0.52892,5,A,10.6,PASS,100 ns average (instantaneous 0.549 A); IDM 5 A (10 us) scaled by equal I2t to 1.11e+04 us width (max 3x)
+N1_normal_120Hz,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+N1_normal_120Hz,Q2,HL2310A,Vds max,23.6854,60,V,39.5,PASS,
+N1_normal_120Hz,Q2,HL2310A,Vgs max / min,7.07017e-05,20,V,0.0,PASS,+0.0 / -0.0 V
+N1_normal_120Hz,Q2,HL2310A,Id peak,1.64708e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 3.99e+04 us width (max 3x)
+N1_normal_120Hz,Q2,HL2310A,Tj rise (Zth est.),1.04387e-13,90,K,0.0,PASS,"E = 1.56e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+N1_normal_120Hz,U1,AT8236,VM max,25.5535,40,V,63.9,PASS,
+N1_normal_120Hz,U1,AT8236,ISEN max,0.412643,0.5,V,82.5,PASS,
+N1_normal_120Hz,U1,AT8236,ISEN below 0 V,0.100332,0.3,V,33.4,PASS,min -0.10 V
+N1_normal_120Hz,U1,AT8236,Output current peak,2.32723,6,A,38.8,PASS,
+N1_normal_120Hz,U2,AT8236,VM max,25.5535,40,V,63.9,PASS,
+N1_normal_120Hz,U2,AT8236,ISEN max,0.412643,0.5,V,82.5,PASS,
+N1_normal_120Hz,U2,AT8236,ISEN below 0 V,0.100332,0.3,V,33.4,PASS,min -0.10 V
+N1_normal_120Hz,U2,AT8236,Output current peak,0.0684274,6,A,1.1,PASS,
+N1_normal_120Hz,U3,AT8236,VM max,25.5535,40,V,63.9,PASS,
+N1_normal_120Hz,U3,AT8236,ISEN max,0.412643,0.5,V,82.5,PASS,
+N1_normal_120Hz,U3,AT8236,ISEN below 0 V,0.100332,0.3,V,33.4,PASS,min -0.10 V
+N1_normal_120Hz,U3,AT8236,Output current peak,0.0684274,6,A,1.1,PASS,
+N1_normal_120Hz,U5,AT8236,VM max,25.5535,40,V,63.9,PASS,
+N1_normal_120Hz,U5,AT8236,ISEN max,0.412643,0.5,V,82.5,PASS,
+N1_normal_120Hz,U5,AT8236,ISEN below 0 V,0.100332,0.3,V,33.4,PASS,min -0.10 V
+N1_normal_120Hz,U5,AT8236,Output current peak,0.0684274,6,A,1.1,PASS,
+N1_normal_120Hz,U7,LR8352A-T50,VIN max,23.4111,50,V,46.8,PASS,
+N1_normal_120Hz,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.21 V
+N1_normal_120Hz,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+N1_normal_120Hz,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.74702e-07,0.0003,A,0.1,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 9.049 mA to VDD pin 12 (1_IN1)
+H1_valve_terminals_shorted,C10,1nF,|V| max,0.0717546,,V,,INFO,
+H1_valve_terminals_shorted,C13,100nF 50V,|V| max,24.4254,50,V,48.9,PASS,
+H1_valve_terminals_shorted,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+H1_valve_terminals_shorted,C16,100nF 50V,|V| max,24.8594,50,V,49.7,PASS,
+H1_valve_terminals_shorted,C17,100nF 50V,|V| max,24.8594,50,V,49.7,PASS,
+H1_valve_terminals_shorted,C18,100nF 50V,|V| max,24.8594,50,V,49.7,PASS,
+H1_valve_terminals_shorted,C19,100nF 50V,|V| max,24.8594,50,V,49.7,PASS,
+H1_valve_terminals_shorted,C2,ERS1HM331G13OT,|V| max,24.8594,50,V,49.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+H1_valve_terminals_shorted,C20,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_terminals_shorted,C21,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_terminals_shorted,C22,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_terminals_shorted,C23,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_terminals_shorted,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,30.6406,50,V,61.3,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H1_valve_terminals_shorted,C6,12.5pF,|V| max,0.00495638,,V,,INFO,
+H1_valve_terminals_shorted,C7,12.5pF,|V| max,0.00495638,,V,,INFO,
+H1_valve_terminals_shorted,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,30.6406,50,V,61.3,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H1_valve_terminals_shorted,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H1_valve_terminals_shorted,D1,SMBJ26CA,Clamp |V| max,23.6838,,V,,INFO,
+H1_valve_terminals_shorted,D1,SMBJ26CA,I peak,2.4575e-11,,A,,INFO,
+H1_valve_terminals_shorted,D2,SM4007PL,Reverse V max,7.12169,1000,V,0.7,PASS,
+H1_valve_terminals_shorted,D2,SM4007PL,Forward I peak (pulse-scaled),1.13732,300,A,0.4,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.20 us width (max 10x)
+H1_valve_terminals_shorted,D3,SMBJ26CA,Clamp |V| max,24.4254,,V,,INFO,
+H1_valve_terminals_shorted,D3,SMBJ26CA,I peak,2.53156e-11,,A,,INFO,
+H1_valve_terminals_shorted,D4,BZT52C9V1S,Forward I peak,0.00180974,,A,,INFO,
+H1_valve_terminals_shorted,D5,SS14,Reverse V max,0.7982,40,V,2.0,PASS,
+H1_valve_terminals_shorted,D5,SS14,Forward I peak (pulse-scaled),3.40499,300,A,1.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.55 us width (max 10x)
+H1_valve_terminals_shorted,LED1,0805G,Forward I peak,5.67622e-15,,A,,INFO,
+H1_valve_terminals_shorted,LED2,FC-2012HRK-620D,Forward I peak,5.67622e-15,,A,,INFO,
+H1_valve_terminals_shorted,Q1,HL2309,Vds max,0.634469,60,V,1.1,PASS,
+H1_valve_terminals_shorted,Q1,HL2309,Vgs max / min,9.00651,20,V,45.0,PASS,-8.8 / -9.0 V
+H1_valve_terminals_shorted,Q1,HL2309,Id peak,1.83462,11.7722,A,15.6,PASS,100 ns average (instantaneous 2.09 A); IDM 5 A (10 us) scaled by equal I2t to 1.8 us width (max 3x)
+H1_valve_terminals_shorted,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+H1_valve_terminals_shorted,Q2,HL2310A,Vds max,23.6838,60,V,39.5,PASS,
+H1_valve_terminals_shorted,Q2,HL2310A,Vgs max / min,0.000508819,20,V,0.0,PASS,+0.0 / -0.0 V
+H1_valve_terminals_shorted,Q2,HL2310A,Id peak,1.64931e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 145 us width (max 3x)
+H1_valve_terminals_shorted,Q2,HL2310A,Tj rise (Zth est.),6.30545e-15,90,K,0.0,PASS,"E = 5.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+H1_valve_terminals_shorted,U1,AT8236,VM max,24.8594,40,V,62.1,PASS,
+H1_valve_terminals_shorted,U1,AT8236,ISEN max,1.21806,0.5,V,243.6,FAIL,
+H1_valve_terminals_shorted,U1,AT8236,ISEN below 0 V,0.000431868,0.3,V,0.1,PASS,min -0.00 V
+H1_valve_terminals_shorted,U1,AT8236,Output current peak,12.6329,6,A,210.5,FAIL,
+H1_valve_terminals_shorted,U2,AT8236,VM max,24.8594,40,V,62.1,PASS,
+H1_valve_terminals_shorted,U2,AT8236,ISEN max,1.21806,0.5,V,243.6,FAIL,
+H1_valve_terminals_shorted,U2,AT8236,ISEN below 0 V,0.000431868,0.3,V,0.1,PASS,min -0.00 V
+H1_valve_terminals_shorted,U2,AT8236,Output current peak,0.0215111,6,A,0.4,PASS,
+H1_valve_terminals_shorted,U3,AT8236,VM max,24.8594,40,V,62.1,PASS,
+H1_valve_terminals_shorted,U3,AT8236,ISEN max,1.21806,0.5,V,243.6,FAIL,
+H1_valve_terminals_shorted,U3,AT8236,ISEN below 0 V,0.000431868,0.3,V,0.1,PASS,min -0.00 V
+H1_valve_terminals_shorted,U3,AT8236,Output current peak,0.0215111,6,A,0.4,PASS,
+H1_valve_terminals_shorted,U5,AT8236,VM max,24.8594,40,V,62.1,PASS,
+H1_valve_terminals_shorted,U5,AT8236,ISEN max,1.21806,0.5,V,243.6,FAIL,
+H1_valve_terminals_shorted,U5,AT8236,ISEN below 0 V,0.000431868,0.3,V,0.1,PASS,min -0.00 V
+H1_valve_terminals_shorted,U5,AT8236,Output current peak,0.0215111,6,A,0.4,PASS,
+H1_valve_terminals_shorted,U7,LR8352A-T50,VIN max,30.6406,50,V,61.3,PASS,
+H1_valve_terminals_shorted,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 22.98 V
+H1_valve_terminals_shorted,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+H1_valve_terminals_shorted,U8,PY32F002BF15P6TR,Pin injection current max (transient),3.41689e-11,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.01003 mA from VSS pin 8 (OUTPUT_SENSE)
+H1_valve_terminals_shorted,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.32995e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.766 mA to VDD pin 12 (1_IN1)
+H1_valve_short_farend,C10,1nF,|V| max,0.0191975,,V,,INFO,
+H1_valve_short_farend,C13,100nF 50V,|V| max,24.0604,50,V,48.1,PASS,
+H1_valve_short_farend,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+H1_valve_short_farend,C16,100nF 50V,|V| max,23.7776,50,V,47.6,PASS,
+H1_valve_short_farend,C17,100nF 50V,|V| max,23.7776,50,V,47.6,PASS,
+H1_valve_short_farend,C18,100nF 50V,|V| max,23.7776,50,V,47.6,PASS,
+H1_valve_short_farend,C19,100nF 50V,|V| max,23.7776,50,V,47.6,PASS,
+H1_valve_short_farend,C2,ERS1HM331G13OT,|V| max,23.7776,50,V,47.6,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+H1_valve_short_farend,C20,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_short_farend,C21,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_short_farend,C22,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_short_farend,C23,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H1_valve_short_farend,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3357,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H1_valve_short_farend,C6,12.5pF,|V| max,0.00495638,,V,,INFO,
+H1_valve_short_farend,C7,12.5pF,|V| max,0.00495638,,V,,INFO,
+H1_valve_short_farend,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3357,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H1_valve_short_farend,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H1_valve_short_farend,D1,SMBJ26CA,Clamp |V| max,23.6839,,V,,INFO,
+H1_valve_short_farend,D1,SMBJ26CA,I peak,2.4575e-11,,A,,INFO,
+H1_valve_short_farend,D2,SM4007PL,Reverse V max,-0.579886,1000,V,0.1,PASS,
+H1_valve_short_farend,D2,SM4007PL,Forward I peak (pulse-scaled),0.245806,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.46 us width (max 10x)
+H1_valve_short_farend,D3,SMBJ26CA,Clamp |V| max,24.0604,,V,,INFO,
+H1_valve_short_farend,D3,SMBJ26CA,I peak,2.49511e-11,,A,,INFO,
+H1_valve_short_farend,D4,BZT52C9V1S,Forward I peak,-5.89745e-05,,A,,INFO,
+H1_valve_short_farend,D5,SS14,Reverse V max,-0.175699,40,V,0.4,PASS,
+H1_valve_short_farend,D5,SS14,Forward I peak (pulse-scaled),0.404762,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 25.00 us width (max 10x)
+H1_valve_short_farend,LED1,0805G,Forward I peak,5.53835e-15,,A,,INFO,
+H1_valve_short_farend,LED2,FC-2012HRK-620D,Forward I peak,5.53835e-15,,A,,INFO,
+H1_valve_short_farend,Q1,HL2309,Vds max,0.0975637,60,V,0.2,PASS,
+H1_valve_short_farend,Q1,HL2309,Vgs max / min,8.98484,20,V,44.9,PASS,-9.0 / -9.0 V
+H1_valve_short_farend,Q1,HL2309,Id peak,0.314172,5,A,6.3,PASS,100 ns average (instantaneous 0.321 A); IDM 5 A (10 us) scaled by equal I2t to 43.4 us width (max 3x)
+H1_valve_short_farend,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+H1_valve_short_farend,Q2,HL2310A,Vds max,23.6839,60,V,39.5,PASS,
+H1_valve_short_farend,Q2,HL2310A,Vgs max / min,4.61892e-05,20,V,0.0,PASS,+0.0 / -0.0 V
+H1_valve_short_farend,Q2,HL2310A,Id peak,1.64559e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 146 us width (max 3x)
+H1_valve_short_farend,Q2,HL2310A,Tj rise (Zth est.),6.30568e-15,90,K,0.0,PASS,"E = 5.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+H1_valve_short_farend,U1,AT8236,VM max,23.7776,40,V,59.4,PASS,
+H1_valve_short_farend,U1,AT8236,ISEN max,0.304837,0.5,V,61.0,PASS,
+H1_valve_short_farend,U1,AT8236,ISEN below 0 V,7.38965e-05,0.3,V,0.0,PASS,min -0.00 V
+H1_valve_short_farend,U1,AT8236,Output current peak,3.03909,6,A,50.7,PASS,
+H1_valve_short_farend,U2,AT8236,VM max,23.7776,40,V,59.4,PASS,
+H1_valve_short_farend,U2,AT8236,ISEN max,0.304837,0.5,V,61.0,PASS,
+H1_valve_short_farend,U2,AT8236,ISEN below 0 V,7.38965e-05,0.3,V,0.0,PASS,min -0.00 V
+H1_valve_short_farend,U2,AT8236,Output current peak,0.0391563,6,A,0.7,PASS,
+H1_valve_short_farend,U3,AT8236,VM max,23.7776,40,V,59.4,PASS,
+H1_valve_short_farend,U3,AT8236,ISEN max,0.304837,0.5,V,61.0,PASS,
+H1_valve_short_farend,U3,AT8236,ISEN below 0 V,7.38965e-05,0.3,V,0.0,PASS,min -0.00 V
+H1_valve_short_farend,U3,AT8236,Output current peak,0.0391563,6,A,0.7,PASS,
+H1_valve_short_farend,U5,AT8236,VM max,23.7776,40,V,59.4,PASS,
+H1_valve_short_farend,U5,AT8236,ISEN max,0.304837,0.5,V,61.0,PASS,
+H1_valve_short_farend,U5,AT8236,ISEN below 0 V,7.38965e-05,0.3,V,0.0,PASS,min -0.00 V
+H1_valve_short_farend,U5,AT8236,Output current peak,0.0391563,6,A,0.7,PASS,
+H1_valve_short_farend,U7,LR8352A-T50,VIN max,23.3357,50,V,46.7,PASS,
+H1_valve_short_farend,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.28 V
+H1_valve_short_farend,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+H1_valve_short_farend,U8,PY32F002BF15P6TR,Pin injection current max (transient),2.31468e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.009554 mA from VSS pin 8 (OUTPUT_SENSE)
+H1_valve_short_farend,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.32995e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.766 mA to VDD pin 12 (1_IN1)
+H2_valve_wire_to_0V,C10,1nF,|V| max,0.00725816,,V,,INFO,
+H2_valve_wire_to_0V,C13,100nF 50V,|V| max,24.6306,50,V,49.3,PASS,
+H2_valve_wire_to_0V,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+H2_valve_wire_to_0V,C16,100nF 50V,|V| max,25.1193,50,V,50.2,PASS,
+H2_valve_wire_to_0V,C17,100nF 50V,|V| max,25.1193,50,V,50.2,PASS,
+H2_valve_wire_to_0V,C18,100nF 50V,|V| max,25.1193,50,V,50.2,PASS,
+H2_valve_wire_to_0V,C19,100nF 50V,|V| max,25.1193,50,V,50.2,PASS,
+H2_valve_wire_to_0V,C2,ERS1HM331G13OT,|V| max,25.1193,50,V,50.2,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+H2_valve_wire_to_0V,C20,100nF 50V,|V| max,0.868039,50,V,1.7,PASS,
+H2_valve_wire_to_0V,C21,100nF 50V,|V| max,0.868039,50,V,1.7,PASS,
+H2_valve_wire_to_0V,C22,100nF 50V,|V| max,0.868039,50,V,1.7,PASS,
+H2_valve_wire_to_0V,C23,100nF 50V,|V| max,0.868039,50,V,1.7,PASS,
+H2_valve_wire_to_0V,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,25.7809,50,V,51.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H2_valve_wire_to_0V,C6,12.5pF,|V| max,0.00495637,,V,,INFO,
+H2_valve_wire_to_0V,C7,12.5pF,|V| max,0.00495637,,V,,INFO,
+H2_valve_wire_to_0V,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,25.7809,50,V,51.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H2_valve_wire_to_0V,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H2_valve_wire_to_0V,D1,SMBJ26CA,Clamp |V| max,23.6838,,V,,INFO,
+H2_valve_wire_to_0V,D1,SMBJ26CA,I peak,2.45749e-11,,A,,INFO,
+H2_valve_wire_to_0V,D2,SM4007PL,Reverse V max,2.29327,1000,V,0.2,PASS,
+H2_valve_wire_to_0V,D2,SM4007PL,Forward I peak (pulse-scaled),1.6992,300,A,0.6,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.18 us width (max 10x)
+H2_valve_wire_to_0V,D3,SMBJ26CA,Clamp |V| max,24.6306,,V,,INFO,
+H2_valve_wire_to_0V,D3,SMBJ26CA,I peak,2.55205e-11,,A,,INFO,
+H2_valve_wire_to_0V,D4,BZT52C9V1S,Forward I peak,0.00105354,,A,,INFO,
+H2_valve_wire_to_0V,D5,SS14,Reverse V max,1.01041,40,V,2.5,PASS,
+H2_valve_wire_to_0V,D5,SS14,Forward I peak (pulse-scaled),3.80114,300,A,1.3,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.80 us width (max 10x)
+H2_valve_wire_to_0V,LED1,0805G,Forward I peak,2.8726e-16,,A,,INFO,
+H2_valve_wire_to_0V,LED2,FC-2012HRK-620D,Forward I peak,2.8726e-16,,A,,INFO,
+H2_valve_wire_to_0V,Q1,HL2309,Vds max,0.634642,60,V,1.1,PASS,
+H2_valve_wire_to_0V,Q1,HL2309,Vgs max / min,9.05554,20,V,45.3,PASS,-8.8 / -9.1 V
+H2_valve_wire_to_0V,Q1,HL2309,Id peak,1.91038,9.11214,A,21.0,PASS,100 ns average (instantaneous 2.09 A); IDM 5 A (10 us) scaled by equal I2t to 3.01 us width (max 3x)
+H2_valve_wire_to_0V,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+H2_valve_wire_to_0V,Q2,HL2310A,Vds max,23.6838,60,V,39.5,PASS,
+H2_valve_wire_to_0V,Q2,HL2310A,Vgs max / min,0.000828464,20,V,0.0,PASS,+0.0 / -0.0 V
+H2_valve_wire_to_0V,Q2,HL2310A,Id peak,1.65559e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.66e-16 A); IDM 10 A (10 us) scaled by equal I2t to 144 us width (max 3x)
+H2_valve_wire_to_0V,Q2,HL2310A,Tj rise (Zth est.),6.29991e-15,90,K,0.0,PASS,"E = 5.67e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+H2_valve_wire_to_0V,U1,AT8236,VM max,25.1193,40,V,62.8,PASS,
+H2_valve_wire_to_0V,U1,AT8236,ISEN max,0.174225,0.5,V,34.8,PASS,
+H2_valve_wire_to_0V,U1,AT8236,ISEN below 0 V,0.792064,0.3,V,264.0,FAIL,min -0.79 V
+H2_valve_wire_to_0V,U1,AT8236,Output current peak,12.9111,6,A,215.2,FAIL,
+H2_valve_wire_to_0V,U2,AT8236,VM max,25.1193,40,V,62.8,PASS,
+H2_valve_wire_to_0V,U2,AT8236,ISEN max,0.174225,0.5,V,34.8,PASS,
+H2_valve_wire_to_0V,U2,AT8236,ISEN below 0 V,0.792064,0.3,V,264.0,FAIL,min -0.79 V
+H2_valve_wire_to_0V,U2,AT8236,Output current peak,0.00322177,6,A,0.1,PASS,
+H2_valve_wire_to_0V,U3,AT8236,VM max,25.1193,40,V,62.8,PASS,
+H2_valve_wire_to_0V,U3,AT8236,ISEN max,0.174225,0.5,V,34.8,PASS,
+H2_valve_wire_to_0V,U3,AT8236,ISEN below 0 V,0.792064,0.3,V,264.0,FAIL,min -0.79 V
+H2_valve_wire_to_0V,U3,AT8236,Output current peak,0.00322177,6,A,0.1,PASS,
+H2_valve_wire_to_0V,U5,AT8236,VM max,25.1193,40,V,62.8,PASS,
+H2_valve_wire_to_0V,U5,AT8236,ISEN max,0.174225,0.5,V,34.8,PASS,
+H2_valve_wire_to_0V,U5,AT8236,ISEN below 0 V,0.792064,0.3,V,264.0,FAIL,min -0.79 V
+H2_valve_wire_to_0V,U5,AT8236,Output current peak,0.00322177,6,A,0.1,PASS,
+H2_valve_wire_to_0V,U7,LR8352A-T50,VIN max,25.7809,50,V,51.6,PASS,
+H2_valve_wire_to_0V,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 22.98 V
+H2_valve_wire_to_0V,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+H2_valve_wire_to_0V,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.33175e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.01046 mA from VSS pin 8 (OUTPUT_SENSE)
+H2_valve_wire_to_0V,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.02355e-11,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.766 mA to VDD pin 12 (1_IN1)
+H3_valve_wire_to_bus24V,C10,1nF,|V| max,0.202139,,V,,INFO,
+H3_valve_wire_to_bus24V,C13,100nF 50V,|V| max,25.8162,50,V,51.6,PASS,
+H3_valve_wire_to_bus24V,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+H3_valve_wire_to_bus24V,C16,100nF 50V,|V| max,25.5142,50,V,51.0,PASS,
+H3_valve_wire_to_bus24V,C17,100nF 50V,|V| max,25.5142,50,V,51.0,PASS,
+H3_valve_wire_to_bus24V,C18,100nF 50V,|V| max,25.5142,50,V,51.0,PASS,
+H3_valve_wire_to_bus24V,C19,100nF 50V,|V| max,25.5142,50,V,51.0,PASS,
+H3_valve_wire_to_bus24V,C2,ERS1HM331G13OT,|V| max,25.5142,50,V,51.0,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+H3_valve_wire_to_bus24V,C20,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H3_valve_wire_to_bus24V,C21,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H3_valve_wire_to_bus24V,C22,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H3_valve_wire_to_bus24V,C23,100nF 50V,|V| max,0.86804,50,V,1.7,PASS,
+H3_valve_wire_to_bus24V,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,32.0749,50,V,64.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H3_valve_wire_to_bus24V,C6,12.5pF,|V| max,0.00495792,,V,,INFO,
+H3_valve_wire_to_bus24V,C7,12.5pF,|V| max,0.00495792,,V,,INFO,
+H3_valve_wire_to_bus24V,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,32.0749,50,V,64.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+H3_valve_wire_to_bus24V,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99898,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+H3_valve_wire_to_bus24V,D1,SMBJ26CA,Clamp |V| max,23.6847,,V,,INFO,
+H3_valve_wire_to_bus24V,D1,SMBJ26CA,I peak,2.45758e-11,,A,,INFO,
+H3_valve_wire_to_bus24V,D2,SM4007PL,Reverse V max,21.1631,1000,V,2.1,PASS,
+H3_valve_wire_to_bus24V,D2,SM4007PL,Forward I peak (pulse-scaled),7.8761,300,A,2.6,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.27 us width (max 10x)
+H3_valve_wire_to_bus24V,D3,SMBJ26CA,Clamp |V| max,25.8162,,V,,INFO,
+H3_valve_wire_to_bus24V,D3,SMBJ26CA,I peak,2.67046e-11,,A,,INFO,
+H3_valve_wire_to_bus24V,D4,BZT52C9V1S,Forward I peak,0.0101162,,A,,INFO,
+H3_valve_wire_to_bus24V,D5,SS14,Reverse V max,21.5304,40,V,53.8,PASS,
+H3_valve_wire_to_bus24V,D5,SS14,Forward I peak (pulse-scaled),3.25246,300,A,1.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 1.38 us width (max 10x)
+H3_valve_wire_to_bus24V,LED1,0805G,Forward I peak,3.57658e-16,,A,,INFO,
+H3_valve_wire_to_bus24V,LED2,FC-2012HRK-620D,Forward I peak,3.57658e-16,,A,,INFO,
+H3_valve_wire_to_bus24V,Q1,HL2309,Vds max,1.01339,60,V,1.7,PASS,
+H3_valve_wire_to_bus24V,Q1,HL2309,Vgs max / min,9.23558,20,V,46.2,PASS,-8.5 / -9.2 V
+H3_valve_wire_to_bus24V,Q1,HL2309,Id peak,3.30023,12.8336,A,25.7,PASS,100 ns average (instantaneous 3.38 A); IDM 5 A (10 us) scaled by equal I2t to 1.52 us width (max 3x)
+H3_valve_wire_to_bus24V,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 4.86e-12 mJ, Ppk = 0 W; case 60 degC assumed"
+H3_valve_wire_to_bus24V,Q2,HL2310A,Vds max,23.6847,60,V,39.5,PASS,
+H3_valve_wire_to_bus24V,Q2,HL2310A,Vgs max / min,0.0146605,20,V,0.1,PASS,+0.0 / -0.0 V
+H3_valve_wire_to_bus24V,Q2,HL2310A,Id peak,1.84778e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.85e-16 A); IDM 10 A (10 us) scaled by equal I2t to 116 us width (max 3x)
+H3_valve_wire_to_bus24V,Q2,HL2310A,Tj rise (Zth est.),6.30327e-15,90,K,0.0,PASS,"E = 5.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+H3_valve_wire_to_bus24V,U1,AT8236,VM max,25.5142,40,V,63.8,PASS,
+H3_valve_wire_to_bus24V,U1,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,
+H3_valve_wire_to_bus24V,U1,AT8236,ISEN below 0 V,0.022764,0.3,V,7.6,PASS,min -0.02 V
+H3_valve_wire_to_bus24V,U1,AT8236,Output current peak,13.6361,6,A,227.3,FAIL,
+H3_valve_wire_to_bus24V,U2,AT8236,VM max,25.5142,40,V,63.8,PASS,
+H3_valve_wire_to_bus24V,U2,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,
+H3_valve_wire_to_bus24V,U2,AT8236,ISEN below 0 V,0.022764,0.3,V,7.6,PASS,min -0.02 V
+H3_valve_wire_to_bus24V,U2,AT8236,Output current peak,0.0279165,6,A,0.5,PASS,
+H3_valve_wire_to_bus24V,U3,AT8236,VM max,25.5142,40,V,63.8,PASS,
+H3_valve_wire_to_bus24V,U3,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,
+H3_valve_wire_to_bus24V,U3,AT8236,ISEN below 0 V,0.022764,0.3,V,7.6,PASS,min -0.02 V
+H3_valve_wire_to_bus24V,U3,AT8236,Output current peak,0.0279165,6,A,0.5,PASS,
+H3_valve_wire_to_bus24V,U5,AT8236,VM max,25.5142,40,V,63.8,PASS,
+H3_valve_wire_to_bus24V,U5,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,
+H3_valve_wire_to_bus24V,U5,AT8236,ISEN below 0 V,0.022764,0.3,V,7.6,PASS,min -0.02 V
+H3_valve_wire_to_bus24V,U5,AT8236,Output current peak,0.0279165,6,A,0.5,PASS,
+H3_valve_wire_to_bus24V,U7,LR8352A-T50,VIN max,32.0749,50,V,64.1,PASS,
+H3_valve_wire_to_bus24V,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.71 V
+H3_valve_wire_to_bus24V,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+H3_valve_wire_to_bus24V,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000106417,0.003,A,3.5,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.1064 mA to VDD pin 8 (OUTPUT_SENSE)
+H3_valve_wire_to_bus24V,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000111038,0.0003,A,37.0,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.766 mA to VDD pin 12 (1_IN1)
+S3_valve_surge_+1kV_on,C10,1nF,|V| max,0.142133,,V,,INFO,
+S3_valve_surge_+1kV_on,C13,100nF 50V,|V| max,24.0572,50,V,48.1,PASS,
+S3_valve_surge_+1kV_on,C15,100nF 50V,|V| max,4.99904,50,V,10.0,PASS,
+S3_valve_surge_+1kV_on,C16,100nF 50V,|V| max,25.3568,50,V,50.7,PASS,
+S3_valve_surge_+1kV_on,C17,100nF 50V,|V| max,25.3568,50,V,50.7,PASS,
+S3_valve_surge_+1kV_on,C18,100nF 50V,|V| max,25.3568,50,V,50.7,PASS,
+S3_valve_surge_+1kV_on,C19,100nF 50V,|V| max,25.3568,50,V,50.7,PASS,
+S3_valve_surge_+1kV_on,C2,ERS1HM331G13OT,|V| max,25.3568,50,V,50.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S3_valve_surge_+1kV_on,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_on,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_on,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_on,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_on,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4028,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_+1kV_on,C6,12.5pF,|V| max,0.00495998,,V,,INFO,
+S3_valve_surge_+1kV_on,C7,12.5pF,|V| max,0.00495998,,V,,INFO,
+S3_valve_surge_+1kV_on,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4028,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_+1kV_on,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99904,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_valve_surge_+1kV_on,D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,
+S3_valve_surge_+1kV_on,D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,
+S3_valve_surge_+1kV_on,D2,SM4007PL,Reverse V max,-0.596192,1000,V,0.1,PASS,
+S3_valve_surge_+1kV_on,D2,SM4007PL,Forward I peak (pulse-scaled),0.205049,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.80 us width (max 10x)
+S3_valve_surge_+1kV_on,D3,SMBJ26CA,Clamp |V| max,24.0572,,V,,INFO,
+S3_valve_surge_+1kV_on,D3,SMBJ26CA,I peak,2.49479e-11,,A,,INFO,
+S3_valve_surge_+1kV_on,D4,BZT52C9V1S,Forward I peak,-9.76016e-05,,A,,INFO,
+S3_valve_surge_+1kV_on,D5,SS14,Reverse V max,1.33264,40,V,3.3,PASS,
+S3_valve_surge_+1kV_on,D5,SS14,Forward I peak (pulse-scaled),0.228985,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.73 us width (max 10x)
+S3_valve_surge_+1kV_on,LED1,0805G,Forward I peak,3.24589e-16,,A,,INFO,
+S3_valve_surge_+1kV_on,LED2,FC-2012HRK-620D,Forward I peak,3.24589e-16,,A,,INFO,
+S3_valve_surge_+1kV_on,Q1,HL2309,Vds max,0.0716745,60,V,0.1,PASS,
+S3_valve_surge_+1kV_on,Q1,HL2309,Vgs max / min,8.98305,20,V,44.9,PASS,-9.0 / -9.0 V
+S3_valve_surge_+1kV_on,Q1,HL2309,Id peak,0.23519,13.4372,A,1.8,PASS,100 ns average (instantaneous 0.235 A); IDM 5 A (10 us) scaled by equal I2t to 1.38 us width (max 3x)
+S3_valve_surge_+1kV_on,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S3_valve_surge_+1kV_on,Q2,HL2310A,Vds max,23.6854,60,V,39.5,PASS,
+S3_valve_surge_+1kV_on,Q2,HL2310A,Vgs max / min,0.000120623,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_valve_surge_+1kV_on,Q2,HL2310A,Id peak,1.64889e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 289 us width (max 3x)
+S3_valve_surge_+1kV_on,Q2,HL2310A,Tj rise (Zth est.),8.89482e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_valve_surge_+1kV_on,U1,AT8236,VM max,25.3568,40,V,63.4,PASS,
+S3_valve_surge_+1kV_on,U1,AT8236,ISEN max,0.00433604,0.5,V,0.9,PASS,
+S3_valve_surge_+1kV_on,U1,AT8236,ISEN below 0 V,0.145271,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_on,U1,AT8236,Output current peak,20.4399,6,A,340.7,FAIL,
+S3_valve_surge_+1kV_on,U2,AT8236,VM max,25.3568,40,V,63.4,PASS,
+S3_valve_surge_+1kV_on,U2,AT8236,ISEN max,0.00433604,0.5,V,0.9,PASS,
+S3_valve_surge_+1kV_on,U2,AT8236,ISEN below 0 V,0.145271,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_on,U2,AT8236,Output current peak,7.2914e-05,6,A,0.0,PASS,
+S3_valve_surge_+1kV_on,U3,AT8236,VM max,25.3568,40,V,63.4,PASS,
+S3_valve_surge_+1kV_on,U3,AT8236,ISEN max,0.00433604,0.5,V,0.9,PASS,
+S3_valve_surge_+1kV_on,U3,AT8236,ISEN below 0 V,0.145271,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_on,U3,AT8236,Output current peak,7.2914e-05,6,A,0.0,PASS,
+S3_valve_surge_+1kV_on,U5,AT8236,VM max,25.3568,40,V,63.4,PASS,
+S3_valve_surge_+1kV_on,U5,AT8236,ISEN max,0.00433604,0.5,V,0.9,PASS,
+S3_valve_surge_+1kV_on,U5,AT8236,ISEN below 0 V,0.145271,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_on,U5,AT8236,Output current peak,7.2914e-05,6,A,0.0,PASS,
+S3_valve_surge_+1kV_on,U7,LR8352A-T50,VIN max,23.4028,50,V,46.8,PASS,
+S3_valve_surge_+1kV_on,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.27 V
+S3_valve_surge_+1kV_on,U8,PY32F002BF15P6TR,VDD max,4.99904,6,V,83.3,PASS,
+S3_valve_surge_+1kV_on,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000190587,0.003,A,6.4,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.1906 mA to VDD pin 8 (OUTPUT_SENSE)
+S3_valve_surge_+1kV_on,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.64062e-10,0.0003,A,0.0,PASS,from VSS pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 9.369 mA to VDD pin 12 (1_IN1)
+S3_valve_surge_+1kV_off,C10,1nF,|V| max,0.142261,,V,,INFO,
+S3_valve_surge_+1kV_off,C13,100nF 50V,|V| max,24.0522,50,V,48.1,PASS,
+S3_valve_surge_+1kV_off,C15,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+S3_valve_surge_+1kV_off,C16,100nF 50V,|V| max,25.3345,50,V,50.7,PASS,
+S3_valve_surge_+1kV_off,C17,100nF 50V,|V| max,25.3345,50,V,50.7,PASS,
+S3_valve_surge_+1kV_off,C18,100nF 50V,|V| max,25.3345,50,V,50.7,PASS,
+S3_valve_surge_+1kV_off,C19,100nF 50V,|V| max,25.3345,50,V,50.7,PASS,
+S3_valve_surge_+1kV_off,C2,ERS1HM331G13OT,|V| max,25.3345,50,V,50.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S3_valve_surge_+1kV_off,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_off,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_off,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_off,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S3_valve_surge_+1kV_off,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4031,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_+1kV_off,C6,12.5pF,|V| max,0.00495944,,V,,INFO,
+S3_valve_surge_+1kV_off,C7,12.5pF,|V| max,0.00495944,,V,,INFO,
+S3_valve_surge_+1kV_off,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4031,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_+1kV_off,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_valve_surge_+1kV_off,D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,
+S3_valve_surge_+1kV_off,D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,
+S3_valve_surge_+1kV_off,D2,SM4007PL,Reverse V max,-0.595901,1000,V,0.1,PASS,
+S3_valve_surge_+1kV_off,D2,SM4007PL,Forward I peak (pulse-scaled),0.16875,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.83 us width (max 10x)
+S3_valve_surge_+1kV_off,D3,SMBJ26CA,Clamp |V| max,24.0522,,V,,INFO,
+S3_valve_surge_+1kV_off,D3,SMBJ26CA,I peak,2.49428e-11,,A,,INFO,
+S3_valve_surge_+1kV_off,D4,BZT52C9V1S,Forward I peak,-9.74963e-05,,A,,INFO,
+S3_valve_surge_+1kV_off,D5,SS14,Reverse V max,1.31089,40,V,3.3,PASS,
+S3_valve_surge_+1kV_off,D5,SS14,Forward I peak (pulse-scaled),0.188377,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.66 us width (max 10x)
+S3_valve_surge_+1kV_off,LED1,0805G,Forward I peak,2.01481e-16,,A,,INFO,
+S3_valve_surge_+1kV_off,LED2,FC-2012HRK-620D,Forward I peak,2.01481e-16,,A,,INFO,
+S3_valve_surge_+1kV_off,Q1,HL2309,Vds max,0.0592995,60,V,0.1,PASS,
+S3_valve_surge_+1kV_off,Q1,HL2309,Vgs max / min,8.98269,20,V,44.9,PASS,-9.0 / -9.0 V
+S3_valve_surge_+1kV_off,Q1,HL2309,Id peak,0.194453,13.7022,A,1.4,PASS,100 ns average (instantaneous 0.194 A); IDM 5 A (10 us) scaled by equal I2t to 1.33 us width (max 3x)
+S3_valve_surge_+1kV_off,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S3_valve_surge_+1kV_off,Q2,HL2310A,Vds max,23.6854,60,V,39.5,PASS,
+S3_valve_surge_+1kV_off,Q2,HL2310A,Vgs max / min,0.000104055,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_valve_surge_+1kV_off,Q2,HL2310A,Id peak,1.64835e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 289 us width (max 3x)
+S3_valve_surge_+1kV_off,Q2,HL2310A,Tj rise (Zth est.),8.89585e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_valve_surge_+1kV_off,U1,AT8236,VM max,25.3345,40,V,63.3,PASS,
+S3_valve_surge_+1kV_off,U1,AT8236,ISEN max,0.00232728,0.5,V,0.5,PASS,
+S3_valve_surge_+1kV_off,U1,AT8236,ISEN below 0 V,0.145214,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_off,U1,AT8236,Output current peak,19.9114,6,A,331.9,FAIL,
+S3_valve_surge_+1kV_off,U2,AT8236,VM max,25.3345,40,V,63.3,PASS,
+S3_valve_surge_+1kV_off,U2,AT8236,ISEN max,0.00232728,0.5,V,0.5,PASS,
+S3_valve_surge_+1kV_off,U2,AT8236,ISEN below 0 V,0.145214,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_off,U2,AT8236,Output current peak,0.000268106,6,A,0.0,PASS,
+S3_valve_surge_+1kV_off,U3,AT8236,VM max,25.3345,40,V,63.3,PASS,
+S3_valve_surge_+1kV_off,U3,AT8236,ISEN max,0.00232728,0.5,V,0.5,PASS,
+S3_valve_surge_+1kV_off,U3,AT8236,ISEN below 0 V,0.145214,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_off,U3,AT8236,Output current peak,0.000268106,6,A,0.0,PASS,
+S3_valve_surge_+1kV_off,U5,AT8236,VM max,25.3345,40,V,63.3,PASS,
+S3_valve_surge_+1kV_off,U5,AT8236,ISEN max,0.00232728,0.5,V,0.5,PASS,
+S3_valve_surge_+1kV_off,U5,AT8236,ISEN below 0 V,0.145214,0.3,V,48.4,PASS,min -0.15 V
+S3_valve_surge_+1kV_off,U5,AT8236,Output current peak,0.000268106,6,A,0.0,PASS,
+S3_valve_surge_+1kV_off,U7,LR8352A-T50,VIN max,23.4031,50,V,46.8,PASS,
+S3_valve_surge_+1kV_off,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S3_valve_surge_+1kV_off,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+S3_valve_surge_+1kV_off,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000164654,0.003,A,5.5,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.1647 mA to VDD pin 8 (OUTPUT_SENSE)
+S3_valve_surge_+1kV_off,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.10112e-10,0.0003,A,0.0,PASS,from VSS pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 4.481e-05 mA from VSS pin 15 (VBUS_SENSE)
+S3_valve_surge_-1kV_on,C10,1nF,|V| max,0.619928,,V,,INFO,
+S3_valve_surge_-1kV_on,C13,100nF 50V,|V| max,24.6409,50,V,49.3,PASS,
+S3_valve_surge_-1kV_on,C15,100nF 50V,|V| max,4.99904,50,V,10.0,PASS,
+S3_valve_surge_-1kV_on,C16,100nF 50V,|V| max,25.1607,50,V,50.3,PASS,
+S3_valve_surge_-1kV_on,C17,100nF 50V,|V| max,25.1607,50,V,50.3,PASS,
+S3_valve_surge_-1kV_on,C18,100nF 50V,|V| max,25.1607,50,V,50.3,PASS,
+S3_valve_surge_-1kV_on,C19,100nF 50V,|V| max,25.1607,50,V,50.3,PASS,
+S3_valve_surge_-1kV_on,C2,ERS1HM331G13OT,|V| max,25.1607,50,V,50.3,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S3_valve_surge_-1kV_on,C20,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_on,C21,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_on,C22,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_on,C23,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_on,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4012,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_-1kV_on,C6,12.5pF,|V| max,0.0049604,,V,,INFO,
+S3_valve_surge_-1kV_on,C7,12.5pF,|V| max,0.0049604,,V,,INFO,
+S3_valve_surge_-1kV_on,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4012,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_-1kV_on,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99904,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_valve_surge_-1kV_on,D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,
+S3_valve_surge_-1kV_on,D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,
+S3_valve_surge_-1kV_on,D2,SM4007PL,Reverse V max,0.387476,1000,V,0.0,PASS,
+S3_valve_surge_-1kV_on,D2,SM4007PL,Forward I peak (pulse-scaled),1.77179,300,A,0.6,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.19 us width (max 10x)
+S3_valve_surge_-1kV_on,D3,SMBJ26CA,Clamp |V| max,24.6409,,V,,INFO,
+S3_valve_surge_-1kV_on,D3,SMBJ26CA,I peak,2.55308e-11,,A,,INFO,
+S3_valve_surge_-1kV_on,D4,BZT52C9V1S,Forward I peak,-3.338e-06,,A,,INFO,
+S3_valve_surge_-1kV_on,D5,SS14,Reverse V max,1.06258,40,V,2.7,PASS,
+S3_valve_surge_-1kV_on,D5,SS14,Forward I peak (pulse-scaled),4.07272,300,A,1.4,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.60 us width (max 10x)
+S3_valve_surge_-1kV_on,LED1,0805G,Forward I peak,9.8915e-18,,A,,INFO,
+S3_valve_surge_-1kV_on,LED2,FC-2012HRK-620D,Forward I peak,9.8915e-18,,A,,INFO,
+S3_valve_surge_-1kV_on,Q1,HL2309,Vds max,0.587053,60,V,1.0,PASS,
+S3_valve_surge_-1kV_on,Q1,HL2309,Vgs max / min,9.07643,20,V,45.4,PASS,-8.9 / -9.1 V
+S3_valve_surge_-1kV_on,Q1,HL2309,Id peak,1.96604,10.2115,A,19.3,PASS,100 ns average (instantaneous 1.98 A); IDM 5 A (10 us) scaled by equal I2t to 2.4 us width (max 3x)
+S3_valve_surge_-1kV_on,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S3_valve_surge_-1kV_on,Q2,HL2310A,Vds max,23.6854,60,V,39.5,PASS,
+S3_valve_surge_-1kV_on,Q2,HL2310A,Vgs max / min,0.000822459,20,V,0.0,PASS,+0.0 / -0.0 V
+S3_valve_surge_-1kV_on,Q2,HL2310A,Id peak,1.65582e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.66e-16 A); IDM 10 A (10 us) scaled by equal I2t to 287 us width (max 3x)
+S3_valve_surge_-1kV_on,Q2,HL2310A,Tj rise (Zth est.),8.89974e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_valve_surge_-1kV_on,U1,AT8236,VM max,25.1607,40,V,62.9,PASS,
+S3_valve_surge_-1kV_on,U1,AT8236,ISEN max,0.00172364,0.5,V,0.3,PASS,
+S3_valve_surge_-1kV_on,U1,AT8236,ISEN below 0 V,1.94218,0.3,V,647.4,FAIL,min -1.94 V
+S3_valve_surge_-1kV_on,U1,AT8236,Output current peak,19.1626,6,A,319.4,FAIL,
+S3_valve_surge_-1kV_on,U2,AT8236,VM max,25.1607,40,V,62.9,PASS,
+S3_valve_surge_-1kV_on,U2,AT8236,ISEN max,0.00172364,0.5,V,0.3,PASS,
+S3_valve_surge_-1kV_on,U2,AT8236,ISEN below 0 V,1.94218,0.3,V,647.4,FAIL,min -1.94 V
+S3_valve_surge_-1kV_on,U2,AT8236,Output current peak,0.0042541,6,A,0.1,PASS,
+S3_valve_surge_-1kV_on,U3,AT8236,VM max,25.1607,40,V,62.9,PASS,
+S3_valve_surge_-1kV_on,U3,AT8236,ISEN max,0.00172364,0.5,V,0.3,PASS,
+S3_valve_surge_-1kV_on,U3,AT8236,ISEN below 0 V,1.94218,0.3,V,647.4,FAIL,min -1.94 V
+S3_valve_surge_-1kV_on,U3,AT8236,Output current peak,0.0042541,6,A,0.1,PASS,
+S3_valve_surge_-1kV_on,U5,AT8236,VM max,25.1607,40,V,62.9,PASS,
+S3_valve_surge_-1kV_on,U5,AT8236,ISEN max,0.00172364,0.5,V,0.3,PASS,
+S3_valve_surge_-1kV_on,U5,AT8236,ISEN below 0 V,1.94218,0.3,V,647.4,FAIL,min -1.94 V
+S3_valve_surge_-1kV_on,U5,AT8236,Output current peak,0.0042541,6,A,0.1,PASS,
+S3_valve_surge_-1kV_on,U7,LR8352A-T50,VIN max,23.4012,50,V,46.8,PASS,
+S3_valve_surge_-1kV_on,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.26 V
+S3_valve_surge_-1kV_on,U8,PY32F002BF15P6TR,VDD max,4.99904,6,V,83.3,PASS,
+S3_valve_surge_-1kV_on,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000187855,0.003,A,6.3,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.1879 mA to VDD pin 8 (OUTPUT_SENSE)
+S3_valve_surge_-1kV_on,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000187946,0.0003,A,62.6,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 5.77 mA to VDD pin 12 (1_IN1)
+S3_valve_surge_-1kV_off,C10,1nF,|V| max,0.627177,,V,,INFO,
+S3_valve_surge_-1kV_off,C13,100nF 50V,|V| max,23.9998,50,V,48.0,PASS,
+S3_valve_surge_-1kV_off,C15,100nF 50V,|V| max,4.99904,50,V,10.0,PASS,
+S3_valve_surge_-1kV_off,C16,100nF 50V,|V| max,24.3349,50,V,48.7,PASS,
+S3_valve_surge_-1kV_off,C17,100nF 50V,|V| max,24.3349,50,V,48.7,PASS,
+S3_valve_surge_-1kV_off,C18,100nF 50V,|V| max,24.3349,50,V,48.7,PASS,
+S3_valve_surge_-1kV_off,C19,100nF 50V,|V| max,24.3349,50,V,48.7,PASS,
+S3_valve_surge_-1kV_off,C2,ERS1HM331G13OT,|V| max,24.3349,50,V,48.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S3_valve_surge_-1kV_off,C20,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_off,C21,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_off,C22,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_off,C23,100nF 50V,|V| max,0.868062,50,V,1.7,PASS,
+S3_valve_surge_-1kV_off,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4025,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_-1kV_off,C6,12.5pF,|V| max,0.00496041,,V,,INFO,
+S3_valve_surge_-1kV_off,C7,12.5pF,|V| max,0.00496041,,V,,INFO,
+S3_valve_surge_-1kV_off,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.4025,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S3_valve_surge_-1kV_off,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99904,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S3_valve_surge_-1kV_off,D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,
+S3_valve_surge_-1kV_off,D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,
+S3_valve_surge_-1kV_off,D2,SM4007PL,Reverse V max,-0.596471,1000,V,0.1,PASS,
+S3_valve_surge_-1kV_off,D2,SM4007PL,Forward I peak,0.0102333,,A,,INFO,
+S3_valve_surge_-1kV_off,D3,SMBJ26CA,Clamp |V| max,23.9998,,V,,INFO,
+S3_valve_surge_-1kV_off,D3,SMBJ26CA,I peak,2.48905e-11,,A,,INFO,
+S3_valve_surge_-1kV_off,D4,BZT52C9V1S,Forward I peak,-9.97016e-05,,A,,INFO,
+S3_valve_surge_-1kV_off,D5,SS14,Reverse V max,0.335913,40,V,0.8,PASS,
+S3_valve_surge_-1kV_off,D5,SS14,Forward I peak (pulse-scaled),0.18858,295.24,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 42.85 us width (max 10x)
+S3_valve_surge_-1kV_off,LED1,0805G,Forward I peak,2.01481e-16,,A,,INFO,
+S3_valve_surge_-1kV_off,LED2,FC-2012HRK-620D,Forward I peak,2.01481e-16,,A,,INFO,
+S3_valve_surge_-1kV_off,Q1,HL2309,Vds max,0.0593635,60,V,0.1,PASS,
+S3_valve_surge_-1kV_off,Q1,HL2309,Vgs max / min,8.97958,20,V,44.9,PASS,-9.0 / -9.0 V
+S3_valve_surge_-1kV_off,Q1,HL2309,Id peak,0.194663,5,A,3.9,PASS,100 ns average (instantaneous 0.195 A); IDM 5 A (10 us) scaled by equal I2t to 43.5 us width (max 3x)
+S3_valve_surge_-1kV_off,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S3_valve_surge_-1kV_off,Q2,HL2310A,Vds max,23.6854,60,V,39.5,PASS,
+S3_valve_surge_-1kV_off,Q2,HL2310A,Vgs max / min,1.71459e-05,20,V,0.0,PASS,+0.0 / +0.0 V
+S3_valve_surge_-1kV_off,Q2,HL2310A,Id peak,1.64545e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 291 us width (max 3x)
+S3_valve_surge_-1kV_off,Q2,HL2310A,Tj rise (Zth est.),8.90125e-15,90,K,0.0,PASS,"E = 1.13e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S3_valve_surge_-1kV_off,U1,AT8236,VM max,24.3349,40,V,60.8,PASS,
+S3_valve_surge_-1kV_off,U1,AT8236,ISEN max,0.000245704,0.5,V,0.0,PASS,
+S3_valve_surge_-1kV_off,U1,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,min -2.05 V
+S3_valve_surge_-1kV_off,U1,AT8236,Output current peak,20.4597,6,A,341.0,FAIL,
+S3_valve_surge_-1kV_off,U2,AT8236,VM max,24.3349,40,V,60.8,PASS,
+S3_valve_surge_-1kV_off,U2,AT8236,ISEN max,0.000245704,0.5,V,0.0,PASS,
+S3_valve_surge_-1kV_off,U2,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,min -2.05 V
+S3_valve_surge_-1kV_off,U2,AT8236,Output current peak,0.000108487,6,A,0.0,PASS,
+S3_valve_surge_-1kV_off,U3,AT8236,VM max,24.3349,40,V,60.8,PASS,
+S3_valve_surge_-1kV_off,U3,AT8236,ISEN max,0.000245704,0.5,V,0.0,PASS,
+S3_valve_surge_-1kV_off,U3,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,min -2.05 V
+S3_valve_surge_-1kV_off,U3,AT8236,Output current peak,0.000108487,6,A,0.0,PASS,
+S3_valve_surge_-1kV_off,U5,AT8236,VM max,24.3349,40,V,60.8,PASS,
+S3_valve_surge_-1kV_off,U5,AT8236,ISEN max,0.000245704,0.5,V,0.0,PASS,
+S3_valve_surge_-1kV_off,U5,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,min -2.05 V
+S3_valve_surge_-1kV_off,U5,AT8236,Output current peak,0.000108487,6,A,0.0,PASS,
+S3_valve_surge_-1kV_off,U7,LR8352A-T50,VIN max,23.4025,50,V,46.8,PASS,
+S3_valve_surge_-1kV_off,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S3_valve_surge_-1kV_off,U8,PY32F002BF15P6TR,VDD max,4.99904,6,V,83.3,PASS,
+S3_valve_surge_-1kV_off,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000188109,0.003,A,6.3,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.1881 mA to VDD pin 8 (OUTPUT_SENSE)
+S3_valve_surge_-1kV_off,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.0001882,0.0003,A,62.7,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 0.1882 mA to VDD pin 8 (OUTPUT_SENSE)
+E1_esd_VALVE1_+8kV,C10,1nF,|V| max,0.0015915,,V,,INFO,
+E1_esd_VALVE1_+8kV,C13,100nF 50V,|V| max,24.2716,50,V,48.5,PASS,
+E1_esd_VALVE1_+8kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_VALVE1_+8kV,C16,100nF 50V,|V| max,26.4124,50,V,52.8,PASS,
+E1_esd_VALVE1_+8kV,C17,100nF 50V,|V| max,26.4124,50,V,52.8,PASS,
+E1_esd_VALVE1_+8kV,C18,100nF 50V,|V| max,26.4124,50,V,52.8,PASS,
+E1_esd_VALVE1_+8kV,C19,100nF 50V,|V| max,26.4124,50,V,52.8,PASS,
+E1_esd_VALVE1_+8kV,C2,ERS1HM331G13OT,|V| max,26.4124,50,V,52.8,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_VALVE1_+8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,27.2964,50,V,54.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_+8kV,C6,12.5pF,|V| max,0.0049561,,V,,INFO,
+E1_esd_VALVE1_+8kV,C7,12.5pF,|V| max,0.0049561,,V,,INFO,
+E1_esd_VALVE1_+8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,27.2964,50,V,54.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_+8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_VALVE1_+8kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_VALVE1_+8kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_VALVE1_+8kV,D2,SM4007PL,Reverse V max,3.85553,1000,V,0.4,PASS,
+E1_esd_VALVE1_+8kV,D2,SM4007PL,Forward I peak (pulse-scaled),1.07912,300,A,0.4,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.08 us width (max 10x)
+E1_esd_VALVE1_+8kV,D3,SMBJ26CA,Clamp |V| max,24.2716,,V,,INFO,
+E1_esd_VALVE1_+8kV,D3,SMBJ26CA,I peak,2.5162e-11,,A,,INFO,
+E1_esd_VALVE1_+8kV,D4,BZT52C9V1S,Forward I peak,0.00157198,,A,,INFO,
+E1_esd_VALVE1_+8kV,D5,SS14,Reverse V max,2.45711,40,V,6.1,PASS,
+E1_esd_VALVE1_+8kV,D5,SS14,Forward I peak (pulse-scaled),4.63855,300,A,1.5,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.04 us width (max 10x)
+E1_esd_VALVE1_+8kV,LED1,0805G,Forward I peak,3.21977e-16,,A,,INFO,
+E1_esd_VALVE1_+8kV,LED2,FC-2012HRK-620D,Forward I peak,3.21977e-16,,A,,INFO,
+E1_esd_VALVE1_+8kV,Q1,HL2309,Vds max,0.524768,60,V,0.9,PASS,
+E1_esd_VALVE1_+8kV,Q1,HL2309,Vgs max / min,9.01143,20,V,45.1,PASS,-8.8 / -9.0 V
+E1_esd_VALVE1_+8kV,Q1,HL2309,Id peak,1.35189,15,A,9.0,PASS,100 ns average (instantaneous 1.73 A); IDM 5 A (10 us) scaled by equal I2t to 0.35 us width (max 3x)
+E1_esd_VALVE1_+8kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_VALVE1_+8kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_VALVE1_+8kV,Q2,HL2310A,Vgs max / min,0.00024993,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_VALVE1_+8kV,Q2,HL2310A,Id peak,1.64727e-16,18.3161,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.98 us width (max 3x)
+E1_esd_VALVE1_+8kV,Q2,HL2310A,Tj rise (Zth est.),9.03379e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_VALVE1_+8kV,U1,AT8236,VM max,26.4124,40,V,66.0,PASS,
+E1_esd_VALVE1_+8kV,U1,AT8236,ISEN max,0.0252869,0.5,V,5.1,PASS,
+E1_esd_VALVE1_+8kV,U1,AT8236,ISEN below 0 V,0.00107185,0.3,V,0.4,PASS,min -0.00 V
+E1_esd_VALVE1_+8kV,U1,AT8236,Output current peak,31.3787,6,A,523.0,FAIL,
+E1_esd_VALVE1_+8kV,U2,AT8236,VM max,26.4124,40,V,66.0,PASS,
+E1_esd_VALVE1_+8kV,U2,AT8236,ISEN max,0.0252869,0.5,V,5.1,PASS,
+E1_esd_VALVE1_+8kV,U2,AT8236,ISEN below 0 V,0.00107185,0.3,V,0.4,PASS,min -0.00 V
+E1_esd_VALVE1_+8kV,U2,AT8236,Output current peak,0.0111259,6,A,0.2,PASS,
+E1_esd_VALVE1_+8kV,U3,AT8236,VM max,26.4124,40,V,66.0,PASS,
+E1_esd_VALVE1_+8kV,U3,AT8236,ISEN max,0.0252869,0.5,V,5.1,PASS,
+E1_esd_VALVE1_+8kV,U3,AT8236,ISEN below 0 V,0.00107185,0.3,V,0.4,PASS,min -0.00 V
+E1_esd_VALVE1_+8kV,U3,AT8236,Output current peak,0.0111259,6,A,0.2,PASS,
+E1_esd_VALVE1_+8kV,U5,AT8236,VM max,26.4124,40,V,66.0,PASS,
+E1_esd_VALVE1_+8kV,U5,AT8236,ISEN max,0.0252869,0.5,V,5.1,PASS,
+E1_esd_VALVE1_+8kV,U5,AT8236,ISEN below 0 V,0.00107185,0.3,V,0.4,PASS,min -0.00 V
+E1_esd_VALVE1_+8kV,U5,AT8236,Output current peak,0.0111259,6,A,0.2,PASS,
+E1_esd_VALVE1_+8kV,U7,LR8352A-T50,VIN max,27.2964,50,V,54.6,PASS,
+E1_esd_VALVE1_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 22.88 V
+E1_esd_VALVE1_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_VALVE1_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.44994e-08,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.008365 mA to VDD pin 8 (OUTPUT_SENSE)
+E1_esd_VALVE1_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.41302e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_VALVE1_-8kV,C10,1nF,|V| max,0.00297613,,V,,INFO,
+E1_esd_VALVE1_-8kV,C13,100nF 50V,|V| max,24.2615,50,V,48.5,PASS,
+E1_esd_VALVE1_-8kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_VALVE1_-8kV,C16,100nF 50V,|V| max,24.9814,50,V,50.0,PASS,
+E1_esd_VALVE1_-8kV,C17,100nF 50V,|V| max,24.9814,50,V,50.0,PASS,
+E1_esd_VALVE1_-8kV,C18,100nF 50V,|V| max,24.9814,50,V,50.0,PASS,
+E1_esd_VALVE1_-8kV,C19,100nF 50V,|V| max,24.9814,50,V,50.0,PASS,
+E1_esd_VALVE1_-8kV,C2,ERS1HM331G13OT,|V| max,24.9814,50,V,50.0,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_VALVE1_-8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,26.3743,50,V,52.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_-8kV,C6,12.5pF,|V| max,0.00495616,,V,,INFO,
+E1_esd_VALVE1_-8kV,C7,12.5pF,|V| max,0.00495616,,V,,INFO,
+E1_esd_VALVE1_-8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,26.3743,50,V,52.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_-8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_VALVE1_-8kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_VALVE1_-8kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_VALVE1_-8kV,D2,SM4007PL,Reverse V max,2.8492,1000,V,0.3,PASS,
+E1_esd_VALVE1_-8kV,D2,SM4007PL,Forward I peak (pulse-scaled),0.756738,300,A,0.3,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.17 us width (max 10x)
+E1_esd_VALVE1_-8kV,D3,SMBJ26CA,Clamp |V| max,24.2615,,V,,INFO,
+E1_esd_VALVE1_-8kV,D3,SMBJ26CA,I peak,2.51518e-11,,A,,INFO,
+E1_esd_VALVE1_-8kV,D4,BZT52C9V1S,Forward I peak,0.00111948,,A,,INFO,
+E1_esd_VALVE1_-8kV,D5,SS14,Reverse V max,1.19415,40,V,3.0,PASS,
+E1_esd_VALVE1_-8kV,D5,SS14,Forward I peak (pulse-scaled),3.47651,300,A,1.2,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.09 us width (max 10x)
+E1_esd_VALVE1_-8kV,LED1,0805G,Forward I peak,1.89703e-16,,A,,INFO,
+E1_esd_VALVE1_-8kV,LED2,FC-2012HRK-620D,Forward I peak,1.89703e-16,,A,,INFO,
+E1_esd_VALVE1_-8kV,Q1,HL2309,Vds max,0.634532,60,V,1.1,PASS,
+E1_esd_VALVE1_-8kV,Q1,HL2309,Vgs max / min,9.01308,20,V,45.1,PASS,-8.8 / -9.0 V
+E1_esd_VALVE1_-8kV,Q1,HL2309,Id peak,1.51257,15,A,10.1,PASS,100 ns average (instantaneous 2.09 A); IDM 5 A (10 us) scaled by equal I2t to 0.343 us width (max 3x)
+E1_esd_VALVE1_-8kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_VALVE1_-8kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_VALVE1_-8kV,Q2,HL2310A,Vgs max / min,0.00027745,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_VALVE1_-8kV,Q2,HL2310A,Id peak,1.64739e-16,18.3188,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.98 us width (max 3x)
+E1_esd_VALVE1_-8kV,Q2,HL2310A,Tj rise (Zth est.),9.03438e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_VALVE1_-8kV,U1,AT8236,VM max,24.9814,40,V,62.5,PASS,
+E1_esd_VALVE1_-8kV,U1,AT8236,ISEN max,0.549308,0.5,V,109.9,FAIL,
+E1_esd_VALVE1_-8kV,U1,AT8236,ISEN below 0 V,1.92509,0.3,V,641.7,FAIL,min -1.93 V
+E1_esd_VALVE1_-8kV,U1,AT8236,Output current peak,19.2426,6,A,320.7,FAIL,
+E1_esd_VALVE1_-8kV,U2,AT8236,VM max,24.9814,40,V,62.5,PASS,
+E1_esd_VALVE1_-8kV,U2,AT8236,ISEN max,0.549308,0.5,V,109.9,FAIL,
+E1_esd_VALVE1_-8kV,U2,AT8236,ISEN below 0 V,1.92509,0.3,V,641.7,FAIL,min -1.93 V
+E1_esd_VALVE1_-8kV,U2,AT8236,Output current peak,0.153545,6,A,2.6,PASS,
+E1_esd_VALVE1_-8kV,U3,AT8236,VM max,24.9814,40,V,62.5,PASS,
+E1_esd_VALVE1_-8kV,U3,AT8236,ISEN max,0.549308,0.5,V,109.9,FAIL,
+E1_esd_VALVE1_-8kV,U3,AT8236,ISEN below 0 V,1.92509,0.3,V,641.7,FAIL,min -1.93 V
+E1_esd_VALVE1_-8kV,U3,AT8236,Output current peak,0.153545,6,A,2.6,PASS,
+E1_esd_VALVE1_-8kV,U5,AT8236,VM max,24.9814,40,V,62.5,PASS,
+E1_esd_VALVE1_-8kV,U5,AT8236,ISEN max,0.549308,0.5,V,109.9,FAIL,
+E1_esd_VALVE1_-8kV,U5,AT8236,ISEN below 0 V,1.92509,0.3,V,641.7,FAIL,min -1.93 V
+E1_esd_VALVE1_-8kV,U5,AT8236,Output current peak,0.153545,6,A,2.6,PASS,
+E1_esd_VALVE1_-8kV,U7,LR8352A-T50,VIN max,26.3743,50,V,52.7,PASS,
+E1_esd_VALVE1_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.01 V
+E1_esd_VALVE1_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_VALVE1_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.31452e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.01451 mA from VSS pin 8 (OUTPUT_SENSE)
+E1_esd_VALVE1_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.33709e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_VALVE1_+4kV,C10,1nF,|V| max,0.00159656,,V,,INFO,
+E1_esd_VALVE1_+4kV,C13,100nF 50V,|V| max,24.132,50,V,48.3,PASS,
+E1_esd_VALVE1_+4kV,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+E1_esd_VALVE1_+4kV,C16,100nF 50V,|V| max,25.0253,50,V,50.1,PASS,
+E1_esd_VALVE1_+4kV,C17,100nF 50V,|V| max,25.0253,50,V,50.1,PASS,
+E1_esd_VALVE1_+4kV,C18,100nF 50V,|V| max,25.0253,50,V,50.1,PASS,
+E1_esd_VALVE1_+4kV,C19,100nF 50V,|V| max,25.0253,50,V,50.1,PASS,
+E1_esd_VALVE1_+4kV,C2,ERS1HM331G13OT,|V| max,25.0253,50,V,50.1,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_VALVE1_+4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_+4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,24.8133,50,V,49.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_+4kV,C6,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_VALVE1_+4kV,C7,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_VALVE1_+4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,24.8133,50,V,49.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_+4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_VALVE1_+4kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_VALVE1_+4kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_VALVE1_+4kV,D2,SM4007PL,Reverse V max,1.16296,1000,V,0.1,PASS,
+E1_esd_VALVE1_+4kV,D2,SM4007PL,Forward I peak (pulse-scaled),0.534905,300,A,0.2,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.10 us width (max 10x)
+E1_esd_VALVE1_+4kV,D3,SMBJ26CA,Clamp |V| max,24.132,,V,,INFO,
+E1_esd_VALVE1_+4kV,D3,SMBJ26CA,I peak,2.50225e-11,,A,,INFO,
+E1_esd_VALVE1_+4kV,D4,BZT52C9V1S,Forward I peak,0.000689104,,A,,INFO,
+E1_esd_VALVE1_+4kV,D5,SS14,Reverse V max,1.07059,40,V,2.7,PASS,
+E1_esd_VALVE1_+4kV,D5,SS14,Forward I peak (pulse-scaled),2.74893,300,A,0.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.05 us width (max 10x)
+E1_esd_VALVE1_+4kV,LED1,0805G,Forward I peak,2.95729e-16,,A,,INFO,
+E1_esd_VALVE1_+4kV,LED2,FC-2012HRK-620D,Forward I peak,2.95729e-16,,A,,INFO,
+E1_esd_VALVE1_+4kV,Q1,HL2309,Vds max,0.285287,60,V,0.5,PASS,
+E1_esd_VALVE1_+4kV,Q1,HL2309,Vgs max / min,9.00462,20,V,45.0,PASS,-8.9 / -9.0 V
+E1_esd_VALVE1_+4kV,Q1,HL2309,Id peak,0.738928,15,A,4.9,PASS,100 ns average (instantaneous 0.938 A); IDM 5 A (10 us) scaled by equal I2t to 0.482 us width (max 3x)
+E1_esd_VALVE1_+4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_VALVE1_+4kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_VALVE1_+4kV,Q2,HL2310A,Vgs max / min,0.000104089,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_VALVE1_+4kV,Q2,HL2310A,Id peak,1.64585e-16,18.285,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.99 us width (max 3x)
+E1_esd_VALVE1_+4kV,Q2,HL2310A,Tj rise (Zth est.),9.03646e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_VALVE1_+4kV,U1,AT8236,VM max,25.0253,40,V,62.6,PASS,
+E1_esd_VALVE1_+4kV,U1,AT8236,ISEN max,0.0140086,0.5,V,2.8,PASS,
+E1_esd_VALVE1_+4kV,U1,AT8236,ISEN below 0 V,0.000639685,0.3,V,0.2,PASS,min -0.00 V
+E1_esd_VALVE1_+4kV,U1,AT8236,Output current peak,15.7126,6,A,261.9,FAIL,
+E1_esd_VALVE1_+4kV,U2,AT8236,VM max,25.0253,40,V,62.6,PASS,
+E1_esd_VALVE1_+4kV,U2,AT8236,ISEN max,0.0140086,0.5,V,2.8,PASS,
+E1_esd_VALVE1_+4kV,U2,AT8236,ISEN below 0 V,0.000639685,0.3,V,0.2,PASS,min -0.00 V
+E1_esd_VALVE1_+4kV,U2,AT8236,Output current peak,0.00499648,6,A,0.1,PASS,
+E1_esd_VALVE1_+4kV,U3,AT8236,VM max,25.0253,40,V,62.6,PASS,
+E1_esd_VALVE1_+4kV,U3,AT8236,ISEN max,0.0140086,0.5,V,2.8,PASS,
+E1_esd_VALVE1_+4kV,U3,AT8236,ISEN below 0 V,0.000639685,0.3,V,0.2,PASS,min -0.00 V
+E1_esd_VALVE1_+4kV,U3,AT8236,Output current peak,0.00499648,6,A,0.1,PASS,
+E1_esd_VALVE1_+4kV,U5,AT8236,VM max,25.0253,40,V,62.6,PASS,
+E1_esd_VALVE1_+4kV,U5,AT8236,ISEN max,0.0140086,0.5,V,2.8,PASS,
+E1_esd_VALVE1_+4kV,U5,AT8236,ISEN below 0 V,0.000639685,0.3,V,0.2,PASS,min -0.00 V
+E1_esd_VALVE1_+4kV,U5,AT8236,Output current peak,0.00499648,6,A,0.1,PASS,
+E1_esd_VALVE1_+4kV,U7,LR8352A-T50,VIN max,24.8133,50,V,49.6,PASS,
+E1_esd_VALVE1_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.13 V
+E1_esd_VALVE1_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+E1_esd_VALVE1_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),3.8068e-11,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.004218 mA to VDD pin 8 (OUTPUT_SENSE)
+E1_esd_VALVE1_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.39064e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_VALVE1_-4kV,C10,1nF,|V| max,0.00158955,,V,,INFO,
+E1_esd_VALVE1_-4kV,C13,100nF 50V,|V| max,24.1599,50,V,48.3,PASS,
+E1_esd_VALVE1_-4kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_VALVE1_-4kV,C16,100nF 50V,|V| max,24.4656,50,V,48.9,PASS,
+E1_esd_VALVE1_-4kV,C17,100nF 50V,|V| max,24.4656,50,V,48.9,PASS,
+E1_esd_VALVE1_-4kV,C18,100nF 50V,|V| max,24.4656,50,V,48.9,PASS,
+E1_esd_VALVE1_-4kV,C19,100nF 50V,|V| max,24.4656,50,V,48.9,PASS,
+E1_esd_VALVE1_-4kV,C2,ERS1HM331G13OT,|V| max,24.4656,50,V,48.9,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_VALVE1_-4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_VALVE1_-4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,27.5525,50,V,55.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_-4kV,C6,12.5pF,|V| max,0.00495619,,V,,INFO,
+E1_esd_VALVE1_-4kV,C7,12.5pF,|V| max,0.00495619,,V,,INFO,
+E1_esd_VALVE1_-4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,27.5525,50,V,55.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_VALVE1_-4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_VALVE1_-4kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_VALVE1_-4kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_VALVE1_-4kV,D2,SM4007PL,Reverse V max,4.0599,1000,V,0.4,PASS,
+E1_esd_VALVE1_-4kV,D2,SM4007PL,Forward I peak (pulse-scaled),0.826992,300,A,0.3,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.06 us width (max 10x)
+E1_esd_VALVE1_-4kV,D3,SMBJ26CA,Clamp |V| max,24.1599,,V,,INFO,
+E1_esd_VALVE1_-4kV,D3,SMBJ26CA,I peak,2.50504e-11,,A,,INFO,
+E1_esd_VALVE1_-4kV,D4,BZT52C9V1S,Forward I peak,0.00147593,,A,,INFO,
+E1_esd_VALVE1_-4kV,D5,SS14,Reverse V max,0.572064,40,V,1.4,PASS,
+E1_esd_VALVE1_-4kV,D5,SS14,Forward I peak (pulse-scaled),3.41293,300,A,1.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.05 us width (max 10x)
+E1_esd_VALVE1_-4kV,LED1,0805G,Forward I peak,2.52402e-16,,A,,INFO,
+E1_esd_VALVE1_-4kV,LED2,FC-2012HRK-620D,Forward I peak,2.52402e-16,,A,,INFO,
+E1_esd_VALVE1_-4kV,Q1,HL2309,Vds max,0.517095,60,V,0.9,PASS,
+E1_esd_VALVE1_-4kV,Q1,HL2309,Vgs max / min,9.00933,20,V,45.0,PASS,-8.8 / -9.0 V
+E1_esd_VALVE1_-4kV,Q1,HL2309,Id peak,1.00448,15,A,6.7,PASS,100 ns average (instantaneous 1.7 A); IDM 5 A (10 us) scaled by equal I2t to 0.41 us width (max 3x)
+E1_esd_VALVE1_-4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_VALVE1_-4kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_VALVE1_-4kV,Q2,HL2310A,Vgs max / min,0.000153876,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_VALVE1_-4kV,Q2,HL2310A,Id peak,1.64627e-16,18.2959,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.99 us width (max 3x)
+E1_esd_VALVE1_-4kV,Q2,HL2310A,Tj rise (Zth est.),9.03541e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_VALVE1_-4kV,U1,AT8236,VM max,24.4656,40,V,61.2,PASS,
+E1_esd_VALVE1_-4kV,U1,AT8236,ISEN max,0.261416,0.5,V,52.3,PASS,
+E1_esd_VALVE1_-4kV,U1,AT8236,ISEN below 0 V,0.375032,0.3,V,125.0,FAIL,min -0.38 V
+E1_esd_VALVE1_-4kV,U1,AT8236,Output current peak,13.6744,6,A,227.9,FAIL,
+E1_esd_VALVE1_-4kV,U2,AT8236,VM max,24.4656,40,V,61.2,PASS,
+E1_esd_VALVE1_-4kV,U2,AT8236,ISEN max,0.261416,0.5,V,52.3,PASS,
+E1_esd_VALVE1_-4kV,U2,AT8236,ISEN below 0 V,0.375032,0.3,V,125.0,FAIL,min -0.38 V
+E1_esd_VALVE1_-4kV,U2,AT8236,Output current peak,0.0163559,6,A,0.3,PASS,
+E1_esd_VALVE1_-4kV,U3,AT8236,VM max,24.4656,40,V,61.2,PASS,
+E1_esd_VALVE1_-4kV,U3,AT8236,ISEN max,0.261416,0.5,V,52.3,PASS,
+E1_esd_VALVE1_-4kV,U3,AT8236,ISEN below 0 V,0.375032,0.3,V,125.0,FAIL,min -0.38 V
+E1_esd_VALVE1_-4kV,U3,AT8236,Output current peak,0.0163559,6,A,0.3,PASS,
+E1_esd_VALVE1_-4kV,U5,AT8236,VM max,24.4656,40,V,61.2,PASS,
+E1_esd_VALVE1_-4kV,U5,AT8236,ISEN max,0.261416,0.5,V,52.3,PASS,
+E1_esd_VALVE1_-4kV,U5,AT8236,ISEN below 0 V,0.375032,0.3,V,125.0,FAIL,min -0.38 V
+E1_esd_VALVE1_-4kV,U5,AT8236,Output current peak,0.0163559,6,A,0.3,PASS,
+E1_esd_VALVE1_-4kV,U7,LR8352A-T50,VIN max,27.5525,50,V,55.1,PASS,
+E1_esd_VALVE1_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 22.91 V
+E1_esd_VALVE1_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_VALVE1_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.71641e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.01073 mA from VSS pin 8 (OUTPUT_SENSE)
+E1_esd_VALVE1_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.33709e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+S1_bus_surge_+500V_loadon_typ,C10,1nF,|V| max,0.0124251,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C13,100nF 50V,|V| max,53.4424,50,V,106.9,FAIL,
+S1_bus_surge_+500V_loadon_typ,C15,100nF 50V,|V| max,4.99901,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadon_typ,C16,100nF 50V,|V| max,39.5587,50,V,79.1,PASS,
+S1_bus_surge_+500V_loadon_typ,C17,100nF 50V,|V| max,39.5587,50,V,79.1,PASS,
+S1_bus_surge_+500V_loadon_typ,C18,100nF 50V,|V| max,39.5587,50,V,79.1,PASS,
+S1_bus_surge_+500V_loadon_typ,C19,100nF 50V,|V| max,39.5587,50,V,79.1,PASS,
+S1_bus_surge_+500V_loadon_typ,C2,ERS1HM331G13OT,|V| max,39.5587,50,V,79.1,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_+500V_loadon_typ,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_typ,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_typ,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_typ,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_typ,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,45.2029,50,V,90.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_typ,C6,12.5pF,|V| max,0.00495887,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C7,12.5pF,|V| max,0.00495887,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,45.2029,50,V,90.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_typ,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99901,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadon_typ,D1,SMBJ26CA,Clamp |V| max,30.7075,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D1,SMBJ26CA,I peak,0.0193729,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D2,SM4007PL,Reverse V max,60.9647,1000,V,6.1,PASS,
+S1_bus_surge_+500V_loadon_typ,D2,SM4007PL,Forward I peak (pulse-scaled),26.2116,300,A,8.7,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 4.32 us width (max 10x)
+S1_bus_surge_+500V_loadon_typ,D3,SMBJ26CA,Clamp |V| max,53.4424,,V,,INFO,
+S1_bus_surge_+500V_loadon_typ,D3,SMBJ26CA,I peak,37.0635,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D3,SMBJ26CA,Peak power (sqrt-t rating),1980.76,4663.23,W,42.5,PASS,"E = 47.5 mJ, eq. width 16.6 us"
+S1_bus_surge_+500V_loadon_typ,D4,BZT52C9V1S,Forward I peak,8.85819e-05,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,D5,SS14,Reverse V max,45.9182,40,V,114.8,FAIL,
+S1_bus_surge_+500V_loadon_typ,D5,SS14,Forward I peak (pulse-scaled),158.339,300,A,52.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 10.19 us width (max 10x)
+S1_bus_surge_+500V_loadon_typ,LED1,0805G,Forward I peak,8.67205e-16,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,LED2,FC-2012HRK-620D,Forward I peak,8.67205e-16,,A,,INFO,
+S1_bus_surge_+500V_loadon_typ,Q1,HL2309,Vds max,7.4549,60,V,12.4,PASS,
+S1_bus_surge_+500V_loadon_typ,Q1,HL2309,Vgs max / min,9.1743,20,V,45.9,PASS,-1.5 / -9.2 V
+S1_bus_surge_+500V_loadon_typ,Q1,HL2309,Id peak,32.55,5,A,651.0,FAIL,100 ns average (instantaneous 32.6 A); IDM 5 A (10 us) scaled by equal I2t to 12.3 us width (max 3x)
+S1_bus_surge_+500V_loadon_typ,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_typ,Q2,HL2310A,Vds max,30.7075,60,V,51.2,PASS,
+S1_bus_surge_+500V_loadon_typ,Q2,HL2310A,Vgs max / min,0.478034,20,V,2.4,PASS,+0.5 / -0.0 V
+S1_bus_surge_+500V_loadon_typ,Q2,HL2310A,Id peak,2.64062e-12,30,A,0.0,PASS,100 ns average (instantaneous 2.84e-12 A); IDM 10 A (10 us) scaled by equal I2t to 0.351 us width (max 3x)
+S1_bus_surge_+500V_loadon_typ,Q2,HL2310A,Tj rise (Zth est.),3.42307e-12,90,K,0.0,PASS,"E = 4.39e-14 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_typ,U1,AT8236,VM max,39.5587,40,V,98.9,PASS,
+S1_bus_surge_+500V_loadon_typ,U1,AT8236,ISEN max,0.0125744,0.5,V,2.5,PASS,
+S1_bus_surge_+500V_loadon_typ,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_typ,U1,AT8236,Output current peak,0.126578,6,A,2.1,PASS,
+S1_bus_surge_+500V_loadon_typ,U2,AT8236,VM max,39.5587,40,V,98.9,PASS,
+S1_bus_surge_+500V_loadon_typ,U2,AT8236,ISEN max,0.0125744,0.5,V,2.5,PASS,
+S1_bus_surge_+500V_loadon_typ,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_typ,U2,AT8236,Output current peak,0.000435375,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,U3,AT8236,VM max,39.5587,40,V,98.9,PASS,
+S1_bus_surge_+500V_loadon_typ,U3,AT8236,ISEN max,0.0125744,0.5,V,2.5,PASS,
+S1_bus_surge_+500V_loadon_typ,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_typ,U3,AT8236,Output current peak,0.000435375,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,U5,AT8236,VM max,39.5587,40,V,98.9,PASS,
+S1_bus_surge_+500V_loadon_typ,U5,AT8236,ISEN max,0.0125744,0.5,V,2.5,PASS,
+S1_bus_surge_+500V_loadon_typ,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_typ,U5,AT8236,Output current peak,0.000435375,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN max,45.2029,50,V,90.4,PASS,
+S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.58 V
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.99901,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000208013,0.003,A,6.9,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.208 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.13669e-05,0.0003,A,13.8,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 10.23 mA to VDD pin 12 (1_IN1)
+S1_bus_surge_+500V_loadon_pes,C10,1nF,|V| max,0.0132888,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C13,100nF 50V,|V| max,56.0852,50,V,112.2,FAIL,
+S1_bus_surge_+500V_loadon_pes,C15,100nF 50V,|V| max,4.99903,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadon_pes,C16,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,
+S1_bus_surge_+500V_loadon_pes,C17,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,
+S1_bus_surge_+500V_loadon_pes,C18,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,
+S1_bus_surge_+500V_loadon_pes,C19,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,
+S1_bus_surge_+500V_loadon_pes,C2,ERS1HM331G13OT,|V| max,41.9115,50,V,83.8,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_+500V_loadon_pes,C20,100nF 50V,|V| max,0.868104,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_pes,C21,100nF 50V,|V| max,0.868104,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_pes,C22,100nF 50V,|V| max,0.868104,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_pes,C23,100nF 50V,|V| max,0.868104,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadon_pes,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,47.7042,50,V,95.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_pes,C6,12.5pF,|V| max,0.00495937,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C7,12.5pF,|V| max,0.00495937,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,47.7042,50,V,95.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadon_pes,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99903,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadon_pes,D1,SMBJ26CA,Clamp |V| max,32.209,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D1,SMBJ26CA,I peak,0.0191999,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D2,SM4007PL,Reverse V max,61.3036,1000,V,6.1,PASS,
+S1_bus_surge_+500V_loadon_pes,D2,SM4007PL,Forward I peak (pulse-scaled),26.6288,300,A,8.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 4.39 us width (max 10x)
+S1_bus_surge_+500V_loadon_pes,D3,SMBJ26CA,Clamp |V| max,56.0852,,V,,INFO,
+S1_bus_surge_+500V_loadon_pes,D3,SMBJ26CA,I peak,32.9426,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D3,SMBJ26CA,Peak power (sqrt-t rating),1847.59,4418.11,W,41.8,PASS,"E = 49.4 mJ, eq. width 18.4 us"
+S1_bus_surge_+500V_loadon_pes,D4,BZT52C9V1S,Forward I peak,8.79243e-05,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,D5,SS14,Reverse V max,45.9332,40,V,114.8,FAIL,
+S1_bus_surge_+500V_loadon_pes,D5,SS14,Forward I peak (pulse-scaled),161.984,300,A,54.0,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 10.15 us width (max 10x)
+S1_bus_surge_+500V_loadon_pes,LED1,0805G,Forward I peak,1.11029e-15,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,LED2,FC-2012HRK-620D,Forward I peak,1.11029e-15,,A,,INFO,
+S1_bus_surge_+500V_loadon_pes,Q1,HL2309,Vds max,7.59304,60,V,12.7,PASS,
+S1_bus_surge_+500V_loadon_pes,Q1,HL2309,Vgs max / min,9.17295,20,V,45.9,PASS,-1.6 / -9.2 V
+S1_bus_surge_+500V_loadon_pes,Q1,HL2309,Id peak,33.4497,5,A,669.0,FAIL,100 ns average (instantaneous 33.5 A); IDM 5 A (10 us) scaled by equal I2t to 12 us width (max 3x)
+S1_bus_surge_+500V_loadon_pes,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_pes,Q2,HL2310A,Vds max,32.209,60,V,53.7,PASS,
+S1_bus_surge_+500V_loadon_pes,Q2,HL2310A,Vgs max / min,0.437456,20,V,2.2,PASS,+0.4 / -0.0 V
+S1_bus_surge_+500V_loadon_pes,Q2,HL2310A,Id peak,1.2242e-12,30,A,0.0,PASS,100 ns average (instantaneous 1.31e-12 A); IDM 10 A (10 us) scaled by equal I2t to 0.37 us width (max 3x)
+S1_bus_surge_+500V_loadon_pes,Q2,HL2310A,Tj rise (Zth est.),1.72424e-12,90,K,0.0,PASS,"E = 2.57e-14 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadon_pes,U1,AT8236,VM max,41.9115,40,V,104.8,FAIL,
+S1_bus_surge_+500V_loadon_pes,U1,AT8236,ISEN max,0.0134471,0.5,V,2.7,PASS,
+S1_bus_surge_+500V_loadon_pes,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_pes,U1,AT8236,Output current peak,0.135361,6,A,2.3,PASS,
+S1_bus_surge_+500V_loadon_pes,U2,AT8236,VM max,41.9115,40,V,104.8,FAIL,
+S1_bus_surge_+500V_loadon_pes,U2,AT8236,ISEN max,0.0134471,0.5,V,2.7,PASS,
+S1_bus_surge_+500V_loadon_pes,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_pes,U2,AT8236,Output current peak,0.000411488,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,U3,AT8236,VM max,41.9115,40,V,104.8,FAIL,
+S1_bus_surge_+500V_loadon_pes,U3,AT8236,ISEN max,0.0134471,0.5,V,2.7,PASS,
+S1_bus_surge_+500V_loadon_pes,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_pes,U3,AT8236,Output current peak,0.000411488,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,U5,AT8236,VM max,41.9115,40,V,104.8,FAIL,
+S1_bus_surge_+500V_loadon_pes,U5,AT8236,ISEN max,0.0134471,0.5,V,2.7,PASS,
+S1_bus_surge_+500V_loadon_pes,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S1_bus_surge_+500V_loadon_pes,U5,AT8236,Output current peak,0.000411488,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN max,47.7042,50,V,95.4,PASS,
+S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.55 V
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.99903,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000218532,0.003,A,7.3,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.2185 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.63356e-05,0.0003,A,18.8,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 9.932 mA to VDD pin 12 (1_IN1)
+S1_bus_surge_+500V_loadoff_typ,C10,1nF,|V| max,1.99334e-05,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C13,100nF 50V,|V| max,53.2478,50,V,106.5,FAIL,
+S1_bus_surge_+500V_loadoff_typ,C15,100nF 50V,|V| max,4.99896,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,C16,100nF 50V,|V| max,39.351,50,V,78.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C17,100nF 50V,|V| max,39.351,50,V,78.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C18,100nF 50V,|V| max,39.351,50,V,78.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C19,100nF 50V,|V| max,39.351,50,V,78.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C2,ERS1HM331G13OT,|V| max,39.351,50,V,78.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_+500V_loadoff_typ,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_typ,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,55.5805,50,V,111.2,FAIL,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_typ,C6,12.5pF,|V| max,0.00495772,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C7,12.5pF,|V| max,0.00495772,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,55.5805,50,V,111.2,FAIL,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_typ,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99896,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadoff_typ,D1,SMBJ26CA,Clamp |V| max,30.7177,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D1,SMBJ26CA,I peak,0.0220149,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D2,SM4007PL,Reverse V max,61.4616,1000,V,6.1,PASS,
+S1_bus_surge_+500V_loadoff_typ,D2,SM4007PL,Forward I peak (pulse-scaled),26.5057,300,A,8.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 7.01 us width (max 10x)
+S1_bus_surge_+500V_loadoff_typ,D3,SMBJ26CA,Clamp |V| max,53.2478,,V,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D3,SMBJ26CA,I peak,36.7402,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D3,SMBJ26CA,Peak power (sqrt-t rating),1956.34,4717.85,W,41.5,PASS,"E = 45.9 mJ, eq. width 16.2 us"
+S1_bus_surge_+500V_loadoff_typ,D4,BZT52C9V1S,Forward I peak,0.029238,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,D5,SS14,Reverse V max,45.9953,40,V,115.0,FAIL,
+S1_bus_surge_+500V_loadoff_typ,D5,SS14,Forward I peak (pulse-scaled),158.513,300,A,52.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 10.22 us width (max 10x)
+S1_bus_surge_+500V_loadoff_typ,LED1,0805G,Forward I peak,6.75643e-17,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,LED2,FC-2012HRK-620D,Forward I peak,6.75643e-17,,A,,INFO,
+S1_bus_surge_+500V_loadoff_typ,Q1,HL2309,Vds max,7.46592,60,V,12.4,PASS,
+S1_bus_surge_+500V_loadoff_typ,Q1,HL2309,Vgs max / min,9.12488,20,V,45.6,PASS,+0.1 / -9.1 V
+S1_bus_surge_+500V_loadoff_typ,Q1,HL2309,Id peak,32.5469,5,A,650.9,FAIL,100 ns average (instantaneous 32.5 A); IDM 5 A (10 us) scaled by equal I2t to 12.4 us width (max 3x)
+S1_bus_surge_+500V_loadoff_typ,Q1,HL2309,Tj rise (Zth est.),0.000324316,90,K,0.0,PASS,"E = 4.17e-06 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_typ,Q2,HL2310A,Vds max,30.7198,60,V,51.2,PASS,
+S1_bus_surge_+500V_loadoff_typ,Q2,HL2310A,Vgs max / min,0.458497,20,V,2.3,PASS,+0.5 / -0.0 V
+S1_bus_surge_+500V_loadoff_typ,Q2,HL2310A,Id peak,1.83435e-12,30,A,0.0,PASS,100 ns average (instantaneous 1.89e-12 A); IDM 10 A (10 us) scaled by equal I2t to 0.707 us width (max 3x)
+S1_bus_surge_+500V_loadoff_typ,Q2,HL2310A,Tj rise (Zth est.),4.59515e-12,90,K,0.0,PASS,"E = 5.08e-14 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_typ,U1,AT8236,VM max,39.351,40,V,98.4,PASS,
+S1_bus_surge_+500V_loadoff_typ,U1,AT8236,ISEN max,0.000237069,0.5,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U1,AT8236,ISEN below 0 V,0.000259221,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_typ,U1,AT8236,Output current peak,0.000328849,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U2,AT8236,VM max,39.351,40,V,98.4,PASS,
+S1_bus_surge_+500V_loadoff_typ,U2,AT8236,ISEN max,0.000237069,0.5,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U2,AT8236,ISEN below 0 V,0.000259221,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_typ,U2,AT8236,Output current peak,0.000328849,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U3,AT8236,VM max,39.351,40,V,98.4,PASS,
+S1_bus_surge_+500V_loadoff_typ,U3,AT8236,ISEN max,0.000237069,0.5,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U3,AT8236,ISEN below 0 V,0.000259221,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_typ,U3,AT8236,Output current peak,0.000328849,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U5,AT8236,VM max,39.351,40,V,98.4,PASS,
+S1_bus_surge_+500V_loadoff_typ,U5,AT8236,ISEN max,0.000237069,0.5,V,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U5,AT8236,ISEN below 0 V,0.000259221,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_typ,U5,AT8236,Output current peak,0.000328849,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN max,55.5805,50,V,111.2,FAIL,
+S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.20 V
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.99896,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000209607,0.003,A,7.0,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.2111 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.32921e-05,0.0003,A,7.8,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 0.02339 mA to VDD pin 18 (RX)
+S1_bus_surge_+500V_loadoff_pes,C10,1nF,|V| max,2.04701e-05,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C13,100nF 50V,|V| max,54.3878,50,V,108.8,FAIL,
+S1_bus_surge_+500V_loadoff_pes,C15,100nF 50V,|V| max,4.99896,50,V,10.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,C16,100nF 50V,|V| max,40.0361,50,V,80.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,C17,100nF 50V,|V| max,40.0361,50,V,80.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,C18,100nF 50V,|V| max,40.0361,50,V,80.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,C19,100nF 50V,|V| max,40.0361,50,V,80.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,C2,ERS1HM331G13OT,|V| max,40.0361,50,V,80.1,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_+500V_loadoff_pes,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,51.8271,50,V,103.7,FAIL,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_pes,C6,12.5pF,|V| max,0.00495791,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C7,12.5pF,|V| max,0.00495791,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,51.8271,50,V,103.7,FAIL,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_+500V_loadoff_pes,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99896,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_+500V_loadoff_pes,D1,SMBJ26CA,Clamp |V| max,32.2129,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D1,SMBJ26CA,I peak,0.0201528,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D2,SM4007PL,Reverse V max,63.4679,1000,V,6.3,PASS,
+S1_bus_surge_+500V_loadoff_pes,D2,SM4007PL,Forward I peak (pulse-scaled),27.6213,300,A,9.2,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 6.46 us width (max 10x)
+S1_bus_surge_+500V_loadoff_pes,D3,SMBJ26CA,Clamp |V| max,54.3878,,V,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D3,SMBJ26CA,I peak,30.5584,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D3,SMBJ26CA,Peak power (sqrt-t rating),1662,4900.45,W,33.9,PASS,"E = 36.1 mJ, eq. width 15.0 us"
+S1_bus_surge_+500V_loadoff_pes,D4,BZT52C9V1S,Forward I peak,0.0370213,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,D5,SS14,Reverse V max,46.0374,40,V,115.1,FAIL,
+S1_bus_surge_+500V_loadoff_pes,D5,SS14,Forward I peak (pulse-scaled),164.278,300,A,54.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 10.28 us width (max 10x)
+S1_bus_surge_+500V_loadoff_pes,LED1,0805G,Forward I peak,5.87833e-17,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,LED2,FC-2012HRK-620D,Forward I peak,5.87833e-17,,A,,INFO,
+S1_bus_surge_+500V_loadoff_pes,Q1,HL2309,Vds max,7.70214,60,V,12.8,PASS,
+S1_bus_surge_+500V_loadoff_pes,Q1,HL2309,Vgs max / min,9.11032,20,V,45.6,PASS,-0.2 / -9.1 V
+S1_bus_surge_+500V_loadoff_pes,Q1,HL2309,Id peak,33.8114,5,A,676.2,FAIL,100 ns average (instantaneous 33.8 A); IDM 5 A (10 us) scaled by equal I2t to 12.9 us width (max 3x)
+S1_bus_surge_+500V_loadoff_pes,Q1,HL2309,Tj rise (Zth est.),7.97402e-12,90,K,0.0,PASS,"E = 6.25e-14 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_pes,Q2,HL2310A,Vds max,32.2134,60,V,53.7,PASS,
+S1_bus_surge_+500V_loadoff_pes,Q2,HL2310A,Vgs max / min,0.528889,20,V,2.6,PASS,+0.5 / -0.0 V
+S1_bus_surge_+500V_loadoff_pes,Q2,HL2310A,Id peak,7.81276e-12,30,A,0.0,PASS,100 ns average (instantaneous 8.17e-12 A); IDM 10 A (10 us) scaled by equal I2t to 0.564 us width (max 3x)
+S1_bus_surge_+500V_loadoff_pes,Q2,HL2310A,Tj rise (Zth est.),1.81872e-11,90,K,0.0,PASS,"E = 1.72e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_+500V_loadoff_pes,U1,AT8236,VM max,40.0361,40,V,100.1,FAIL,
+S1_bus_surge_+500V_loadoff_pes,U1,AT8236,ISEN max,0.000310594,0.5,V,0.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,U1,AT8236,ISEN below 0 V,0.000303877,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_pes,U1,AT8236,Output current peak,0.000388248,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U2,AT8236,VM max,40.0361,40,V,100.1,FAIL,
+S1_bus_surge_+500V_loadoff_pes,U2,AT8236,ISEN max,0.000310594,0.5,V,0.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,U2,AT8236,ISEN below 0 V,0.000303877,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_pes,U2,AT8236,Output current peak,0.000388248,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U3,AT8236,VM max,40.0361,40,V,100.1,FAIL,
+S1_bus_surge_+500V_loadoff_pes,U3,AT8236,ISEN max,0.000310594,0.5,V,0.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,U3,AT8236,ISEN below 0 V,0.000303877,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_pes,U3,AT8236,Output current peak,0.000388248,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U5,AT8236,VM max,40.0361,40,V,100.1,FAIL,
+S1_bus_surge_+500V_loadoff_pes,U5,AT8236,ISEN max,0.000310594,0.5,V,0.1,PASS,
+S1_bus_surge_+500V_loadoff_pes,U5,AT8236,ISEN below 0 V,0.000303877,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_+500V_loadoff_pes,U5,AT8236,Output current peak,0.000388248,6,A,0.0,PASS,
+S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN max,51.8271,50,V,103.7,FAIL,
+S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.34 V
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.99896,6,V,83.3,PASS,
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000224128,0.003,A,7.5,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.2228 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.29764e-05,0.0003,A,11.0,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 0.03298 mA to VDD pin 18 (RX)
+S1_bus_surge_-500V_loadon_typ,C10,1nF,|V| max,0.0110639,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C13,100nF 50V,|V| max,95.592,50,V,191.2,FAIL,
+S1_bus_surge_-500V_loadon_typ,C15,100nF 50V,|V| max,4.99896,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadon_typ,C16,100nF 50V,|V| max,28.7362,50,V,57.5,PASS,
+S1_bus_surge_-500V_loadon_typ,C17,100nF 50V,|V| max,28.7362,50,V,57.5,PASS,
+S1_bus_surge_-500V_loadon_typ,C18,100nF 50V,|V| max,28.7362,50,V,57.5,PASS,
+S1_bus_surge_-500V_loadon_typ,C19,100nF 50V,|V| max,28.7362,50,V,57.5,PASS,
+S1_bus_surge_-500V_loadon_typ,C2,ERS1HM331G13OT,|V| max,28.7362,50,V,57.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_-500V_loadon_typ,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_typ,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_typ,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_typ,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_typ,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,28.3755,50,V,56.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_typ,C6,12.5pF,|V| max,0.00495796,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C7,12.5pF,|V| max,0.00495796,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,28.3755,50,V,56.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_typ,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99896,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadon_typ,D1,SMBJ26CA,Clamp |V| max,29.1189,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D1,SMBJ26CA,I peak,3.00035e-11,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D2,SM4007PL,Reverse V max,50.6981,1000,V,5.1,PASS,
+S1_bus_surge_-500V_loadon_typ,D2,SM4007PL,Forward I peak (pulse-scaled),0.291753,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 31.34 us width (max 10x)
+S1_bus_surge_-500V_loadon_typ,D3,SMBJ26CA,Clamp |V| max,95.592,,V,,INFO,
+S1_bus_surge_-500V_loadon_typ,D3,SMBJ26CA,I peak,107.194,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D3,SMBJ26CA,Peak power (sqrt-t rating),10246.9,6190.57,W,165.5,FAIL,"E = 140 mJ, eq. width 9.4 us"
+S1_bus_surge_-500V_loadon_typ,D4,BZT52C9V1S,Forward I peak,0.00507307,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,D5,SS14,Reverse V max,47.044,40,V,117.6,FAIL,
+S1_bus_surge_-500V_loadon_typ,D5,SS14,Forward I peak (pulse-scaled),7.53883,156.749,A,4.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 152.01 us width (max 10x)
+S1_bus_surge_-500V_loadon_typ,LED1,0805G,Forward I peak,1.23003e-15,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,LED2,FC-2012HRK-620D,Forward I peak,1.23003e-15,,A,,INFO,
+S1_bus_surge_-500V_loadon_typ,Q1,HL2309,Vds max,1.13976,60,V,1.9,PASS,
+S1_bus_surge_-500V_loadon_typ,Q1,HL2309,Vgs max / min,9.29172,20,V,46.5,PASS,+0.5 / -9.3 V
+S1_bus_surge_-500V_loadon_typ,Q1,HL2309,Id peak,18.9797,5,A,379.6,FAIL,100 ns average (instantaneous 19 A); IDM 5 A (10 us) scaled by equal I2t to 14.8 us width (max 3x)
+S1_bus_surge_-500V_loadon_typ,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_typ,Q2,HL2310A,Vds max,29.1189,60,V,48.5,PASS,
+S1_bus_surge_-500V_loadon_typ,Q2,HL2310A,Vgs max / min,0.33213,20,V,1.7,PASS,+0.3 / -0.0 V
+S1_bus_surge_-500V_loadon_typ,Q2,HL2310A,Id peak,1.35051e-13,30,A,0.0,PASS,100 ns average (instantaneous 1.37e-13 A); IDM 10 A (10 us) scaled by equal I2t to 0.995 us width (max 3x)
+S1_bus_surge_-500V_loadon_typ,Q2,HL2310A,Tj rise (Zth est.),2.88987e-13,90,K,0.0,PASS,"E = 8.09e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_typ,U1,AT8236,VM max,28.7362,40,V,71.8,PASS,
+S1_bus_surge_-500V_loadon_typ,U1,AT8236,ISEN max,0.0112013,0.5,V,2.2,PASS,
+S1_bus_surge_-500V_loadon_typ,U1,AT8236,ISEN below 0 V,0.000622649,0.3,V,0.2,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_typ,U1,AT8236,Output current peak,0.11277,6,A,1.9,PASS,
+S1_bus_surge_-500V_loadon_typ,U2,AT8236,VM max,28.7362,40,V,71.8,PASS,
+S1_bus_surge_-500V_loadon_typ,U2,AT8236,ISEN max,0.0112013,0.5,V,2.2,PASS,
+S1_bus_surge_-500V_loadon_typ,U2,AT8236,ISEN below 0 V,0.000622649,0.3,V,0.2,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_typ,U2,AT8236,Output current peak,0.000948732,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,U3,AT8236,VM max,28.7362,40,V,71.8,PASS,
+S1_bus_surge_-500V_loadon_typ,U3,AT8236,ISEN max,0.0112013,0.5,V,2.2,PASS,
+S1_bus_surge_-500V_loadon_typ,U3,AT8236,ISEN below 0 V,0.000622649,0.3,V,0.2,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_typ,U3,AT8236,Output current peak,0.000948732,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,U5,AT8236,VM max,28.7362,40,V,71.8,PASS,
+S1_bus_surge_-500V_loadon_typ,U5,AT8236,ISEN max,0.0112013,0.5,V,2.2,PASS,
+S1_bus_surge_-500V_loadon_typ,U5,AT8236,ISEN below 0 V,0.000622649,0.3,V,0.2,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_typ,U5,AT8236,Output current peak,0.000948732,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN max,28.3755,50,V,56.8,PASS,
+S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.56 V
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.99896,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000549484,0.003,A,18.3,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.5495 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.10768e-05,0.0003,A,7.0,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 10.23 mA to VDD pin 12 (1_IN1)
+S1_bus_surge_-500V_loadon_pes,C10,1nF,|V| max,0.0117311,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C13,100nF 50V,|V| max,96.485,50,V,193.0,FAIL,
+S1_bus_surge_-500V_loadon_pes,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadon_pes,C16,100nF 50V,|V| max,30.4221,50,V,60.8,PASS,
+S1_bus_surge_-500V_loadon_pes,C17,100nF 50V,|V| max,30.4221,50,V,60.8,PASS,
+S1_bus_surge_-500V_loadon_pes,C18,100nF 50V,|V| max,30.4221,50,V,60.8,PASS,
+S1_bus_surge_-500V_loadon_pes,C19,100nF 50V,|V| max,30.4221,50,V,60.8,PASS,
+S1_bus_surge_-500V_loadon_pes,C2,ERS1HM331G13OT,|V| max,30.4221,50,V,60.8,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_-500V_loadon_pes,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_pes,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_pes,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_pes,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadon_pes,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,30.065,50,V,60.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_pes,C6,12.5pF,|V| max,0.0049581,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C7,12.5pF,|V| max,0.0049581,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,30.065,50,V,60.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadon_pes,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99897,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadon_pes,D1,SMBJ26CA,Clamp |V| max,30.8864,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D1,SMBJ26CA,I peak,1.0458e-10,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D2,SM4007PL,Reverse V max,52.7175,1000,V,5.3,PASS,
+S1_bus_surge_-500V_loadon_pes,D2,SM4007PL,Forward I peak (pulse-scaled),0.117061,144.209,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 179.60 us width (max 10x)
+S1_bus_surge_-500V_loadon_pes,D3,SMBJ26CA,Clamp |V| max,96.485,,V,,INFO,
+S1_bus_surge_-500V_loadon_pes,D3,SMBJ26CA,I peak,89.7483,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D3,SMBJ26CA,Peak power (sqrt-t rating),8659.36,6026.13,W,143.7,FAIL,"E = 124 mJ, eq. width 9.9 us"
+S1_bus_surge_-500V_loadon_pes,D4,BZT52C9V1S,Forward I peak,0.00449556,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,D5,SS14,Reverse V max,47.6592,40,V,119.1,FAIL,
+S1_bus_surge_-500V_loadon_pes,D5,SS14,Forward I peak (pulse-scaled),7.65014,156.395,A,4.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 152.70 us width (max 10x)
+S1_bus_surge_-500V_loadon_pes,LED1,0805G,Forward I peak,8.67993e-17,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,LED2,FC-2012HRK-620D,Forward I peak,8.67993e-17,,A,,INFO,
+S1_bus_surge_-500V_loadon_pes,Q1,HL2309,Vds max,1.0621,60,V,1.8,PASS,
+S1_bus_surge_-500V_loadon_pes,Q1,HL2309,Vgs max / min,9.29158,20,V,46.5,PASS,+0.5 / -9.3 V
+S1_bus_surge_-500V_loadon_pes,Q1,HL2309,Id peak,19.1659,5,A,383.3,FAIL,100 ns average (instantaneous 19.2 A); IDM 5 A (10 us) scaled by equal I2t to 14.6 us width (max 3x)
+S1_bus_surge_-500V_loadon_pes,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_pes,Q2,HL2310A,Vds max,30.8864,60,V,51.5,PASS,
+S1_bus_surge_-500V_loadon_pes,Q2,HL2310A,Vgs max / min,0.284533,20,V,1.4,PASS,+0.3 / -0.0 V
+S1_bus_surge_-500V_loadon_pes,Q2,HL2310A,Id peak,5.36211e-14,30,A,0.0,PASS,100 ns average (instantaneous 5.43e-14 A); IDM 10 A (10 us) scaled by equal I2t to 1.07 us width (max 3x)
+S1_bus_surge_-500V_loadon_pes,Q2,HL2310A,Tj rise (Zth est.),1.34218e-13,90,K,0.0,PASS,"E = 5.58e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadon_pes,U1,AT8236,VM max,30.4221,40,V,76.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U1,AT8236,ISEN max,0.0118765,0.5,V,2.4,PASS,
+S1_bus_surge_-500V_loadon_pes,U1,AT8236,ISEN below 0 V,0.000220108,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_pes,U1,AT8236,Output current peak,0.119571,6,A,2.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U2,AT8236,VM max,30.4221,40,V,76.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U2,AT8236,ISEN max,0.0118765,0.5,V,2.4,PASS,
+S1_bus_surge_-500V_loadon_pes,U2,AT8236,ISEN below 0 V,0.000220108,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_pes,U2,AT8236,Output current peak,0.000907708,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U3,AT8236,VM max,30.4221,40,V,76.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U3,AT8236,ISEN max,0.0118765,0.5,V,2.4,PASS,
+S1_bus_surge_-500V_loadon_pes,U3,AT8236,ISEN below 0 V,0.000220108,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_pes,U3,AT8236,Output current peak,0.000907708,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U5,AT8236,VM max,30.4221,40,V,76.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U5,AT8236,ISEN max,0.0118765,0.5,V,2.4,PASS,
+S1_bus_surge_-500V_loadon_pes,U5,AT8236,ISEN below 0 V,0.000220108,0.3,V,0.1,PASS,min -0.00 V
+S1_bus_surge_-500V_loadon_pes,U5,AT8236,Output current peak,0.000907708,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN max,30.065,50,V,60.1,PASS,
+S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.53 V
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000555385,0.003,A,18.5,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.5554 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.41281e-05,0.0003,A,11.4,EXC,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 7.431 mA to VDD pin 12 (1_IN1)
+S1_bus_surge_-500V_loadoff_typ,C10,1nF,|V| max,9.90391e-06,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C13,100nF 50V,|V| max,95.7535,50,V,191.5,FAIL,
+S1_bus_surge_-500V_loadoff_typ,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,C16,100nF 50V,|V| max,28.6976,50,V,57.4,PASS,
+S1_bus_surge_-500V_loadoff_typ,C17,100nF 50V,|V| max,28.6976,50,V,57.4,PASS,
+S1_bus_surge_-500V_loadoff_typ,C18,100nF 50V,|V| max,28.6976,50,V,57.4,PASS,
+S1_bus_surge_-500V_loadoff_typ,C19,100nF 50V,|V| max,28.6976,50,V,57.4,PASS,
+S1_bus_surge_-500V_loadoff_typ,C2,ERS1HM331G13OT,|V| max,28.6976,50,V,57.4,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_-500V_loadoff_typ,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,28.3322,50,V,56.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_typ,C6,12.5pF,|V| max,0.00495754,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C7,12.5pF,|V| max,0.00495754,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,28.3322,50,V,56.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_typ,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadoff_typ,D1,SMBJ26CA,Clamp |V| max,29.0965,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D1,SMBJ26CA,I peak,2.99812e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D2,SM4007PL,Reverse V max,51.038,1000,V,5.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,D2,SM4007PL,Forward I peak (pulse-scaled),4.65428,300,A,1.6,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.23 us width (max 10x)
+S1_bus_surge_-500V_loadoff_typ,D3,SMBJ26CA,Clamp |V| max,95.7535,,V,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D3,SMBJ26CA,I peak,107.463,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D3,SMBJ26CA,Peak power (sqrt-t rating),10289.9,6199.03,W,166.0,FAIL,"E = 140 mJ, eq. width 9.4 us"
+S1_bus_surge_-500V_loadoff_typ,D4,BZT52C9V1S,Forward I peak,0.00730588,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,D5,SS14,Reverse V max,47.0309,40,V,117.6,FAIL,
+S1_bus_surge_-500V_loadoff_typ,D5,SS14,Forward I peak (pulse-scaled),8.68434,179.62,A,4.8,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 115.77 us width (max 10x)
+S1_bus_surge_-500V_loadoff_typ,LED1,0805G,Forward I peak,2.91445e-16,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,LED2,FC-2012HRK-620D,Forward I peak,2.91445e-16,,A,,INFO,
+S1_bus_surge_-500V_loadoff_typ,Q1,HL2309,Vds max,1.16473,60,V,1.9,PASS,
+S1_bus_surge_-500V_loadoff_typ,Q1,HL2309,Vgs max / min,9.30827,20,V,46.5,PASS,+0.5 / -9.3 V
+S1_bus_surge_-500V_loadoff_typ,Q1,HL2309,Id peak,18.8211,5,A,376.4,FAIL,100 ns average (instantaneous 18.8 A); IDM 5 A (10 us) scaled by equal I2t to 15.3 us width (max 3x)
+S1_bus_surge_-500V_loadoff_typ,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 3.76e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_typ,Q2,HL2310A,Vds max,29.0965,60,V,48.5,PASS,
+S1_bus_surge_-500V_loadoff_typ,Q2,HL2310A,Vgs max / min,0.330825,20,V,1.7,PASS,+0.3 / -0.0 V
+S1_bus_surge_-500V_loadoff_typ,Q2,HL2310A,Id peak,1.3146e-13,30,A,0.0,PASS,100 ns average (instantaneous 1.32e-13 A); IDM 10 A (10 us) scaled by equal I2t to 0.988 us width (max 3x)
+S1_bus_surge_-500V_loadoff_typ,Q2,HL2310A,Tj rise (Zth est.),3.17421e-13,90,K,0.0,PASS,"E = 7.85e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_typ,U1,AT8236,VM max,28.6976,40,V,71.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,U1,AT8236,ISEN max,0.000580581,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,U1,AT8236,ISEN below 0 V,0.000840363,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_typ,U1,AT8236,Output current peak,0.00105449,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U2,AT8236,VM max,28.6976,40,V,71.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,U2,AT8236,ISEN max,0.000580581,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,U2,AT8236,ISEN below 0 V,0.000840363,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_typ,U2,AT8236,Output current peak,0.00105449,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U3,AT8236,VM max,28.6976,40,V,71.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,U3,AT8236,ISEN max,0.000580581,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,U3,AT8236,ISEN below 0 V,0.000840363,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_typ,U3,AT8236,Output current peak,0.00105449,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U5,AT8236,VM max,28.6976,40,V,71.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,U5,AT8236,ISEN max,0.000580581,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_typ,U5,AT8236,ISEN below 0 V,0.000840363,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_typ,U5,AT8236,Output current peak,0.00105449,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN max,28.3322,50,V,56.7,PASS,
+S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 22.57 V
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000555022,0.003,A,18.5,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.5522 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.39856e-05,0.0003,A,4.7,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 0.01399 mA to VDD pin 18 (RX)
+S1_bus_surge_-500V_loadoff_pes,C10,1nF,|V| max,1.07056e-05,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C13,100nF 50V,|V| max,98.1257,50,V,196.3,FAIL,
+S1_bus_surge_-500V_loadoff_pes,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,C16,100nF 50V,|V| max,29.3264,50,V,58.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C17,100nF 50V,|V| max,29.3264,50,V,58.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C18,100nF 50V,|V| max,29.3264,50,V,58.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C19,100nF 50V,|V| max,29.3264,50,V,58.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C2,ERS1HM331G13OT,|V| max,29.3264,50,V,58.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_bus_surge_-500V_loadoff_pes,C20,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C21,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C22,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C23,100nF 50V,|V| max,0.868103,50,V,1.7,PASS,
+S1_bus_surge_-500V_loadoff_pes,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,28.9809,50,V,58.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_pes,C6,12.5pF,|V| max,0.00495766,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C7,12.5pF,|V| max,0.00495766,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,28.9809,50,V,58.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_bus_surge_-500V_loadoff_pes,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S1_bus_surge_-500V_loadoff_pes,D1,SMBJ26CA,Clamp |V| max,30.062,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D1,SMBJ26CA,I peak,3.09457e-11,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D2,SM4007PL,Reverse V max,52.2123,1000,V,5.2,PASS,
+S1_bus_surge_-500V_loadoff_pes,D2,SM4007PL,Forward I peak (pulse-scaled),0.179653,185.439,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 108.61 us width (max 10x)
+S1_bus_surge_-500V_loadoff_pes,D3,SMBJ26CA,Clamp |V| max,98.1257,,V,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D3,SMBJ26CA,I peak,92.0567,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D3,SMBJ26CA,Peak power (sqrt-t rating),9033.13,6048.51,W,149.3,FAIL,"E = 129 mJ, eq. width 9.8 us"
+S1_bus_surge_-500V_loadoff_pes,D4,BZT52C9V1S,Forward I peak,0.00451989,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,D5,SS14,Reverse V max,47.5422,40,V,118.9,FAIL,
+S1_bus_surge_-500V_loadoff_pes,D5,SS14,Forward I peak (pulse-scaled),7.7832,145.358,A,5.4,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 176.77 us width (max 10x)
+S1_bus_surge_-500V_loadoff_pes,LED1,0805G,Forward I peak,2.94646e-16,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,LED2,FC-2012HRK-620D,Forward I peak,2.94646e-16,,A,,INFO,
+S1_bus_surge_-500V_loadoff_pes,Q1,HL2309,Vds max,1.08669,60,V,1.8,PASS,
+S1_bus_surge_-500V_loadoff_pes,Q1,HL2309,Vgs max / min,9.29384,20,V,46.5,PASS,+0.5 / -9.3 V
+S1_bus_surge_-500V_loadoff_pes,Q1,HL2309,Id peak,19.1345,5,A,382.7,FAIL,100 ns average (instantaneous 19.2 A); IDM 5 A (10 us) scaled by equal I2t to 15.9 us width (max 3x)
+S1_bus_surge_-500V_loadoff_pes,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 7.82e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_pes,Q2,HL2310A,Vds max,30.062,60,V,50.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,Q2,HL2310A,Vgs max / min,0.268739,20,V,1.3,PASS,+0.3 / -0.0 V
+S1_bus_surge_-500V_loadoff_pes,Q2,HL2310A,Id peak,3.67847e-14,30,A,0.0,PASS,100 ns average (instantaneous 3.73e-14 A); IDM 10 A (10 us) scaled by equal I2t to 1.11 us width (max 3x)
+S1_bus_surge_-500V_loadoff_pes,Q2,HL2310A,Tj rise (Zth est.),8.87863e-14,90,K,0.0,PASS,"E = 4.53e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_bus_surge_-500V_loadoff_pes,U1,AT8236,VM max,29.3264,40,V,73.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U1,AT8236,ISEN max,0.0006162,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,U1,AT8236,ISEN below 0 V,0.00089216,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_pes,U1,AT8236,Output current peak,0.00111865,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U2,AT8236,VM max,29.3264,40,V,73.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U2,AT8236,ISEN max,0.0006162,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,U2,AT8236,ISEN below 0 V,0.00089216,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_pes,U2,AT8236,Output current peak,0.00111865,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U3,AT8236,VM max,29.3264,40,V,73.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U3,AT8236,ISEN max,0.0006162,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,U3,AT8236,ISEN below 0 V,0.00089216,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_pes,U3,AT8236,Output current peak,0.00111865,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U5,AT8236,VM max,29.3264,40,V,73.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U5,AT8236,ISEN max,0.0006162,0.5,V,0.1,PASS,
+S1_bus_surge_-500V_loadoff_pes,U5,AT8236,ISEN below 0 V,0.00089216,0.3,V,0.3,PASS,min -0.00 V
+S1_bus_surge_-500V_loadoff_pes,U5,AT8236,Output current peak,0.00111865,6,A,0.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN max,28.9809,50,V,58.0,PASS,
+S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.04 V
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000566228,0.003,A,18.9,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.5662 mA from VSS pin 15 (VBUS_SENSE)
+S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.02905e-05,0.0003,A,6.8,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 0.02029 mA to VDD pin 18 (RX)
+S2_data_surge_+1kV_idle,C10,1nF,|V| max,0.00578313,,V,,INFO,
+S2_data_surge_+1kV_idle,C13,100nF 50V,|V| max,23.9924,50,V,48.0,PASS,
+S2_data_surge_+1kV_idle,C15,100nF 50V,|V| max,4.99899,50,V,10.0,PASS,
+S2_data_surge_+1kV_idle,C16,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_idle,C17,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_idle,C18,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_idle,C19,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_idle,C2,ERS1HM331G13OT,|V| max,23.7381,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S2_data_surge_+1kV_idle,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_idle,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_idle,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_idle,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_idle,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3604,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_idle,C6,12.5pF,|V| max,0.00495805,,V,,INFO,
+S2_data_surge_+1kV_idle,C7,12.5pF,|V| max,0.00495805,,V,,INFO,
+S2_data_surge_+1kV_idle,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3604,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_idle,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99899,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_+1kV_idle,D1,SMBJ26CA,Clamp |V| max,47.1833,,V,,INFO,
+S2_data_surge_+1kV_idle,D1,SMBJ26CA,I peak,20.4556,,A,,INFO,
+S2_data_surge_+1kV_idle,D1,SMBJ26CA,Peak power (sqrt-t rating),965.166,7008.92,W,13.8,PASS,"E = 10.3 mJ, eq. width 7.3 us"
+S2_data_surge_+1kV_idle,D2,SM4007PL,Reverse V max,-0.60134,1000,V,0.1,PASS,
+S2_data_surge_+1kV_idle,D2,SM4007PL,Forward I peak,0.00591712,,A,,INFO,
+S2_data_surge_+1kV_idle,D3,SMBJ26CA,Clamp |V| max,23.9924,,V,,INFO,
+S2_data_surge_+1kV_idle,D3,SMBJ26CA,I peak,2.48832e-11,,A,,INFO,
+S2_data_surge_+1kV_idle,D4,BZT52C9V1S,Forward I peak,-9.96874e-05,,A,,INFO,
+S2_data_surge_+1kV_idle,D5,SS14,Reverse V max,-0.223603,40,V,0.6,PASS,
+S2_data_surge_+1kV_idle,D5,SS14,Forward I peak (pulse-scaled),0.194399,165.302,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 136.69 us width (max 10x)
+S2_data_surge_+1kV_idle,LED1,0805G,Forward I peak,1.24989e-16,,A,,INFO,
+S2_data_surge_+1kV_idle,LED2,FC-2012HRK-620D,Forward I peak,1.24989e-16,,A,,INFO,
+S2_data_surge_+1kV_idle,Q1,HL2309,Vds max,0.0610948,60,V,0.1,PASS,
+S2_data_surge_+1kV_idle,Q1,HL2309,Vgs max / min,8.97935,20,V,44.9,PASS,-9.0 / -9.0 V
+S2_data_surge_+1kV_idle,Q1,HL2309,Id peak,0.200369,5,A,4.0,PASS,100 ns average (instantaneous 0.2 A); IDM 5 A (10 us) scaled by equal I2t to 137 us width (max 3x)
+S2_data_surge_+1kV_idle,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S2_data_surge_+1kV_idle,Q2,HL2310A,Vds max,47.1827,60,V,78.6,PASS,
+S2_data_surge_+1kV_idle,Q2,HL2310A,Vgs max / min,1.35594,20,V,6.8,PASS,+1.3 / -1.4 V
+S2_data_surge_+1kV_idle,Q2,HL2310A,Id peak,6.68633e-05,30,A,0.0,PASS,100 ns average (instantaneous 6.99e-05 A); IDM 10 A (10 us) scaled by equal I2t to 0.521 us width (max 3x)
+S2_data_surge_+1kV_idle,Q2,HL2310A,Tj rise (Zth est.),0.000165339,90,K,0.0,PASS,"E = 1.84e-06 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_+1kV_idle,U1,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_idle,U1,AT8236,ISEN max,0.00590309,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_idle,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_+1kV_idle,U1,AT8236,Output current peak,0.0596492,6,A,1.0,PASS,
+S2_data_surge_+1kV_idle,U2,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_idle,U2,AT8236,ISEN max,0.00590309,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_idle,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_+1kV_idle,U2,AT8236,Output current peak,4.2851e-08,6,A,0.0,PASS,
+S2_data_surge_+1kV_idle,U3,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_idle,U3,AT8236,ISEN max,0.00590309,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_idle,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_+1kV_idle,U3,AT8236,Output current peak,4.28509e-08,6,A,0.0,PASS,
+S2_data_surge_+1kV_idle,U5,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_idle,U5,AT8236,ISEN max,0.00590309,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_idle,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_+1kV_idle,U5,AT8236,Output current peak,4.2851e-08,6,A,0.0,PASS,
+S2_data_surge_+1kV_idle,U7,LR8352A-T50,VIN max,23.3604,50,V,46.7,PASS,
+S2_data_surge_+1kV_idle,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,VDD max,4.99899,6,V,83.3,PASS,
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000167992,0.003,A,5.6,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.168 mA from VSS pin 18 (RX)
+S2_data_surge_+1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.58375e-05,0.0003,A,11.9,EXC,from VSS pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 8.246 mA to VDD pin 12 (1_IN1)
+S2_data_surge_+1kV_tx,C10,1nF,|V| max,0.00578081,,V,,INFO,
+S2_data_surge_+1kV_tx,C13,100nF 50V,|V| max,23.9924,50,V,48.0,PASS,
+S2_data_surge_+1kV_tx,C15,100nF 50V,|V| max,4.99899,50,V,10.0,PASS,
+S2_data_surge_+1kV_tx,C16,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_tx,C17,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_tx,C18,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_tx,C19,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_+1kV_tx,C2,ERS1HM331G13OT,|V| max,23.7381,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S2_data_surge_+1kV_tx,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_tx,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_tx,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_tx,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_+1kV_tx,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3603,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_tx,C6,12.5pF,|V| max,0.00495785,,V,,INFO,
+S2_data_surge_+1kV_tx,C7,12.5pF,|V| max,0.00495785,,V,,INFO,
+S2_data_surge_+1kV_tx,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3603,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_+1kV_tx,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99899,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_+1kV_tx,D1,SMBJ26CA,Clamp |V| max,45.0268,,V,,INFO,
+S2_data_surge_+1kV_tx,D1,SMBJ26CA,I peak,17.4272,,A,,INFO,
+S2_data_surge_+1kV_tx,D1,SMBJ26CA,Peak power (sqrt-t rating),784.692,7477.44,W,10.5,PASS,"E = 7.32 mJ, eq. width 6.4 us"
+S2_data_surge_+1kV_tx,D2,SM4007PL,Reverse V max,-0.601366,1000,V,0.1,PASS,
+S2_data_surge_+1kV_tx,D2,SM4007PL,Forward I peak,0.00640747,,A,,INFO,
+S2_data_surge_+1kV_tx,D3,SMBJ26CA,Clamp |V| max,23.9924,,V,,INFO,
+S2_data_surge_+1kV_tx,D3,SMBJ26CA,I peak,2.48832e-11,,A,,INFO,
+S2_data_surge_+1kV_tx,D4,BZT52C9V1S,Forward I peak,-9.95361e-05,,A,,INFO,
+S2_data_surge_+1kV_tx,D5,SS14,Reverse V max,-0.223618,40,V,0.6,PASS,
+S2_data_surge_+1kV_tx,D5,SS14,Forward I peak (pulse-scaled),0.195608,166.419,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 134.86 us width (max 10x)
+S2_data_surge_+1kV_tx,LED1,0805G,Forward I peak,5.97171e-17,,A,,INFO,
+S2_data_surge_+1kV_tx,LED2,FC-2012HRK-620D,Forward I peak,5.97171e-17,,A,,INFO,
+S2_data_surge_+1kV_tx,Q1,HL2309,Vds max,0.0614703,60,V,0.1,PASS,
+S2_data_surge_+1kV_tx,Q1,HL2309,Vgs max / min,8.97935,20,V,44.9,PASS,-9.0 / -9.0 V
+S2_data_surge_+1kV_tx,Q1,HL2309,Id peak,0.201633,5,A,4.0,PASS,100 ns average (instantaneous 0.202 A); IDM 5 A (10 us) scaled by equal I2t to 135 us width (max 3x)
+S2_data_surge_+1kV_tx,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S2_data_surge_+1kV_tx,Q2,HL2310A,Vds max,0.19631,60,V,0.3,PASS,
+S2_data_surge_+1kV_tx,Q2,HL2310A,Vgs max / min,5.0572,20,V,25.3,PASS,+5.1 / +5.0 V
+S2_data_surge_+1kV_tx,Q2,HL2310A,Id peak,2.03741,10,A,20.4,PASS,100 ns average (instantaneous 2.04 A); IDM 10 A (10 us) scaled by equal I2t to 68.8 us width (max 3x)
+S2_data_surge_+1kV_tx,Q2,HL2310A,Tj rise (Zth est.),0.219113,90,K,0.2,PASS,"E = 0.0277 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_+1kV_tx,U1,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_tx,U1,AT8236,ISEN max,0.00590025,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_tx,U1,AT8236,ISEN below 0 V,0.000351699,0.3,V,0.1,PASS,min -0.00 V
+S2_data_surge_+1kV_tx,U1,AT8236,Output current peak,0.0596172,6,A,1.0,PASS,
+S2_data_surge_+1kV_tx,U2,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_tx,U2,AT8236,ISEN max,0.00590025,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_tx,U2,AT8236,ISEN below 0 V,0.000351699,0.3,V,0.1,PASS,min -0.00 V
+S2_data_surge_+1kV_tx,U2,AT8236,Output current peak,0.00147135,6,A,0.0,PASS,
+S2_data_surge_+1kV_tx,U3,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_tx,U3,AT8236,ISEN max,0.00590025,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_tx,U3,AT8236,ISEN below 0 V,0.000351699,0.3,V,0.1,PASS,min -0.00 V
+S2_data_surge_+1kV_tx,U3,AT8236,Output current peak,0.00147135,6,A,0.0,PASS,
+S2_data_surge_+1kV_tx,U5,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_+1kV_tx,U5,AT8236,ISEN max,0.00590025,0.5,V,1.2,PASS,
+S2_data_surge_+1kV_tx,U5,AT8236,ISEN below 0 V,0.000351699,0.3,V,0.1,PASS,min -0.00 V
+S2_data_surge_+1kV_tx,U5,AT8236,Output current peak,0.00147135,6,A,0.0,PASS,
+S2_data_surge_+1kV_tx,U7,LR8352A-T50,VIN max,23.3603,50,V,46.7,PASS,
+S2_data_surge_+1kV_tx,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,VDD max,4.99899,6,V,83.3,PASS,
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000168133,0.003,A,5.6,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.1686 mA from VSS pin 18 (RX)
+S2_data_surge_+1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.15224e-05,0.0003,A,10.5,EXC,from VSS pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 6.864 mA to VDD pin 12 (1_IN1)
+S2_data_surge_-1kV_idle,C10,1nF,|V| max,0.00577713,,V,,INFO,
+S2_data_surge_-1kV_idle,C13,100nF 50V,|V| max,23.9926,50,V,48.0,PASS,
+S2_data_surge_-1kV_idle,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S2_data_surge_-1kV_idle,C16,100nF 50V,|V| max,23.7382,50,V,47.5,PASS,
+S2_data_surge_-1kV_idle,C17,100nF 50V,|V| max,23.7382,50,V,47.5,PASS,
+S2_data_surge_-1kV_idle,C18,100nF 50V,|V| max,23.7382,50,V,47.5,PASS,
+S2_data_surge_-1kV_idle,C19,100nF 50V,|V| max,23.7382,50,V,47.5,PASS,
+S2_data_surge_-1kV_idle,C2,ERS1HM331G13OT,|V| max,23.7382,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S2_data_surge_-1kV_idle,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_idle,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_idle,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_idle,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_idle,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3609,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_idle,C6,12.5pF,|V| max,0.0049574,,V,,INFO,
+S2_data_surge_-1kV_idle,C7,12.5pF,|V| max,0.0049574,,V,,INFO,
+S2_data_surge_-1kV_idle,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3609,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_idle,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99897,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_-1kV_idle,D1,SMBJ26CA,Clamp |V| max,44.8616,,V,,INFO,
+S2_data_surge_-1kV_idle,D1,SMBJ26CA,I peak,17.1986,,A,,INFO,
+S2_data_surge_-1kV_idle,D1,SMBJ26CA,Peak power (sqrt-t rating),771.559,5481.6,W,14.1,PASS,"E = 13.4 mJ, eq. width 12.0 us"
+S2_data_surge_-1kV_idle,D2,SM4007PL,Reverse V max,-0.600921,1000,V,0.1,PASS,
+S2_data_surge_-1kV_idle,D2,SM4007PL,Forward I peak,0.00592063,,A,,INFO,
+S2_data_surge_-1kV_idle,D3,SMBJ26CA,Clamp |V| max,23.9926,,V,,INFO,
+S2_data_surge_-1kV_idle,D3,SMBJ26CA,I peak,2.48834e-11,,A,,INFO,
+S2_data_surge_-1kV_idle,D4,BZT52C9V1S,Forward I peak,-9.969e-05,,A,,INFO,
+S2_data_surge_-1kV_idle,D5,SS14,Reverse V max,-0.223657,40,V,0.6,PASS,
+S2_data_surge_-1kV_idle,D5,SS14,Forward I peak (pulse-scaled),0.194255,165.256,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 136.77 us width (max 10x)
+S2_data_surge_-1kV_idle,LED1,0805G,Forward I peak,4.4589e-15,,A,,INFO,
+S2_data_surge_-1kV_idle,LED2,FC-2012HRK-620D,Forward I peak,4.4589e-15,,A,,INFO,
+S2_data_surge_-1kV_idle,Q1,HL2309,Vds max,0.0610536,60,V,0.1,PASS,
+S2_data_surge_-1kV_idle,Q1,HL2309,Vgs max / min,8.97935,20,V,44.9,PASS,-9.0 / -9.0 V
+S2_data_surge_-1kV_idle,Q1,HL2309,Id peak,0.200231,5,A,4.0,PASS,100 ns average (instantaneous 0.2 A); IDM 5 A (10 us) scaled by equal I2t to 137 us width (max 3x)
+S2_data_surge_-1kV_idle,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S2_data_surge_-1kV_idle,Q2,HL2310A,Vds max,33.4509,60,V,55.8,PASS,
+S2_data_surge_-1kV_idle,Q2,HL2310A,Vgs max / min,2.99348,20,V,15.0,PASS,+1.2 / -3.0 V
+S2_data_surge_-1kV_idle,Q2,HL2310A,Id peak,6.42633e-06,29.9213,A,0.0,PASS,100 ns average (instantaneous 6.47e-06 A); IDM 10 A (10 us) scaled by equal I2t to 1.12 us width (max 3x)
+S2_data_surge_-1kV_idle,Q2,HL2310A,Tj rise (Zth est.),7.89737e-06,90,K,0.0,PASS,"E = 9.99e-08 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_-1kV_idle,U1,AT8236,VM max,23.7382,40,V,59.3,PASS,
+S2_data_surge_-1kV_idle,U1,AT8236,ISEN max,0.0058971,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_idle,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_idle,U1,AT8236,Output current peak,0.0595893,6,A,1.0,PASS,
+S2_data_surge_-1kV_idle,U2,AT8236,VM max,23.7382,40,V,59.3,PASS,
+S2_data_surge_-1kV_idle,U2,AT8236,ISEN max,0.0058971,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_idle,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_idle,U2,AT8236,Output current peak,4.25684e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_idle,U3,AT8236,VM max,23.7382,40,V,59.3,PASS,
+S2_data_surge_-1kV_idle,U3,AT8236,ISEN max,0.0058971,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_idle,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_idle,U3,AT8236,Output current peak,4.25684e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_idle,U5,AT8236,VM max,23.7382,40,V,59.3,PASS,
+S2_data_surge_-1kV_idle,U5,AT8236,ISEN max,0.0058971,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_idle,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_idle,U5,AT8236,Output current peak,4.25684e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_idle,U7,LR8352A-T50,VIN max,23.3609,50,V,46.7,PASS,
+S2_data_surge_-1kV_idle,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000284182,0.003,A,9.5,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.2842 mA from VSS pin 18 (RX)
+S2_data_surge_-1kV_idle,U8,PY32F002BF15P6TR,Pin injection current max (normal),3.67059e-05,0.0003,A,12.2,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 8.246 mA to VDD pin 12 (1_IN1)
+S2_data_surge_-1kV_tx,C10,1nF,|V| max,0.00578155,,V,,INFO,
+S2_data_surge_-1kV_tx,C13,100nF 50V,|V| max,23.9924,50,V,48.0,PASS,
+S2_data_surge_-1kV_tx,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+S2_data_surge_-1kV_tx,C16,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_-1kV_tx,C17,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_-1kV_tx,C18,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_-1kV_tx,C19,100nF 50V,|V| max,23.7381,50,V,47.5,PASS,
+S2_data_surge_-1kV_tx,C2,ERS1HM331G13OT,|V| max,23.7381,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+S2_data_surge_-1kV_tx,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_tx,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_tx,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_tx,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+S2_data_surge_-1kV_tx,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3603,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_tx,C6,12.5pF,|V| max,0.00495667,,V,,INFO,
+S2_data_surge_-1kV_tx,C7,12.5pF,|V| max,0.00495667,,V,,INFO,
+S2_data_surge_-1kV_tx,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3603,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S2_data_surge_-1kV_tx,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+S2_data_surge_-1kV_tx,D1,SMBJ26CA,Clamp |V| max,45.4178,,V,,INFO,
+S2_data_surge_-1kV_tx,D1,SMBJ26CA,I peak,17.9796,,A,,INFO,
+S2_data_surge_-1kV_tx,D1,SMBJ26CA,Peak power (sqrt-t rating),816.593,7636.18,W,10.7,PASS,"E = 7.31 mJ, eq. width 6.2 us"
+S2_data_surge_-1kV_tx,D2,SM4007PL,Reverse V max,-0.601348,1000,V,0.1,PASS,
+S2_data_surge_-1kV_tx,D2,SM4007PL,Forward I peak,0.00591328,,A,,INFO,
+S2_data_surge_-1kV_tx,D3,SMBJ26CA,Clamp |V| max,23.9924,,V,,INFO,
+S2_data_surge_-1kV_tx,D3,SMBJ26CA,I peak,2.48832e-11,,A,,INFO,
+S2_data_surge_-1kV_tx,D4,BZT52C9V1S,Forward I peak,-9.96861e-05,,A,,INFO,
+S2_data_surge_-1kV_tx,D5,SS14,Reverse V max,-0.223601,40,V,0.6,PASS,
+S2_data_surge_-1kV_tx,D5,SS14,Forward I peak (pulse-scaled),0.194231,165.032,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 137.14 us width (max 10x)
+S2_data_surge_-1kV_tx,LED1,0805G,Forward I peak,4.52648e-18,,A,,INFO,
+S2_data_surge_-1kV_tx,LED2,FC-2012HRK-620D,Forward I peak,4.52648e-18,,A,,INFO,
+S2_data_surge_-1kV_tx,Q1,HL2309,Vds max,0.0610426,60,V,0.1,PASS,
+S2_data_surge_-1kV_tx,Q1,HL2309,Vgs max / min,8.97935,20,V,44.9,PASS,-9.0 / -9.0 V
+S2_data_surge_-1kV_tx,Q1,HL2309,Id peak,0.200197,5,A,4.0,PASS,100 ns average (instantaneous 0.2 A); IDM 5 A (10 us) scaled by equal I2t to 137 us width (max 3x)
+S2_data_surge_-1kV_tx,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+S2_data_surge_-1kV_tx,Q2,HL2310A,Vds max,0.12537,60,V,0.2,PASS,
+S2_data_surge_-1kV_tx,Q2,HL2310A,Vgs max / min,5.01,20,V,25.0,PASS,+5.0 / +4.9 V
+S2_data_surge_-1kV_tx,Q2,HL2310A,Id peak,2.05348,10,A,20.5,PASS,100 ns average (instantaneous 2.06 A); IDM 10 A (10 us) scaled by equal I2t to 70.1 us width (max 3x)
+S2_data_surge_-1kV_tx,Q2,HL2310A,Tj rise (Zth est.),0.223944,90,K,0.2,PASS,"E = 0.0286 mJ, Ppk = 0 W; case 60 degC assumed"
+S2_data_surge_-1kV_tx,U1,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_-1kV_tx,U1,AT8236,ISEN max,0.00590151,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_tx,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_tx,U1,AT8236,Output current peak,0.0596333,6,A,1.0,PASS,
+S2_data_surge_-1kV_tx,U2,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_-1kV_tx,U2,AT8236,ISEN max,0.00590151,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_tx,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_tx,U2,AT8236,Output current peak,4.29134e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_tx,U3,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_-1kV_tx,U3,AT8236,ISEN max,0.00590151,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_tx,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_tx,U3,AT8236,Output current peak,4.29134e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_tx,U5,AT8236,VM max,23.7381,40,V,59.3,PASS,
+S2_data_surge_-1kV_tx,U5,AT8236,ISEN max,0.00590151,0.5,V,1.2,PASS,
+S2_data_surge_-1kV_tx,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+S2_data_surge_-1kV_tx,U5,AT8236,Output current peak,4.29134e-08,6,A,0.0,PASS,
+S2_data_surge_-1kV_tx,U7,LR8352A-T50,VIN max,23.3603,50,V,46.7,PASS,
+S2_data_surge_-1kV_tx,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000288152,0.003,A,9.6,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.2881 mA from VSS pin 18 (RX)
+S2_data_surge_-1kV_tx,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.01611e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 10.59 mA to VDD pin 12 (1_IN1)
+E1_esd_DATA_+8kV,C10,1nF,|V| max,0.00160376,,V,,INFO,
+E1_esd_DATA_+8kV,C13,100nF 50V,|V| max,23.9859,50,V,48.0,PASS,
+E1_esd_DATA_+8kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_DATA_+8kV,C16,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+8kV,C17,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+8kV,C18,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+8kV,C19,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+8kV,C2,ERS1HM331G13OT,|V| max,23.6798,50,V,47.4,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_DATA_+8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+8kV,C6,12.5pF,|V| max,0.00495648,,V,,INFO,
+E1_esd_DATA_+8kV,C7,12.5pF,|V| max,0.00495648,,V,,INFO,
+E1_esd_DATA_+8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_+8kV,D1,SMBJ26CA,Clamp |V| max,54.0728,,V,,INFO,
+E1_esd_DATA_+8kV,D1,SMBJ26CA,I peak,30.1161,,A,,INFO,
+E1_esd_DATA_+8kV,D1,SMBJ26CA,Peak power (sqrt-t rating),1628.46,18973.7,W,8.6,PASS,"E = 0.0593 mJ, eq. width 0.0 us"
+E1_esd_DATA_+8kV,D2,SM4007PL,Reverse V max,-0.634744,1000,V,0.1,PASS,
+E1_esd_DATA_+8kV,D2,SM4007PL,Forward I peak,0.00611147,,A,,INFO,
+E1_esd_DATA_+8kV,D3,SMBJ26CA,Clamp |V| max,23.9859,,V,,INFO,
+E1_esd_DATA_+8kV,D3,SMBJ26CA,I peak,2.48766e-11,,A,,INFO,
+E1_esd_DATA_+8kV,D4,BZT52C9V1S,Forward I peak,-9.95688e-05,,A,,INFO,
+E1_esd_DATA_+8kV,D5,SS14,Reverse V max,-0.245705,40,V,0.6,PASS,
+E1_esd_DATA_+8kV,D5,SS14,Forward I peak (pulse-scaled),0.193417,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.98 us width (max 10x)
+E1_esd_DATA_+8kV,LED1,0805G,Forward I peak,3.79987e-17,,A,,INFO,
+E1_esd_DATA_+8kV,LED2,FC-2012HRK-620D,Forward I peak,3.79987e-17,,A,,INFO,
+E1_esd_DATA_+8kV,Q1,HL2309,Vds max,0.0607769,60,V,0.1,PASS,
+E1_esd_DATA_+8kV,Q1,HL2309,Vgs max / min,8.9793,20,V,44.9,PASS,-9.0 / -9.0 V
+E1_esd_DATA_+8kV,Q1,HL2309,Id peak,0.199352,9.16902,A,2.2,PASS,100 ns average (instantaneous 0.199 A); IDM 5 A (10 us) scaled by equal I2t to 2.97 us width (max 3x)
+E1_esd_DATA_+8kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_DATA_+8kV,Q2,HL2310A,Vds max,43.4717,60,V,72.5,PASS,
+E1_esd_DATA_+8kV,Q2,HL2310A,Vgs max / min,1.80349,20,V,9.0,PASS,+1.8 / +0.0 V
+E1_esd_DATA_+8kV,Q2,HL2310A,Id peak,0.0716021,30,A,0.2,PASS,100 ns average (instantaneous 0.524 A); IDM 10 A (10 us) scaled by equal I2t to 0.485 us width (max 3x)
+E1_esd_DATA_+8kV,Q2,HL2310A,Tj rise (Zth est.),0.22563,90,K,0.3,PASS,"E = 0.000347 mJ, Ppk = 23 W; case 60 degC assumed"
+E1_esd_DATA_+8kV,U1,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+8kV,U1,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+8kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+8kV,U1,AT8236,Output current peak,0.0322621,6,A,0.5,PASS,
+E1_esd_DATA_+8kV,U2,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+8kV,U2,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+8kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+8kV,U2,AT8236,Output current peak,1.0952e-07,6,A,0.0,PASS,
+E1_esd_DATA_+8kV,U3,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+8kV,U3,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+8kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+8kV,U3,AT8236,Output current peak,1.0952e-07,6,A,0.0,PASS,
+E1_esd_DATA_+8kV,U5,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+8kV,U5,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+8kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+8kV,U5,AT8236,Output current peak,1.0952e-07,6,A,0.0,PASS,
+E1_esd_DATA_+8kV,U7,LR8352A-T50,VIN max,23.2902,50,V,46.6,PASS,
+E1_esd_DATA_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),8.99076e-05,0.003,A,3.0,EXC,to VDD pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.08968 mA to VDD pin 18 (RX)
+E1_esd_DATA_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.92684e-05,0.0003,A,9.8,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_DATA_-8kV,C10,1nF,|V| max,0.00160375,,V,,INFO,
+E1_esd_DATA_-8kV,C13,100nF 50V,|V| max,23.9859,50,V,48.0,PASS,
+E1_esd_DATA_-8kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_DATA_-8kV,C16,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-8kV,C17,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-8kV,C18,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-8kV,C19,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-8kV,C2,ERS1HM331G13OT,|V| max,23.6798,50,V,47.4,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_DATA_-8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-8kV,C6,12.5pF,|V| max,0.00495635,,V,,INFO,
+E1_esd_DATA_-8kV,C7,12.5pF,|V| max,0.00495635,,V,,INFO,
+E1_esd_DATA_-8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_-8kV,D1,SMBJ26CA,Clamp |V| max,52.3295,,V,,INFO,
+E1_esd_DATA_-8kV,D1,SMBJ26CA,I peak,28.035,,A,,INFO,
+E1_esd_DATA_-8kV,D1,SMBJ26CA,Peak power (sqrt-t rating),1467.06,18973.7,W,7.7,PASS,"E = 0.0451 mJ, eq. width 0.0 us"
+E1_esd_DATA_-8kV,D2,SM4007PL,Reverse V max,-0.634712,1000,V,0.1,PASS,
+E1_esd_DATA_-8kV,D2,SM4007PL,Forward I peak,0.00611792,,A,,INFO,
+E1_esd_DATA_-8kV,D3,SMBJ26CA,Clamp |V| max,23.9859,,V,,INFO,
+E1_esd_DATA_-8kV,D3,SMBJ26CA,I peak,2.48766e-11,,A,,INFO,
+E1_esd_DATA_-8kV,D4,BZT52C9V1S,Forward I peak,-9.95656e-05,,A,,INFO,
+E1_esd_DATA_-8kV,D5,SS14,Reverse V max,-0.245698,40,V,0.6,PASS,
+E1_esd_DATA_-8kV,D5,SS14,Forward I peak (pulse-scaled),0.193269,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.98 us width (max 10x)
+E1_esd_DATA_-8kV,LED1,0805G,Forward I peak,9.88375e-17,,A,,INFO,
+E1_esd_DATA_-8kV,LED2,FC-2012HRK-620D,Forward I peak,9.88375e-17,,A,,INFO,
+E1_esd_DATA_-8kV,Q1,HL2309,Vds max,0.0607443,60,V,0.1,PASS,
+E1_esd_DATA_-8kV,Q1,HL2309,Vgs max / min,8.9793,20,V,44.9,PASS,-9.0 / -9.0 V
+E1_esd_DATA_-8kV,Q1,HL2309,Id peak,0.199245,9.17098,A,2.2,PASS,100 ns average (instantaneous 0.199 A); IDM 5 A (10 us) scaled by equal I2t to 2.97 us width (max 3x)
+E1_esd_DATA_-8kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_DATA_-8kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_DATA_-8kV,Q2,HL2310A,Vgs max / min,3.05353,20,V,15.3,PASS,+0.6 / -3.1 V
+E1_esd_DATA_-8kV,Q2,HL2310A,Id peak,2.6256e-11,30,A,0.0,PASS,100 ns average (instantaneous 2.64e-11 A); IDM 10 A (10 us) scaled by equal I2t to 0.556 us width (max 3x)
+E1_esd_DATA_-8kV,Q2,HL2310A,Tj rise (Zth est.),5.34293e-11,90,K,0.0,PASS,"E = 4.32e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_DATA_-8kV,U1,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-8kV,U1,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-8kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-8kV,U1,AT8236,Output current peak,0.032262,6,A,0.5,PASS,
+E1_esd_DATA_-8kV,U2,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-8kV,U2,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-8kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-8kV,U2,AT8236,Output current peak,1.09647e-07,6,A,0.0,PASS,
+E1_esd_DATA_-8kV,U3,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-8kV,U3,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-8kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-8kV,U3,AT8236,Output current peak,1.09647e-07,6,A,0.0,PASS,
+E1_esd_DATA_-8kV,U5,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-8kV,U5,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-8kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-8kV,U5,AT8236,Output current peak,1.09647e-07,6,A,0.0,PASS,
+E1_esd_DATA_-8kV,U7,LR8352A-T50,VIN max,23.2902,50,V,46.6,PASS,
+E1_esd_DATA_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000193093,0.003,A,6.4,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.1912 mA from VSS pin 18 (RX)
+E1_esd_DATA_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.35435e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_DATA_+4kV,C10,1nF,|V| max,0.00160385,,V,,INFO,
+E1_esd_DATA_+4kV,C13,100nF 50V,|V| max,23.9859,50,V,48.0,PASS,
+E1_esd_DATA_+4kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_DATA_+4kV,C16,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+4kV,C17,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+4kV,C18,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+4kV,C19,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_+4kV,C2,ERS1HM331G13OT,|V| max,23.6798,50,V,47.4,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_DATA_+4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_+4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+4kV,C6,12.5pF,|V| max,0.00495647,,V,,INFO,
+E1_esd_DATA_+4kV,C7,12.5pF,|V| max,0.00495647,,V,,INFO,
+E1_esd_DATA_+4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_+4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_+4kV,D1,SMBJ26CA,Clamp |V| max,43.4562,,V,,INFO,
+E1_esd_DATA_+4kV,D1,SMBJ26CA,I peak,15.2278,,A,,INFO,
+E1_esd_DATA_+4kV,D1,SMBJ26CA,Peak power (sqrt-t rating),661.744,18973.7,W,3.5,PASS,"E = 0.0258 mJ, eq. width 0.0 us"
+E1_esd_DATA_+4kV,D2,SM4007PL,Reverse V max,-0.634744,1000,V,0.1,PASS,
+E1_esd_DATA_+4kV,D2,SM4007PL,Forward I peak,0.00611171,,A,,INFO,
+E1_esd_DATA_+4kV,D3,SMBJ26CA,Clamp |V| max,23.9859,,V,,INFO,
+E1_esd_DATA_+4kV,D3,SMBJ26CA,I peak,2.48766e-11,,A,,INFO,
+E1_esd_DATA_+4kV,D4,BZT52C9V1S,Forward I peak,-9.95688e-05,,A,,INFO,
+E1_esd_DATA_+4kV,D5,SS14,Reverse V max,-0.245705,40,V,0.6,PASS,
+E1_esd_DATA_+4kV,D5,SS14,Forward I peak (pulse-scaled),0.193417,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.98 us width (max 10x)
+E1_esd_DATA_+4kV,LED1,0805G,Forward I peak,8.88178e-18,,A,,INFO,
+E1_esd_DATA_+4kV,LED2,FC-2012HRK-620D,Forward I peak,8.88178e-18,,A,,INFO,
+E1_esd_DATA_+4kV,Q1,HL2309,Vds max,0.0607769,60,V,0.1,PASS,
+E1_esd_DATA_+4kV,Q1,HL2309,Vgs max / min,8.9793,20,V,44.9,PASS,-9.0 / -9.0 V
+E1_esd_DATA_+4kV,Q1,HL2309,Id peak,0.199352,9.16797,A,2.2,PASS,100 ns average (instantaneous 0.199 A); IDM 5 A (10 us) scaled by equal I2t to 2.97 us width (max 3x)
+E1_esd_DATA_+4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_DATA_+4kV,Q2,HL2310A,Vds max,42.2011,60,V,70.3,PASS,
+E1_esd_DATA_+4kV,Q2,HL2310A,Vgs max / min,1.68833,20,V,8.4,PASS,+1.7 / +0.0 V
+E1_esd_DATA_+4kV,Q2,HL2310A,Id peak,0.00365119,25.4922,A,0.0,PASS,100 ns average (instantaneous 0.0882 A); IDM 10 A (10 us) scaled by equal I2t to 1.54 us width (max 3x)
+E1_esd_DATA_+4kV,Q2,HL2310A,Tj rise (Zth est.),0.018469,90,K,0.0,PASS,"E = 1.83e-05 mJ, Ppk = 4 W; case 60 degC assumed"
+E1_esd_DATA_+4kV,U1,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+4kV,U1,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+4kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+4kV,U1,AT8236,Output current peak,0.0322621,6,A,0.5,PASS,
+E1_esd_DATA_+4kV,U2,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+4kV,U2,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+4kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+4kV,U2,AT8236,Output current peak,1.09561e-07,6,A,0.0,PASS,
+E1_esd_DATA_+4kV,U3,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+4kV,U3,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+4kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+4kV,U3,AT8236,Output current peak,1.09561e-07,6,A,0.0,PASS,
+E1_esd_DATA_+4kV,U5,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_+4kV,U5,AT8236,ISEN max,0.00316454,0.5,V,0.6,PASS,
+E1_esd_DATA_+4kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_+4kV,U5,AT8236,Output current peak,1.09561e-07,6,A,0.0,PASS,
+E1_esd_DATA_+4kV,U7,LR8352A-T50,VIN max,23.2902,50,V,46.6,PASS,
+E1_esd_DATA_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.68146e-05,0.003,A,1.6,EXC,to VDD pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.04689 mA to VDD pin 18 (RX)
+E1_esd_DATA_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.92358e-05,0.0003,A,9.7,EXC,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_DATA_-4kV,C10,1nF,|V| max,0.0016038,,V,,INFO,
+E1_esd_DATA_-4kV,C13,100nF 50V,|V| max,23.9859,50,V,48.0,PASS,
+E1_esd_DATA_-4kV,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+E1_esd_DATA_-4kV,C16,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-4kV,C17,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-4kV,C18,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-4kV,C19,100nF 50V,|V| max,23.6798,50,V,47.4,PASS,
+E1_esd_DATA_-4kV,C2,ERS1HM331G13OT,|V| max,23.6798,50,V,47.4,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_DATA_-4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_DATA_-4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-4kV,C6,12.5pF,|V| max,0.00495631,,V,,INFO,
+E1_esd_DATA_-4kV,C7,12.5pF,|V| max,0.00495631,,V,,INFO,
+E1_esd_DATA_-4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.2902,50,V,46.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_DATA_-4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_DATA_-4kV,D1,SMBJ26CA,Clamp |V| max,41.8278,,V,,INFO,
+E1_esd_DATA_-4kV,D1,SMBJ26CA,I peak,14.057,,A,,INFO,
+E1_esd_DATA_-4kV,D1,SMBJ26CA,Peak power (sqrt-t rating),587.974,18973.7,W,3.1,PASS,"E = 0.0157 mJ, eq. width 0.0 us"
+E1_esd_DATA_-4kV,D2,SM4007PL,Reverse V max,-0.634713,1000,V,0.1,PASS,
+E1_esd_DATA_-4kV,D2,SM4007PL,Forward I peak,0.00611784,,A,,INFO,
+E1_esd_DATA_-4kV,D3,SMBJ26CA,Clamp |V| max,23.9859,,V,,INFO,
+E1_esd_DATA_-4kV,D3,SMBJ26CA,I peak,2.48766e-11,,A,,INFO,
+E1_esd_DATA_-4kV,D4,BZT52C9V1S,Forward I peak,-9.9565e-05,,A,,INFO,
+E1_esd_DATA_-4kV,D5,SS14,Reverse V max,-0.245698,40,V,0.6,PASS,
+E1_esd_DATA_-4kV,D5,SS14,Forward I peak (pulse-scaled),0.193274,300,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.98 us width (max 10x)
+E1_esd_DATA_-4kV,LED1,0805G,Forward I peak,1.44329e-17,,A,,INFO,
+E1_esd_DATA_-4kV,LED2,FC-2012HRK-620D,Forward I peak,1.44329e-17,,A,,INFO,
+E1_esd_DATA_-4kV,Q1,HL2309,Vds max,0.0607455,60,V,0.1,PASS,
+E1_esd_DATA_-4kV,Q1,HL2309,Vgs max / min,8.9793,20,V,44.9,PASS,-9.0 / -9.0 V
+E1_esd_DATA_-4kV,Q1,HL2309,Id peak,0.199249,9.1704,A,2.2,PASS,100 ns average (instantaneous 0.199 A); IDM 5 A (10 us) scaled by equal I2t to 2.97 us width (max 3x)
+E1_esd_DATA_-4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_DATA_-4kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_DATA_-4kV,Q2,HL2310A,Vgs max / min,3.05647,20,V,15.3,PASS,+0.6 / -3.1 V
+E1_esd_DATA_-4kV,Q2,HL2310A,Id peak,1.78907e-11,30,A,0.0,PASS,100 ns average (instantaneous 1.8e-11 A); IDM 10 A (10 us) scaled by equal I2t to 0.566 us width (max 3x)
+E1_esd_DATA_-4kV,Q2,HL2310A,Tj rise (Zth est.),3.67833e-11,90,K,0.0,PASS,"E = 3e-13 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_DATA_-4kV,U1,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-4kV,U1,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-4kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-4kV,U1,AT8236,Output current peak,0.032262,6,A,0.5,PASS,
+E1_esd_DATA_-4kV,U2,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-4kV,U2,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-4kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-4kV,U2,AT8236,Output current peak,1.09667e-07,6,A,0.0,PASS,
+E1_esd_DATA_-4kV,U3,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-4kV,U3,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-4kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-4kV,U3,AT8236,Output current peak,1.09668e-07,6,A,0.0,PASS,
+E1_esd_DATA_-4kV,U5,AT8236,VM max,23.6798,40,V,59.2,PASS,
+E1_esd_DATA_-4kV,U5,AT8236,ISEN max,0.00316453,0.5,V,0.6,PASS,
+E1_esd_DATA_-4kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_DATA_-4kV,U5,AT8236,Output current peak,1.09667e-07,6,A,0.0,PASS,
+E1_esd_DATA_-4kV,U7,LR8352A-T50,VIN max,23.2902,50,V,46.6,PASS,
+E1_esd_DATA_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),6.80025e-05,0.003,A,2.3,EXC,from VSS pin 18 (RX). Project limit 3 mA. Peak including junction charging 0.06804 mA from VSS pin 18 (RX)
+E1_esd_DATA_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.35435e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_24V_+8kV,C10,1nF,|V| max,0.00160128,,V,,INFO,
+E1_esd_24V_+8kV,C13,100nF 50V,|V| max,26.5051,50,V,53.0,PASS,
+E1_esd_24V_+8kV,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+E1_esd_24V_+8kV,C16,100nF 50V,|V| max,24.3578,50,V,48.7,PASS,
+E1_esd_24V_+8kV,C17,100nF 50V,|V| max,24.3578,50,V,48.7,PASS,
+E1_esd_24V_+8kV,C18,100nF 50V,|V| max,24.3578,50,V,48.7,PASS,
+E1_esd_24V_+8kV,C19,100nF 50V,|V| max,24.3578,50,V,48.7,PASS,
+E1_esd_24V_+8kV,C2,ERS1HM331G13OT,|V| max,24.3578,50,V,48.7,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_24V_+8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.8256,50,V,47.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+8kV,C6,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_+8kV,C7,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_+8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.8256,50,V,47.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_+8kV,D1,SMBJ26CA,Clamp |V| max,23.6881,,V,,INFO,
+E1_esd_24V_+8kV,D1,SMBJ26CA,I peak,2.45792e-11,,A,,INFO,
+E1_esd_24V_+8kV,D2,SM4007PL,Reverse V max,0.21689,1000,V,0.0,PASS,
+E1_esd_24V_+8kV,D2,SM4007PL,Forward I peak (pulse-scaled),15.9286,300,A,5.3,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.04 us width (max 10x)
+E1_esd_24V_+8kV,D3,SMBJ26CA,Clamp |V| max,26.5051,,V,,INFO,
+E1_esd_24V_+8kV,D3,SMBJ26CA,I peak,2.73928e-11,,A,,INFO,
+E1_esd_24V_+8kV,D4,BZT52C9V1S,Forward I peak,0.0022855,,A,,INFO,
+E1_esd_24V_+8kV,D5,SS14,Reverse V max,0.604451,40,V,1.5,PASS,
+E1_esd_24V_+8kV,D5,SS14,Forward I peak (pulse-scaled),12.8484,300,A,4.3,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.02 us width (max 10x)
+E1_esd_24V_+8kV,LED1,0805G,Forward I peak,4.19142e-17,,A,,INFO,
+E1_esd_24V_+8kV,LED2,FC-2012HRK-620D,Forward I peak,4.19142e-17,,A,,INFO,
+E1_esd_24V_+8kV,Q1,HL2309,Vds max,1.63367,60,V,2.7,PASS,
+E1_esd_24V_+8kV,Q1,HL2309,Vgs max / min,9.04027,20,V,45.2,PASS,-8.4 / -9.0 V
+E1_esd_24V_+8kV,Q1,HL2309,Id peak,3.8893,15,A,25.9,PASS,100 ns average (instantaneous 5.42 A); IDM 5 A (10 us) scaled by equal I2t to 0.141 us width (max 3x)
+E1_esd_24V_+8kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_24V_+8kV,Q2,HL2310A,Vds max,23.6881,60,V,39.5,PASS,
+E1_esd_24V_+8kV,Q2,HL2310A,Vgs max / min,0.000385682,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_24V_+8kV,Q2,HL2310A,Id peak,1.6578e-16,18.3933,A,0.0,PASS,100 ns average (instantaneous 1.66e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.96 us width (max 3x)
+E1_esd_24V_+8kV,Q2,HL2310A,Tj rise (Zth est.),9.03536e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_+8kV,U1,AT8236,VM max,24.3578,40,V,60.9,PASS,
+E1_esd_24V_+8kV,U1,AT8236,ISEN max,0.00310212,0.5,V,0.6,PASS,
+E1_esd_24V_+8kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+8kV,U1,AT8236,Output current peak,0.0316389,6,A,0.5,PASS,
+E1_esd_24V_+8kV,U2,AT8236,VM max,24.3578,40,V,60.9,PASS,
+E1_esd_24V_+8kV,U2,AT8236,ISEN max,0.00310212,0.5,V,0.6,PASS,
+E1_esd_24V_+8kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+8kV,U2,AT8236,Output current peak,0.00111802,6,A,0.0,PASS,
+E1_esd_24V_+8kV,U3,AT8236,VM max,24.3578,40,V,60.9,PASS,
+E1_esd_24V_+8kV,U3,AT8236,ISEN max,0.00310212,0.5,V,0.6,PASS,
+E1_esd_24V_+8kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+8kV,U3,AT8236,Output current peak,0.00111802,6,A,0.0,PASS,
+E1_esd_24V_+8kV,U5,AT8236,VM max,24.3578,40,V,60.9,PASS,
+E1_esd_24V_+8kV,U5,AT8236,ISEN max,0.00310212,0.5,V,0.6,PASS,
+E1_esd_24V_+8kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+8kV,U5,AT8236,Output current peak,0.00111802,6,A,0.0,PASS,
+E1_esd_24V_+8kV,U7,LR8352A-T50,VIN max,23.8256,50,V,47.7,PASS,
+E1_esd_24V_+8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.25 V
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),8.44103e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.001978 mA to VDD pin 8 (OUTPUT_SENSE)
+E1_esd_24V_+8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.3649e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_24V_-8kV,C10,1nF,|V| max,0.00163985,,V,,INFO,
+E1_esd_24V_-8kV,C13,100nF 50V,|V| max,25.3889,50,V,50.8,PASS,
+E1_esd_24V_-8kV,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+E1_esd_24V_-8kV,C16,100nF 50V,|V| max,24.039,50,V,48.1,PASS,
+E1_esd_24V_-8kV,C17,100nF 50V,|V| max,24.039,50,V,48.1,PASS,
+E1_esd_24V_-8kV,C18,100nF 50V,|V| max,24.039,50,V,48.1,PASS,
+E1_esd_24V_-8kV,C19,100nF 50V,|V| max,24.039,50,V,48.1,PASS,
+E1_esd_24V_-8kV,C2,ERS1HM331G13OT,|V| max,24.039,50,V,48.1,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_24V_-8kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-8kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-8kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-8kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-8kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,35.4404,50,V,70.9,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-8kV,C6,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_-8kV,C7,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_-8kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,35.4404,50,V,70.9,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-8kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_-8kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_24V_-8kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_24V_-8kV,D2,SM4007PL,Reverse V max,13.9716,1000,V,1.4,PASS,
+E1_esd_24V_-8kV,D2,SM4007PL,Forward I peak (pulse-scaled),6.02234,300,A,2.0,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.21 us width (max 10x)
+E1_esd_24V_-8kV,D3,SMBJ26CA,Clamp |V| max,25.3889,,V,,INFO,
+E1_esd_24V_-8kV,D3,SMBJ26CA,I peak,2.62778e-11,,A,,INFO,
+E1_esd_24V_-8kV,D4,BZT52C9V1S,Forward I peak,0.0130805,,A,,INFO,
+E1_esd_24V_-8kV,D5,SS14,Reverse V max,13.0115,40,V,32.5,PASS,
+E1_esd_24V_-8kV,D5,SS14,Forward I peak (pulse-scaled),3.73063,300,A,1.2,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 1.24 us width (max 10x)
+E1_esd_24V_-8kV,LED1,0805G,Forward I peak,7.73481e-17,,A,,INFO,
+E1_esd_24V_-8kV,LED2,FC-2012HRK-620D,Forward I peak,7.73481e-17,,A,,INFO,
+E1_esd_24V_-8kV,Q1,HL2309,Vds max,0.993704,60,V,1.7,PASS,
+E1_esd_24V_-8kV,Q1,HL2309,Vgs max / min,9.36757,20,V,46.8,PASS,-8.5 / -9.4 V
+E1_esd_24V_-8kV,Q1,HL2309,Id peak,3.22446,15,A,21.5,PASS,100 ns average (instantaneous 5.14 A); IDM 5 A (10 us) scaled by equal I2t to 1.04 us width (max 3x)
+E1_esd_24V_-8kV,Q1,HL2309,Tj rise (Zth est.),5.31376e-10,90,K,0.0,PASS,"E = 9.5e-12 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-8kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_24V_-8kV,Q2,HL2310A,Vgs max / min,0.00312312,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_24V_-8kV,Q2,HL2310A,Id peak,1.67745e-16,18.9651,A,0.0,PASS,100 ns average (instantaneous 1.68e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.78 us width (max 3x)
+E1_esd_24V_-8kV,Q2,HL2310A,Tj rise (Zth est.),8.98771e-16,90,K,0.0,PASS,"E = 1.15e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-8kV,U1,AT8236,VM max,24.039,40,V,60.1,PASS,
+E1_esd_24V_-8kV,U1,AT8236,ISEN max,0.00332526,0.5,V,0.7,PASS,
+E1_esd_24V_-8kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-8kV,U1,AT8236,Output current peak,0.0339074,6,A,0.6,PASS,
+E1_esd_24V_-8kV,U2,AT8236,VM max,24.039,40,V,60.1,PASS,
+E1_esd_24V_-8kV,U2,AT8236,ISEN max,0.00332526,0.5,V,0.7,PASS,
+E1_esd_24V_-8kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-8kV,U2,AT8236,Output current peak,0.000253646,6,A,0.0,PASS,
+E1_esd_24V_-8kV,U3,AT8236,VM max,24.039,40,V,60.1,PASS,
+E1_esd_24V_-8kV,U3,AT8236,ISEN max,0.00332526,0.5,V,0.7,PASS,
+E1_esd_24V_-8kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-8kV,U3,AT8236,Output current peak,0.000253646,6,A,0.0,PASS,
+E1_esd_24V_-8kV,U5,AT8236,VM max,24.039,40,V,60.1,PASS,
+E1_esd_24V_-8kV,U5,AT8236,ISEN max,0.00332526,0.5,V,0.7,PASS,
+E1_esd_24V_-8kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-8kV,U5,AT8236,Output current peak,0.000253646,6,A,0.0,PASS,
+E1_esd_24V_-8kV,U7,LR8352A-T50,VIN max,35.4404,50,V,70.9,PASS,
+E1_esd_24V_-8kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 20.19 V
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.92357e-12,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.008736 mA from VSS pin 15 (VBUS_SENSE)
+E1_esd_24V_-8kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.5142e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_24V_+4kV,C10,1nF,|V| max,0.00160207,,V,,INFO,
+E1_esd_24V_+4kV,C13,100nF 50V,|V| max,25.5087,50,V,51.0,PASS,
+E1_esd_24V_+4kV,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+E1_esd_24V_+4kV,C16,100nF 50V,|V| max,23.9962,50,V,48.0,PASS,
+E1_esd_24V_+4kV,C17,100nF 50V,|V| max,23.9962,50,V,48.0,PASS,
+E1_esd_24V_+4kV,C18,100nF 50V,|V| max,23.9962,50,V,48.0,PASS,
+E1_esd_24V_+4kV,C19,100nF 50V,|V| max,23.9962,50,V,48.0,PASS,
+E1_esd_24V_+4kV,C2,ERS1HM331G13OT,|V| max,23.9962,50,V,48.0,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_24V_+4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_+4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.5379,50,V,47.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+4kV,C6,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_+4kV,C7,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_+4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.5379,50,V,47.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_+4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_+4kV,D1,SMBJ26CA,Clamp |V| max,23.6862,,V,,INFO,
+E1_esd_24V_+4kV,D1,SMBJ26CA,I peak,2.45773e-11,,A,,INFO,
+E1_esd_24V_+4kV,D2,SM4007PL,Reverse V max,-0.20442,1000,V,0.0,PASS,
+E1_esd_24V_+4kV,D2,SM4007PL,Forward I peak (pulse-scaled),7.42495,300,A,2.5,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.04 us width (max 10x)
+E1_esd_24V_+4kV,D3,SMBJ26CA,Clamp |V| max,25.5087,,V,,INFO,
+E1_esd_24V_+4kV,D3,SMBJ26CA,I peak,2.63975e-11,,A,,INFO,
+E1_esd_24V_+4kV,D4,BZT52C9V1S,Forward I peak,0.00109415,,A,,INFO,
+E1_esd_24V_+4kV,D5,SS14,Reverse V max,0.183133,40,V,0.5,PASS,
+E1_esd_24V_+4kV,D5,SS14,Forward I peak (pulse-scaled),5.63289,300,A,1.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.03 us width (max 10x)
+E1_esd_24V_+4kV,LED1,0805G,Forward I peak,1.73362e-17,,A,,INFO,
+E1_esd_24V_+4kV,LED2,FC-2012HRK-620D,Forward I peak,1.73362e-17,,A,,INFO,
+E1_esd_24V_+4kV,Q1,HL2309,Vds max,1.11886,60,V,1.9,PASS,
+E1_esd_24V_+4kV,Q1,HL2309,Vgs max / min,9.02516,20,V,45.1,PASS,-8.6 / -9.0 V
+E1_esd_24V_+4kV,Q1,HL2309,Id peak,2.95287,15,A,19.7,PASS,100 ns average (instantaneous 3.7 A); IDM 5 A (10 us) scaled by equal I2t to 0.13 us width (max 3x)
+E1_esd_24V_+4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+E1_esd_24V_+4kV,Q2,HL2310A,Vds max,23.6862,60,V,39.5,PASS,
+E1_esd_24V_+4kV,Q2,HL2310A,Vgs max / min,0.00023961,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_24V_+4kV,Q2,HL2310A,Id peak,1.65287e-16,18.3393,A,0.0,PASS,100 ns average (instantaneous 1.65e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.97 us width (max 3x)
+E1_esd_24V_+4kV,Q2,HL2310A,Tj rise (Zth est.),9.03877e-16,90,K,0.0,PASS,"E = 1.17e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_+4kV,U1,AT8236,VM max,23.9962,40,V,60.0,PASS,
+E1_esd_24V_+4kV,U1,AT8236,ISEN max,0.00313171,0.5,V,0.6,PASS,
+E1_esd_24V_+4kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+4kV,U1,AT8236,Output current peak,0.0319342,6,A,0.5,PASS,
+E1_esd_24V_+4kV,U2,AT8236,VM max,23.9962,40,V,60.0,PASS,
+E1_esd_24V_+4kV,U2,AT8236,ISEN max,0.00313171,0.5,V,0.6,PASS,
+E1_esd_24V_+4kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+4kV,U2,AT8236,Output current peak,0.000489669,6,A,0.0,PASS,
+E1_esd_24V_+4kV,U3,AT8236,VM max,23.9962,40,V,60.0,PASS,
+E1_esd_24V_+4kV,U3,AT8236,ISEN max,0.00313171,0.5,V,0.6,PASS,
+E1_esd_24V_+4kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+4kV,U3,AT8236,Output current peak,0.000489669,6,A,0.0,PASS,
+E1_esd_24V_+4kV,U5,AT8236,VM max,23.9962,40,V,60.0,PASS,
+E1_esd_24V_+4kV,U5,AT8236,ISEN max,0.00313171,0.5,V,0.6,PASS,
+E1_esd_24V_+4kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_+4kV,U5,AT8236,Output current peak,0.000489669,6,A,0.0,PASS,
+E1_esd_24V_+4kV,U7,LR8352A-T50,VIN max,23.5379,50,V,47.1,PASS,
+E1_esd_24V_+4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.27 V
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),3.40396e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.001062 mA to VDD pin 15 (VBUS_SENSE)
+E1_esd_24V_+4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.3569e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+E1_esd_24V_-4kV,C10,1nF,|V| max,0.00161647,,V,,INFO,
+E1_esd_24V_-4kV,C13,100nF 50V,|V| max,24.985,50,V,50.0,PASS,
+E1_esd_24V_-4kV,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+E1_esd_24V_-4kV,C16,100nF 50V,|V| max,23.877,50,V,47.8,PASS,
+E1_esd_24V_-4kV,C17,100nF 50V,|V| max,23.877,50,V,47.8,PASS,
+E1_esd_24V_-4kV,C18,100nF 50V,|V| max,23.877,50,V,47.8,PASS,
+E1_esd_24V_-4kV,C19,100nF 50V,|V| max,23.877,50,V,47.8,PASS,
+E1_esd_24V_-4kV,C2,ERS1HM331G13OT,|V| max,23.877,50,V,47.8,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+E1_esd_24V_-4kV,C20,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-4kV,C21,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-4kV,C22,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-4kV,C23,100nF 50V,|V| max,0.868017,50,V,1.7,PASS,
+E1_esd_24V_-4kV,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,30.7318,50,V,61.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-4kV,C6,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_-4kV,C7,12.5pF,|V| max,0.00495609,,V,,INFO,
+E1_esd_24V_-4kV,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,30.7318,50,V,61.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+E1_esd_24V_-4kV,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+E1_esd_24V_-4kV,D1,SMBJ26CA,Clamp |V| max,23.6832,,V,,INFO,
+E1_esd_24V_-4kV,D1,SMBJ26CA,I peak,2.45744e-11,,A,,INFO,
+E1_esd_24V_-4kV,D2,SM4007PL,Reverse V max,8.39137,1000,V,0.8,PASS,
+E1_esd_24V_-4kV,D2,SM4007PL,Forward I peak (pulse-scaled),2.71771,300,A,0.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 0.18 us width (max 10x)
+E1_esd_24V_-4kV,D3,SMBJ26CA,Clamp |V| max,24.985,,V,,INFO,
+E1_esd_24V_-4kV,D3,SMBJ26CA,I peak,2.58744e-11,,A,,INFO,
+E1_esd_24V_-4kV,D4,BZT52C9V1S,Forward I peak,0.00952069,,A,,INFO,
+E1_esd_24V_-4kV,D5,SS14,Reverse V max,6.14184,40,V,15.4,PASS,
+E1_esd_24V_-4kV,D5,SS14,Forward I peak (pulse-scaled),1.93544,300,A,0.6,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 1.00 us width (max 10x)
+E1_esd_24V_-4kV,LED1,0805G,Forward I peak,1.94726e-16,,A,,INFO,
+E1_esd_24V_-4kV,LED2,FC-2012HRK-620D,Forward I peak,1.94726e-16,,A,,INFO,
+E1_esd_24V_-4kV,Q1,HL2309,Vds max,0.793298,60,V,1.3,PASS,
+E1_esd_24V_-4kV,Q1,HL2309,Vgs max / min,9.24799,20,V,46.2,PASS,-8.6 / -9.2 V
+E1_esd_24V_-4kV,Q1,HL2309,Id peak,2.58384,15,A,17.2,PASS,100 ns average (instantaneous 3.53 A); IDM 5 A (10 us) scaled by equal I2t to 0.692 us width (max 3x)
+E1_esd_24V_-4kV,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 2.79e-12 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-4kV,Q2,HL2310A,Vds max,23.6832,60,V,39.5,PASS,
+E1_esd_24V_-4kV,Q2,HL2310A,Vgs max / min,0.00142464,20,V,0.0,PASS,+0.0 / -0.0 V
+E1_esd_24V_-4kV,Q2,HL2310A,Id peak,1.65822e-16,18.5442,A,0.0,PASS,100 ns average (instantaneous 1.66e-16 A); IDM 10 A (10 us) scaled by equal I2t to 2.91 us width (max 3x)
+E1_esd_24V_-4kV,Q2,HL2310A,Tj rise (Zth est.),9.02186e-16,90,K,0.0,PASS,"E = 1.16e-17 mJ, Ppk = 0 W; case 60 degC assumed"
+E1_esd_24V_-4kV,U1,AT8236,VM max,23.877,40,V,59.7,PASS,
+E1_esd_24V_-4kV,U1,AT8236,ISEN max,0.00319836,0.5,V,0.6,PASS,
+E1_esd_24V_-4kV,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-4kV,U1,AT8236,Output current peak,0.0326245,6,A,0.5,PASS,
+E1_esd_24V_-4kV,U2,AT8236,VM max,23.877,40,V,59.7,PASS,
+E1_esd_24V_-4kV,U2,AT8236,ISEN max,0.00319836,0.5,V,0.6,PASS,
+E1_esd_24V_-4kV,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-4kV,U2,AT8236,Output current peak,9.97995e-05,6,A,0.0,PASS,
+E1_esd_24V_-4kV,U3,AT8236,VM max,23.877,40,V,59.7,PASS,
+E1_esd_24V_-4kV,U3,AT8236,ISEN max,0.00319836,0.5,V,0.6,PASS,
+E1_esd_24V_-4kV,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-4kV,U3,AT8236,Output current peak,9.97995e-05,6,A,0.0,PASS,
+E1_esd_24V_-4kV,U5,AT8236,VM max,23.877,40,V,59.7,PASS,
+E1_esd_24V_-4kV,U5,AT8236,ISEN max,0.00319836,0.5,V,0.6,PASS,
+E1_esd_24V_-4kV,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+E1_esd_24V_-4kV,U5,AT8236,Output current peak,9.97995e-05,6,A,0.0,PASS,
+E1_esd_24V_-4kV,U7,LR8352A-T50,VIN max,30.7318,50,V,61.5,PASS,
+E1_esd_24V_-4kV,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 21.52 V
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (transient),4.73144e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.004161 mA from VSS pin 15 (VBUS_SENSE)
+E1_esd_24V_-4kV,U8,PY32F002BF15P6TR,Pin injection current max (normal),1.3792e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.297 mA to VDD pin 12 (1_IN1)
+M1_reverse_polarity,C10,1nF,|V| max,1.68928e-17,,V,,INFO,
+M1_reverse_polarity,C13,100nF 50V,|V| max,26,50,V,52.0,PASS,
+M1_reverse_polarity,C15,100nF 50V,|V| max,1.50454e-09,50,V,0.0,PASS,
+M1_reverse_polarity,C16,100nF 50V,|V| max,5.4025e-08,50,V,0.0,PASS,
+M1_reverse_polarity,C17,100nF 50V,|V| max,5.4025e-08,50,V,0.0,PASS,
+M1_reverse_polarity,C18,100nF 50V,|V| max,5.4025e-08,50,V,0.0,PASS,
+M1_reverse_polarity,C19,100nF 50V,|V| max,5.4025e-08,50,V,0.0,PASS,
+M1_reverse_polarity,C2,ERS1HM331G13OT,|V| max,5.4025e-08,50,V,0.0,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+M1_reverse_polarity,C20,100nF 50V,|V| max,2.61381e-10,50,V,0.0,PASS,
+M1_reverse_polarity,C21,100nF 50V,|V| max,2.61381e-10,50,V,0.0,PASS,
+M1_reverse_polarity,C22,100nF 50V,|V| max,2.61381e-10,50,V,0.0,PASS,
+M1_reverse_polarity,C23,100nF 50V,|V| max,2.61381e-10,50,V,0.0,PASS,
+M1_reverse_polarity,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,1.02132e-08,50,V,0.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M1_reverse_polarity,C6,12.5pF,|V| max,2.05292e-12,,V,,INFO,
+M1_reverse_polarity,C7,12.5pF,|V| max,2.05292e-12,,V,,INFO,
+M1_reverse_polarity,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,1.02132e-08,50,V,0.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M1_reverse_polarity,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,1.50454e-09,50,V,0.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M1_reverse_polarity,D1,SMBJ26CA,Clamp |V| max,7.94939e-17,,V,,INFO,
+M1_reverse_polarity,D1,SMBJ26CA,I peak,1.26286e-27,,A,,INFO,
+M1_reverse_polarity,D2,SM4007PL,Reverse V max,6.82672e-08,1000,V,0.0,PASS,
+M1_reverse_polarity,D2,SM4007PL,Forward I peak,-1.02473e-14,,A,,INFO,
+M1_reverse_polarity,D3,SMBJ26CA,Clamp |V| max,26,,V,,INFO,
+M1_reverse_polarity,D3,SMBJ26CA,I peak,2.68882e-11,,A,,INFO,
+M1_reverse_polarity,D4,BZT52C9V1S,Forward I peak,2.62748e-15,,A,,INFO,
+M1_reverse_polarity,D5,SS14,Reverse V max,2.44554e-08,40,V,0.0,PASS,
+M1_reverse_polarity,D5,SS14,Forward I peak,-2.7013e-11,,A,,INFO,
+M1_reverse_polarity,LED1,0805G,Forward I peak,-1.022e-24,,A,,INFO,
+M1_reverse_polarity,LED2,FC-2012HRK-620D,Forward I peak,-1.022e-24,,A,,INFO,
+M1_reverse_polarity,Q1,HL2309,Vds max,-26,60,V,43.3,PASS,
+M1_reverse_polarity,Q1,HL2309,Vgs max / min,7.8103e-08,20,V,0.0,PASS,+0.0 / +0.0 V
+M1_reverse_polarity,Q1,HL2309,Id peak,2.94126e-22,5,A,0.0,PASS,100 ns average (instantaneous 2.94e-22 A); IDM 5 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M1_reverse_polarity,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+M1_reverse_polarity,Q2,HL2310A,Vds max,-7.94933e-17,60,V,0.0,PASS,
+M1_reverse_polarity,Q2,HL2310A,Vgs max / min,3.08686e-16,20,V,0.0,PASS,-0.0 / -0.0 V
+M1_reverse_polarity,Q2,HL2310A,Id peak,3.916e-24,10,A,0.0,PASS,100 ns average (instantaneous 3.92e-24 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M1_reverse_polarity,Q2,HL2310A,Tj rise (Zth est.),1.31911e-39,90,K,0.0,PASS,"E = 3.11e-40 mJ, Ppk = 0 W; case 60 degC assumed"
+M1_reverse_polarity,U1,AT8236,VM max,-5.4025e-08,40,V,0.0,PASS,
+M1_reverse_polarity,U1,AT8236,ISEN max,2.21543e-19,0.5,V,0.0,PASS,
+M1_reverse_polarity,U1,AT8236,ISEN below 0 V,2.4186e-19,0.3,V,0.0,PASS,min -0.00 V
+M1_reverse_polarity,U1,AT8236,Output current peak,5.62936e-17,6,A,0.0,PASS,
+M1_reverse_polarity,U2,AT8236,VM max,-5.4025e-08,40,V,0.0,PASS,
+M1_reverse_polarity,U2,AT8236,ISEN max,2.21543e-19,0.5,V,0.0,PASS,
+M1_reverse_polarity,U2,AT8236,ISEN below 0 V,2.4186e-19,0.3,V,0.0,PASS,min -0.00 V
+M1_reverse_polarity,U2,AT8236,Output current peak,5.62936e-17,6,A,0.0,PASS,
+M1_reverse_polarity,U3,AT8236,VM max,-5.4025e-08,40,V,0.0,PASS,
+M1_reverse_polarity,U3,AT8236,ISEN max,2.21543e-19,0.5,V,0.0,PASS,
+M1_reverse_polarity,U3,AT8236,ISEN below 0 V,2.4186e-19,0.3,V,0.0,PASS,min -0.00 V
+M1_reverse_polarity,U3,AT8236,Output current peak,5.68545e-17,6,A,0.0,PASS,
+M1_reverse_polarity,U5,AT8236,VM max,-5.4025e-08,40,V,0.0,PASS,
+M1_reverse_polarity,U5,AT8236,ISEN max,2.21543e-19,0.5,V,0.0,PASS,
+M1_reverse_polarity,U5,AT8236,ISEN below 0 V,2.4186e-19,0.3,V,0.0,PASS,min -0.00 V
+M1_reverse_polarity,U5,AT8236,Output current peak,5.62936e-17,6,A,0.0,PASS,
+M1_reverse_polarity,U7,LR8352A-T50,VIN max,-1.02132e-08,50,V,0.0,PASS,
+M1_reverse_polarity,U7,LR8352A-T50,VIN below 0 V,1.02132e-08,0.3,V,0.0,PASS,min -0.00 V
+M1_reverse_polarity,U8,PY32F002BF15P6TR,VDD max,-1.50454e-09,6,V,0.0,PASS,
+M1_reverse_polarity,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.29202e-05,0.0003,A,31.0,EXC,from VSS pin 15 (VBUS_SENSE). Project limit 0.3 mA. Peak including junction charging 0.09292 mA from VSS pin 15 (VBUS_SENSE)
+M2_data_to_24V_tx_ptc3.8,C10,1nF,|V| max,0.00577571,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C13,100nF 50V,|V| max,23.9925,50,V,48.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+M2_data_to_24V_tx_ptc3.8,C16,100nF 50V,|V| max,23.7372,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc3.8,C17,100nF 50V,|V| max,23.7372,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc3.8,C18,100nF 50V,|V| max,23.7372,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc3.8,C19,100nF 50V,|V| max,23.7372,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc3.8,C2,ERS1HM331G13OT,|V| max,23.7372,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+M2_data_to_24V_tx_ptc3.8,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc3.8,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc3.8,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc3.8,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc3.8,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3594,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc3.8,C6,12.5pF,|V| max,0.00495667,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C7,12.5pF,|V| max,0.00495667,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3594,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc3.8,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M2_data_to_24V_tx_ptc3.8,D1,SMBJ26CA,Clamp |V| max,24.5588,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D1,SMBJ26CA,I peak,2.54494e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D2,SM4007PL,Reverse V max,-0.601912,1000,V,0.1,PASS,
+M2_data_to_24V_tx_ptc3.8,D2,SM4007PL,Forward I peak,0.00591264,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D3,SMBJ26CA,Clamp |V| max,23.9925,,V,,INFO,
+M2_data_to_24V_tx_ptc3.8,D3,SMBJ26CA,I peak,2.48833e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D4,BZT52C9V1S,Forward I peak,-9.94816e-05,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,D5,SS14,Reverse V max,-0.224081,40,V,0.6,PASS,
+M2_data_to_24V_tx_ptc3.8,D5,SS14,Forward I peak (pulse-scaled),0.193921,167.548,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 133.05 us width (max 10x)
+M2_data_to_24V_tx_ptc3.8,LED1,0805G,Forward I peak,6.09608e-17,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,LED2,FC-2012HRK-620D,Forward I peak,6.09608e-17,,A,,INFO,
+M2_data_to_24V_tx_ptc3.8,Q1,HL2309,Vds max,0.0609505,60,V,0.1,PASS,
+M2_data_to_24V_tx_ptc3.8,Q1,HL2309,Vgs max / min,8.97963,20,V,44.9,PASS,-9.0 / -9.0 V
+M2_data_to_24V_tx_ptc3.8,Q1,HL2309,Id peak,0.199892,5,A,4.0,PASS,100 ns average (instantaneous 0.2 A); IDM 5 A (10 us) scaled by equal I2t to 133 us width (max 3x)
+M2_data_to_24V_tx_ptc3.8,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc3.8,Q2,HL2310A,Vds max,24.0158,60,V,40.0,PASS,
+M2_data_to_24V_tx_ptc3.8,Q2,HL2310A,Vgs max / min,5.04064,20,V,25.2,PASS,+5.0 / +0.0 V
+M2_data_to_24V_tx_ptc3.8,Q2,HL2310A,Id peak,1.10281,10,A,11.0,PASS,100 ns average (instantaneous 1.11 A); IDM 10 A (10 us) scaled by equal I2t to 52.6 us width (max 3x)
+M2_data_to_24V_tx_ptc3.8,Q2,HL2310A,Tj rise (Zth est.),1.3854,90,K,1.5,PASS,"E = 0.0251 mJ, Ppk = 7 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc3.8,U1,AT8236,VM max,23.7372,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U1,AT8236,ISEN max,0.00589567,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc3.8,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M2_data_to_24V_tx_ptc3.8,U1,AT8236,Output current peak,0.059575,6,A,1.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U2,AT8236,VM max,23.7372,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U2,AT8236,ISEN max,0.00589567,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc3.8,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M2_data_to_24V_tx_ptc3.8,U2,AT8236,Output current peak,6.35155e-08,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U3,AT8236,VM max,23.7372,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U3,AT8236,ISEN max,0.00589567,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc3.8,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M2_data_to_24V_tx_ptc3.8,U3,AT8236,Output current peak,6.35155e-08,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U5,AT8236,VM max,23.7372,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U5,AT8236,ISEN max,0.00589567,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc3.8,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M2_data_to_24V_tx_ptc3.8,U5,AT8236,Output current peak,6.35155e-08,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc3.8,U7,LR8352A-T50,VIN max,23.3594,50,V,46.7,PASS,
+M2_data_to_24V_tx_ptc3.8,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.35062e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.0152 mA to VDD pin 18 (RX)
+M2_data_to_24V_tx_ptc3.8,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.0057e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 8.662 mA to VDD pin 12 (1_IN1)
+M2_data_to_24V_tx_ptc30,C10,1nF,|V| max,0.00578196,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C13,100nF 50V,|V| max,23.9925,50,V,48.0,PASS,
+M2_data_to_24V_tx_ptc30,C15,100nF 50V,|V| max,4.99895,50,V,10.0,PASS,
+M2_data_to_24V_tx_ptc30,C16,100nF 50V,|V| max,23.7373,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc30,C17,100nF 50V,|V| max,23.7373,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc30,C18,100nF 50V,|V| max,23.7373,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc30,C19,100nF 50V,|V| max,23.7373,50,V,47.5,PASS,
+M2_data_to_24V_tx_ptc30,C2,ERS1HM331G13OT,|V| max,23.7373,50,V,47.5,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+M2_data_to_24V_tx_ptc30,C20,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc30,C21,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc30,C22,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc30,C23,100nF 50V,|V| max,0.868061,50,V,1.7,PASS,
+M2_data_to_24V_tx_ptc30,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3594,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc30,C6,12.5pF,|V| max,0.00495667,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C7,12.5pF,|V| max,0.00495667,,V,,INFO,
+M2_data_to_24V_tx_ptc30,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,23.3594,50,V,46.7,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M2_data_to_24V_tx_ptc30,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99895,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M2_data_to_24V_tx_ptc30,D1,SMBJ26CA,Clamp |V| max,24.4574,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D1,SMBJ26CA,I peak,2.53507e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D2,SM4007PL,Reverse V max,-0.601884,1000,V,0.1,PASS,
+M2_data_to_24V_tx_ptc30,D2,SM4007PL,Forward I peak,0.0061178,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D3,SMBJ26CA,Clamp |V| max,23.9925,,V,,INFO,
+M2_data_to_24V_tx_ptc30,D3,SMBJ26CA,I peak,2.48833e-11,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D4,BZT52C9V1S,Forward I peak,-9.94665e-05,,A,,INFO,
+M2_data_to_24V_tx_ptc30,D5,SS14,Reverse V max,-0.224071,40,V,0.6,PASS,
+M2_data_to_24V_tx_ptc30,D5,SS14,Forward I peak (pulse-scaled),0.195592,168.773,A,0.1,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 131.13 us width (max 10x)
+M2_data_to_24V_tx_ptc30,LED1,0805G,Forward I peak,1.2613e-16,,A,,INFO,
+M2_data_to_24V_tx_ptc30,LED2,FC-2012HRK-620D,Forward I peak,1.2613e-16,,A,,INFO,
+M2_data_to_24V_tx_ptc30,Q1,HL2309,Vds max,0.061465,60,V,0.1,PASS,
+M2_data_to_24V_tx_ptc30,Q1,HL2309,Vgs max / min,8.97963,20,V,44.9,PASS,-9.0 / -9.0 V
+M2_data_to_24V_tx_ptc30,Q1,HL2309,Id peak,0.201614,5,A,4.0,PASS,100 ns average (instantaneous 0.202 A); IDM 5 A (10 us) scaled by equal I2t to 131 us width (max 3x)
+M2_data_to_24V_tx_ptc30,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc30,Q2,HL2310A,Vds max,24.0627,60,V,40.1,PASS,
+M2_data_to_24V_tx_ptc30,Q2,HL2310A,Vgs max / min,5.04046,20,V,25.2,PASS,+5.0 / -0.0 V
+M2_data_to_24V_tx_ptc30,Q2,HL2310A,Id peak,1.09757,10,A,11.0,PASS,100 ns average (instantaneous 1.11 A); IDM 10 A (10 us) scaled by equal I2t to 53.4 us width (max 3x)
+M2_data_to_24V_tx_ptc30,Q2,HL2310A,Tj rise (Zth est.),1.34007,90,K,1.5,PASS,"E = 0.0252 mJ, Ppk = 7 W; case 60 degC assumed"
+M2_data_to_24V_tx_ptc30,U1,AT8236,VM max,23.7373,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc30,U1,AT8236,ISEN max,0.00590127,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc30,U1,AT8236,ISEN below 0 V,0.00033865,0.3,V,0.1,PASS,min -0.00 V
+M2_data_to_24V_tx_ptc30,U1,AT8236,Output current peak,0.0596342,6,A,1.0,PASS,
+M2_data_to_24V_tx_ptc30,U2,AT8236,VM max,23.7373,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc30,U2,AT8236,ISEN max,0.00590127,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc30,U2,AT8236,ISEN below 0 V,0.00033865,0.3,V,0.1,PASS,min -0.00 V
+M2_data_to_24V_tx_ptc30,U2,AT8236,Output current peak,0.00163501,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc30,U3,AT8236,VM max,23.7373,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc30,U3,AT8236,ISEN max,0.00590127,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc30,U3,AT8236,ISEN below 0 V,0.00033865,0.3,V,0.1,PASS,min -0.00 V
+M2_data_to_24V_tx_ptc30,U3,AT8236,Output current peak,0.00163501,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc30,U5,AT8236,VM max,23.7373,40,V,59.3,PASS,
+M2_data_to_24V_tx_ptc30,U5,AT8236,ISEN max,0.00590127,0.5,V,1.2,PASS,
+M2_data_to_24V_tx_ptc30,U5,AT8236,ISEN below 0 V,0.00033865,0.3,V,0.1,PASS,min -0.00 V
+M2_data_to_24V_tx_ptc30,U5,AT8236,Output current peak,0.00163501,6,A,0.0,PASS,
+M2_data_to_24V_tx_ptc30,U7,LR8352A-T50,VIN max,23.3594,50,V,46.7,PASS,
+M2_data_to_24V_tx_ptc30,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.29 V
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,VDD max,4.99895,6,V,83.3,PASS,
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,Pin injection current max (transient),1.36191e-13,0.003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 3 mA. Peak including junction charging 0.01504 mA to VDD pin 18 (RX)
+M2_data_to_24V_tx_ptc30,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.00565e-13,0.0003,A,0.0,PASS,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 4.532 mA to VDD pin 12 (1_IN1)
+M3_24V_DATA_swapped,C10,1nF,|V| max,4.10749e-08,,V,,INFO,
+M3_24V_DATA_swapped,C13,100nF 50V,|V| max,19.556,50,V,39.1,PASS,
+M3_24V_DATA_swapped,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+M3_24V_DATA_swapped,C16,100nF 50V,|V| max,19.395,50,V,38.8,PASS,
+M3_24V_DATA_swapped,C17,100nF 50V,|V| max,19.395,50,V,38.8,PASS,
+M3_24V_DATA_swapped,C18,100nF 50V,|V| max,19.395,50,V,38.8,PASS,
+M3_24V_DATA_swapped,C19,100nF 50V,|V| max,19.395,50,V,38.8,PASS,
+M3_24V_DATA_swapped,C2,ERS1HM331G13OT,|V| max,19.395,50,V,38.8,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+M3_24V_DATA_swapped,C20,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M3_24V_DATA_swapped,C21,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M3_24V_DATA_swapped,C22,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M3_24V_DATA_swapped,C23,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M3_24V_DATA_swapped,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,18.9644,50,V,37.9,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M3_24V_DATA_swapped,C6,12.5pF,|V| max,0.00499727,,V,,INFO,
+M3_24V_DATA_swapped,C7,12.5pF,|V| max,0.00499727,,V,,INFO,
+M3_24V_DATA_swapped,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,18.9644,50,V,37.9,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M3_24V_DATA_swapped,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M3_24V_DATA_swapped,D1,SMBJ26CA,Clamp |V| max,25.9999,,V,,INFO,
+M3_24V_DATA_swapped,D1,SMBJ26CA,I peak,5.2778e-11,,A,,INFO,
+M3_24V_DATA_swapped,D2,SM4007PL,Reverse V max,-0.587977,1000,V,0.1,PASS,
+M3_24V_DATA_swapped,D2,SM4007PL,Forward I peak,0.00213355,,A,,INFO,
+M3_24V_DATA_swapped,D3,SMBJ26CA,Clamp |V| max,19.556,,V,,INFO,
+M3_24V_DATA_swapped,D3,SMBJ26CA,I peak,3.9597e-11,,A,,INFO,
+M3_24V_DATA_swapped,D4,BZT52C9V1S,Forward I peak,-7.05708e-05,,A,,INFO,
+M3_24V_DATA_swapped,D5,SS14,Reverse V max,-0.157404,40,V,0.4,PASS,
+M3_24V_DATA_swapped,D5,SS14,Forward I peak,0.00969769,,A,,INFO,
+M3_24V_DATA_swapped,LED1,0805G,Forward I peak,4.62593e-18,,A,,INFO,
+M3_24V_DATA_swapped,LED2,FC-2012HRK-620D,Forward I peak,4.62593e-18,,A,,INFO,
+M3_24V_DATA_swapped,Q1,HL2309,Vds max,0.00364417,60,V,0.0,PASS,
+M3_24V_DATA_swapped,Q1,HL2309,Vgs max / min,8.96833,20,V,44.8,PASS,-9.0 / -9.0 V
+M3_24V_DATA_swapped,Q1,HL2309,Id peak,0.0119018,5,A,0.2,PASS,100 ns average (instantaneous 0.0119 A); IDM 5 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M3_24V_DATA_swapped,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+M3_24V_DATA_swapped,Q2,HL2310A,Vds max,25.9999,60,V,43.3,PASS,
+M3_24V_DATA_swapped,Q2,HL2310A,Vgs max / min,2.01751e-10,20,V,0.0,PASS,+0.0 / +0.0 V
+M3_24V_DATA_swapped,Q2,HL2310A,Id peak,1.76051e-16,10,A,0.0,PASS,100 ns average (instantaneous 1.76e-16 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M3_24V_DATA_swapped,Q2,HL2310A,Tj rise (Zth est.),1.93961e-14,90,K,0.0,PASS,"E = 4.58e-15 mJ, Ppk = 0 W; case 60 degC assumed"
+M3_24V_DATA_swapped,U1,AT8236,VM max,19.395,40,V,48.5,PASS,
+M3_24V_DATA_swapped,U1,AT8236,ISEN max,2.04951e-12,0.5,V,0.0,PASS,
+M3_24V_DATA_swapped,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M3_24V_DATA_swapped,U1,AT8236,Output current peak,1.94139e-08,6,A,0.0,PASS,
+M3_24V_DATA_swapped,U2,AT8236,VM max,19.395,40,V,48.5,PASS,
+M3_24V_DATA_swapped,U2,AT8236,ISEN max,2.04951e-12,0.5,V,0.0,PASS,
+M3_24V_DATA_swapped,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M3_24V_DATA_swapped,U2,AT8236,Output current peak,1.94139e-08,6,A,0.0,PASS,
+M3_24V_DATA_swapped,U3,AT8236,VM max,19.395,40,V,48.5,PASS,
+M3_24V_DATA_swapped,U3,AT8236,ISEN max,2.04951e-12,0.5,V,0.0,PASS,
+M3_24V_DATA_swapped,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M3_24V_DATA_swapped,U3,AT8236,Output current peak,1.94263e-08,6,A,0.0,PASS,
+M3_24V_DATA_swapped,U5,AT8236,VM max,19.395,40,V,48.5,PASS,
+M3_24V_DATA_swapped,U5,AT8236,ISEN max,2.04951e-12,0.5,V,0.0,PASS,
+M3_24V_DATA_swapped,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M3_24V_DATA_swapped,U5,AT8236,Output current peak,1.94139e-08,6,A,0.0,PASS,
+M3_24V_DATA_swapped,U7,LR8352A-T50,VIN max,18.9644,50,V,37.9,PASS,
+M3_24V_DATA_swapped,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 18.96 V
+M3_24V_DATA_swapped,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+M3_24V_DATA_swapped,U8,PY32F002BF15P6TR,Pin injection current max (normal),7.05333e-09,0.0003,A,0.0,PASS,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 7.053e-06 mA to VDD pin 18 (RX)
+M4_DATA_0V_swapped,C10,1nF,|V| max,4.10753e-08,,V,,INFO,
+M4_DATA_0V_swapped,C13,100nF 50V,|V| max,24.5939,50,V,49.2,PASS,
+M4_DATA_0V_swapped,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+M4_DATA_0V_swapped,C16,100nF 50V,|V| max,24.4257,50,V,48.9,PASS,
+M4_DATA_0V_swapped,C17,100nF 50V,|V| max,24.4257,50,V,48.9,PASS,
+M4_DATA_0V_swapped,C18,100nF 50V,|V| max,24.4257,50,V,48.9,PASS,
+M4_DATA_0V_swapped,C19,100nF 50V,|V| max,24.4257,50,V,48.9,PASS,
+M4_DATA_0V_swapped,C2,ERS1HM331G13OT,|V| max,24.4257,50,V,48.9,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+M4_DATA_0V_swapped,C20,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M4_DATA_0V_swapped,C21,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M4_DATA_0V_swapped,C22,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M4_DATA_0V_swapped,C23,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,
+M4_DATA_0V_swapped,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,24.0014,50,V,48.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M4_DATA_0V_swapped,C6,12.5pF,|V| max,0.00499727,,V,,INFO,
+M4_DATA_0V_swapped,C7,12.5pF,|V| max,0.00499727,,V,,INFO,
+M4_DATA_0V_swapped,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,24.0014,50,V,48.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+M4_DATA_0V_swapped,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+M4_DATA_0V_swapped,D1,SMBJ26CA,Clamp |V| max,1.40312,,V,,INFO,
+M4_DATA_0V_swapped,D1,SMBJ26CA,I peak,2.36273e-12,,A,,INFO,
+M4_DATA_0V_swapped,D2,SM4007PL,Reverse V max,-0.588088,1000,V,0.1,PASS,
+M4_DATA_0V_swapped,D2,SM4007PL,Forward I peak,0.00213862,,A,,INFO,
+M4_DATA_0V_swapped,D3,SMBJ26CA,Clamp |V| max,24.5939,,V,,INFO,
+M4_DATA_0V_swapped,D3,SMBJ26CA,I peak,4.66986e-11,,A,,INFO,
+M4_DATA_0V_swapped,D4,BZT52C9V1S,Forward I peak,-0.000104075,,A,,INFO,
+M4_DATA_0V_swapped,D5,SS14,Reverse V max,-0.16375,40,V,0.4,PASS,
+M4_DATA_0V_swapped,D5,SS14,Forward I peak,0.0122131,,A,,INFO,
+M4_DATA_0V_swapped,LED1,0805G,Forward I peak,2.31296e-18,,A,,INFO,
+M4_DATA_0V_swapped,LED2,FC-2012HRK-620D,Forward I peak,2.31296e-18,,A,,INFO,
+M4_DATA_0V_swapped,Q1,HL2309,Vds max,0.00441953,60,V,0.0,PASS,
+M4_DATA_0V_swapped,Q1,HL2309,Vgs max / min,8.98065,20,V,44.9,PASS,-9.0 / -9.0 V
+M4_DATA_0V_swapped,Q1,HL2309,Id peak,0.0144559,5,A,0.3,PASS,100 ns average (instantaneous 0.0145 A); IDM 5 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M4_DATA_0V_swapped,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+M4_DATA_0V_swapped,Q2,HL2310A,Vds max,-0.659432,60,V,1.1,PASS,
+M4_DATA_0V_swapped,Q2,HL2310A,Vgs max / min,2.53048e-10,20,V,0.0,PASS,+0.0 / +0.0 V
+M4_DATA_0V_swapped,Q2,HL2310A,Id peak,2.29408e-11,10,A,0.0,PASS,100 ns average (instantaneous 2.29e-11 A); IDM 10 A (10 us) scaled by equal I2t to 1e+03 us width (max 3x)
+M4_DATA_0V_swapped,Q2,HL2310A,Tj rise (Zth est.),6.41039e-11,90,K,0.0,PASS,"E = 1.51e-11 mJ, Ppk = 0 W; case 60 degC assumed"
+M4_DATA_0V_swapped,U1,AT8236,VM max,24.4257,40,V,61.1,PASS,
+M4_DATA_0V_swapped,U1,AT8236,ISEN max,2.61325e-12,0.5,V,0.0,PASS,
+M4_DATA_0V_swapped,U1,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M4_DATA_0V_swapped,U1,AT8236,Output current peak,2.44491e-08,6,A,0.0,PASS,
+M4_DATA_0V_swapped,U2,AT8236,VM max,24.4257,40,V,61.1,PASS,
+M4_DATA_0V_swapped,U2,AT8236,ISEN max,2.61325e-12,0.5,V,0.0,PASS,
+M4_DATA_0V_swapped,U2,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M4_DATA_0V_swapped,U2,AT8236,Output current peak,2.44491e-08,6,A,0.0,PASS,
+M4_DATA_0V_swapped,U3,AT8236,VM max,24.4257,40,V,61.1,PASS,
+M4_DATA_0V_swapped,U3,AT8236,ISEN max,2.61325e-12,0.5,V,0.0,PASS,
+M4_DATA_0V_swapped,U3,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M4_DATA_0V_swapped,U3,AT8236,Output current peak,2.44544e-08,6,A,0.0,PASS,
+M4_DATA_0V_swapped,U5,AT8236,VM max,24.4257,40,V,61.1,PASS,
+M4_DATA_0V_swapped,U5,AT8236,ISEN max,2.61325e-12,0.5,V,0.0,PASS,
+M4_DATA_0V_swapped,U5,AT8236,ISEN below 0 V,0,0.3,V,0.0,PASS,min 0.00 V
+M4_DATA_0V_swapped,U5,AT8236,Output current peak,2.44491e-08,6,A,0.0,PASS,
+M4_DATA_0V_swapped,U7,LR8352A-T50,VIN max,24.0014,50,V,48.0,PASS,
+M4_DATA_0V_swapped,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 24.00 V
+M4_DATA_0V_swapped,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+M4_DATA_0V_swapped,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.32015e-10,0.0003,A,0.0,PASS,from VSS pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 4.32e-07 mA from VSS pin 18 (RX)
+P1_hot_plug_26V,C10,1nF,|V| max,0.000221863,,V,,INFO,
+P1_hot_plug_26V,C13,100nF 50V,|V| max,25.9982,50,V,52.0,PASS,
+P1_hot_plug_26V,C15,100nF 50V,|V| max,4.99894,50,V,10.0,PASS,
+P1_hot_plug_26V,C16,100nF 50V,|V| max,25.814,50,V,51.6,PASS,
+P1_hot_plug_26V,C17,100nF 50V,|V| max,25.814,50,V,51.6,PASS,
+P1_hot_plug_26V,C18,100nF 50V,|V| max,25.814,50,V,51.6,PASS,
+P1_hot_plug_26V,C19,100nF 50V,|V| max,25.814,50,V,51.6,PASS,
+P1_hot_plug_26V,C2,ERS1HM331G13OT,|V| max,25.814,50,V,51.6,PASS,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+P1_hot_plug_26V,C20,100nF 50V,|V| max,0.564114,50,V,1.1,PASS,
+P1_hot_plug_26V,C21,100nF 50V,|V| max,0.564114,50,V,1.1,PASS,
+P1_hot_plug_26V,C22,100nF 50V,|V| max,0.564114,50,V,1.1,PASS,
+P1_hot_plug_26V,C23,100nF 50V,|V| max,0.564114,50,V,1.1,PASS,
+P1_hot_plug_26V,C4,GRM21BR61H106KE43L 10uF 50V,|V| max,25.4021,50,V,50.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+P1_hot_plug_26V,C6,12.5pF,|V| max,0.284387,,V,,INFO,
+P1_hot_plug_26V,C7,12.5pF,|V| max,0.284387,,V,,INFO,
+P1_hot_plug_26V,C8,GRM21BR61H106KE43L 10uF 50V,|V| max,25.4021,50,V,50.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+P1_hot_plug_26V,C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99894,50,V,10.0,PASS,10 uF on 5 V counted as 6 uF (DC bias)
+P1_hot_plug_26V,D1,SMBJ26CA,Clamp |V| max,25.5485,,V,,INFO,
+P1_hot_plug_26V,D1,SMBJ26CA,I peak,2.64373e-11,,A,,INFO,
+P1_hot_plug_26V,D2,SM4007PL,Reverse V max,-4.78625e-10,1000,V,0.0,PASS,
+P1_hot_plug_26V,D2,SM4007PL,Forward I peak (pulse-scaled),26.5906,300,A,8.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 2.18 us width (max 10x)
+P1_hot_plug_26V,D3,SMBJ26CA,Clamp |V| max,25.9982,,V,,INFO,
+P1_hot_plug_26V,D3,SMBJ26CA,I peak,2.68865e-11,,A,,INFO,
+P1_hot_plug_26V,D4,BZT52C9V1S,Forward I peak,0.000530853,,A,,INFO,
+P1_hot_plug_26V,D5,SS14,Reverse V max,-1.51635e-10,40,V,0.0,PASS,
+P1_hot_plug_26V,D5,SS14,Forward I peak (pulse-scaled),89.7636,300,A,29.9,PASS,IFSM 30 A at 8.3 ms scaled by equal I2t to 37.68 us width (max 10x)
+P1_hot_plug_26V,LED1,0805G,Forward I peak,2.5607e-10,,A,,INFO,
+P1_hot_plug_26V,LED2,FC-2012HRK-620D,Forward I peak,2.5607e-10,,A,,INFO,
+P1_hot_plug_26V,Q1,HL2309,Vds max,5.44256,60,V,9.1,PASS,
+P1_hot_plug_26V,Q1,HL2309,Vgs max / min,8.98339,20,V,44.9,PASS,+0.4 / -9.0 V
+P1_hot_plug_26V,Q1,HL2309,Id peak,7.95398,5,A,159.1,FAIL,100 ns average (instantaneous 7.95 A); IDM 5 A (10 us) scaled by equal I2t to 160 us width (max 3x)
+P1_hot_plug_26V,Q1,HL2309,Tj rise (Zth est.),0,90,K,0.0,PASS,"E = 0 mJ, Ppk = -0 W; case 60 degC assumed"
+P1_hot_plug_26V,Q2,HL2310A,Vds max,25.5485,60,V,42.6,PASS,
+P1_hot_plug_26V,Q2,HL2310A,Vgs max / min,1.89197,20,V,9.5,PASS,+1.9 / -0.1 V
+P1_hot_plug_26V,Q2,HL2310A,Id peak,0.15096,30,A,0.5,PASS,100 ns average (instantaneous 0.495 A); IDM 10 A (10 us) scaled by equal I2t to 0.27 us width (max 3x)
+P1_hot_plug_26V,Q2,HL2310A,Tj rise (Zth est.),0.00778436,90,K,0.0,PASS,"E = 0.00051 mJ, Ppk = 5 W; case 60 degC assumed"
+P1_hot_plug_26V,U1,AT8236,VM max,25.814,40,V,64.5,PASS,
+P1_hot_plug_26V,U1,AT8236,ISEN max,0.000774502,0.5,V,0.2,PASS,
+P1_hot_plug_26V,U1,AT8236,ISEN below 0 V,1.2599e-05,0.3,V,0.0,PASS,min -0.00 V
+P1_hot_plug_26V,U1,AT8236,Output current peak,0.000969648,6,A,0.0,PASS,
+P1_hot_plug_26V,U2,AT8236,VM max,25.814,40,V,64.5,PASS,
+P1_hot_plug_26V,U2,AT8236,ISEN max,0.000774502,0.5,V,0.2,PASS,
+P1_hot_plug_26V,U2,AT8236,ISEN below 0 V,1.2599e-05,0.3,V,0.0,PASS,min -0.00 V
+P1_hot_plug_26V,U2,AT8236,Output current peak,0.000969648,6,A,0.0,PASS,
+P1_hot_plug_26V,U3,AT8236,VM max,25.814,40,V,64.5,PASS,
+P1_hot_plug_26V,U3,AT8236,ISEN max,0.000774502,0.5,V,0.2,PASS,
+P1_hot_plug_26V,U3,AT8236,ISEN below 0 V,1.2599e-05,0.3,V,0.0,PASS,min -0.00 V
+P1_hot_plug_26V,U3,AT8236,Output current peak,0.000969648,6,A,0.0,PASS,
+P1_hot_plug_26V,U5,AT8236,VM max,25.814,40,V,64.5,PASS,
+P1_hot_plug_26V,U5,AT8236,ISEN max,0.000774502,0.5,V,0.2,PASS,
+P1_hot_plug_26V,U5,AT8236,ISEN below 0 V,1.2599e-05,0.3,V,0.0,PASS,min -0.00 V
+P1_hot_plug_26V,U5,AT8236,Output current peak,0.000969648,6,A,0.0,PASS,
+P1_hot_plug_26V,U7,LR8352A-T50,VIN max,25.4021,50,V,50.8,PASS,
+P1_hot_plug_26V,U7,LR8352A-T50,VIN below 0 V,5.18741e-06,0.3,V,0.0,PASS,min -0.00 V
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,VDD max,4.99894,6,V,83.3,PASS,
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000145368,0.003,A,4.8,EXC,to VDD pin 10 (TX_INV). Project limit 3 mA. Peak including junction charging 0.1422 mA to VDD pin 10 (TX_INV)
+P1_hot_plug_26V,U8,PY32F002BF15P6TR,Pin injection current max (normal),2.3067e-10,0.0003,A,0.0,PASS,to VDD pin 18 (RX). Project limit 0.3 mA. Peak including junction charging 2.307e-07 mA to VDD pin 18 (RX)

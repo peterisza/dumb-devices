@@ -36,6 +36,7 @@ Website and device catalog: <https://www.dumbdevices.hu/>
 | Touch panel base | [devices/wall-panel](devices/wall-panel) | Back-box base with temperature and humidity sensing, optional CO₂. |
 | Touch panel front | [devices/wall-panel/front](devices/wall-panel/front) | Touch buttons and sliders behind a printed acrylic front. |
 | Presence sensor | [devices/radar-presence-sensor](devices/radar-presence-sensor) | 24 GHz radar presence and ambient light. |
+| Irrigation controller | [devices/24V-ac-valve-driver](devices/24V-ac-valve-driver) | 4 outputs for 24 V AC irrigation valves. Retired prototype; a new version is coming. |
 
 Hardware versions are listed in [hardware-revisions.md](hardware-revisions.md).
 

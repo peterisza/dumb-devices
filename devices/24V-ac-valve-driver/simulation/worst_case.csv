@@ -1,0 +1,62 @@
+ref,part,quantity,worst_value,limit,unit,percent_of_limit,verdict,worst_run,note
+C2,ERS1HM331G13OT,|V| max,41.9115,50,V,83.8,PASS,S1_bus_surge_+500V_loadon_pes,"electrolytic 330 uF 50 V, ESR 0.08 ohm (estimate)"
+C4,GRM21BR61H106KE43L 10uF 50V,|V| max,55.5805,50,V,111.2,FAIL,S1_bus_surge_+500V_loadoff_typ,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C6,12.5pF,|V| max,0.00499376,,V,,INFO,N1_normal_120Hz,
+C7,12.5pF,|V| max,0.00499376,,V,,INFO,N1_normal_120Hz,
+C8,GRM21BR61H106KE43L 10uF 50V,|V| max,55.5805,50,V,111.2,FAIL,S1_bus_surge_+500V_loadoff_typ,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C9,GRM21BR61H106KE43L 10uF 50V,|V| max,4.99904,50,V,10.0,PASS,S3_valve_surge_+1kV_on,10 uF on 5 V counted as 6 uF (DC bias)
+C10,1nF,|V| max,0.0520674,,V,,INFO,N1_normal_120Hz,
+C13,100nF 50V,|V| max,98.1257,50,V,196.3,FAIL,S1_bus_surge_-500V_loadoff_pes,
+C15,100nF 50V,|V| max,4.99904,50,V,10.0,PASS,S3_valve_surge_+1kV_on,
+C16,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,S1_bus_surge_+500V_loadon_pes,
+C17,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,S1_bus_surge_+500V_loadon_pes,
+C18,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,S1_bus_surge_+500V_loadon_pes,
+C19,100nF 50V,|V| max,41.9115,50,V,83.8,PASS,S1_bus_surge_+500V_loadon_pes,
+C20,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,M3_24V_DATA_swapped,
+C21,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,M3_24V_DATA_swapped,
+C22,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,M3_24V_DATA_swapped,
+C23,100nF 50V,|V| max,0.868455,50,V,1.7,PASS,M3_24V_DATA_swapped,
+D1,SMBJ26CA,Clamp |V| max,23.6854,,V,,INFO,N1_normal_120Hz,
+D1,SMBJ26CA,I peak,2.45765e-11,,A,,INFO,N1_normal_120Hz,
+D1,SMBJ26CA,Peak power (sqrt-t rating),771.559,5481.6,W,14.1,PASS,S2_data_surge_-1kV_idle,"E = 13.4 mJ, eq. width 12.0 us"
+D2,SM4007PL,Forward I peak,0.0102333,,A,,INFO,S3_valve_surge_-1kV_off,
+D2,SM4007PL,Forward I peak (pulse-scaled),27.6213,300,A,9.2,PASS,S1_bus_surge_+500V_loadoff_pes,IFSM 30 A at 8.3 ms scaled by equal I2t to 6.46 us width (max 10x)
+D2,SM4007PL,Reverse V max,63.4679,1000,V,6.3,PASS,S1_bus_surge_+500V_loadoff_pes,
+D3,SMBJ26CA,Clamp |V| max,24.0592,,V,,INFO,N1_normal_120Hz,
+D3,SMBJ26CA,I peak,2.49498e-11,,A,,INFO,N1_normal_120Hz,
+D3,SMBJ26CA,Peak power (sqrt-t rating),10289.9,6199.03,W,166.0,FAIL,S1_bus_surge_-500V_loadoff_typ,"E = 140 mJ, eq. width 9.4 us"
+D4,BZT52C9V1S,Forward I peak,-4.20653e-05,,A,,INFO,N1_normal_120Hz,
+D5,SS14,Forward I peak,-2.7013e-11,,A,,INFO,M1_reverse_polarity,
+D5,SS14,Forward I peak (pulse-scaled),164.278,300,A,54.8,PASS,S1_bus_surge_+500V_loadoff_pes,IFSM 30 A at 8.3 ms scaled by equal I2t to 10.28 us width (max 10x)
+D5,SS14,Reverse V max,47.6592,40,V,119.1,FAIL,S1_bus_surge_-500V_loadon_pes,
+LED1,0805G,Forward I peak,4.70384e-16,,A,,INFO,N1_normal_120Hz,
+LED2,FC-2012HRK-620D,Forward I peak,4.70384e-16,,A,,INFO,N1_normal_120Hz,
+Q1,HL2309,Id peak,33.8114,5,A,676.2,FAIL,S1_bus_surge_+500V_loadoff_pes,100 ns average (instantaneous 33.8 A); IDM 5 A (10 us) scaled by equal I2t to 12.9 us width (max 3x)
+Q1,HL2309,Tj rise (Zth est.),0.000324316,90,K,0.0,PASS,S1_bus_surge_+500V_loadoff_typ,"E = 4.17e-06 mJ, Ppk = 0 W; case 60 degC assumed"
+Q1,HL2309,Vds max,-26,60,V,43.3,PASS,M1_reverse_polarity,
+Q1,HL2309,Vgs max / min,9.36757,20,V,46.8,PASS,E1_esd_24V_-8kV,-8.5 / -9.4 V
+Q2,HL2310A,Id peak,2.05348,10,A,20.5,PASS,S2_data_surge_-1kV_tx,100 ns average (instantaneous 2.06 A); IDM 10 A (10 us) scaled by equal I2t to 70.1 us width (max 3x)
+Q2,HL2310A,Tj rise (Zth est.),1.3854,90,K,1.5,PASS,M2_data_to_24V_tx_ptc3.8,"E = 0.0251 mJ, Ppk = 7 W; case 60 degC assumed"
+Q2,HL2310A,Vds max,47.1827,60,V,78.6,PASS,S2_data_surge_+1kV_idle,
+Q2,HL2310A,Vgs max / min,5.0572,20,V,25.3,PASS,S2_data_surge_+1kV_tx,+5.1 / +5.0 V
+U1,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,S3_valve_surge_-1kV_off,min -2.05 V
+U1,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,H3_valve_wire_to_bus24V,
+U1,AT8236,Output current peak,31.3787,6,A,523.0,FAIL,E1_esd_VALVE1_+8kV,
+U1,AT8236,VM max,41.9115,40,V,104.8,FAIL,S1_bus_surge_+500V_loadon_pes,
+U2,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,S3_valve_surge_-1kV_off,min -2.05 V
+U2,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,H3_valve_wire_to_bus24V,
+U2,AT8236,Output current peak,0.153545,6,A,2.6,PASS,E1_esd_VALVE1_-8kV,
+U2,AT8236,VM max,41.9115,40,V,104.8,FAIL,S1_bus_surge_+500V_loadon_pes,
+U3,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,S3_valve_surge_-1kV_off,min -2.05 V
+U3,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,H3_valve_wire_to_bus24V,
+U3,AT8236,Output current peak,0.153545,6,A,2.6,PASS,E1_esd_VALVE1_-8kV,
+U3,AT8236,VM max,41.9115,40,V,104.8,FAIL,S1_bus_surge_+500V_loadon_pes,
+U5,AT8236,ISEN below 0 V,2.04653,0.3,V,682.2,FAIL,S3_valve_surge_-1kV_off,min -2.05 V
+U5,AT8236,ISEN max,1.42738,0.5,V,285.5,FAIL,H3_valve_wire_to_bus24V,
+U5,AT8236,Output current peak,0.153545,6,A,2.6,PASS,E1_esd_VALVE1_-8kV,
+U5,AT8236,VM max,41.9115,40,V,104.8,FAIL,S1_bus_surge_+500V_loadon_pes,
+U7,LR8352A-T50,VIN below 0 V,5.18741e-06,0.3,V,0.0,PASS,P1_hot_plug_26V,min -0.00 V
+U7,LR8352A-T50,VIN max,55.5805,50,V,111.2,FAIL,S1_bus_surge_+500V_loadoff_typ,
+U8,PY32F002BF15P6TR,Pin injection current max (normal),0.0001882,0.0003,A,62.7,EXC,S3_valve_surge_-1kV_off,to VDD pin 8 (OUTPUT_SENSE). Project limit 0.3 mA. Peak including junction charging 0.1882 mA to VDD pin 8 (OUTPUT_SENSE)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000566228,0.003,A,18.9,EXC,S1_bus_surge_-500V_loadoff_pes,from VSS pin 15 (VBUS_SENSE). Project limit 3 mA. Peak including junction charging 0.5662 mA from VSS pin 15 (VBUS_SENSE)
+U8,PY32F002BF15P6TR,VDD max,4.99904,6,V,83.3,PASS,S3_valve_surge_+1kV_on,

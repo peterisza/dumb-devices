@@ -16,6 +16,10 @@ ROCKS is open source hardware. Each part of the repository is licensed as follow
   under CERN-OHL-P-2.0 and stays under that licence. See the
   [licence text](devices/wall-panel/enclosure/LICENSE-CERN-OHL-P-2.0.txt) there.
 - `shared/ch32fun` is a Git submodule with its own licence.
+- `devices/24V-ac-valve-driver/firmware/lib/HAL/` is the Puya PY32F0xx HAL
+  (© Puya Semiconductor and STMicroelectronics, BSD-3-Clause), and
+  `devices/24V-ac-valve-driver/firmware/lib/CMSIS/` is Arm CMSIS (Apache-2.0).
+  Both keep the licence notices in their files.
 
 ## Future terms
 
