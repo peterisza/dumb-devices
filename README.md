@@ -1,14 +1,19 @@
 # ROCKS
 
-Open source wired home automation hardware.
+*[AI-generated README]*
 
-Each device is as dumb as a rock. All the intelligence is in the central
-computer: a Raspberry Pi running Home Assistant, connected over USB to a bus
-controller. The devices store no settings and need no configuration. Connect
-one to the bus and it appears in Home Assistant.
+Open source hardware designs for wired home automation: bus controllers, LED
+drivers, valve drivers, contact relays and inputs, a 0–10 V output, a presence
+sensor and a touch panel.
 
-> **Status: prototypes.** The first boards were assembled in November 2026 and
-> are being evaluated. The designs are not ready for use yet.
+The devices connect to a 3-wire 24 V bus. A bus controller connects the bus
+lines to a host computer over USB. The host runs Home Assistant, for example
+on a Raspberry Pi. The devices store no settings: addressing, configuration
+and automation run on the host. The Home Assistant integration currently
+supports the 18 W LED driver.
+
+> **Status: prototypes.** The designs are being evaluated and are not ready
+> for use yet.
 
 Website and device catalog: <https://www.dumbdevices.hu/>
 
