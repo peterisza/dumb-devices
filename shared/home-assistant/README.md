@@ -1,8 +1,9 @@
 # Home Assistant integration
 
 `custom_components/dumb_devices`: the bus controller on USB (bus-protocol.md,
-Appendix A) and the devices behind it. First version: the 18 W LED driver as a
-light with brightness, colour temperature (2000-6000 K) and transitions.
+Appendix A) and the devices behind it. Supported: the 18 W LED driver as a
+light with brightness, colour temperature (2000-6000 K) and transitions, the
+8 W LED driver and the contact relay (see below).
 
 - **Set-up:** Settings > Devices & services > Add integration > Dumb Devices,
   then choose the controller's serial port (it is listed first).
