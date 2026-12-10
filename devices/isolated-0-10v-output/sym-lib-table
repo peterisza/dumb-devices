@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "DD-local")(type "KiCad")(uri "${KIPRJMOD}/isolated-0-10v-output.kicad_sym")(options "")(descr "Hand-made symbols for this board"))
-  (lib (name "Bus_Protection")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/Bus_Protection.kicad_sym")(options "")(descr "Bus protection components"))
-)

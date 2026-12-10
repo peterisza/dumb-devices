@@ -3,8 +3,8 @@
 *[AI-generated README. This public repository is maintained by AI.]*
 
 Open source hardware designs for wired home automation: bus controllers, LED
-drivers, valve drivers, contact relays and inputs, a 0–10 V output, a presence
-sensor and a touch panel.
+drivers, valve drivers, contact relays and inputs, a presence sensor and a touch
+panel.
 
 The devices connect to a 3-wire 24 V bus. A bus controller connects the bus
 lines to a host computer over USB. The host runs Home Assistant, for example
@@ -36,7 +36,6 @@ Website and device catalog: <https://www.dumbdevices.hu/>
 | 18 W dual-white LED driver | [devices/18W-led-driver](devices/18W-led-driver) | 2 PWM channels, 24 V, 18 W total. Brightness and colour temperature. |
 | 2-channel contact relay | [devices/0V-contact-driver](devices/0V-contact-driver) | Isolated contacts for gates, garage doors and thermostat inputs. 80 mA maximum. |
 | 4-channel contact input | [devices/4ch-contact-input](devices/4ch-contact-input) | Wall switches, push buttons and window contacts. Optional temperature and humidity sensor. |
-| Isolated 0–10 V output | [devices/isolated-0-10v-output](devices/isolated-0-10v-output) | One isolated 0–10 V output for HVAC equipment and 24 V DC actuators. Schematic only, PCB pending. |
 | 8-channel heating valve driver | [devices/24V-heating-valve-controller](devices/24V-heating-valve-controller) | 24 V DC heating valves, 5 W per channel. |
 | Touch panel base | [devices/wall-panel](devices/wall-panel) | Back-box base with temperature and humidity sensing, optional CO₂. |
 | Touch panel front | [devices/wall-panel/front](devices/wall-panel/front) | Touch buttons and sliders behind a printed acrylic front. |
