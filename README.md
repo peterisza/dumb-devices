@@ -21,7 +21,7 @@ all devices is coming soon.
 > **Status: prototypes.** The designs are being evaluated and are not ready
 > for use yet.
 
-Website and device catalog: <https://www.dumbdevices.hu/>
+Website: [dumbdevices.hu](https://dumbdevices.hu/en/) · [Ordering guide](https://dumbdevices.hu/en/get/#make) · [Firmware uploader](https://dumbdevices.hu/en/instructions/firmware/)
 
 ## The bus
 
@@ -83,15 +83,23 @@ git clone --recursive <repository URL>
 - **Hardware:** open the `.kicad_pro` files with KiCad 10.0.3 or newer.
 - **Firmware:** the PY32F002B devices build with `arm-none-eabi-gcc`. See the
   README in each firmware folder. Firmware for the CH32X035 bus controller
-  prototypes is pending hardware validation.
+  prototypes is pending hardware validation. Prebuilt firmware can be flashed
+  from the browser with the [firmware uploader](https://dumbdevices.hu/en/instructions/firmware/).
 - **Simulations:** device simulations need ngspice. The cable simulator needs
   Node.js: `npm install`, then `npm run dev` in its folder.
 
 ## Ordering
 
-The `production/` folders contain everything needed to order assembled boards
-from JLCPCB. Non-standard enclosures can be 3D printed by JLCPCB as well. See
-the step-by-step guide on the website.
+Step-by-step guide: [dumbdevices.hu/en/get](https://dumbdevices.hu/en/get/#make). Each part is
+ordered separately:
+
+| Part | Supplier | Files | Guide |
+| --- | --- | --- | --- |
+| Assembled boards | JLCPCB, 5 pcs minimum | `production/`: Gerber ZIP, `bom.csv`, `positions.csv` | [Electronics](https://dumbdevices.hu/en/instructions/electronics/) |
+| Enclosures | IN3DTEC, PC-FR | `enclosure/*.stl` | [3D-printed enclosures](https://dumbdevices.hu/en/instructions/3d-printed-enclosures/) |
+| Acrylic fronts (touch panel, presence sensor) | Wooacry | PNG from the [front plate designer](https://dumbdevices.hu/panel-designer/) | [Acrylic fronts](https://dumbdevices.hu/en/instructions/acrylic-fronts/) |
+| DIN-rail enclosures (bus controllers) | Gainta D2MG, D4MG | — | [Standard enclosures](https://dumbdevices.hu/en/instructions/standard-enclosures/) |
+| Firmware | WCH-LinkE adapter | — | [Firmware uploader](https://dumbdevices.hu/en/instructions/firmware/) |
 
 ## License
 
