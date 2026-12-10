@@ -12,6 +12,14 @@ automatically, there is no need to pair. The Home Assistant integration currentl
 supports the 18 W and 8 W LED drivers and the contact relay. Full support for
 all devices is coming soon.
 
+Design goals:
+
+- Low-cost, low-volume production: assembled boards and enclosures can be
+  ordered from JLCPCB.
+- Designed to meet the EU requirements for CE marking (conformity not yet
+  assessed).
+- Home Assistant integration.
+
 > **Status: prototypes.** The designs are being evaluated and are not ready
 > for use yet.
 
