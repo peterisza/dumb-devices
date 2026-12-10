@@ -6,10 +6,10 @@ Open source hardware designs for wired home automation: bus controllers, LED
 drivers, valve drivers, contact relays and inputs, a presence sensor and a touch
 panel.
 
-The devices connect to a 3-wire 24 V bus. A bus controller connects the bus
-lines to a host computer over USB. The host runs Home Assistant, for example
-on a Raspberry Pi. The devices store no settings: addressing, configuration
-and automation run on the host. The Home Assistant integration currently
+The devices share a three-wire 24 V bus, which a USB bus controller connects
+to a Home Assistant host such as a Raspberry Pi. The devices hold no
+configuration; addressing, settings and automation are managed on the host.
+The Home Assistant integration currently
 supports the 18 W and 8 W LED drivers and the contact relay. Full support for
 all devices is coming soon.
 
