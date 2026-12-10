@@ -1,6 +1,6 @@
 # ROCKS
 
-*[AI-generated README]*
+*[AI-generated README. This public repository is maintained by AI.]*
 
 Open source hardware designs for wired home automation: bus controllers, LED
 drivers, valve drivers, contact relays and inputs, a 0–10 V output, a presence
