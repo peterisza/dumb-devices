@@ -14,8 +14,7 @@ all devices is coming soon.
 
 Design goals:
 
-- Low-cost, low-volume production: assembled boards and enclosures can be
-  ordered from JLCPCB.
+- Low-cost, low-volume production at JLCPCB.
 - Designed to meet the EU requirements for CE marking (conformity not yet
   assessed).
 - Home Assistant integration.
