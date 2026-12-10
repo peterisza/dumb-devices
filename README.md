@@ -7,9 +7,8 @@ drivers, valve drivers, contact relays and inputs, a presence sensor and a touch
 panel.
 
 The devices share a three-wire 24 V bus, which a USB bus controller connects
-to a Home Assistant host such as a Raspberry Pi. The system is plug-and-play:
-a device connected to the bus appears in Home Assistant automatically, with
-no setup on the device. The Home Assistant integration currently
+to a Home Assistant host such as a Raspberry Pi. New devices are detected
+automatically. The Home Assistant integration currently
 supports the 18 W and 8 W LED drivers and the contact relay. Full support for
 all devices is coming soon.
 
