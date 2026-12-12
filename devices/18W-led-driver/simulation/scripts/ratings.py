@@ -40,6 +40,8 @@ PARTS = {
     'SMAJ26CA':  dict(kind='tvs', vrwm=26, ppk_1000us=400, src='notes'),
     'SMBJ26CA':  dict(kind='tvs', vrwm=26, ppk_1000us=600, src='est (SMBJ series 600 W)'),
     'SMBJ28CA':  dict(kind='tvs', vrwm=28, ppk_1000us=600, src='est (SMBJ series 600 W)'),
+    '0454002.MR': dict(kind='fuse', r=0.0625, i2t_melt=8.20, src='Littelfuse 452/454, 2 A, 300 A at 32 V DC, nominal melting integral at 8 ms'),
+    '0452002.MRL': dict(kind='fuse', r=0.0625, i2t_melt=8.20, src='Littelfuse 452/454, 2 A, 300 A at 32 V DC, nominal melting integral at 8 ms'),
     '1206T 3A63V': dict(kind='fuse', r=0.047, i2t_melt=1.5, src='Hongda 1206T 3 A, C46628515, nominal melting integral'),
     '1206T3A63V': dict(kind='fuse', r=0.025, i2t_melt=2.33, src='notes (Walter 1206T table)'),
     '04661.25NRHF': dict(kind='fuse', r=0.057, i2t_melt=0.064, src='466'),
@@ -64,7 +66,7 @@ def cap_rating(value):
 # IC pin windows (abs max), relative to the IC's own ground
 PIN_LIMITS = {
     'TPS26600PWPR': dict(in_gnd=(-60, 62), in_out=(-60, 62), in_out_10ms_25C=(-70, 70),
-                         out_gnd=(-0.3, 62), src='TPS26600'),
+                         out_rtn=(-0.3, 62), src='TPS26600'),
     'LR8352A-T50': dict(vin=(-0.3, 50), src='LR8352 datasheet Dec-2024 REV.A (50 V abs max); negative input not specified, -0.3 V assumed'),
     'PY32F002BF15P6TR': dict(vdd=(-0.3, 6.0), io=(-0.3, 'VDD+0.3'), src='est (PY32F002B datasheet family values)'),
     'LM393DR2G': dict(vcc=(-0.3, 36), inp=(-0.3, 36), src='est (LM393 family)'),

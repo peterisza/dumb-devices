@@ -1,9 +1,9 @@
-"""Compare 28 V TVS short-pulse hypotheses at 26 V supply, using the fitted fuse."""
+"""Compare 28 V TVS short-pulse hypotheses at 26 V supply, with the historical Walter fuse."""
 from concurrent.futures import ThreadPoolExecutor
 from compare import HERE, DEVICES, BOARDS, TVS, replay, write
 
 # ST DS13845 table 2. For the inferred row scale the Hongjiacheng
-# 10/1000 chord by the ST short/long ratio. No measured HJC 8/20 data.
+# 10/1000 chord by the ST short/long ratio. For the subsequent HJC data see measured_clamp.py.
 inferred = (45.4-34.4)/110.1 * .0366/.1009
 TVS.update({
     'SMC50J28CA': (34.3,.0366,.00098),

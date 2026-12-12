@@ -120,7 +120,11 @@ def build(comps, cfg):
             meta['parts'][ref] = dict(kind='cap', value=v, nets=[p['1'], p['2']], rating=cap_rating(v), note=note)
         elif ref.startswith('D') or ref.startswith('LED'):
             if v in TVS:
-                L.append('%s %s %s %s_%s' % (ename('X', ref), net(p['2']), net(p['1']), TVS[v], tvsc))
+                model = TVS[v] + '_' + tvsc
+                if ref == 'D1' and cfg.get('hjc_temp'):
+                    # Hongjiacheng C42371727 8/20 us fit. Leave other TVS models unchanged.
+                    model = TVS[v] + '_HJC' + str(cfg['hjc_temp'])
+                L.append('%s %s %s %s' % (ename('X', ref), net(p['2']), net(p['1']), model))
                 meta['parts'][ref] = dict(kind='tvs', value=v, nets=[p['2'], p['1']])
             elif v in DIODE_MODELS or ref.startswith('LED') or v in LEDS:
                 model = DIODE_MODELS.get(v, 'LEDR')
@@ -154,7 +158,8 @@ def build(comps, cfg):
             if v in PARTS and PARTS[v]['kind'] == 'fuse':
                 L.append('%s %s %s FUSEX params: r=%g i2t=%g' % (ename('X', ref), net(p['1']), net(p['2']), PARTS[v]['r'], PARTS[v]['i2t_melt']))
                 meta['parts'][ref] = dict(kind='fuse', value=v, nets=[p['1'], p['2']])
-            # irrigation board fuse clips are handled by the device script
+            else:
+                raise ValueError(f'No fuse model for {ref} = {v}')
         elif ref.startswith('U'):
             if v == '0603L005/48AR':
                 L.append('%s %s %s %g' % (ename('R', ref), net(p['1']), net(p['2']), cfg.get('ptc', 6.0)))
@@ -313,6 +318,10 @@ def cur(d, key):
         if k in d:
             return d[k]
     raise KeyError(key + ' not in ' + ', '.join(sorted(x for x in d if x.startswith('@') or x.startswith('i('))[:50]))
+
+def tvs_current(d, xd):
+    key = f'i(v.{xd}.vs)'
+    return cur(d, key if key in d else f'i(@d.{xd}.d1[id])')
 
 def integ(t, y):
     return float(np.trapezoid(y, t))

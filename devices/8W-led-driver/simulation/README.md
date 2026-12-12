@@ -1,42 +1,23 @@
 # 8 W PWM LED driver (single channel): fault, surge and ESD simulations
 
-Generated 2026-12-09 from `8W-led-driver.kicad_sch` with ngspice 47. The schematic netlist matched the PCB netlist (`production/netlist.ipc`) with no differences.
+Generated 2026-12-12 from `8W-led-driver.kicad_sch`. The schematic netlist matched the PCB netlist (`production/netlist.ipc`) with no differences.
 
-The project screens MCU pin injection at **3 mA during brief events** and **0.3 mA in sustained conditions**. These are project assumptions. The [current calculation](METHOD.md#mcu-pin-injection) separates diode conduction from junction charging.
+Simulator: ngspice 47. Method, models, generators and how limits are judged: [METHOD.md](METHOD.md). Results are simulations with estimated models. They do not establish conformity.
 
-**Input fuse breaking capacity** · The fitted F2 lacks a documented rating for the 160–176 A fault supply. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
+**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The output fuse model stops at nominal melting. Its DC interruption capability remains open.
 
-Board: 8 W PWM LED driver without an eFuse. HL2310A output FET with a transistor latch (Q1) that pulls the MCU reset line and turns the output off on a short; F3 (0.75 A) feeds LED+. Load in the output tests: a 72 ohm LED strip on 3 m of cable.
-
-**C17 (NRST latch filter) must stay slow enough that the TIM1 break always wins.** In soft shorts (2...8 ohm) the break takes 5...10 us because of the R43 4.7 k / C18 1 nF sense filter. A C17 sweep with the HL2310A fitted to its datasheet (typical and low-threshold FET, hard and 2...8 ohm shorts, 25 and 85 degC):
-
-| C17 | Q1 base, worst single fault | NRST, worst single fault | Q7 Tj rise in the double fault |
-| --- | --- | --- | --- |
-| 100 nF (as built) | 0.30 V | 5.0 V | 87 K |
-| 47 nF | 0.44 V | 5.0 V | 62 K |
-| 33 nF | 0.53 V | 4.99 V | 54 K |
-| 22 nF | 0.68 V | 4.57 V | 46 K |
-| 10 nF | 0.82 V | 0.44 V: the MCU resets | 43 K |
-
-Keep 100 nF: the break wins with a wide margin and the double fault stays inside the limit (87 K against 90 K, using the datasheet 100 us SOA line; the datasheet transient thermal curve would give about half of that).
-
-### Input capacitor and lamp surge
-
-The fitted fuse model gives a 55.9 V bus peak in the higher clamp case. With the lamps off the voltage exceeds 50 V for about 10 µs. C10 and C11 are [Murata GRM21BR61H106KE43L](https://www.lcsc.com/product-detail/C440198.html). [Murata includes surge peaks](https://www.murata.com/en-eu/support/faqs/capacitor/ceramiccapacitor/char/0008) in the rated voltage limit. C19 is a [Samsung CL10A105KB8NNNC](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL10A105KB8NNNC_Spec.pdf) with the same restriction. The 125 V dielectric proof test is a separate qualification check.
-
-In the negative lamp surge with the output on, the PWM clamp terminal current reached 3.89 mA at a 10 ns maximum time step. That spike charged the junction capacitance. Peak modeled injection was 0.44 mA on SENSE. Changing the maximum step from 50 to 10 to 5 ns gave peak injection of 0.447, 0.439 and 0.439 mA respectively, while peak terminal current varied from 0.45 to 5.90 mA. The pin model is approximate, especially during fast switching.
-
-**Bus supply surge · Estimated.** With an estimated TVS resistance of 36 mΩ, the 50 V input capacitors reach 41.9 V, compared with 55.9 V in the higher-clamp model. The worst pulse uses 32% of the fuse’s nominal melting I²t. Hongda recommends at most 25%. Repeated surges need testing. See the [short-pulse comparison](short-pulse/README.md). The summary below uses the original TVS model.
-
-In the −8 kV DATA ESD run, the current probe inside the SMAJ26 model gives 31.1 A and 2.06 kW peak at D4. The earlier multi-megawatt reading came from the simulator's reconstructed internal diode current and violated the series branch current balance.
+**Input fuse breaking capacity** · The fitted 2 A 0452002.MRL is rated to interrupt 300 A at 32 V DC. This covers the 160–176 A prospective supply at up to 26 V without interpolation. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
 
 ## Summary
 
-48 simulation runs, 2380 part checks in total. **3 part checks are exceeded or marginal**, listed under Findings.
+64 simulation runs, 3191 part checks in total. **3 part checks are exceeded or marginal**, listed under Findings.
 
 | Group | Test | Runs | Result | Worst stress (percent of its limit) |
 | --- | --- | --- | --- | --- |
-| S1 | Bus power surge | 8 | C10 fail, C11 fail, C19 fail | C10 abs(V) max: 112 % |
+| S1nom | Bus surge, 24 V, 25 °C D1 fit | 4 | pass | U8 VDD max: 83 % |
+| S1max | Supply check, 26 V, 25 °C D1 fit | 4 | pass | U8 VDD max: 83 % |
+| S1hot | Sensitivity, 24/26 V, 85 °C D1 fit | 8 | pass | U8 VDD max: 83 % |
+| S1ref | Bus surge sensitivity (older TVS curves) | 8 | C10 fail, C11 fail, C19 fail | C10 abs(V) max: 111 % |
 | S2 | DATA surge | 4 | pass | U8 VDD max: 83 % |
 | S3 | Output-port surge | 4 | pass | U8 VDD max: 83 % |
 | E1 | ESD | 16 | pass | U8 VDD max: 86 % |
@@ -47,16 +28,16 @@ In the −8 kV DATA ESD run, the current probe inside the SMAJ26 model gives 31.
 | M2 | DATA shorted to +24 V while transmitting | 2 | pass | U8 VDD max: 83 % |
 | M3 | 24 V and DATA swapped | 1 | pass | U8 VDD max: 83 % |
 | M4 | DATA and 0 V swapped | 1 | pass | D3 Reverse V max: 26 % |
-| P1 | Hot plug | 1 | pass | C10 abs(V) max: 74 % |
+| P1 | Hot plug | 1 | pass | C19 abs(V) max: 74 % |
 
 ## Findings
 
-- **C10 10uF 50V, |V| max: 55.9 V against 50.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_+500V_loadon_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
-- **C11 10uF 50V, |V| max: 55.9 V against 50.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_+500V_loadon_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
-- **C19 1uF 50V, |V| max: 55.8 V against 50.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_+500V_loadon_pes`. 1 uF 0603 at 24 V counted as 0.35 uF (DC bias).
+- **C10 10uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
+- **C11 10uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
+- **C19 1uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 1 uF 0603 at 24 V counted as 0.35 uF (DC bias).
 - **F3 0466.750NRHF, I2t in window: 0.03 A2s against 0.03 A2s (EXPECTED)** in 1 run, worst `H3_ledplus_to_0V`. limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse).
 - Pin injection current max (normal) on PY32F002BF15P6TR reached 0.25 mA against the project limit of 0.30 mA in `S2_data_surge_+1kV_idle` (from VSS pin 3 (RX)).
-- Pin injection current max (transient) on PY32F002BF15P6TR reached 1.31 mA against the project limit of 3.00 mA in `E1_esd_OUT_+8kV` (to VDD pin 3 (RX)).
+- Pin injection current max (transient) on PY32F002BF15P6TR reached 1.42 mA against the project limit of 3.00 mA in `P1_hot_plug_26V` (to VDD pin 13 (TX_OFF)).
 
 ## Charts
 
@@ -84,13 +65,13 @@ In the −8 kV DATA ESD run, the current probe inside the SMAJ26 model gives 31.
 
 ![E1_esd_OUT_+8kV](charts/E1_esd_OUT_+8kV.png)
 
-**Bus surge +500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V** (`S1_bus_surge_+500V_loadon_pes`)
+**Bus surge +500 V / 2 ohm line to line, outputs on, 26 V, D1 fit at 25 °C** (`S1_hjc_+500V_loadon_26V_25C`)
 
-![S1_bus_surge_+500V_loadon_pes](charts/S1_bus_surge_+500V_loadon_pes.png)
+![S1_hjc_+500V_loadon_26V_25C](charts/S1_hjc_+500V_loadon_26V_25C.png)
 
-**Bus surge -500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V** (`S1_bus_surge_-500V_loadon_pes`)
+**Bus surge -500 V / 2 ohm line to line, outputs on, 26 V, D1 fit at 25 °C** (`S1_hjc_-500V_loadon_26V_25C`)
 
-![S1_bus_surge_-500V_loadon_pes](charts/S1_bus_surge_-500V_loadon_pes.png)
+![S1_hjc_-500V_loadon_26V_25C](charts/S1_hjc_-500V_loadon_26V_25C.png)
 
 **DATA surge +1000 V / 42 ohm to 0 V, transmitter off, TVS PES** (`S2_data_surge_+1kV_idle`)
 
@@ -114,39 +95,39 @@ Highest value of each check over all runs. Full data: [worst_case.csv](worst_cas
 
 | Part | Value | Check | Worst | Limit | % | Verdict | Run |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C8 | 10uF 50V | abs(V) max | 25.7 V | 50.0 V | 51 | PASS | `S1_bus_surge_-500V_loadon_pes` |
-| C10 | 10uF 50V | abs(V) max | 55.9 V | 50.0 V | 112 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
-| C11 | 10uF 50V | abs(V) max | 55.9 V | 50.0 V | 112 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
+| C8 | 10uF 50V | abs(V) max | 25.8 V | 50.0 V | 52 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
+| C10 | 10uF 50V | abs(V) max | 55.7 V | 50.0 V | 111 | FAIL | `S1_bus_surge_+500V_loadoff_pes` |
+| C11 | 10uF 50V | abs(V) max | 55.7 V | 50.0 V | 111 | FAIL | `S1_bus_surge_+500V_loadoff_pes` |
 | C15 | 100nF 50V | abs(V) max | 5.18 V | 50.0 V | 10 | PASS | `E1_esd_OUT_+8kV` |
 | C16 | 100nF 50V | abs(V) max | 5.00 V | 50.0 V | 10 | PASS | `H2_short_break_dead_low` |
-| C17 | 100nF 50V | abs(V) max | 0.83 V | 50.0 V | 2 | PASS | `H2_short_break_dead_low` |
-| C19 | 1uF 50V | abs(V) max | 55.8 V | 50.0 V | 112 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
-| D1 | 5.0SMDJ28CA | Peak power (sqrt-t rating) | 1.1e+04 W | 4.94e+04 W | 22 | PASS | `S1_bus_surge_+500V_loadon_pes` |
-| D2 | 1N4148WS | Reverse V max | 79.0 V | 100 V | 79 | PASS | `S1_bus_surge_-500V_loadon_pes` |
-| D3 | DSK110 | Forward I peak (pulse-scaled) | 5.63 A | 250 A | 2 | PASS | `E1_esd_DATA_+8kV` |
-| D3 | DSK110 | Reverse V max | 84.2 V | 100 V | 84 | PASS | `E1_esd_DATA_-8kV` |
+| C17 | 100nF 50V | abs(V) max | 0.82 V | 50.0 V | 2 | PASS | `H2_short_break_dead_low` |
+| C19 | 1uF 50V | abs(V) max | 55.7 V | 50.0 V | 111 | FAIL | `S1_bus_surge_+500V_loadoff_pes` |
+| D1 | 5.0SMDJ28CA | Peak power (sqrt-t rating) | 1.1e+04 W | 4.88e+04 W | 22 | PASS | `S1_bus_surge_+500V_loadoff_pes` |
+| D2 | 1N4148WS | Reverse V max | 79.0 V | 100 V | 79 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
+| D3 | DSK110 | Forward I peak (pulse-scaled) | 5.36 A | 250 A | 2 | PASS | `E1_esd_DATA_+8kV` |
+| D3 | DSK110 | Reverse V max | 82.5 V | 100 V | 83 | PASS | `E1_esd_DATA_-8kV` |
 | D4 | SMAJ26CA | Peak power (sqrt-t rating) | 1.01e+03 W | 3.77e+03 W | 27 | PASS | `S2_data_surge_-1kV_tx` |
-| D5 | SMAJ26CA | Peak power (sqrt-t rating) | 1.08e+03 W | 1.26e+04 W | 9 | PASS | `E1_esd_OUT_+8kV` |
-| D8 | 1N4148WS | Forward I peak (pulse-scaled) | 6.00 A | 20.0 A | 30 | PASS | `E1_esd_OUT_+8kV` |
+| D5 | SMAJ26CA | Peak power (sqrt-t rating) | 1.06e+03 W | 1.26e+04 W | 8 | PASS | `E1_esd_OUT_+8kV` |
+| D8 | 1N4148WS | Forward I peak (pulse-scaled) | 1.82 A | 2.00 A | 91 | PASS | `H2_short_break_dead_low` |
 | D8 | 1N4148WS | Reverse V max | 23.9 V | 100 V | 24 | PASS | `H4_out_to_0V` |
-| F2 | 1206T 3A63V | I2t in window | 0.47 A2s | 1.50 A2s | 31 | PASS | `S1_bus_surge_+500V_loadon_typ` |
+| F2 | 0452002.MRL | I2t in window | 0.48 A2s | 8.20 A2s | 6 | PASS | `S1_hjc_+500V_loadon_26V_25C` |
 | F3 | 0466.750NRHF | I2t in window | 0.03 A2s | 0.03 A2s | 120 | EXPECTED | `H3_ledplus_to_0V` |
-| Q1 | MMBT3904-C20526 | abs(Ic) peak | 0.10 A | 0.20 A | 50 | PASS | `H2_short_break_dead_low` |
+| Q1 | MMBT3904-C20526 | abs(Ic) peak | 0.10 A | 0.20 A | 49 | PASS | `H2_short_break_dead_low` |
 | Q1 | MMBT3904-C20526 | abs(Vce) max | 5.00 V | 40.0 V | 12 | PASS | `H2_short_break_dead_low` |
-| Q6 | HL2310A | Id peak | 2.83 A | 22.3 A | 13 | PASS | `S2_data_surge_+1kV_tx` |
-| Q6 | HL2310A | Tj rise (Zth est.) | 16.7 K | 90.0 K | 19 | PASS | `S2_data_surge_+1kV_tx` |
+| Q6 | HL2310A | Id peak | 2.84 A | 22.4 A | 13 | PASS | `S2_data_surge_+1kV_tx` |
+| Q6 | HL2310A | Tj rise (Zth est.) | 16.6 K | 90.0 K | 18 | PASS | `S2_data_surge_+1kV_tx` |
 | Q6 | HL2310A | Vds max | 48.1 V | 60.0 V | 80 | PASS | `S2_data_surge_+1kV_idle` |
-| Q6 | HL2310A | Vgs max / min | 6.17 V | 20.0 V | 31 | PASS | `E1_esd_DATA_+8kV` |
+| Q6 | HL2310A | Vgs max / min | 6.47 V | 20.0 V | 32 | PASS | `E1_esd_DATA_+8kV` |
 | Q7 | HL2310A | Id peak | 8.05 A | 10.5 A | 76 | PASS | `S3_lamp_surge_-500V_on` |
-| Q7 | HL2310A | Tj rise (Zth est.) | 85.2 K | 90.0 K | 95 | PASS | `H2_short_break_dead_low` |
-| Q7 | HL2310A | Vds max | 50.2 V | 60.0 V | 84 | PASS | `E1_esd_OUT_+8kV` |
+| Q7 | HL2310A | Tj rise (Zth est.) | 85.3 K | 90.0 K | 95 | PASS | `H2_short_break_dead_low` |
+| Q7 | HL2310A | Vds max | 49.9 V | 60.0 V | 83 | PASS | `E1_esd_OUT_+8kV` |
 | Q7 | HL2310A | Vgs max / min | 17.3 V | 20.0 V | 86 | PASS | `H4_out_to_0V` |
 | U7 | LR8352A-T50 | VIN below 0 V | 0.00253 V | 0.30 V | 1 | PASS | `M1_reverse_polarity` |
-| U7 | LR8352A-T50 | VIN max | 25.7 V | 50.0 V | 51 | PASS | `S1_bus_surge_-500V_loadon_pes` |
+| U7 | LR8352A-T50 | VIN max | 25.8 V | 50.0 V | 52 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
 | U8 | PY32F002BF15P6TR | Pin injection current max (normal) | 0.000254 A | 0.0003 A | 85 | EXC | `S2_data_surge_+1kV_idle` |
-| U8 | PY32F002BF15P6TR | Pin injection current max (transient) | 0.00131 A | 0.003 A | 44 | EXC | `E1_esd_OUT_+8kV` |
+| U8 | PY32F002BF15P6TR | Pin injection current max (transient) | 0.00142 A | 0.003 A | 47 | EXC | `P1_hot_plug_26V` |
 | U8 | PY32F002BF15P6TR | VDD max | 5.18 V | 6.00 V | 86 | PASS | `E1_esd_OUT_+8kV` |
-| U9 | 0603L005/48AR | abs(V) max | 31.9 V | 48.0 V | 66 | PASS | `E1_esd_DATA_+8kV` |
+| U9 | 0603L005/48AR | abs(V) max | 31.7 V | 48.0 V | 66 | PASS | `E1_esd_DATA_+8kV` |
 
 ## Runs
 
@@ -155,11 +136,11 @@ Highest value of each check over all runs. Full data: [worst_case.csv](worst_cas
 | `S1_bus_surge_+500V_loadon_typ` | Bus surge +500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V | pass |
 | `S1_bus_surge_+500V_loadon_pes` | Bus surge +500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V | C10 fail, C11 fail, C19 fail |
 | `S1_bus_surge_+500V_loadoff_typ` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS TYP, bus 24 V | pass |
-| `S1_bus_surge_+500V_loadoff_pes` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | pass |
+| `S1_bus_surge_+500V_loadoff_pes` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | C10 fail, C11 fail, C19 fail |
 | `S1_bus_surge_-500V_loadon_typ` | Bus surge -500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V | pass |
 | `S1_bus_surge_-500V_loadon_pes` | Bus surge -500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V | C10 fail, C11 fail, C19 fail |
 | `S1_bus_surge_-500V_loadoff_typ` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS TYP, bus 24 V | pass |
-| `S1_bus_surge_-500V_loadoff_pes` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | pass |
+| `S1_bus_surge_-500V_loadoff_pes` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | C10 fail, C11 fail, C19 fail |
 | `S2_data_surge_+1kV_idle` | DATA surge +1000 V / 42 ohm to 0 V, transmitter off, TVS PES | pass |
 | `S2_data_surge_+1kV_tx` | DATA surge +1000 V / 42 ohm to 0 V, transmitter on, TVS PES | pass |
 | `S2_data_surge_-1kV_idle` | DATA surge -1000 V / 42 ohm to 0 V, transmitter off, TVS PES | pass |

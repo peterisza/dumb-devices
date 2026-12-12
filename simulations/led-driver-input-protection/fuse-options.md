@@ -1,5 +1,7 @@
 # Bus input fuse comparison
 
+This comparison covers the earlier 1206 layout. See the [2410 selection and reruns](layout-review.md) for both revised boards.
+
 **Selected for evaluation · Hongda 1206T 3A63V, C46628515.** It retains the 3 A current rating but its datasheet guarantees only 150 A above 24 V, below the 176 A needed at 26 V. Its 32 V sibling has the same published resistance and melting integral. The 2 A version exceeds nominal melting in the estimated surge. The existing 1206 pads have a 1.71 mm gap versus Hongda’s recommended 1.52 mm. Check assembly on the existing pads.
 
 Prices are USD per part at the first listed JLCPCB tier on 7 December 2026. Preorder quantity can differ from stock available for immediate assembly. A dash means no listing was verified. The [CSV](fuse-options.csv) includes cold resistance and nominal melting integral.

@@ -40,6 +40,34 @@ overcurrent limit without anything noticing, so a failed check latches `0x0A`
 (self-test failed) and the lamp never switches on. The readings are kept in
 `g_lamp.selftest_limit` and `g_lamp.selftest_adaptive` for debugging.
 
+**Self-tests for soldering faults**. Neither switches
+the output on; the lamp stays dark throughout.
+
+- Break chain: after TIM1 is set up with the break routed (output at 0 %), PB0
+  drives the SENSE net high for 1 ms (1.1 mA into R43). Both comparators must
+  report overcurrent and the break must clear MOE. Then 50 ms for C23 to
+  recharge, and both comparators must be healthy again. This catches an open
+  SENSE, ADAPTIVE or limit pin, a comparator input bridged to a neighbour, and
+  a dead break path.
+- SENSE zero: the ADC reading of SENSE with no current (at most 40 counts),
+  kept as the reference for the check below.
+
+Each failure latches `0x0A`; `g_lamp.selftest_step` says which test (1
+thresholds, 2 break chain, 4 SENSE zero). The pins are locked after these
+tests. Start-up takes 51 ms longer.
+
+**Current with the output off.** From 20 ms after the output went to 0 %, the
+shunt is read every 500 ms. Three readings in a row more than 20 counts (about
+50 mA) above the start-up zero latch `0x01` (cause 7): a FET conducts without a
+gate signal (open or floating gate, drain-source short), or the output is
+shorted to ground. This board has no switch in front of the lamp, so the
+firmware can only report it; the supply fuse and the overtemperature latch
+remain the protection. `g_lamp.sense_zero` and `g_lamp.sense_off` hold the
+readings.
+
+An open gate is not tested at start-up: charging the gate to time it would
+switch the FET on for a moment and flash the lamp.
+
 Identity: vendor ID as the other devices (placeholder), product ID `0x0003`
 (placeholder), hardware version 1, firmware 2, name "8W LED driver"
 (`src/boot_config.h`).

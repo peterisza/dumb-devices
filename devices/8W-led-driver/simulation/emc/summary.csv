@@ -2,4 +2,4 @@ signal,case,worst_qp_margin_db,at_mhz,qp_dbu,worst_av_margin_db,at_mhz
 V AMN 24 V line,pwm50_0.5A,28.9,0.150,37.1,31.3,0.150
 I bus 24 V wire,pwm50_0.5A,36.2,0.150,3.8,39.4,0.150
 V AMN 24 V line,pwm50_0.33A,33.3,0.150,32.7,35.4,0.150
-I bus 24 V wire,pwm50_0.33A,40.6,0.150,-0.6,43.4,0.150
+I bus 24 V wire,pwm50_0.33A,40.6,0.150,-0.6,43.5,0.150

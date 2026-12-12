@@ -1,19 +1,24 @@
-// 8 W rear-loading prototype. PCB centre: KiCad (101.605, 52.15).
+// 8 W rear-loading prototype. Fixed datum at KiCad (101.605, 52.15).
 // Negative Y points toward the wires. Dimensions are millimetres.
 part = "shell"; // shell | cap | assembly | shell_assembled | cap_assembled
 cap_splay = 0; // inward displacement at the cap hook, for fit checks
+roof_thickness = 1.20;
 $fn = 40;
 eps = 0.02;
 
 inner_x = 13.85;
 outer_x = inner_x + 1.65;
+// Only the rear edge moves when the PCB depth changes. Keep the front
+// stop, pin grooves, screw ports and wire openings on the connector datum.
+board_depth = 28.00;
+board_rear = board_depth - 13.50;
 front_y = -14.80;
 front_wall = 1.10;
 floor_z = 1.35;
 pcb_z = floor_z + 2.30;
 pcb_top = pcb_z + 1.60;
-roof_z = pcb_z + 12.75;
-top_z = roof_z + 1.35;
+roof_z = pcb_z + 12.60;
+top_z = roof_z + roof_thickness;
 terminal_x = [-9.995,-4.995,0.005,5.005,10.005];
 // The five-position terminal shares the 18 W terminal's wire-entry height.
 wire_z = pcb_z + 3.90;
@@ -24,25 +29,29 @@ screw_y = -9.45 - 0.05;
 screw_r = 2.00;
 
 sticker_size = [27,20];
-sticker_y = 4.70;
+sticker_y = 4.70; // Keep the label registered to the screw openings.
 sticker_radius = 1.20;
 sticker_depth = 0.30;
 sticker_bevel = 0.42;
 
-cap_y = 13.90;
+cap_y = board_rear + 0.40;
 cap_end = cap_y + 2.10;
 mouth_y = cap_end + 0.35;
 plate_half_x = inner_x - 0.22;
 plate_bottom = floor_z + 0.25;
 rail_stop_y = cap_y - 0.10;
-cap_tip_y = -4.25;
+cap_tip_y = cap_y - 18.15;
 cap_arm_outer = plate_half_x;
 cap_arm_inner = cap_arm_outer - 1.70;
-button_y = 0.60;
-button_z = pcb_z + 8.00;
-button_half = 4;
+// Keep the latch length and upper edge. Raise the bottom of the arms and
+// buttons above the 2410 fuse wherever it passes under them during assembly.
+button_y = cap_y - 13.30;
+button_half = 3.45;
+button_z = pcb_z + 12.00 - button_half;
+button_bottom = button_z - button_half;
+arm_bottom = button_bottom + 0.15;
 button_x = outer_x + 0.25;
-cap_print_face = roof_z - 0.55;
+cap_print_face = pcb_z + 12.20;
 
 module block(x0,x1,y0,y1,z0,z1) {
     translate([x0,y0,z0]) cube([x1-x0,y1-y0,z1-z0]);
@@ -98,6 +107,9 @@ module shell() {
             // A continuous front stop catches the FR-4 edge below the wire ports.
             block(-inner_x-eps,inner_x+eps,front_y+front_wall-eps,-13.63,
                   floor_z-eps,pcb_z+1.12);
+            // Seat the terminal housing against a strip above the wire ports.
+            block(-12.0,12.0,front_y+front_wall-eps,-13.50,
+                  wire_z+wire_d/2+0.35,wire_z+wire_d/2+2.35);
             for (s=[-1,1]) scale([s,1,1]) {
                 // The rail ends also stop the inset plate if the cap is pushed in.
                 block(12.27,inner_x+eps,front_y+front_wall-eps,rail_stop_y,floor_z-eps,pcb_z);
@@ -105,11 +117,11 @@ module shell() {
             }
         }
         // Fingernail access behind the bottom edge of the inset plate.
-        plan([[-2.4,13.25],[2.4,13.25],[4.5,mouth_y+eps],[-4.5,mouth_y+eps]],
+        plan([[-2.4,cap_y-0.65],[2.4,cap_y-0.65],[4.5,mouth_y+eps],[-4.5,mouth_y+eps]],
              -eps,floor_z+eps);
         for (x=terminal_x) {
-            // Give the terminal pins clearance along the full insertion path.
-            block(x-1.20,x+1.20,-10.51,mouth_y+eps,floor_z-0.15,floor_z+eps);
+            // Allow 2.75 mm below the PCB for the lead tips during insertion.
+            block(x-1.20,x+1.20,-10.51,mouth_y+eps,floor_z-0.45,floor_z+eps);
             translate([x,front_y-eps,wire_z]) rotate([-90,0,0])
                 cylinder(d=wire_d,h=front_wall+2*eps);
             // Point the screw ports up in the front-face-down print orientation.
@@ -119,7 +131,7 @@ module shell() {
                                [[0,screw_r*sqrt(2)]]));
         }
         for (s=[-1,1]) scale([s,1,1])
-            diamond(button_half+0.27,inner_x-eps,button_x+eps);
+            diamond(button_half+0.42,inner_x-eps,button_x+eps);
         sticker_recess();
     }
 }
@@ -131,7 +143,7 @@ module cap_arm(travel) {
             // Both spring beams start on the same print plane as the backplate.
             plan([[cap_arm_inner-1.25,cap_y+eps],[cap_arm_outer,cap_y+eps],
                   [cap_arm_outer,cap_tip_y],[cap_arm_inner,cap_tip_y],
-                  [cap_arm_inner,cap_y-1.40]],pcb_z+4.15,cap_print_face);
+                  [cap_arm_inner,cap_y-1.40]],arm_bottom,cap_print_face);
             intersection() {
                 diamond(button_half,cap_arm_outer-eps,button_x);
                 // Cam the leading edge inward on insertion. The rear flank
@@ -140,7 +152,7 @@ module cap_arm(travel) {
                 ramp_y = button_y-button_half;
                 plan([[ramp_x,ramp_y],[button_x+eps,ramp_y+button_x+eps-ramp_x],
                       [button_x+eps,button_y+button_half+eps],
-                      [ramp_x,button_y+button_half+eps]],pcb_z+3.98,cap_print_face);
+                      [ramp_x,button_y+button_half+eps]],button_bottom-eps,cap_print_face);
             }
         }
 }
@@ -149,19 +161,20 @@ module cap(travel=cap_splay) {
     union() {
         // The backplate and tongue share the bed with the two arms.
         block(-plate_half_x,plate_half_x,cap_y,cap_end,plate_bottom,cap_print_face);
-        block(-10.4,10.4,12.72,cap_y+eps,cap_print_face-0.85,cap_print_face);
+        block(-10.4,10.4,cap_y-1.18,cap_y+eps,cap_print_face-0.85,cap_print_face);
         for (s=[-1,1]) scale([s,1,1])
             cap_arm(travel);
 
-        // Two pads overlap the rear FR-4 beside J1. The thick gussets run
-        // into the cap, with their lower faces at a fixed PCB clearance.
-        for (pad=[[12.88,-8.80,-6.95],[12.95,7.90,9.98]])
-            side([[pad[0],pcb_top+0.24],[cap_y+eps,pcb_top+0.24],
-                  [cap_y+eps,9.80],[pad[0],8.18]],pad[1],pad[2]);
+        // A short rail behind Y1 leaves J1 clear. KiCad X = 106.405 to 108.905.
+        // Overlap covers 0.42 mm latch play and 0.13 mm at the front stop.
+        // Its sloping top supports the overhang in the cap print orientation.
+        rail_y = board_rear - 0.70;
+        side([[rail_y,pcb_top+0.24],[cap_y+eps,pcb_top+0.24],
+              [cap_y+eps,pcb_top+3.80],[rail_y,pcb_top+2.20]],4.80,7.30);
         // Backstop shoulders register against the rear edge of the laminate.
         for (s=[-1,1]) scale([s,1,1])
             side([[cap_y+eps,pcb_top+0.05],[cap_y,pcb_top+0.05],
-                  [13.64,pcb_top-0.21],[13.64,pcb_z+0.04],
+                  [board_rear+0.14,pcb_top-0.21],[board_rear+0.14,pcb_z+0.04],
                   [cap_y+eps,pcb_z+0.04]],5.70,13.20);
     }
 }

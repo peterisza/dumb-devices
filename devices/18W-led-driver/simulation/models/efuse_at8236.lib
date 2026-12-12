@@ -1,18 +1,24 @@
 * Behavioural models of two ICs (written for this project from datasheet figures)
 
 * ------------------------------------------------------------ TPS26600 eFuse
-* Pins: in out shdn flt gnd imon. RTN is taken as equal to GND (positive bus).
+* Pins: in out shdn flt gnd imon uvlo rtn. RTN tracks negative IN in the board model.
 * State machine (all thresholds from TPS2660x SLVSDG2G, nominal):
-*   enable  = SHDN > 1.2 V, 14.9 V < IN < 32.6 V (UVLO filter 10 us, OVP 6 us)
+*   enable  = SHDN > 1.2 V, external UVLO valid, IN < 32.6 V (UVLO filter 10 us, OVP 6 us)
 *   soft start: internal gate ramps at dVdT slew (2.5 V/ms with 47 nF)
 *   a hot short can exceed ILIM while the current-limit loop responds
 *   fast trip at IFAST after TFT, then a short off interval and current-limit recovery
 *   circuit breaker: TCB in limit -> off (retry after 0.54 s, beyond our windows)
 *   reverse comparator: blocks after TREV of OUT > IN
-.subckt TPS26600 in out shdn flt gnd imon params: ilim=2.14 ifast=4.0 tft=250n ron=0.15 slew=2.5e3 thold=5u tlim=1u tcb=4m trev=1.5u
+.subckt TPS26600 in out shdn flt gnd imon uvlo rtn params: ilim=2.14 ifast=4.0 tft=250n ron=0.15 slew=2.5e3 thold=5u tlim=1u tcb=4m trev=1.5u
 Vs in in2 0
 * --- supervisory filters (node = 1 V when the condition holds); 1 Meg x C
-Buv  0 uv  I=(((V(in,gnd)>14.9)&&(V(in,gnd)<32.6)) ? 1u : 0) - V(uv)*1u
+* External UVLO and POR hysteresis. 1 ns smoothing of internal states.
+Bpor 0 powered I=1m*(0.5+0.5*tanh((V(in,gnd)-4+0.275*V(powered))/0.002)-V(powered))
+Cpor powered 0 1p
+Buvok 0 valid I=1m*(0.5+0.5*tanh((V(uvlo,rtn)-1.19+0.09*V(valid))/0.0005)-V(valid))
+Cvalid valid 0 1p
+Bcombine lock_ok 0 V=V(powered)*V(valid)
+Buv  0 uv  I=(((V(lock_ok)>0.5)&&(V(in,gnd)<32.6)) ? 1u : 0) - V(uv)*1u
 Cuv  uv 0 6p
 Bsh  0 sh  I=((V(shdn,gnd)>1.2) ? 1u : 0) - V(sh)*1u
 Csh  sh 0 1p

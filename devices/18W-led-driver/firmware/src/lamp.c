@@ -50,6 +50,31 @@
 #define PIN(n)           (1UL << (n))
 #define PWR_EN_PIN       1U    /* PA1 */
 #define FLT_PIN          4U    /* PB4 */
+#define SENSE_PIN        0U    /* PB0, also wired to PA4 */
+
+/* Start-up self-tests that never switch a load on: the
+ * eFuse stays off and both outputs stay at 0 % throughout.
+ *   - Break chain: PB0 drives the SENSE net high (2.3 mA into R43). Both
+ *     comparators must report overcurrent and the TIM1 break must clear MOE.
+ *     This finds an open SENSE, ADAPTIVE or limit pin, a comparator input
+ *     bridged to a neighbour and a dead break path.
+ *   - eFuse: with SHDN held low the TPS26600 asserts FLT within 10 us
+ *     (datasheet, shutdown entry delay). FLT high here means an open FLT pin
+ *     or an eFuse that is on although SHDN is low (open SHDN pin). Only run
+ *     when the 5 V rail is up (bus powered): with the debugger's 3.3 V alone
+ *     the TPS26600 has no supply and FLT floats high.
+ *   - SENSE zero: the shunt reading with no current, the reference for the
+ *     check below.
+ * In service, while both outputs are off: current through the shunt means a
+ * FET that conducts without a gate signal (open or floating gate, drain-source
+ * short) or an output shorted to ground. That latches 0x01 and switches the
+ * eFuse off. */
+#define VDD_BUS_MV       4000U  /* below this the board runs from the debugger only */
+#define SENSE_ZERO_MAX   40U    /* ADC counts (about 50 mV): SENSE must be near 0 V with no current */
+#define OFF_SETTLE_MS    20U    /* outputs off this long before the shunt is checked */
+#define OFF_CHECK_MS     500U   /* one shunt reading per this many ms while off: 3 hits = about 1.5 s */
+#define OFF_HITS         3U     /* consecutive readings above the limit before latching */
+#define OFF_COUNTS       15U    /* about 370 mA: 2 x 0.1 Ohm shunt, 5 V ADC reference (1.2 mV per count) */
 #define GPIOA_LOCK_MASK  (PIN(0) | PIN(3) | PIN(4))           /* PWM1, COMP2 in */
 #define GPIOB_LOCK_MASK  (PIN(0) | PIN(1) | PIN(2) | PIN(3))  /* COMP1 in, PWM2, COMP1 out */
 
@@ -61,7 +86,8 @@
 #define CFGR2_EXPECT     (SYSCFG_CFGR2_COMP2_BRK_TIM1)
 #define BDTR_EXPECT      (TIM_BDTR_BKE | TIM_BDTR_OSSI | TIM_BDTR_LOCK_3)
 
-enum { CAUSE_BREAK = 1, CAUSE_EFUSE = 2, CAUSE_MOE = 3, CAUSE_INTEGRITY = 4, CAUSE_SELF_TEST = 5, CAUSE_EXTERNAL = 6 };
+enum { CAUSE_BREAK = 1, CAUSE_EFUSE = 2, CAUSE_MOE = 3, CAUSE_INTEGRITY = 4, CAUSE_SELF_TEST = 5, CAUSE_EXTERNAL = 6,
+       CAUSE_OFF_CURRENT = 7 };
 
 /* Start-up self-test of the protection thresholds (ADC, reference VDD): each
  * divider must sit at its designed fraction of VDD. A missing, wrong or badly
@@ -84,6 +110,9 @@ static uint32_t s_clean_at;   /* the retry schedule starts over from this ms on 
 static uint8_t  s_pwr;
 static uint16_t s_flt_low;    /* ms FLT has been low without going high */
 static volatile uint8_t s_flt_rose; /* FLT went high since the last check (EXTI) */
+static uint32_t s_lit_at;     /* last ms an output was on */
+static uint32_t s_off_next;   /* next shunt reading while off */
+static uint8_t  s_off_hits;   /* consecutive readings above the limit */
 
 /* EXTI line 4 = PB4 (FLT), rising edge. */
 #define EXTI_BASE        0x40021800UL /* PY32F002Bxx.svd */
@@ -214,6 +243,55 @@ static int arm(uint32_t now)
     return 1;
 }
 
+/* Median of three ADC readings of SENSE (PB0), DDH_ADC_FAIL on a timeout. */
+static uint16_t sense_read(void)
+{
+    uint16_t a = ddh_read(DDH_ADC_PB0), b = ddh_read(DDH_ADC_PB0), c = ddh_read(DDH_ADC_PB0), t;
+    if (a > b) { t = a; a = b; b = t; }
+    if (b > c) { t = b; b = c; c = t; }
+    if (a > b) { t = a; a = b; b = t; }
+    return b;
+}
+
+/* FLT read low three times in a row. */
+static int flt_low3(void)
+{
+    for (unsigned i = 0; i < 3U; i++) {
+        if (GPIOB->IDR & PIN(FLT_PIN)) return 0;
+        for (volatile uint32_t d = 0; d < 20U; d++) {}
+    }
+    return 1;
+}
+
+/* Break chain self-test (see SENSE_PIN). TIM1 is set up with the break routed,
+ * both outputs at 0 % and the rail off; the GPIOs are not locked yet. */
+static int break_chain_ok(void (*delay_ms)(uint32_t))
+{
+    int ok;
+
+    TIM1->SR = 0;
+    TIM1->BDTR |= TIM_BDTR_MOE;
+    if (!(TIM1->BDTR & TIM_BDTR_MOE)) return 0;   /* COMP2 already reports a fault */
+    GPIOB->BSRR = PIN(SENSE_PIN);
+    gpio_mode(GPIOB, SENSE_PIN, GPIO_MODE_OUTPUT);
+    delay_ms(1);
+    ok = !(COMP2->CSR & COMP_CSR_OUT) && !(COMP1->CSR & COMP_CSR_OUT) &&
+         (TIM1->SR & TIM_SR_BIF) && !(TIM1->BDTR & TIM_BDTR_MOE);
+    GPIOB->BRR = PIN(SENSE_PIN);
+    gpio_mode(GPIOB, SENSE_PIN, GPIO_MODE_ANALOG);
+    TIM1->BDTR &= ~TIM_BDTR_MOE;
+    delay_ms(C23_CHARGE_MS); /* COMP1 drained the adaptive limit through R42: let C23 recharge */
+    ok = ok && (COMP2->CSR & COMP_CSR_OUT) && (COMP1->CSR & COMP_CSR_OUT);
+    TIM1->SR = 0;
+    return ok;
+}
+
+static void self_test_failed(uint8_t step, uint32_t now)
+{
+    g_lamp.selftest_step = step;
+    latch(DDH_ERR_SELF_TEST, CAUSE_SELF_TEST, now);
+}
+
 void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
 {
     g_lamp.state   = LAMP_INIT;
@@ -227,6 +305,10 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     g_lamp.flt_max_ms   = 0;
     g_lamp.cold    = 0;
     g_lamp.warm    = 0;
+    g_lamp.selftest_step = 0;
+    g_lamp.sense_zero    = 0;
+    g_lamp.sense_off     = 0;
+    s_off_hits     = 0;
     s_hsi_cal      = RCC->ICSCR & RCC_ICSCR_HSI_MASK; /* the bus app loaded the factory trim */
 
     /* Step 1: rail off, FLT pull-up. */
@@ -256,7 +338,8 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     COMP1->CSR = COMP1_CSR_EXPECT;
     COMP2->CSR = COMP2_CSR_EXPECT;
 
-    /* Step 4: COMP1_OUT on PB3 (AF4, open-drain), PWM pins to TIM1, lock. */
+    /* Step 4: COMP1_OUT on PB3 (AF4, open-drain), PWM pins to TIM1. The pins
+     * are locked after the break chain self-test, which drives PB0. */
     GPIOB->OTYPER |= PIN(3);
     gpio_af(GPIOB, 3, 4);
     gpio_mode(GPIOB, 3, GPIO_MODE_AF);
@@ -264,10 +347,6 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     gpio_mode(GPIOA, 0, GPIO_MODE_AF);
     gpio_af(GPIOB, 2, 3);
     gpio_mode(GPIOB, 2, GPIO_MODE_AF);
-    if (!gpio_lock(GPIOA, GPIOA_LOCK_MASK) || !gpio_lock(GPIOB, GPIOB_LOCK_MASK)) {
-        latch(0x07, CAUSE_INTEGRITY, now);
-        return;
-    }
 
     /* Step 5: let C23 charge, then check the thresholds (see LIMIT1A_NUM). */
     delay_ms(C23_CHARGE_MS);
@@ -279,9 +358,15 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
         g_lamp.selftest_limit    = limit_raw;
         g_lamp.selftest_adaptive = adaptive_raw;
         if (!ok) {
-            latch(DDH_ERR_SELF_TEST, CAUSE_SELF_TEST, now);
+            self_test_failed(1, now);
             return;
         }
+    }
+
+    /* eFuse: SHDN is low, so FLT must be low (see SENSE_PIN). */
+    if (ddh_vdd_mv() >= VDD_BUS_MV && !flt_low3()) {
+        self_test_failed(3, now);
+        return;
     }
 
     /* Step 6: COMP2 -> TIM1 break. */
@@ -305,6 +390,22 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     TIM1->CR1   = TIM_CR1_ARPE | TIM_CR1_CEN;
     TIM1->BDTR  = BDTR_EXPECT;
     if ((TIM1->BDTR & 0xFF00UL) != BDTR_EXPECT) {
+        latch(0x07, CAUSE_INTEGRITY, now);
+        return;
+    }
+
+    /* Break chain and SENSE zero self-tests (see SENSE_PIN), then lock the pins. */
+    if (!break_chain_ok(delay_ms)) {
+        self_test_failed(2, now);
+        return;
+    }
+    now += 1U + C23_CHARGE_MS;
+    g_lamp.sense_zero = sense_read();
+    if (g_lamp.sense_zero > SENSE_ZERO_MAX) {
+        self_test_failed(4, now);
+        return;
+    }
+    if (!gpio_lock(GPIOA, GPIOA_LOCK_MASK) || !gpio_lock(GPIOB, GPIOB_LOCK_MASK)) {
         latch(0x07, CAUSE_INTEGRITY, now);
         return;
     }
@@ -344,6 +445,23 @@ void lamp_supervise(uint32_t now)
             return;
         }
         int lit = g_lamp.cold != 0U || g_lamp.warm != 0U;
+        if (lit) {
+            s_lit_at   = now;
+            s_off_hits = 0;
+        } else if (due(now, s_lit_at + OFF_SETTLE_MS) && due(now, s_off_next)) {
+            /* Both outputs off: no current may flow through the shunt (see SENSE_PIN). */
+            uint16_t v = sense_read();
+            s_off_next = now + OFF_CHECK_MS;
+            g_lamp.sense_off = v;
+            if (v != DDH_ADC_FAIL && v > g_lamp.sense_zero + OFF_COUNTS) {
+                if (++s_off_hits >= OFF_HITS) {
+                    latch(0x01, CAUSE_OFF_CURRENT, now); /* also switches the eFuse off */
+                    return;
+                }
+            } else {
+                s_off_hits = 0;
+            }
+        }
         if (s_pwr && lit && due(now, s_flt_from) && !(GPIOB->IDR & PIN(FLT_PIN))) {
             if (s_flt_rose) { /* it went high in between: that episode is over */
                 s_flt_rose = 0;

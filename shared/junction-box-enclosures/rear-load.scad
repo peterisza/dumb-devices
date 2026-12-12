@@ -132,7 +132,7 @@ module shell() {
                                        [[0,screw_r*sqrt(2)]]));
         }
         for (s=[-1,1]) scale([s,1,1])
-            diamond(button_half+0.27,inner_x-eps,outer_x+eps);
+            diamond(button_half+0.42,inner_x-eps,outer_x+eps);
         sticker_recess();
     }
 }

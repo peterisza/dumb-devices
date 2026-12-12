@@ -1,537 +1,1169 @@
-run,ref,part,quantity,value,limit,unit,ratio,verdict,note
-S1_bus_surge_+500V_loadon_typ,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C15,100nF 50V,|V| max,4.998970300987857,50,V,0.09997940601975713,PASS,
-S1_bus_surge_+500V_loadon_typ,C16,100nF 50V,|V| max,0.004998313950993262,50,V,9.996627901986525e-05,PASS,
-S1_bus_surge_+500V_loadon_typ,C18,100nF 50V,|V| max,4.998970300987857,50,V,0.09997940601975713,PASS,
-S1_bus_surge_+500V_loadon_typ,C19,1uF 50V,|V| max,41.83637759440548,50,V,0.8367275518881095,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadon_typ,C2,LKMD0901H101MF,|V| max,25.57013099576229,50,V,0.5114026199152458,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_+500V_loadon_typ,C20,330pF,|V| max,34.02002837574857,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C21,220pF,|V| max,5.625933322096347,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C22,330pF,|V| max,4.963145829340987,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C23,2.2uF,|V| max,0.1737005575166625,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C24,1uF 50V,|V| max,25.57013099576229,50,V,0.5114026199152458,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadon_typ,C26,330pF,|V| max,23.924617153197755,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C6,18pF,|V| max,0.004966574526164626,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C7,18pF,|V| max,0.004966574526164626,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,C8,10uF 50V,|V| max,23.556327758718442,50,V,0.47112655517436886,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_+500V_loadon_typ,C9,10uF,|V| max,4.998970300987857,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_+500V_loadon_typ,D1,5.0SMDJ28CA,Clamp |V| max,41.83637759440548,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,D1,5.0SMDJ28CA,I peak,205.19470434732725,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8584.603131447178,44712.21718685322,W,0.19199681142118175,PASS,"E = 156 mJ, eq. width 12.5 us"
-S1_bus_surge_+500V_loadon_typ,D10,DSK110,Reverse V max,2.6987569987608566,100,V,0.026987569987608567,PASS,
-S1_bus_surge_+500V_loadon_typ,D10,DSK110,Forward I peak,0.016673633635180773,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D2,1N4148WS T4,Reverse V max,59.16905143242515,100,V,0.5916905143242515,PASS,
-S1_bus_surge_+500V_loadon_typ,D2,1N4148WS T4,Forward I peak,0.008874828025493775,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D3,DSK110,Reverse V max,3.3869777036058224,100,V,0.03386977703605822,PASS,
-S1_bus_surge_+500V_loadon_typ,D3,DSK110,Forward I peak,0.0059397892175472805,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D4,SMAJ26CA,Clamp |V| max,30.710045468859892,,V,,INFO,
-S1_bus_surge_+500V_loadon_typ,D4,SMAJ26CA,I peak,0.019009162393639038,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D5,1N4148WS,Reverse V max,0.0024677354048945332,100,V,2.4677354048945334e-05,PASS,
-S1_bus_surge_+500V_loadon_typ,D5,1N4148WS,Forward I peak,1.7400910240663607e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D6,DSK110,Reverse V max,25.526379196568154,100,V,0.25526379196568155,PASS,
-S1_bus_surge_+500V_loadon_typ,D6,DSK110,Forward I peak,0.0003926517309797839,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D7,1N4148WS,Reverse V max,0.0014233439132533832,100,V,1.4233439132533832e-05,PASS,
-S1_bus_surge_+500V_loadon_typ,D7,1N4148WS,Forward I peak,5.5977305714757516e-08,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D8,1N4148WS,Reverse V max,5.276654454489649,100,V,0.052766544544896495,PASS,
-S1_bus_surge_+500V_loadon_typ,D8,1N4148WS,Forward I peak,5.460473652084614e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,D9,1N4148WS,Reverse V max,0.272852680501671,100,V,0.0027285268050167098,PASS,
-S1_bus_surge_+500V_loadon_typ,D9,1N4148WS,Forward I peak,9.823155046210573e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,F1,04661.25NRHF,I2t in window,0.00026690941442392596,0.064,A2s,0.004170459600373843,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadon_typ,F1,04661.25NRHF,|I| peak,0.7721262058012974,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,F2,1206T 3A63V,I2t in window,0.45857455236671846,1.5,A2s,0.30571636824447895,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadon_typ,F2,1206T 3A63V,|I| peak,205.20497278161565,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,LED4,KT-0603R,Forward I peak,2.1449003348071052e-13,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,Q1,AONR62818,Vds max,0.005195717292910337,80,V,6.494646616137922e-05,PASS,
-S1_bus_surge_+500V_loadon_typ,Q1,AONR62818,Vgs max / min,4.967262626856108,20,V,0.2483631313428054,PASS,+5.0 / +5.0 V
-S1_bus_surge_+500V_loadon_typ,Q1,AONR62818,Id peak,0.7690871785146787,175.0,A,0.004394783877226735,PASS,100 ns average (instantaneous 0.772 A); IDM 175 A (10 us) scaled by equal I2t to 451 us width (max 3x)
-S1_bus_surge_+500V_loadon_typ,Q1,AONR62818,Tj rise (Zth est.),0.0017397090425693284,90.0,K,1.933010047299254e-05,PASS,"E = 0.0018 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_typ,Q2,AONR62818,Vds max,23.90761190684436,80,V,0.29884514883555446,PASS,
-S1_bus_surge_+500V_loadon_typ,Q2,AONR62818,Vgs max / min,0.3137717067928345,20,V,0.015688585339641726,PASS,-0.0 / -0.3 V
-S1_bus_surge_+500V_loadon_typ,Q2,AONR62818,Id peak,1.9607276612326603e-17,175.0,A,1.120415806418663e-19,PASS,100 ns average (instantaneous 2.02e-17 A); IDM 175 A (10 us) scaled by equal I2t to 272 us width (max 3x)
-S1_bus_surge_+500V_loadon_typ,Q2,AONR62818,Tj rise (Zth est.),1.699757429704078e-16,90.0,K,1.8886193663378644e-18,PASS,"E = 1.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_typ,Q6,HL2310A,Vds max,34.02027765305666,60,V,0.5670046275509443,PASS,
-S1_bus_surge_+500V_loadon_typ,Q6,HL2310A,Vgs max / min,1.5388767131437187,20,V,0.07694383565718593,PASS,+1.5 / -0.3 V
-S1_bus_surge_+500V_loadon_typ,Q6,HL2310A,Id peak,0.004206469371015242,30.0,A,0.00014021564570050807,PASS,100 ns average (instantaneous 0.00428 A); IDM 10 A (10 us) scaled by equal I2t to 0.378 us width (max 3x)
-S1_bus_surge_+500V_loadon_typ,Q6,HL2310A,Tj rise (Zth est.),0.0023607095994488967,90.0,K,2.6230106660543297e-05,PASS,"E = 5.81e-05 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,IN-GND max,41.83637759440548,62,V,0.6747802837807335,PASS,
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,IN-GND below 0 V,35.75487254532923,60,V,0.5959145424221538,PASS,min -35.8 V
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,IN-OUT reverse,59.317790386140246,60,V,0.9886298397690041,PASS,min -59.3 V
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,IN-OUT max,18.12161913986484,62,V,0.29228417967523934,PASS,
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 19.84 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_+500V_loadon_typ,U2,TPS26600PWPR,Current peak,14.151517392994103,,A,,INFO,
-S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN max,23.556327758718442,50,V,0.47112655517436886,PASS,
-S1_bus_surge_+500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 23.27 V
-S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.998970300987857,6.0,V,0.8331617168313095,PASS,
-S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.871593478535303e-05,0.003,A,0.03290531159511768,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.808180436970497e-05,0.0003,A,0.3269393478990166,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09808 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadon_typ,U9,0603L005/48AR,|V| max,0.03562845417113891,48,V,0.0007422594618987274,PASS,Vmax applies in the tripped state
-S1_bus_surge_+500V_loadon_typ,U9,0603L005/48AR,|I| peak,0.005938075695189819,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_+500V_loadon_pes,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C15,100nF 50V,|V| max,4.998976508491584,50,V,0.09997953016983167,PASS,
-S1_bus_surge_+500V_loadon_pes,C16,100nF 50V,|V| max,0.004998314001714145,50,V,9.99662800342829e-05,PASS,
-S1_bus_surge_+500V_loadon_pes,C18,100nF 50V,|V| max,4.998976508491584,50,V,0.09997953016983167,PASS,
-S1_bus_surge_+500V_loadon_pes,C19,1uF 50V,|V| max,41.87665221723031,50,V,0.8375330443446062,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadon_pes,C2,LKMD0901H101MF,|V| max,27.552749496295878,50,V,0.5510549899259175,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_+500V_loadon_pes,C20,330pF,|V| max,34.060879182589545,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C21,220pF,|V| max,5.629412959957261,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C22,330pF,|V| max,4.9602512720652845,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C23,2.2uF,|V| max,0.1737005724784962,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C24,1uF 50V,|V| max,27.552749496295878,50,V,0.5510549899259175,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadon_pes,C26,330pF,|V| max,25.91067236580874,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C6,18pF,|V| max,0.00496676216192754,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C7,18pF,|V| max,0.00496676216192754,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,C8,10uF 50V,|V| max,25.456382904203682,50,V,0.5091276580840737,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_+500V_loadon_pes,C9,10uF,|V| max,4.998976508491584,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_+500V_loadon_pes,D1,5.0SMDJ28CA,Clamp |V| max,41.87665221723031,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,D1,5.0SMDJ28CA,I peak,206.3060168403156,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8639.405317543957,44201.23636821363,W,0.19545619144166745,PASS,"E = 160 mJ, eq. width 12.8 us"
-S1_bus_surge_+500V_loadon_pes,D10,DSK110,Reverse V max,2.7038479029903186,100,V,0.027038479029903185,PASS,
-S1_bus_surge_+500V_loadon_pes,D10,DSK110,Forward I peak,0.01699100182954589,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D2,1N4148WS T4,Reverse V max,61.15833464960681,100,V,0.611583346496068,PASS,
-S1_bus_surge_+500V_loadon_pes,D2,1N4148WS T4,Forward I peak,0.007905768790971834,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D3,DSK110,Reverse V max,1.9628542202857204,100,V,0.019628542202857206,PASS,
-S1_bus_surge_+500V_loadon_pes,D3,DSK110,Forward I peak,0.004580203589784301,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D4,SMAJ26CA,Clamp |V| max,32.21509917490796,,V,,INFO,
-S1_bus_surge_+500V_loadon_pes,D4,SMAJ26CA,I peak,0.018989963100873655,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D5,1N4148WS,Reverse V max,0.002476545842590383,100,V,2.476545842590383e-05,PASS,
-S1_bus_surge_+500V_loadon_pes,D5,1N4148WS,Forward I peak,1.5458671563328313e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D6,DSK110,Reverse V max,27.505521179981592,100,V,0.2750552117998159,PASS,
-S1_bus_surge_+500V_loadon_pes,D6,DSK110,Forward I peak,0.00038132713373869356,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D7,1N4148WS,Reverse V max,0.0014338143797667513,100,V,1.4338143797667513e-05,PASS,
-S1_bus_surge_+500V_loadon_pes,D7,1N4148WS,Forward I peak,5.632903674305888e-08,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D8,1N4148WS,Reverse V max,5.276777194197095,100,V,0.05276777194197095,PASS,
-S1_bus_surge_+500V_loadon_pes,D8,1N4148WS,Forward I peak,5.546399152543935e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,D9,1N4148WS,Reverse V max,0.27287158770877434,100,V,0.0027287158770877436,PASS,
-S1_bus_surge_+500V_loadon_pes,D9,1N4148WS,Forward I peak,9.959853784544173e-07,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,F1,04661.25NRHF,I2t in window,0.000313217554123262,0.064,A2s,0.004894024283175968,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadon_pes,F1,04661.25NRHF,|I| peak,0.8333470381507052,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,F2,1206T 3A63V,I2t in window,0.4645580741235587,1.5,A2s,0.30970538274903914,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadon_pes,F2,1206T 3A63V,|I| peak,206.32561205812974,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,LED4,KT-0603R,Forward I peak,2.0672348753189272e-13,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,Q1,AONR62818,Vds max,0.005611914294495028,80,V,7.014892868118785e-05,PASS,
-S1_bus_surge_+500V_loadon_pes,Q1,AONR62818,Vgs max / min,4.964713381871545,20,V,0.24823566909357725,PASS,+5.0 / +5.0 V
-S1_bus_surge_+500V_loadon_pes,Q1,AONR62818,Id peak,0.8302927110261856,175.0,A,0.004744529777292489,PASS,100 ns average (instantaneous 0.833 A); IDM 175 A (10 us) scaled by equal I2t to 454 us width (max 3x)
-S1_bus_surge_+500V_loadon_pes,Q1,AONR62818,Tj rise (Zth est.),0.002042760288235381,90.0,K,2.2697336535948678e-05,PASS,"E = 0.00211 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_pes,Q2,AONR62818,Vds max,25.890776763008546,80,V,0.3236347095376068,PASS,
-S1_bus_surge_+500V_loadon_pes,Q2,AONR62818,Vgs max / min,0.3169589585767475,20,V,0.015847947928837376,PASS,-0.0 / -0.3 V
-S1_bus_surge_+500V_loadon_pes,Q2,AONR62818,Id peak,1.857041040465526e-17,175.0,A,1.0611663088374434e-19,PASS,100 ns average (instantaneous 1.91e-17 A); IDM 175 A (10 us) scaled by equal I2t to 268 us width (max 3x)
-S1_bus_surge_+500V_loadon_pes,Q2,AONR62818,Tj rise (Zth est.),1.7354152871990644e-16,90.0,K,1.9282392079989604e-18,PASS,"E = 1.71e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_pes,Q6,HL2310A,Vds max,34.06102360394233,60,V,0.5676837267323722,PASS,
-S1_bus_surge_+500V_loadon_pes,Q6,HL2310A,Vgs max / min,1.5178260350163115,20,V,0.07589130175081557,PASS,+1.5 / -0.3 V
-S1_bus_surge_+500V_loadon_pes,Q6,HL2310A,Id peak,0.002915340870926137,30.0,A,9.717802903087124e-05,PASS,100 ns average (instantaneous 0.00295 A); IDM 10 A (10 us) scaled by equal I2t to 0.306 us width (max 3x)
-S1_bus_surge_+500V_loadon_pes,Q6,HL2310A,Tj rise (Zth est.),0.0017656435832849352,90.0,K,1.961826203649928e-05,PASS,"E = 3.4e-05 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,IN-GND max,41.87665221723031,62,V,0.6754298744714566,PASS,
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,IN-GND below 0 V,35.76345941984743,60,V,0.5960576569974572,PASS,min -35.8 V
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,IN-OUT reverse,61.28700670526512,60,V,1.0214501117544186,MARGINAL,"min -61.3 V; beyond the -60 V rating for 18.3 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,IN-OUT max,16.186206435984804,62,V,0.2610678457416904,PASS,
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 21.49 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_+500V_loadon_pes,U2,TPS26600PWPR,Current peak,14.204129739735635,,A,,INFO,
-S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN max,25.456382904203682,50,V,0.5091276580840737,PASS,
-S1_bus_surge_+500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 25.25 V
-S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.998976508491584,6.0,V,0.833162751415264,PASS,
-S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111160849389271,0.003,A,0.03705361646309033,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00011019375285619917,0.0003,A,0.3673125095206639,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1102 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadon_pes,U9,0603L005/48AR,|V| max,0.027481327860993332,48,V,0.0005725276637706944,PASS,Vmax applies in the tripped state
-S1_bus_surge_+500V_loadon_pes,U9,0603L005/48AR,|I| peak,0.004580221310165555,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_+500V_loadoff_typ,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C15,100nF 50V,|V| max,4.998970296668762,50,V,0.09997940593337525,PASS,
-S1_bus_surge_+500V_loadoff_typ,C16,100nF 50V,|V| max,0.004998313917551366,50,V,9.996627835102732e-05,PASS,
-S1_bus_surge_+500V_loadoff_typ,C18,100nF 50V,|V| max,4.998970296668762,50,V,0.09997940593337525,PASS,
-S1_bus_surge_+500V_loadoff_typ,C19,1uF 50V,|V| max,41.80826376667632,50,V,0.8361652753335264,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadoff_typ,C2,LKMD0901H101MF,|V| max,25.83530342850519,50,V,0.5167060685701038,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_+500V_loadoff_typ,C20,330pF,|V| max,34.01770458213076,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C21,220pF,|V| max,5.625932978633788,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C22,330pF,|V| max,25.569252841281173,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C23,2.2uF,|V| max,0.17370055499034068,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C24,1uF 50V,|V| max,25.83530342850519,50,V,0.5167060685701038,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadoff_typ,C26,330pF,|V| max,24.116568981729085,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C6,18pF,|V| max,0.004966575398766353,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C7,18pF,|V| max,0.004966575398766353,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,C8,10uF 50V,|V| max,19.84020146904986,50,V,0.3968040293809972,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_+500V_loadoff_typ,C9,10uF,|V| max,4.998970296668762,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_+500V_loadoff_typ,D1,5.0SMDJ28CA,Clamp |V| max,41.80826376667632,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D1,5.0SMDJ28CA,I peak,204.41894914989132,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8546.40134496545,44503.35116544422,W,0.1920395008724989,PASS,"E = 156 mJ, eq. width 12.6 us"
-S1_bus_surge_+500V_loadoff_typ,D10,DSK110,Reverse V max,2.7808753653855263,100,V,0.027808753653855264,PASS,
-S1_bus_surge_+500V_loadoff_typ,D10,DSK110,Forward I peak,0.01997539762630926,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D2,1N4148WS T4,Reverse V max,55.44256958757573,100,V,0.5544256958757573,PASS,
-S1_bus_surge_+500V_loadoff_typ,D2,1N4148WS T4,Forward I peak,0.010798146136500424,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D3,DSK110,Reverse V max,3.3843499440743585,100,V,0.03384349944074359,PASS,
-S1_bus_surge_+500V_loadoff_typ,D3,DSK110,Forward I peak,0.005876317565261681,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D4,SMAJ26CA,Clamp |V| max,30.710183637334865,,V,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D4,SMAJ26CA,I peak,0.0190486556112738,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D5,1N4148WS,Reverse V max,5.323805337465269,100,V,0.05323805337465269,PASS,
-S1_bus_surge_+500V_loadoff_typ,D5,1N4148WS,Forward I peak,1.2548731061924053e-05,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D6,DSK110,Reverse V max,1.0350612416682097,100,V,0.010350612416682097,PASS,
-S1_bus_surge_+500V_loadoff_typ,D6,DSK110,Forward I peak,0.019588524509153,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D7,1N4148WS,Reverse V max,0.319750006191495,100,V,0.00319750006191495,PASS,
-S1_bus_surge_+500V_loadoff_typ,D7,1N4148WS,Forward I peak,1.917194916417299e-05,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D8,1N4148WS,Reverse V max,5.276436234973021,100,V,0.05276436234973021,PASS,
-S1_bus_surge_+500V_loadoff_typ,D8,1N4148WS,Forward I peak,2.2569075178252e-05,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,D9,1N4148WS,Reverse V max,0.27392876035486335,100,V,0.0027392876035486334,PASS,
-S1_bus_surge_+500V_loadoff_typ,D9,1N4148WS,Forward I peak,2.383559334885477e-06,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,F1,04661.25NRHF,I2t in window,4.149869211149507e-11,0.064,A2s,6.484170642421104e-10,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadoff_typ,F1,04661.25NRHF,|I| peak,0.01655867479704055,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,F2,1206T 3A63V,I2t in window,0.45495784479728535,1.5,A2s,0.3033052298648569,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadoff_typ,F2,1206T 3A63V,|I| peak,204.43090931234315,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,LED4,KT-0603R,Forward I peak,3.7476860769822733e-13,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,Q1,AONR62818,Vds max,25.839670485138573,80,V,0.32299588106423216,PASS,
-S1_bus_surge_+500V_loadoff_typ,Q1,AONR62818,Vgs max / min,0.3248185160111623,20,V,0.016240925800558116,PASS,+0.3 / -0.3 V
-S1_bus_surge_+500V_loadoff_typ,Q1,AONR62818,Id peak,4.707619944198773e-15,525.0,A,8.966895131807185e-18,PASS,100 ns average (instantaneous 6.34e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.153 us width (max 3x)
-S1_bus_surge_+500V_loadoff_typ,Q1,AONR62818,Tj rise (Zth est.),4.1918545220907056e-16,90.0,K,4.65761613565634e-18,PASS,"E = 4.24e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_typ,Q2,AONR62818,Vds max,24.136981530970598,80,V,0.30171226913713245,PASS,
-S1_bus_surge_+500V_loadoff_typ,Q2,AONR62818,Vgs max / min,0.27747339517349967,20,V,0.013873669758674984,PASS,+0.0 / -0.3 V
-S1_bus_surge_+500V_loadoff_typ,Q2,AONR62818,Id peak,4.16316075608157e-17,175.0,A,2.3789490034751827e-19,PASS,100 ns average (instantaneous 4.27e-17 A); IDM 175 A (10 us) scaled by equal I2t to 295 us width (max 3x)
-S1_bus_surge_+500V_loadoff_typ,Q2,AONR62818,Tj rise (Zth est.),4.180475328886412e-16,90.0,K,4.644972587651569e-18,PASS,"E = 4.04e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_typ,Q6,HL2310A,Vds max,34.017997676764764,60,V,0.5669666279460794,PASS,
-S1_bus_surge_+500V_loadoff_typ,Q6,HL2310A,Vgs max / min,1.5383571017812052,20,V,0.07691785508906027,PASS,+1.5 / -0.3 V
-S1_bus_surge_+500V_loadoff_typ,Q6,HL2310A,Id peak,0.004106837834657534,30.0,A,0.00013689459448858448,PASS,100 ns average (instantaneous 0.00423 A); IDM 10 A (10 us) scaled by equal I2t to 0.376 us width (max 3x)
-S1_bus_surge_+500V_loadoff_typ,Q6,HL2310A,Tj rise (Zth est.),0.0028581677565374785,90.0,K,3.1757419517083095e-05,PASS,"E = 5.62e-05 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,IN-GND max,41.80826376667632,62,V,0.6743268349463922,PASS,
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,IN-GND below 0 V,35.85760226327641,60,V,0.5976267043879402,PASS,min -35.9 V
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,IN-OUT reverse,59.88086907205759,60,V,0.9980144845342932,PASS,min -59.9 V
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,IN-OUT max,17.78499639477973,62,V,0.28685478056096336,PASS,
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 21.99 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_+500V_loadoff_typ,U2,TPS26600PWPR,Current peak,14.516949545637482,,A,,INFO,
-S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN max,19.84020146904986,50,V,0.3968040293809972,PASS,
-S1_bus_surge_+500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 19.39 V
-S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.998970296668762,6.0,V,0.8331617161114604,PASS,
-S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.871583343502379e-05,0.003,A,0.03290527781167459,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.808469957638913e-05,0.0003,A,0.3269489985879638,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09809 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadoff_typ,U9,0603L005/48AR,|V| max,0.03525806658005948,48,V,0.0007345430537512391,PASS,Vmax applies in the tripped state
-S1_bus_surge_+500V_loadoff_typ,U9,0603L005/48AR,|I| peak,0.005876344430009913,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_+500V_loadoff_pes,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C15,100nF 50V,|V| max,4.998976507460697,50,V,0.09997953014921394,PASS,
-S1_bus_surge_+500V_loadoff_pes,C16,100nF 50V,|V| max,0.004998313968265392,50,V,9.996627936530785e-05,PASS,
-S1_bus_surge_+500V_loadoff_pes,C18,100nF 50V,|V| max,4.998976507460697,50,V,0.09997953014921394,PASS,
-S1_bus_surge_+500V_loadoff_pes,C19,1uF 50V,|V| max,41.84966718653859,50,V,0.8369933437307718,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadoff_pes,C2,LKMD0901H101MF,|V| max,27.849103292139485,50,V,0.5569820658427898,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_+500V_loadoff_pes,C20,330pF,|V| max,34.06150625415466,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C21,220pF,|V| max,5.629412973929478,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C22,330pF,|V| max,27.582173689247327,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C23,2.2uF,|V| max,0.1737005697584295,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C24,1uF 50V,|V| max,27.849103292139485,50,V,0.5569820658427898,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_+500V_loadoff_pes,C26,330pF,|V| max,26.11845860299931,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C6,18pF,|V| max,0.004966763073131971,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C7,18pF,|V| max,0.004966763073131971,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,C8,10uF 50V,|V| max,19.881993790456985,50,V,0.3976398758091397,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_+500V_loadoff_pes,C9,10uF,|V| max,4.998976507460697,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_+500V_loadoff_pes,D1,5.0SMDJ28CA,Clamp |V| max,41.84966718653859,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D1,5.0SMDJ28CA,I peak,205.56140895505214,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8602.676551164885,44018.61636454926,W,0.19543268874968814,PASS,"E = 161 mJ, eq. width 12.9 us"
-S1_bus_surge_+500V_loadoff_pes,D10,DSK110,Reverse V max,2.870125293920786,100,V,0.02870125293920786,PASS,
-S1_bus_surge_+500V_loadoff_pes,D10,DSK110,Forward I peak,0.01670644440885134,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D2,1N4148WS T4,Reverse V max,55.353722624335546,100,V,0.5535372262433554,PASS,
-S1_bus_surge_+500V_loadoff_pes,D2,1N4148WS T4,Forward I peak,0.010804497574214873,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D3,DSK110,Reverse V max,1.9629800167232858,100,V,0.01962980016723286,PASS,
-S1_bus_surge_+500V_loadoff_pes,D3,DSK110,Forward I peak,0.004162294823996265,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D4,SMAJ26CA,Clamp |V| max,32.21508758744869,,V,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D4,SMAJ26CA,I peak,0.01898710145370473,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D5,1N4148WS,Reverse V max,5.329974390516668,100,V,0.05329974390516668,PASS,
-S1_bus_surge_+500V_loadoff_pes,D5,1N4148WS,Forward I peak,9.358793848545226e-06,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D6,DSK110,Reverse V max,1.056893941607946,100,V,0.010568939416079458,PASS,
-S1_bus_surge_+500V_loadoff_pes,D6,DSK110,Forward I peak,0.019810901849483725,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D7,1N4148WS,Reverse V max,0.3236298675947155,100,V,0.0032362986759471553,PASS,
-S1_bus_surge_+500V_loadoff_pes,D7,1N4148WS,Forward I peak,1.8005175942614517e-05,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D8,1N4148WS,Reverse V max,5.28099546070316,100,V,0.0528099546070316,PASS,
-S1_bus_surge_+500V_loadoff_pes,D8,1N4148WS,Forward I peak,5.735227082002621e-07,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,D9,1N4148WS,Reverse V max,0.2778875393336931,100,V,0.002778875393336931,PASS,
-S1_bus_surge_+500V_loadoff_pes,D9,1N4148WS,Forward I peak,1.0474314127018474e-06,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,F1,04661.25NRHF,I2t in window,3.839274479014171e-11,0.064,A2s,5.998866373459642e-10,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadoff_pes,F1,04661.25NRHF,|I| peak,0.015639065300576068,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,F2,1206T 3A63V,I2t in window,0.46112503044900066,1.5,A2s,0.30741668696600044,PASS,limit = nominal melting I2t
-S1_bus_surge_+500V_loadoff_pes,F2,1206T 3A63V,|I| peak,205.57555867992988,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,LED4,KT-0603R,Forward I peak,3.398945912894093e-13,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,Q1,AONR62818,Vds max,27.853087765826047,80,V,0.34816359707282557,PASS,
-S1_bus_surge_+500V_loadoff_pes,Q1,AONR62818,Vgs max / min,0.330990956130632,20,V,0.0165495478065316,PASS,+0.3 / -0.3 V
-S1_bus_surge_+500V_loadoff_pes,Q1,AONR62818,Id peak,4.760639796423147e-15,525.0,A,9.06788532652028e-18,PASS,100 ns average (instantaneous 6.41e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.149 us width (max 3x)
-S1_bus_surge_+500V_loadoff_pes,Q1,AONR62818,Tj rise (Zth est.),4.569842014953979e-16,90.0,K,5.0776022388377545e-18,PASS,"E = 4.61e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_pes,Q2,AONR62818,Vds max,26.139175063090754,80,V,0.3267396882886344,PASS,
-S1_bus_surge_+500V_loadoff_pes,Q2,AONR62818,Vgs max / min,0.2820120263171236,20,V,0.014100601315856179,PASS,+0.0 / -0.3 V
-S1_bus_surge_+500V_loadoff_pes,Q2,AONR62818,Id peak,4.205027091149289e-17,175.0,A,2.4028726235138793e-19,PASS,100 ns average (instantaneous 4.32e-17 A); IDM 175 A (10 us) scaled by equal I2t to 292 us width (max 3x)
-S1_bus_surge_+500V_loadoff_pes,Q2,AONR62818,Tj rise (Zth est.),4.554013250908857e-16,90.0,K,5.060014723232063e-18,PASS,"E = 4.4e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_pes,Q6,HL2310A,Vds max,34.061678512058414,60,V,0.5676946418676402,PASS,
-S1_bus_surge_+500V_loadoff_pes,Q6,HL2310A,Vgs max / min,1.5099276343199146,20,V,0.07549638171599574,PASS,+1.5 / -0.3 V
-S1_bus_surge_+500V_loadoff_pes,Q6,HL2310A,Id peak,0.0024555558725901892,30.0,A,8.185186241967297e-05,PASS,100 ns average (instantaneous 0.00254 A); IDM 10 A (10 us) scaled by equal I2t to 0.219 us width (max 3x)
-S1_bus_surge_+500V_loadoff_pes,Q6,HL2310A,Tj rise (Zth est.),0.0010369049416402857,90.0,K,1.1521166018225396e-05,PASS,"E = 2.06e-05 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,IN-GND max,41.84966718653859,62,V,0.674994632040945,PASS,
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,IN-GND below 0 V,35.787975172136065,60,V,0.5964662528689344,PASS,min -35.8 V
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,IN-OUT reverse,61.81079949015995,60,V,1.030179991502666,MARGINAL,"min -61.8 V; beyond the -60 V rating for 20.5 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,IN-OUT max,15.82684242679488,62,V,0.2552716520450787,PASS,
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 23.96 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_+500V_loadoff_pes,U2,TPS26600PWPR,Current peak,14.666687317241907,,A,,INFO,
-S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN max,19.881993790456985,50,V,0.3976398758091397,PASS,
-S1_bus_surge_+500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 19.43 V
-S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.998976507460697,6.0,V,0.8331627512434495,PASS,
-S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00011116084974059579,0.003,A,0.037053616580198595,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00011019813054936185,0.0003,A,0.3673271018312062,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1102 mA to VDD pin 3 (RX)
-S1_bus_surge_+500V_loadoff_pes,U9,0603L005/48AR,|V| max,0.024971555429370795,48,V,0.0005202407381118915,PASS,Vmax applies in the tripped state
-S1_bus_surge_+500V_loadoff_pes,U9,0603L005/48AR,|I| peak,0.004161925904895132,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_-500V_loadon_typ,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C15,100nF 50V,|V| max,4.998970088666204,50,V,0.09997940177332408,PASS,
-S1_bus_surge_-500V_loadon_typ,C16,100nF 50V,|V| max,0.004998313948663346,50,V,9.996627897326692e-05,PASS,
-S1_bus_surge_-500V_loadon_typ,C18,100nF 50V,|V| max,4.998970088666204,50,V,0.09997940177332408,PASS,
-S1_bus_surge_-500V_loadon_typ,C19,1uF 50V,|V| max,40.833456321921474,50,V,0.8166691264384295,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadon_typ,C2,LKMD0901H101MF,|V| max,28.45730171831023,50,V,0.5691460343662046,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_-500V_loadon_typ,C20,330pF,|V| max,34.02570528310574,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C21,220pF,|V| max,5.626781946687048,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C22,330pF,|V| max,4.963825811373466,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C23,2.2uF,|V| max,0.17370059722557293,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C24,1uF 50V,|V| max,28.45730171831023,50,V,0.5691460343662046,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadon_typ,C26,330pF,|V| max,23.81002493330626,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C6,18pF,|V| max,0.004966483547632577,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C7,18pF,|V| max,0.004966483547632577,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,C8,10uF 50V,|V| max,23.80497552828466,50,V,0.4760995105656932,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_-500V_loadon_typ,C9,10uF,|V| max,4.998970088666204,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_-500V_loadon_typ,D1,5.0SMDJ28CA,Clamp |V| max,40.833456321921474,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,D1,5.0SMDJ28CA,I peak,177.52072849303192,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7248.7849131559,42239.29345361123,W,0.17161236186672454,PASS,"E = 147 mJ, eq. width 14.0 us"
-S1_bus_surge_-500V_loadon_typ,D10,DSK110,Reverse V max,9.95570750601128,100,V,0.0995570750601128,PASS,
-S1_bus_surge_-500V_loadon_typ,D10,DSK110,Forward I peak,0.0033720612060288246,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D2,1N4148WS T4,Reverse V max,64.21397649224762,100,V,0.6421397649224763,PASS,
-S1_bus_surge_-500V_loadon_typ,D2,1N4148WS T4,Forward I peak,0.005772999863776678,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D3,DSK110,Reverse V max,4.972257555299787,100,V,0.049722575552997875,PASS,
-S1_bus_surge_-500V_loadon_typ,D3,DSK110,Forward I peak,0.013907624179329264,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D4,SMAJ26CA,Clamp |V| max,30.691954241820778,,V,,INFO,
-S1_bus_surge_-500V_loadon_typ,D4,SMAJ26CA,I peak,0.015200921108636738,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D5,1N4148WS,Reverse V max,0.009123875852737662,100,V,9.123875852737662e-05,PASS,
-S1_bus_surge_-500V_loadon_typ,D5,1N4148WS,Forward I peak,2.38348452521786e-07,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D6,DSK110,Reverse V max,28.413780672895708,100,V,0.28413780672895705,PASS,
-S1_bus_surge_-500V_loadon_typ,D6,DSK110,Forward I peak,0.0005662936348354488,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D7,1N4148WS,Reverse V max,0.007952609409104028,100,V,7.952609409104028e-05,PASS,
-S1_bus_surge_-500V_loadon_typ,D7,1N4148WS,Forward I peak,2.3105506796753445e-07,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D8,1N4148WS,Reverse V max,5.779196598615856,100,V,0.057791965986158565,PASS,
-S1_bus_surge_-500V_loadon_typ,D8,1N4148WS,Forward I peak,1.8619376331321966e-06,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,D9,1N4148WS,Reverse V max,0.7648253062456573,100,V,0.007648253062456573,PASS,
-S1_bus_surge_-500V_loadon_typ,D9,1N4148WS,Forward I peak,2.8282263509120694e-06,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,F1,04661.25NRHF,I2t in window,0.0002561781413127934,0.064,A2s,0.004002783458012397,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadon_typ,F1,04661.25NRHF,|I| peak,0.796105118572006,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,F2,1206T 3A63V,I2t in window,0.34324875106428226,1.5,A2s,0.22883250070952152,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadon_typ,F2,1206T 3A63V,|I| peak,177.52711545834399,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,LED4,KT-0603R,Forward I peak,2.7640276731426003e-14,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,Q1,AONR62818,Vds max,0.005355457578243364,80,V,6.694321972804205e-05,PASS,
-S1_bus_surge_-500V_loadon_typ,Q1,AONR62818,Vgs max / min,4.967859649977976,20,V,0.2483929824988988,PASS,+5.0 / +5.0 V
-S1_bus_surge_-500V_loadon_typ,Q1,AONR62818,Id peak,0.7904615424544438,175.0,A,0.004516923099739679,PASS,100 ns average (instantaneous 0.796 A); IDM 175 A (10 us) scaled by equal I2t to 410 us width (max 3x)
-S1_bus_surge_-500V_loadon_typ,Q1,AONR62818,Tj rise (Zth est.),0.0016698844750353506,90.0,K,1.855427194483723e-05,PASS,"E = 0.00172 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_typ,Q2,AONR62818,Vds max,23.77328974107832,80,V,0.297166121763479,PASS,
-S1_bus_surge_-500V_loadon_typ,Q2,AONR62818,Vgs max / min,0.8085535846880814,20,V,0.04042767923440407,PASS,-0.0 / -0.8 V
-S1_bus_surge_-500V_loadon_typ,Q2,AONR62818,Id peak,1.5818603523346046e-17,175.0,A,9.039202013340598e-20,PASS,100 ns average (instantaneous 1.58e-17 A); IDM 175 A (10 us) scaled by equal I2t to 509 us width (max 3x)
-S1_bus_surge_-500V_loadon_typ,Q2,AONR62818,Tj rise (Zth est.),1.7191568518665818e-16,90.0,K,1.9101742798517577e-18,PASS,"E = 1.67e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_typ,Q6,HL2310A,Vds max,34.0257058645647,60,V,0.567095097742745,PASS,
-S1_bus_surge_-500V_loadon_typ,Q6,HL2310A,Vgs max / min,1.5989633324633592,20,V,0.07994816662316796,PASS,+1.6 / -0.2 V
-S1_bus_surge_-500V_loadon_typ,Q6,HL2310A,Id peak,0.012194121808455548,22.85862442295112,A,0.0005334582511540845,PASS,100 ns average (instantaneous 0.0122 A); IDM 10 A (10 us) scaled by equal I2t to 1.91 us width (max 3x)
-S1_bus_surge_-500V_loadon_typ,Q6,HL2310A,Tj rise (Zth est.),0.05771021360647165,90.0,K,0.0006412245956274627,PASS,"E = 0.000668 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,IN-GND max,35.59036753299414,62,V,0.5740381860160345,PASS,
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,IN-GND below 0 V,40.833456321921474,60,V,0.6805576053653579,PASS,min -40.8 V
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,IN-OUT reverse,64.07564705647683,60,V,1.0679274509412804,MARGINAL,"min -64.1 V; beyond the -60 V rating for 15.3 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,IN-OUT max,14.252149789539896,62,V,0.22987338370225638,PASS,
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 17.90 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_-500V_loadon_typ,U2,TPS26600PWPR,Current peak,61.648672591475616,,A,,INFO,
-S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN max,23.80497552828466,50,V,0.4760995105656932,PASS,
-S1_bus_surge_-500V_loadon_typ,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 23.37 V
-S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,VDD max,4.998970088666204,6.0,V,0.8331616814443673,PASS,
-S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00010178614522125239,0.003,A,0.033928715073750795,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1017 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadon_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),5.280592048473395e-05,0.0003,A,0.17601973494911316,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.0528 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadon_typ,U9,0603L005/48AR,|V| max,0.08344548052298251,48,V,0.001738447510895469,PASS,Vmax applies in the tripped state
-S1_bus_surge_-500V_loadon_typ,U9,0603L005/48AR,|I| peak,0.013907580087163751,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_-500V_loadon_pes,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C15,100nF 50V,|V| max,4.998976159142888,50,V,0.09997952318285776,PASS,
-S1_bus_surge_-500V_loadon_pes,C16,100nF 50V,|V| max,0.004998313998360048,50,V,9.996627996720096e-05,PASS,
-S1_bus_surge_-500V_loadon_pes,C18,100nF 50V,|V| max,4.998976159142888,50,V,0.09997952318285776,PASS,
-S1_bus_surge_-500V_loadon_pes,C19,1uF 50V,|V| max,40.794599314498036,50,V,0.8158919862899607,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadon_pes,C2,LKMD0901H101MF,|V| max,33.3753726593995,50,V,0.6675074531879901,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_-500V_loadon_pes,C20,330pF,|V| max,34.0587796103818,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C21,220pF,|V| max,5.630008160206193,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C22,330pF,|V| max,4.960974570547641,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C23,2.2uF,|V| max,0.17370061849211957,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C24,1uF 50V,|V| max,33.3753726593995,50,V,0.6675074531879901,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadon_pes,C26,330pF,|V| max,25.794197033789928,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C6,18pF,|V| max,0.004966740981312243,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C7,18pF,|V| max,0.004966740981312243,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,C8,10uF 50V,|V| max,25.68852861760156,50,V,0.5137705723520312,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_-500V_loadon_pes,C9,10uF,|V| max,4.998976159142888,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_-500V_loadon_pes,D1,5.0SMDJ28CA,Clamp |V| max,40.794599314498036,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,D1,5.0SMDJ28CA,I peak,176.4485327836488,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7198.1471945400235,41202.799885897475,W,0.17470043818560352,PASS,"E = 154 mJ, eq. width 14.7 us"
-S1_bus_surge_-500V_loadon_pes,D10,DSK110,Reverse V max,12.899580436017974,100,V,0.12899580436017974,PASS,
-S1_bus_surge_-500V_loadon_pes,D10,DSK110,Forward I peak,0.0033061975012132192,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D2,1N4148WS T4,Reverse V max,66.16180266258993,100,V,0.6616180266258993,PASS,
-S1_bus_surge_-500V_loadon_pes,D2,1N4148WS T4,Forward I peak,0.004782271696273063,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D3,DSK110,Reverse V max,1.9633066113261677,100,V,0.019633066113261675,PASS,
-S1_bus_surge_-500V_loadon_pes,D3,DSK110,Forward I peak,0.012280441276762475,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D4,SMAJ26CA,Clamp |V| max,32.18472929164669,,V,,INFO,
-S1_bus_surge_-500V_loadon_pes,D4,SMAJ26CA,I peak,0.013245843375673319,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D5,1N4148WS,Reverse V max,0.009327802184134093,100,V,9.327802184134093e-05,PASS,
-S1_bus_surge_-500V_loadon_pes,D5,1N4148WS,Forward I peak,3.8047799485239795e-07,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D6,DSK110,Reverse V max,33.329552626981155,100,V,0.33329552626981157,PASS,
-S1_bus_surge_-500V_loadon_pes,D6,DSK110,Forward I peak,0.0008521086132572745,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D7,1N4148WS,Reverse V max,0.008153113557703762,100,V,8.153113557703762e-05,PASS,
-S1_bus_surge_-500V_loadon_pes,D7,1N4148WS,Forward I peak,3.741779628593446e-07,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D8,1N4148WS,Reverse V max,5.790701457561799,100,V,0.057907014575618,PASS,
-S1_bus_surge_-500V_loadon_pes,D8,1N4148WS,Forward I peak,3.560776068669932e-06,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,D9,1N4148WS,Reverse V max,0.7761847399737187,100,V,0.0077618473997371875,PASS,
-S1_bus_surge_-500V_loadon_pes,D9,1N4148WS,Forward I peak,5.011333345573318e-06,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,F1,04661.25NRHF,I2t in window,0.00030123308660975987,0.064,A2s,0.004706766978277498,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadon_pes,F1,04661.25NRHF,|I| peak,0.8964194373289684,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,F2,1206T 3A63V,I2t in window,0.33982142977003044,1.5,A2s,0.22654761984668695,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadon_pes,F2,1206T 3A63V,|I| peak,176.44856134612078,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,LED4,KT-0603R,Forward I peak,2.4306984133694776e-14,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,Q1,AONR62818,Vds max,0.006033376173439957,80,V,7.541720216799946e-05,PASS,
-S1_bus_surge_-500V_loadon_pes,Q1,AONR62818,Vgs max / min,4.965350515752739,20,V,0.24826752578763694,PASS,+5.0 / +5.0 V
-S1_bus_surge_-500V_loadon_pes,Q1,AONR62818,Id peak,0.8872844455894501,175.0,A,0.005070196831939715,PASS,100 ns average (instantaneous 0.896 A); IDM 175 A (10 us) scaled by equal I2t to 383 us width (max 3x)
-S1_bus_surge_-500V_loadon_pes,Q1,AONR62818,Tj rise (Zth est.),0.001964362748550282,90.0,K,2.18262527616698e-05,PASS,"E = 0.00203 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_pes,Q2,AONR62818,Vds max,25.754400124046185,80,V,0.3219300015505773,PASS,
-S1_bus_surge_-500V_loadon_pes,Q2,AONR62818,Vgs max / min,0.8228796820486132,20,V,0.041143984102430656,PASS,-0.0 / -0.8 V
-S1_bus_surge_-500V_loadon_pes,Q2,AONR62818,Id peak,1.4983295529187984e-17,175.0,A,8.561883159535991e-20,PASS,100 ns average (instantaneous 1.5e-17 A); IDM 175 A (10 us) scaled by equal I2t to 503 us width (max 3x)
-S1_bus_surge_-500V_loadon_pes,Q2,AONR62818,Tj rise (Zth est.),1.7649687080839207e-16,90.0,K,1.9610763423154675e-18,PASS,"E = 1.73e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_pes,Q6,HL2310A,Vds max,34.05878012816796,60,V,0.567646335469466,PASS,
-S1_bus_surge_-500V_loadon_pes,Q6,HL2310A,Vgs max / min,1.590049327793679,20,V,0.07950246638968395,PASS,+1.6 / -0.2 V
-S1_bus_surge_-500V_loadon_pes,Q6,HL2310A,Id peak,0.010589679040135878,22.461562586678106,A,0.00047145780705464316,PASS,100 ns average (instantaneous 0.0106 A); IDM 10 A (10 us) scaled by equal I2t to 1.98 us width (max 3x)
-S1_bus_surge_-500V_loadon_pes,Q6,HL2310A,Tj rise (Zth est.),0.05591453396868153,90.0,K,0.000621272599652017,PASS,"E = 0.000626 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,IN-GND max,35.584826792484584,62,V,0.5739488192336223,PASS,
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,IN-GND below 0 V,40.794599314498036,60,V,0.6799099885749673,PASS,min -40.8 V
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,IN-OUT reverse,65.99387179506489,60,V,1.0998978632510814,MARGINAL,"min -66.0 V; beyond the -60 V rating for 18.4 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,IN-OUT max,13.039665460958368,62,V,0.21031718485416723,PASS,
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 19.74 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_-500V_loadon_pes,U2,TPS26600PWPR,Current peak,63.190024548371696,,A,,INFO,
-S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN max,25.68852861760156,50,V,0.5137705723520312,PASS,
-S1_bus_surge_-500V_loadon_pes,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 25.36 V
-S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,VDD max,4.998976159142888,6.0,V,0.8331626931904813,PASS,
-S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00011360952494847201,0.003,A,0.03786984164949067,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1136 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadon_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00010952084765842847,0.0003,A,0.3650694921947616,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1095 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadon_pes,U9,0603L005/48AR,|V| max,0.07368234588578204,48,V,0.0015350488726204592,PASS,Vmax applies in the tripped state
-S1_bus_surge_-500V_loadon_pes,U9,0603L005/48AR,|I| peak,0.012280390980963674,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_-500V_loadoff_typ,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C15,100nF 50V,|V| max,4.998970082052649,50,V,0.09997940164105298,PASS,
-S1_bus_surge_-500V_loadoff_typ,C16,100nF 50V,|V| max,0.004998313915136463,50,V,9.996627830272926e-05,PASS,
-S1_bus_surge_-500V_loadoff_typ,C18,100nF 50V,|V| max,4.998970082052649,50,V,0.09997940164105298,PASS,
-S1_bus_surge_-500V_loadoff_typ,C19,1uF 50V,|V| max,40.855149086576795,50,V,0.8171029817315358,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadoff_typ,C2,LKMD0901H101MF,|V| max,31.984031892066643,50,V,0.6396806378413329,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_-500V_loadoff_typ,C20,330pF,|V| max,33.99849788810115,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C21,220pF,|V| max,5.626602364290077,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C22,330pF,|V| max,30.87514606257849,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C23,2.2uF,|V| max,0.17370058668621724,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C24,1uF 50V,|V| max,31.984031892066643,50,V,0.6396806378413329,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadoff_typ,C26,330pF,|V| max,23.997456720285452,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C6,18pF,|V| max,0.004966407942294942,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C7,18pF,|V| max,0.004966407942294942,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,C8,10uF 50V,|V| max,20.12276327087887,50,V,0.4024552654175774,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_-500V_loadoff_typ,C9,10uF,|V| max,4.998970082052649,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_-500V_loadoff_typ,D1,5.0SMDJ28CA,Clamp |V| max,40.855149086576795,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D1,5.0SMDJ28CA,I peak,178.11930493343124,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7277.090758252767,43808.52735814462,W,0.16611128465380504,PASS,"E = 137 mJ, eq. width 13.0 us"
-S1_bus_surge_-500V_loadoff_typ,D10,DSK110,Reverse V max,13.147427785805693,100,V,0.13147427785805693,PASS,
-S1_bus_surge_-500V_loadoff_typ,D10,DSK110,Forward I peak,0.0033707651084298653,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D2,1N4148WS T4,Reverse V max,60.346264778035525,100,V,0.6034626477803553,PASS,
-S1_bus_surge_-500V_loadoff_typ,D2,1N4148WS T4,Forward I peak,0.007695823660207664,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D3,DSK110,Reverse V max,6.8143755341853804,100,V,0.06814375534185381,PASS,
-S1_bus_surge_-500V_loadoff_typ,D3,DSK110,Forward I peak,0.013854880970154587,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D4,SMAJ26CA,Clamp |V| max,30.69230480789445,,V,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D4,SMAJ26CA,I peak,0.015269569050113225,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D5,1N4148WS,Reverse V max,5.787947534458326,100,V,0.057879475344583264,PASS,
-S1_bus_surge_-500V_loadoff_typ,D5,1N4148WS,Forward I peak,5.193498739224664e-05,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D6,DSK110,Reverse V max,5.981345430640459,100,V,0.05981345430640459,PASS,
-S1_bus_surge_-500V_loadoff_typ,D6,DSK110,Forward I peak,0.08260349545554674,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D7,1N4148WS,Reverse V max,0.773531476661024,100,V,0.00773531476661024,PASS,
-S1_bus_surge_-500V_loadoff_typ,D7,1N4148WS,Forward I peak,0.0007359700832974377,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D8,1N4148WS,Reverse V max,5.771851622380023,100,V,0.057718516223800226,PASS,
-S1_bus_surge_-500V_loadoff_typ,D8,1N4148WS,Forward I peak,4.014921807946854e-06,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,D9,1N4148WS,Reverse V max,0.7577047113391484,100,V,0.007577047113391484,PASS,
-S1_bus_surge_-500V_loadoff_typ,D9,1N4148WS,Forward I peak,5.465594304265046e-06,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,F1,04661.25NRHF,I2t in window,8.89738997471073e-10,0.064,A2s,1.3902171835485515e-08,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadoff_typ,F1,04661.25NRHF,|I| peak,0.08141813880455753,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,F2,1206T 3A63V,I2t in window,0.3438403670642237,1.5,A2s,0.22922691137614915,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadoff_typ,F2,1206T 3A63V,|I| peak,178.11828821295907,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,LED4,KT-0603R,Forward I peak,1.2144849924807375e-12,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,Q1,AONR62818,Vds max,32.200106774964176,80,V,0.4025013346870522,PASS,
-S1_bus_surge_-500V_loadoff_typ,Q1,AONR62818,Vgs max / min,1.3410740875112148,20,V,0.06705370437556074,PASS,+1.3 / -0.8 V
-S1_bus_surge_-500V_loadoff_typ,Q1,AONR62818,Id peak,2.312627955518841e-06,525.0,A,4.405005629559698e-09,PASS,100 ns average (instantaneous 1.04e-05 A); IDM 175 A (10 us) scaled by equal I2t to 0.292 us width (max 3x)
-S1_bus_surge_-500V_loadoff_typ,Q1,AONR62818,Tj rise (Zth est.),1.1897486494652352e-06,90.0,K,1.3219429438502613e-08,PASS,"E = 7.41e-09 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_typ,Q2,AONR62818,Vds max,23.99744354720334,80,V,0.29996804434004176,PASS,
-S1_bus_surge_-500V_loadoff_typ,Q2,AONR62818,Vgs max / min,0.7727482531482144,20,V,0.03863741265741072,PASS,+0.0 / -0.8 V
-S1_bus_surge_-500V_loadoff_typ,Q2,AONR62818,Id peak,3.0005567932646033e-17,175.0,A,1.7146038818654877e-19,PASS,100 ns average (instantaneous 3e-17 A); IDM 175 A (10 us) scaled by equal I2t to 566 us width (max 3x)
-S1_bus_surge_-500V_loadoff_typ,Q2,AONR62818,Tj rise (Zth est.),3.649525833005469e-16,90.0,K,4.05502870333941e-18,PASS,"E = 3.44e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_typ,Q6,HL2310A,Vds max,33.99849868525941,60,V,0.5666416447543235,PASS,
-S1_bus_surge_-500V_loadoff_typ,Q6,HL2310A,Vgs max / min,1.5987249779054697,20,V,0.07993624889527348,PASS,+1.6 / -0.2 V
-S1_bus_surge_-500V_loadoff_typ,Q6,HL2310A,Id peak,0.012145119276916751,23.078737436357923,A,0.0005262471272706408,PASS,100 ns average (instantaneous 0.0122 A); IDM 10 A (10 us) scaled by equal I2t to 1.88 us width (max 3x)
-S1_bus_surge_-500V_loadoff_typ,Q6,HL2310A,Tj rise (Zth est.),0.04809666359941172,90.0,K,0.0005344073733267969,PASS,"E = 0.000652 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,IN-GND max,35.5641218715011,62,V,0.5736148688951791,PASS,
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,IN-GND below 0 V,40.855149086576795,60,V,0.6809191514429466,PASS,min -40.9 V
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,IN-OUT reverse,64.40093858629258,60,V,1.0733489764382098,MARGINAL,"min -64.4 V; beyond the -60 V rating for 15.7 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,IN-OUT max,12.018332450610014,62,V,0.19384407178403248,PASS,
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 18.09 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_-500V_loadoff_typ,U2,TPS26600PWPR,Current peak,62.214872155984764,,A,,INFO,
-S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN max,20.12276327087887,50,V,0.4024552654175774,PASS,
-S1_bus_surge_-500V_loadoff_typ,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 19.48 V
-S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,VDD max,4.998970082052649,6.0,V,0.8331616803421081,PASS,
-S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00010115449317743438,0.003,A,0.03371816439247813,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1011 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadoff_typ,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.19918674826517e-05,0.0003,A,0.13997289160883902,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04199 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadoff_typ,U9,0603L005/48AR,|V| max,0.08312896386795643,48,V,0.0017318534139157589,PASS,Vmax applies in the tripped state
-S1_bus_surge_-500V_loadoff_typ,U9,0603L005/48AR,|I| peak,0.013854827311326071,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
-S1_bus_surge_-500V_loadoff_pes,C10,47nF,|V| max,0.0,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C15,100nF 50V,|V| max,4.998976148614928,50,V,0.09997952297229856,PASS,
-S1_bus_surge_-500V_loadoff_pes,C16,100nF 50V,|V| max,0.004998313964849854,50,V,9.99662792969971e-05,PASS,
-S1_bus_surge_-500V_loadoff_pes,C18,100nF 50V,|V| max,4.998976148614928,50,V,0.09997952297229856,PASS,
-S1_bus_surge_-500V_loadoff_pes,C19,1uF 50V,|V| max,40.816155967109204,50,V,0.816323119342184,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadoff_pes,C2,LKMD0901H101MF,|V| max,33.978207836478376,50,V,0.6795641567295675,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
-S1_bus_surge_-500V_loadoff_pes,C20,330pF,|V| max,34.02837684160307,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C21,220pF,|V| max,5.630976876980485,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C22,330pF,|V| max,32.85631870843187,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C23,2.2uF,|V| max,0.17370061484834468,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C24,1uF 50V,|V| max,33.978207836478376,50,V,0.6795641567295675,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
-S1_bus_surge_-500V_loadoff_pes,C26,330pF,|V| max,25.99649161515335,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C6,18pF,|V| max,0.0049666470416227446,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C7,18pF,|V| max,0.0049666470416227446,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,C8,10uF 50V,|V| max,20.236046004737755,50,V,0.4047209200947551,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-S1_bus_surge_-500V_loadoff_pes,C9,10uF,|V| max,4.998976148614928,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
-S1_bus_surge_-500V_loadoff_pes,D1,5.0SMDJ28CA,Clamp |V| max,40.816155967109204,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D1,5.0SMDJ28CA,I peak,177.04335343430998,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7226.229126714835,43033.941449159895,W,0.16791929540667033,PASS,"E = 141 mJ, eq. width 13.5 us"
-S1_bus_surge_-500V_loadoff_pes,D10,DSK110,Reverse V max,13.152324030985334,100,V,0.13152324030985332,PASS,
-S1_bus_surge_-500V_loadoff_pes,D10,DSK110,Forward I peak,0.003315279660251245,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D2,1N4148WS T4,Reverse V max,60.33605082234725,100,V,0.6033605082234724,PASS,
-S1_bus_surge_-500V_loadoff_pes,D2,1N4148WS T4,Forward I peak,0.007677152795823837,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D3,DSK110,Reverse V max,4.577134263318932,100,V,0.04577134263318932,PASS,
-S1_bus_surge_-500V_loadoff_pes,D3,DSK110,Forward I peak,0.012049445821182002,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D4,SMAJ26CA,Clamp |V| max,32.185674649465625,,V,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D4,SMAJ26CA,I peak,0.013529093707722175,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D5,1N4148WS,Reverse V max,5.78387173899482,100,V,0.057838717389948203,PASS,
-S1_bus_surge_-500V_loadoff_pes,D5,1N4148WS,Forward I peak,5.046942405659856e-05,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D6,DSK110,Reverse V max,5.864534346141973,100,V,0.058645343461419724,PASS,
-S1_bus_surge_-500V_loadoff_pes,D6,DSK110,Forward I peak,0.09197387198945656,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D7,1N4148WS,Reverse V max,0.7695356214355313,100,V,0.007695356214355313,PASS,
-S1_bus_surge_-500V_loadoff_pes,D7,1N4148WS,Forward I peak,0.000749971994458893,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D8,1N4148WS,Reverse V max,5.76791525143905,100,V,0.05767915251439051,PASS,
-S1_bus_surge_-500V_loadoff_pes,D8,1N4148WS,Forward I peak,4.013244729948577e-06,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,D9,1N4148WS,Reverse V max,0.7538441228690457,100,V,0.007538441228690457,PASS,
-S1_bus_surge_-500V_loadoff_pes,D9,1N4148WS,Forward I peak,5.492345515673098e-06,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,F1,04661.25NRHF,I2t in window,8.625824619081816e-10,0.064,A2s,1.3477850967315338e-08,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadoff_pes,F1,04661.25NRHF,|I| peak,0.0788740229017262,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,F2,1206T 3A63V,I2t in window,0.34010997620647254,1.5,A2s,0.22673998413764837,PASS,limit = nominal melting I2t
-S1_bus_surge_-500V_loadoff_pes,F2,1206T 3A63V,|I| peak,177.04422419056002,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,LED4,KT-0603R,Forward I peak,1.1314283568064757e-12,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,Q1,AONR62818,Vds max,34.22504907517587,80,V,0.42781311343969836,PASS,
-S1_bus_surge_-500V_loadoff_pes,Q1,AONR62818,Vgs max / min,1.3687303667439923,20,V,0.06843651833719962,PASS,+1.4 / -0.8 V
-S1_bus_surge_-500V_loadoff_pes,Q1,AONR62818,Id peak,2.3586339389305303e-06,525.0,A,4.492636074153391e-09,PASS,100 ns average (instantaneous 9.12e-06 A); IDM 175 A (10 us) scaled by equal I2t to 0.314 us width (max 3x)
-S1_bus_surge_-500V_loadoff_pes,Q1,AONR62818,Tj rise (Zth est.),2.979185880468993e-08,90.0,K,3.3102065338544367e-10,PASS,"E = 8.08e-09 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_pes,Q2,AONR62818,Vds max,25.996470895560073,80,V,0.3249558861945009,PASS,
-S1_bus_surge_-500V_loadoff_pes,Q2,AONR62818,Vgs max / min,0.7688080516772451,20,V,0.038440402583862256,PASS,+0.0 / -0.8 V
-S1_bus_surge_-500V_loadoff_pes,Q2,AONR62818,Id peak,3.0136734659600175e-17,175.0,A,1.7220991234057243e-19,PASS,100 ns average (instantaneous 3.01e-17 A); IDM 175 A (10 us) scaled by equal I2t to 566 us width (max 3x)
-S1_bus_surge_-500V_loadoff_pes,Q2,AONR62818,Tj rise (Zth est.),4.0266449302686324e-16,90.0,K,4.4740499225207024e-18,PASS,"E = 3.79e-16 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_pes,Q6,HL2310A,Vds max,34.028377382765896,60,V,0.5671396230460982,PASS,
-S1_bus_surge_-500V_loadoff_pes,Q6,HL2310A,Vgs max / min,1.5887392459180054,20,V,0.07943696229590028,PASS,+1.6 / -0.3 V
-S1_bus_surge_-500V_loadoff_pes,Q6,HL2310A,Id peak,0.010337998889059858,22.81041523695542,A,0.00045321397184875197,PASS,100 ns average (instantaneous 0.0104 A); IDM 10 A (10 us) scaled by equal I2t to 1.92 us width (max 3x)
-S1_bus_surge_-500V_loadoff_pes,Q6,HL2310A,Tj rise (Zth est.),0.04993670583170927,90.0,K,0.0005548522870189919,PASS,"E = 0.000612 mJ, Ppk = 0 W; case 60 degC assumed"
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,IN-GND max,35.555697688525946,62,V,0.5734789949762249,PASS,
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,IN-GND below 0 V,40.816155967109204,60,V,0.6802692661184867,PASS,min -40.8 V
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,IN-OUT reverse,66.35720881030697,60,V,1.105953480171783,MARGINAL,"min -66.4 V; beyond the -60 V rating for 19.3 us; inside -70 V (10 ms, 25 degC only)"
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,IN-OUT max,10.014645469676406,62,V,0.1615265398334904,PASS,
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,OUT-RTN below 0 V,0.0,0.3,V,0.0,PASS,"min 20.07 V while IN positive; RTN approximated at GND, internal transient clamps unspecified"
-S1_bus_surge_-500V_loadoff_pes,U2,TPS26600PWPR,Current peak,62.43983838028418,,A,,INFO,
-S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN max,20.236046004737755,50,V,0.4047209200947551,PASS,
-S1_bus_surge_-500V_loadoff_pes,U7,LR8352A-T50,VIN below 0 V,0.0,0.3,V,0.0,PASS,min 19.51 V
-S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,VDD max,4.998976148614928,6.0,V,0.8331626914358213,PASS,
-S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.0001174260292858534,0.003,A,0.03914200976195113,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1173 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadoff_pes,U8,PY32F002BF15P6TR,Pin injection current max (normal),8.84163987922877e-05,0.0003,A,0.2947213293076257,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.08842 mA to VDD pin 3 (RX)
-S1_bus_surge_-500V_loadoff_pes,U9,0603L005/48AR,|V| max,0.07229685268547215,48,V,0.0015061844309473364,PASS,Vmax applies in the tripped state
-S1_bus_surge_-500V_loadoff_pes,U9,0603L005/48AR,|I| peak,0.012049475447578692,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+run,ref,part,quantity,value,limit,unit,percent_of_limit,verdict,note
+S1_hjc_+500V_loadon_24V_25C,C10,47nF,|V| max,7.70831e-05,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,C19,1uF 50V,|V| max,38.758,50,V,77.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_24V_25C,C2,LKMD0901H101MF,|V| max,25.5682,50,V,51.1,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadon_24V_25C,C20,330pF,|V| max,31.6094,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C21,220pF,|V| max,5.62593,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C22,330pF,|V| max,4.96316,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C24,1uF 50V,|V| max,25.5682,50,V,51.1,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_24V_25C,C26,330pF,|V| max,23.9138,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C27,100pF 50V,|V| max,3.1664,50,V,6.3,PASS,
+S1_hjc_+500V_loadon_24V_25C,C6,18pF,|V| max,0.00496656,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C7,18pF,|V| max,0.00496656,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,C8,10uF 50V,|V| max,23.3984,50,V,46.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadon_24V_25C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadon_24V_25C,D1,5.0SMDJ28CA,Clamp |V| max,38.758,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D1,5.0SMDJ28CA,I peak,205.296,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7956.86,44223.6,W,18.0,PASS,"E = 147 mJ, eq. width 12.8 us"
+S1_hjc_+500V_loadon_24V_25C,D10,DSK110,Reverse V max,2.74217,100,V,2.7,PASS,
+S1_hjc_+500V_loadon_24V_25C,D10,DSK110,Forward I peak,0.0179462,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D2,1N4148WS,Reverse V max,56.1253,100,V,56.1,PASS,
+S1_hjc_+500V_loadon_24V_25C,D2,1N4148WS,Forward I peak,0.00734772,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D3,DSK110,Reverse V max,0.948872,100,V,0.9,PASS,
+S1_hjc_+500V_loadon_24V_25C,D3,DSK110,Forward I peak,0.00489464,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D4,SMAJ26CA,Clamp |V| max,30.71,,V,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D4,SMAJ26CA,I peak,0.0189976,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D5,1N4148WS,Reverse V max,0.0024931,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,D5,1N4148WS,Forward I peak,1.12584e-07,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D6,DSK110,Reverse V max,25.5244,100,V,25.5,PASS,
+S1_hjc_+500V_loadon_24V_25C,D6,DSK110,Forward I peak,0.000398713,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D7,1N4148WS,Reverse V max,0.00145058,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,D7,1N4148WS,Forward I peak,5.68513e-08,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D8,1N4148WS,Reverse V max,5.28103,100,V,5.3,PASS,
+S1_hjc_+500V_loadon_24V_25C,D8,1N4148WS,Forward I peak,5.4965e-07,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,D9,1N4148WS,Reverse V max,0.277215,100,V,0.3,PASS,
+S1_hjc_+500V_loadon_24V_25C,D9,1N4148WS,Forward I peak,9.89173e-07,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,F1,04661.25NRHF,I2t in window,0.000266834,0.064,A2s,0.4,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_24V_25C,F1,04661.25NRHF,|I| peak,0.772316,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,F2,0452002.MRL,I2t in window,0.460991,8.2,A2s,5.6,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_24V_25C,F2,0452002.MRL,|I| peak,205.305,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,LED4,KT-0603R,Forward I peak,2.10798e-13,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,Q1,AONR62818,Vds max,0.00519694,80,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_25C,Q1,AONR62818,Vgs max / min,4.96728,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_+500V_loadon_24V_25C,Q1,AONR62818,Id peak,0.769252,175,A,0.4,PASS,100 ns average (instantaneous 0.772 A); IDM 175 A (10 us) scaled by equal I2t to 451 us width (max 3x)
+S1_hjc_+500V_loadon_24V_25C,Q1,AONR62818,Tj rise (Zth est.),0.00173853,90,K,0.0,PASS,"E = 0.0018 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_25C,Q2,AONR62818,Vds max,23.8969,80,V,29.9,PASS,
+S1_hjc_+500V_loadon_24V_25C,Q2,AONR62818,Vgs max / min,0.318104,20,V,1.6,PASS,-0.0 / -0.3 V
+S1_hjc_+500V_loadon_24V_25C,Q2,AONR62818,Id peak,1.96653e-17,175,A,0.0,PASS,100 ns average (instantaneous 2.02e-17 A); IDM 175 A (10 us) scaled by equal I2t to 271 us width (max 3x)
+S1_hjc_+500V_loadon_24V_25C,Q2,AONR62818,Tj rise (Zth est.),1.70005e-16,90,K,0.0,PASS,"E = 1.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_25C,Q6,HL2310A,Vds max,31.6105,60,V,52.7,PASS,
+S1_hjc_+500V_loadon_24V_25C,Q6,HL2310A,Vgs max / min,1.52462,20,V,7.6,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadon_24V_25C,Q6,HL2310A,Id peak,0.00314067,30,A,0.0,PASS,100 ns average (instantaneous 0.00324 A); IDM 10 A (10 us) scaled by equal I2t to 0.353 us width (max 3x)
+S1_hjc_+500V_loadon_24V_25C,Q6,HL2310A,Tj rise (Zth est.),0.00314633,90,K,0.0,PASS,"E = 4.04e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_25C,R50,1M,|V| max,35.89,50,V,71.8,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_24V_25C,R50,1M,Peak power,0.0012881,0.0625,W,2.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_24V_25C,R51,100k,|V| max,3.1664,50,V,6.3,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_24V_25C,R51,100k,Peak power,0.000100261,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,IN-GND max,38.758,62,V,62.5,PASS,
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,IN-GND below 0 V,32.732,60,V,54.6,PASS,min -32.7 V
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,IN-OUT reverse,56.2823,60,V,93.8,PASS,min -56.3 V
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,IN-OUT max,15.054,62,V,24.3,PASS,
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,OUT-RTN max,56.2823,62,V,90.8,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_24V_25C,U2,TPS26600PWPR,Current peak,14.3223,,A,,INFO,
+S1_hjc_+500V_loadon_24V_25C,U7,LR8352A-T50,VIN max,23.3984,50,V,46.8,PASS,
+S1_hjc_+500V_loadon_24V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.25 V
+S1_hjc_+500V_loadon_24V_25C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_+500V_loadon_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.87158e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.71568e-05,0.0003,A,32.4,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09716 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_24V_25C,U9,0603L005/48AR,|V| max,0.0293674,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadon_24V_25C,U9,0603L005/48AR,|I| peak,0.00489456,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadon_24V_85C,C10,47nF,|V| max,8.43101e-05,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,C19,1uF 50V,|V| max,41.3047,50,V,82.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_24V_85C,C2,LKMD0901H101MF,|V| max,25.5238,50,V,51.0,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadon_24V_85C,C20,330pF,|V| max,33.55,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C21,220pF,|V| max,5.62593,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C22,330pF,|V| max,4.96317,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C24,1uF 50V,|V| max,25.5238,50,V,51.0,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_24V_85C,C26,330pF,|V| max,23.9115,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C27,100pF 50V,|V| max,3.36112,50,V,6.7,PASS,
+S1_hjc_+500V_loadon_24V_85C,C6,18pF,|V| max,0.00496657,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C7,18pF,|V| max,0.00496657,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,C8,10uF 50V,|V| max,23.524,50,V,47.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadon_24V_85C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadon_24V_85C,D1,5.0SMDJ28CA,Clamp |V| max,41.3047,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D1,5.0SMDJ28CA,I peak,203.827,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8419.01,44634.5,W,18.9,PASS,"E = 153 mJ, eq. width 12.5 us"
+S1_hjc_+500V_loadon_24V_85C,D10,DSK110,Reverse V max,2.62112,100,V,2.6,PASS,
+S1_hjc_+500V_loadon_24V_85C,D10,DSK110,Forward I peak,0.0228728,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D2,1N4148WS,Reverse V max,58.6235,100,V,58.6,PASS,
+S1_hjc_+500V_loadon_24V_85C,D2,1N4148WS,Forward I peak,0.00861565,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D3,DSK110,Reverse V max,2.92598,100,V,2.9,PASS,
+S1_hjc_+500V_loadon_24V_85C,D3,DSK110,Forward I peak,0.00616479,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D4,SMAJ26CA,Clamp |V| max,30.71,,V,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D4,SMAJ26CA,I peak,0.0189991,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D5,1N4148WS,Reverse V max,0.0026363,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,D5,1N4148WS,Forward I peak,7.3953e-05,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D6,DSK110,Reverse V max,25.4801,100,V,25.5,PASS,
+S1_hjc_+500V_loadon_24V_85C,D6,DSK110,Forward I peak,0.000388512,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D7,1N4148WS,Reverse V max,0.0014167,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,D7,1N4148WS,Forward I peak,2.69869e-07,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D8,1N4148WS,Reverse V max,5.27433,100,V,5.3,PASS,
+S1_hjc_+500V_loadon_24V_85C,D8,1N4148WS,Forward I peak,5.28884e-05,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,D9,1N4148WS,Reverse V max,0.268799,100,V,0.3,PASS,
+S1_hjc_+500V_loadon_24V_85C,D9,1N4148WS,Forward I peak,2.89868e-06,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,F1,04661.25NRHF,I2t in window,0.000266811,0.064,A2s,0.4,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_24V_85C,F1,04661.25NRHF,|I| peak,0.771318,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,F2,0452002.MRL,I2t in window,0.451589,8.2,A2s,5.5,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_24V_85C,F2,0452002.MRL,|I| peak,203.836,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,LED4,KT-0603R,Forward I peak,5.49859e-13,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,Q1,AONR62818,Vds max,0.00519029,80,V,0.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,Q1,AONR62818,Vgs max / min,4.96728,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_+500V_loadon_24V_85C,Q1,AONR62818,Id peak,0.768279,175,A,0.4,PASS,100 ns average (instantaneous 0.771 A); IDM 175 A (10 us) scaled by equal I2t to 452 us width (max 3x)
+S1_hjc_+500V_loadon_24V_85C,Q1,AONR62818,Tj rise (Zth est.),0.00173837,90,K,0.0,PASS,"E = 0.0018 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_85C,Q2,AONR62818,Vds max,23.8942,80,V,29.9,PASS,
+S1_hjc_+500V_loadon_24V_85C,Q2,AONR62818,Vgs max / min,0.311187,20,V,1.6,PASS,-0.0 / -0.3 V
+S1_hjc_+500V_loadon_24V_85C,Q2,AONR62818,Id peak,1.95314e-17,175,A,0.0,PASS,100 ns average (instantaneous 2.01e-17 A); IDM 175 A (10 us) scaled by equal I2t to 273 us width (max 3x)
+S1_hjc_+500V_loadon_24V_85C,Q2,AONR62818,Tj rise (Zth est.),1.6988e-16,90,K,0.0,PASS,"E = 1.68e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_85C,Q6,HL2310A,Vds max,33.5502,60,V,55.9,PASS,
+S1_hjc_+500V_loadon_24V_85C,Q6,HL2310A,Vgs max / min,1.54165,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadon_24V_85C,Q6,HL2310A,Id peak,0.00436951,30,A,0.0,PASS,100 ns average (instantaneous 0.0045 A); IDM 10 A (10 us) scaled by equal I2t to 0.379 us width (max 3x)
+S1_hjc_+500V_loadon_24V_85C,Q6,HL2310A,Tj rise (Zth est.),0.00519793,90,K,0.0,PASS,"E = 6.05e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_24V_85C,R50,1M,|V| max,38.305,50,V,76.6,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_24V_85C,R50,1M,Peak power,0.00146727,0.0625,W,2.3,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_24V_85C,R51,100k,|V| max,3.36112,50,V,6.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_24V_85C,R51,100k,Peak power,0.000112972,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,IN-GND max,41.3047,62,V,66.6,PASS,
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,IN-GND below 0 V,35.2221,60,V,58.7,PASS,min -35.2 V
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,IN-OUT reverse,58.773,60,V,98.0,PASS,min -58.8 V
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,IN-OUT max,17.602,62,V,28.4,PASS,
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,OUT-RTN max,58.773,62,V,94.8,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_24V_85C,U2,TPS26600PWPR,Current peak,13.86,,A,,INFO,
+S1_hjc_+500V_loadon_24V_85C,U7,LR8352A-T50,VIN max,23.524,50,V,47.0,PASS,
+S1_hjc_+500V_loadon_24V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.26 V
+S1_hjc_+500V_loadon_24V_85C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_+500V_loadon_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.87158e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.80067e-05,0.0003,A,32.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09801 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_24V_85C,U9,0603L005/48AR,|V| max,0.0369885,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadon_24V_85C,U9,0603L005/48AR,|I| peak,0.00616475,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadon_26V_25C,C10,47nF,|V| max,6.99339e-05,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,C19,1uF 50V,|V| max,38.8009,50,V,77.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_26V_25C,C2,LKMD0901H101MF,|V| max,27.5264,50,V,55.1,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadon_26V_25C,C20,330pF,|V| max,32.8543,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C21,220pF,|V| max,5.62941,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C22,330pF,|V| max,4.96027,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C24,1uF 50V,|V| max,27.5264,50,V,55.1,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_26V_25C,C26,330pF,|V| max,25.8977,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C27,100pF 50V,|V| max,3.20016,50,V,6.4,PASS,
+S1_hjc_+500V_loadon_26V_25C,C6,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C7,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,C8,10uF 50V,|V| max,25.3778,50,V,50.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadon_26V_25C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadon_26V_25C,D1,5.0SMDJ28CA,Clamp |V| max,38.8009,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D1,5.0SMDJ28CA,I peak,206.481,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8011.64,43735.9,W,18.3,PASS,"E = 152 mJ, eq. width 13.1 us"
+S1_hjc_+500V_loadon_26V_25C,D10,DSK110,Reverse V max,2.66686,100,V,2.7,PASS,
+S1_hjc_+500V_loadon_26V_25C,D10,DSK110,Forward I peak,0.0165432,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D2,1N4148WS,Reverse V max,58.1118,100,V,58.1,PASS,
+S1_hjc_+500V_loadon_26V_25C,D2,1N4148WS,Forward I peak,0.00638091,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D3,DSK110,Reverse V max,0.727266,100,V,0.7,PASS,
+S1_hjc_+500V_loadon_26V_25C,D3,DSK110,Forward I peak,0.00370538,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D4,SMAJ26CA,Clamp |V| max,32.2151,,V,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D4,SMAJ26CA,I peak,0.0189843,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D5,1N4148WS,Reverse V max,0.00246509,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,D5,1N4148WS,Forward I peak,2.23423e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D6,DSK110,Reverse V max,27.4793,100,V,27.5,PASS,
+S1_hjc_+500V_loadon_26V_25C,D6,DSK110,Forward I peak,0.000376778,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D7,1N4148WS,Reverse V max,0.00143799,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,D7,1N4148WS,Forward I peak,5.51789e-08,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D8,1N4148WS,Reverse V max,5.27299,100,V,5.3,PASS,
+S1_hjc_+500V_loadon_26V_25C,D8,1N4148WS,Forward I peak,5.53949e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,D9,1N4148WS,Reverse V max,0.26985,100,V,0.3,PASS,
+S1_hjc_+500V_loadon_26V_25C,D9,1N4148WS,Forward I peak,9.9045e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,F1,04661.25NRHF,I2t in window,0.00031309,0.064,A2s,0.5,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_26V_25C,F1,04661.25NRHF,|I| peak,0.832523,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,F2,0452002.MRL,I2t in window,0.46704,8.2,A2s,5.7,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_26V_25C,F2,0452002.MRL,|I| peak,206.489,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,LED4,KT-0603R,Forward I peak,2.18614e-13,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,Q1,AONR62818,Vds max,0.00560637,80,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_25C,Q1,AONR62818,Vgs max / min,4.96473,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_+500V_loadon_26V_25C,Q1,AONR62818,Id peak,0.829523,175,A,0.5,PASS,100 ns average (instantaneous 0.832 A); IDM 175 A (10 us) scaled by equal I2t to 455 us width (max 3x)
+S1_hjc_+500V_loadon_26V_25C,Q1,AONR62818,Tj rise (Zth est.),0.00204118,90,K,0.0,PASS,"E = 0.00211 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_25C,Q2,AONR62818,Vds max,25.8777,80,V,32.3,PASS,
+S1_hjc_+500V_loadon_26V_25C,Q2,AONR62818,Vgs max / min,0.313201,20,V,1.6,PASS,-0.0 / -0.3 V
+S1_hjc_+500V_loadon_26V_25C,Q2,AONR62818,Id peak,1.85306e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.91e-17 A); IDM 175 A (10 us) scaled by equal I2t to 269 us width (max 3x)
+S1_hjc_+500V_loadon_26V_25C,Q2,AONR62818,Tj rise (Zth est.),1.73492e-16,90,K,0.0,PASS,"E = 1.71e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_25C,Q6,HL2310A,Vds max,32.8554,60,V,54.8,PASS,
+S1_hjc_+500V_loadon_26V_25C,Q6,HL2310A,Vgs max / min,1.49961,20,V,7.5,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadon_26V_25C,Q6,HL2310A,Id peak,0.00200415,30,A,0.0,PASS,100 ns average (instantaneous 0.00207 A); IDM 10 A (10 us) scaled by equal I2t to 0.252 us width (max 3x)
+S1_hjc_+500V_loadon_26V_25C,Q6,HL2310A,Tj rise (Zth est.),0.00173124,90,K,0.0,PASS,"E = 1.97e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_25C,R50,1M,|V| max,35.8535,50,V,71.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_26V_25C,R50,1M,Peak power,0.00128548,0.0625,W,2.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_26V_25C,R51,100k,|V| max,3.20016,50,V,6.4,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_26V_25C,R51,100k,Peak power,0.00010241,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,IN-GND max,38.8009,62,V,62.6,PASS,
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,IN-GND below 0 V,32.7387,60,V,54.6,PASS,min -32.7 V
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,IN-OUT reverse,58.2487,60,V,97.1,PASS,min -58.2 V
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,IN-OUT max,13.1246,62,V,21.2,PASS,
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,OUT-RTN max,58.2487,62,V,93.9,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_26V_25C,U2,TPS26600PWPR,Current peak,14.0556,,A,,INFO,
+S1_hjc_+500V_loadon_26V_25C,U7,LR8352A-T50,VIN max,25.3778,50,V,50.8,PASS,
+S1_hjc_+500V_loadon_26V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.23 V
+S1_hjc_+500V_loadon_26V_25C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_+500V_loadon_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111161,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000103539,0.0003,A,34.5,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1035 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_26V_25C,U9,0603L005/48AR,|V| max,0.0222293,48,V,0.0,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadon_26V_25C,U9,0603L005/48AR,|I| peak,0.00370489,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadon_26V_85C,C10,47nF,|V| max,7.72243e-05,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,C19,1uF 50V,|V| max,41.3477,50,V,82.7,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_26V_85C,C2,LKMD0901H101MF,|V| max,27.5264,50,V,55.1,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadon_26V_85C,C20,330pF,|V| max,33.5903,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C21,220pF,|V| max,5.62941,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C22,330pF,|V| max,4.96027,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C24,1uF 50V,|V| max,27.5264,50,V,55.1,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadon_26V_85C,C26,330pF,|V| max,25.8977,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C27,100pF 50V,|V| max,3.393,50,V,6.8,PASS,
+S1_hjc_+500V_loadon_26V_85C,C6,18pF,|V| max,0.00496676,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C7,18pF,|V| max,0.00496676,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,C8,10uF 50V,|V| max,25.4224,50,V,50.8,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadon_26V_85C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadon_26V_85C,D1,5.0SMDJ28CA,Clamp |V| max,41.3477,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D1,5.0SMDJ28CA,I peak,205.012,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8476.77,44124.6,W,19.2,PASS,"E = 158 mJ, eq. width 12.8 us"
+S1_hjc_+500V_loadon_26V_85C,D10,DSK110,Reverse V max,2.66095,100,V,2.7,PASS,
+S1_hjc_+500V_loadon_26V_85C,D10,DSK110,Forward I peak,0.0167201,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D2,1N4148WS,Reverse V max,60.6101,100,V,60.6,PASS,
+S1_hjc_+500V_loadon_26V_85C,D2,1N4148WS,Forward I peak,0.00764836,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D3,DSK110,Reverse V max,1.50723,100,V,1.5,PASS,
+S1_hjc_+500V_loadon_26V_85C,D3,DSK110,Forward I peak,0.00480472,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D4,SMAJ26CA,Clamp |V| max,32.2151,,V,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D4,SMAJ26CA,I peak,0.0189857,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D5,1N4148WS,Reverse V max,0.00245352,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,D5,1N4148WS,Forward I peak,2.23423e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D6,DSK110,Reverse V max,27.4793,100,V,27.5,PASS,
+S1_hjc_+500V_loadon_26V_85C,D6,DSK110,Forward I peak,0.000376778,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D7,1N4148WS,Reverse V max,0.0014314,100,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,D7,1N4148WS,Forward I peak,5.55511e-08,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D8,1N4148WS,Reverse V max,5.27331,100,V,5.3,PASS,
+S1_hjc_+500V_loadon_26V_85C,D8,1N4148WS,Forward I peak,5.52398e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,D9,1N4148WS,Reverse V max,0.269845,100,V,0.3,PASS,
+S1_hjc_+500V_loadon_26V_85C,D9,1N4148WS,Forward I peak,9.90253e-07,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,F1,04661.25NRHF,I2t in window,0.000313091,0.064,A2s,0.5,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_26V_85C,F1,04661.25NRHF,|I| peak,0.832523,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,F2,0452002.MRL,I2t in window,0.457548,8.2,A2s,5.6,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadon_26V_85C,F2,0452002.MRL,|I| peak,205.022,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,LED4,KT-0603R,Forward I peak,2.12194e-13,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,Q1,AONR62818,Vds max,0.00560637,80,V,0.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,Q1,AONR62818,Vgs max / min,4.96473,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_+500V_loadon_26V_85C,Q1,AONR62818,Id peak,0.829516,175,A,0.5,PASS,100 ns average (instantaneous 0.832 A); IDM 175 A (10 us) scaled by equal I2t to 455 us width (max 3x)
+S1_hjc_+500V_loadon_26V_85C,Q1,AONR62818,Tj rise (Zth est.),0.00204118,90,K,0.0,PASS,"E = 0.00211 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_85C,Q2,AONR62818,Vds max,25.8777,80,V,32.3,PASS,
+S1_hjc_+500V_loadon_26V_85C,Q2,AONR62818,Vgs max / min,0.313502,20,V,1.6,PASS,-0.0 / -0.3 V
+S1_hjc_+500V_loadon_26V_85C,Q2,AONR62818,Id peak,1.85306e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.91e-17 A); IDM 175 A (10 us) scaled by equal I2t to 269 us width (max 3x)
+S1_hjc_+500V_loadon_26V_85C,Q2,AONR62818,Tj rise (Zth est.),1.73495e-16,90,K,0.0,PASS,"E = 1.71e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_85C,Q6,HL2310A,Vds max,33.5904,60,V,56.0,PASS,
+S1_hjc_+500V_loadon_26V_85C,Q6,HL2310A,Vgs max / min,1.52141,20,V,7.6,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadon_26V_85C,Q6,HL2310A,Id peak,0.00308505,30,A,0.0,PASS,100 ns average (instantaneous 0.00317 A); IDM 10 A (10 us) scaled by equal I2t to 0.304 us width (max 3x)
+S1_hjc_+500V_loadon_26V_85C,Q6,HL2310A,Tj rise (Zth est.),0.00228344,90,K,0.0,PASS,"E = 3.59e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadon_26V_85C,R50,1M,|V| max,38.2676,50,V,76.5,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_26V_85C,R50,1M,Peak power,0.00146441,0.0625,W,2.3,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_26V_85C,R51,100k,|V| max,3.393,50,V,6.8,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadon_26V_85C,R51,100k,Peak power,0.000115125,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,IN-GND max,41.3477,62,V,66.7,PASS,
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,IN-GND below 0 V,35.2289,60,V,58.7,PASS,min -35.2 V
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,IN-OUT reverse,60.7409,60,V,101.2,MARGINAL,"min -60.7 V; beyond the -60 V rating for 14.3 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,IN-OUT max,15.6713,62,V,25.3,PASS,
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,OUT-RTN max,60.7409,62,V,98.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadon_26V_85C,U2,TPS26600PWPR,Current peak,14.0556,,A,,INFO,
+S1_hjc_+500V_loadon_26V_85C,U7,LR8352A-T50,VIN max,25.4224,50,V,50.8,PASS,
+S1_hjc_+500V_loadon_26V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.24 V
+S1_hjc_+500V_loadon_26V_85C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_+500V_loadon_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111161,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00011007,0.0003,A,36.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1101 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadon_26V_85C,U9,0603L005/48AR,|V| max,0.0288285,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadon_26V_85C,U9,0603L005/48AR,|I| peak,0.00480475,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadoff_24V_25C,C10,47nF,|V| max,9.74496e-05,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_24V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadoff_24V_25C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_24V_25C,C19,1uF 50V,|V| max,38.7337,50,V,77.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_25C,C2,LKMD0901H101MF,|V| max,25.8389,50,V,51.7,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadoff_24V_25C,C20,330pF,|V| max,31.6045,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C21,220pF,|V| max,5.62593,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C22,330pF,|V| max,25.5766,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C24,1uF 50V,|V| max,25.8389,50,V,51.7,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_25C,C26,330pF,|V| max,24.1186,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C27,100pF 50V,|V| max,3.16583,50,V,6.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,C6,18pF,|V| max,0.00496656,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C7,18pF,|V| max,0.00496656,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,C8,10uF 50V,|V| max,23.488,50,V,47.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_25C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_25C,D1,5.0SMDJ28CA,Clamp |V| max,38.7337,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D1,5.0SMDJ28CA,I peak,204.628,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7926,44061.8,W,18.0,PASS,"E = 148 mJ, eq. width 12.9 us"
+S1_hjc_+500V_loadoff_24V_25C,D10,DSK110,Reverse V max,2.83343,100,V,2.8,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D10,DSK110,Forward I peak,0.0166388,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D2,1N4148WS,Reverse V max,56.2399,100,V,56.2,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D2,1N4148WS,Forward I peak,0.00729068,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D3,DSK110,Reverse V max,0.943518,100,V,0.9,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D3,DSK110,Forward I peak,0.00479672,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D4,SMAJ26CA,Clamp |V| max,30.71,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D4,SMAJ26CA,I peak,0.0189976,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D5,1N4148WS,Reverse V max,5.32654,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D5,1N4148WS,Forward I peak,9.31204e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D6,DSK110,Reverse V max,1.05284,100,V,1.1,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D6,DSK110,Forward I peak,0.0198856,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D7,1N4148WS,Reverse V max,0.322309,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D7,1N4148WS,Forward I peak,1.7586e-05,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D8,1N4148WS,Reverse V max,5.27905,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D8,1N4148WS,Forward I peak,5.76941e-07,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,D9,1N4148WS,Reverse V max,0.275833,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,D9,1N4148WS,Forward I peak,1.04112e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,F1,04661.25NRHF,I2t in window,3.86405e-11,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_24V_25C,F1,04661.25NRHF,|I| peak,0.0155872,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,F2,0452002.MRL,I2t in window,0.458184,8.2,A2s,5.6,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_24V_25C,F2,0452002.MRL,|I| peak,204.636,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,LED4,KT-0603R,Forward I peak,3.37046e-13,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,Q1,AONR62818,Vds max,25.8486,80,V,32.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,Q1,AONR62818,Vgs max / min,0.327672,20,V,1.6,PASS,+0.3 / -0.3 V
+S1_hjc_+500V_loadoff_24V_25C,Q1,AONR62818,Id peak,4.74691e-15,525,A,0.0,PASS,100 ns average (instantaneous 6.48e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.148 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_25C,Q1,AONR62818,Tj rise (Zth est.),4.16538e-16,90,K,0.0,PASS,"E = 4.24e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_25C,Q2,AONR62818,Vds max,24.139,80,V,30.2,PASS,
+S1_hjc_+500V_loadoff_24V_25C,Q2,AONR62818,Vgs max / min,0.280036,20,V,1.4,PASS,+0.0 / -0.3 V
+S1_hjc_+500V_loadoff_24V_25C,Q2,AONR62818,Id peak,4.16468e-17,175,A,0.0,PASS,100 ns average (instantaneous 4.28e-17 A); IDM 175 A (10 us) scaled by equal I2t to 295 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_25C,Q2,AONR62818,Tj rise (Zth est.),4.18316e-16,90,K,0.0,PASS,"E = 4.04e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_25C,Q6,HL2310A,Vds max,31.6056,60,V,52.7,PASS,
+S1_hjc_+500V_loadoff_24V_25C,Q6,HL2310A,Vgs max / min,1.52315,20,V,7.6,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadoff_24V_25C,Q6,HL2310A,Id peak,0.00309383,30,A,0.0,PASS,100 ns average (instantaneous 0.00316 A); IDM 10 A (10 us) scaled by equal I2t to 0.341 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_25C,Q6,HL2310A,Tj rise (Zth est.),0.00297981,90,K,0.0,PASS,"E = 3.87e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_25C,R50,1M,|V| max,35.8638,50,V,71.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_24V_25C,R50,1M,Peak power,0.00128621,0.0625,W,2.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_24V_25C,R51,100k,|V| max,3.16583,50,V,6.3,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_24V_25C,R51,100k,Peak power,0.000100225,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-GND max,38.7337,62,V,62.5,PASS,
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-GND below 0 V,32.7567,60,V,54.6,PASS,min -32.8 V
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-OUT reverse,56.7817,60,V,94.6,PASS,min -56.8 V
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-OUT max,14.7087,62,V,23.7,PASS,
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,OUT-RTN max,56.7817,62,V,91.6,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_24V_25C,U2,TPS26600PWPR,Current peak,14.4837,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_25C,U7,LR8352A-T50,VIN max,23.488,50,V,47.0,PASS,
+S1_hjc_+500V_loadoff_24V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.33 V
+S1_hjc_+500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_+500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.87158e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.71676e-05,0.0003,A,32.4,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09717 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_24V_25C,U9,0603L005/48AR,|V| max,0.0287805,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadoff_24V_25C,U9,0603L005/48AR,|I| peak,0.00479675,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadoff_24V_85C,C10,47nF,|V| max,0.000105006,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_24V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadoff_24V_85C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_24V_85C,C19,1uF 50V,|V| max,41.2806,50,V,82.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_85C,C2,LKMD0901H101MF,|V| max,25.8389,50,V,51.7,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadoff_24V_85C,C20,330pF,|V| max,33.5473,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C21,220pF,|V| max,5.62593,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C22,330pF,|V| max,25.5766,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C24,1uF 50V,|V| max,25.8389,50,V,51.7,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_85C,C26,330pF,|V| max,24.1186,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C27,100pF 50V,|V| max,3.36034,50,V,6.7,PASS,
+S1_hjc_+500V_loadoff_24V_85C,C6,18pF,|V| max,0.00496657,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C7,18pF,|V| max,0.00496657,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,C8,10uF 50V,|V| max,23.5934,50,V,47.2,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_85C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadoff_24V_85C,D1,5.0SMDJ28CA,Clamp |V| max,41.2806,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D1,5.0SMDJ28CA,I peak,203.161,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8386.6,44444,W,18.9,PASS,"E = 154 mJ, eq. width 12.7 us"
+S1_hjc_+500V_loadoff_24V_85C,D10,DSK110,Reverse V max,2.83319,100,V,2.8,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D10,DSK110,Forward I peak,0.0166388,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D2,1N4148WS,Reverse V max,58.7375,100,V,58.7,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D2,1N4148WS,Forward I peak,0.00855863,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D3,DSK110,Reverse V max,2.92292,100,V,2.9,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D3,DSK110,Forward I peak,0.00607711,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D4,SMAJ26CA,Clamp |V| max,30.71,,V,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D4,SMAJ26CA,I peak,0.018999,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D5,1N4148WS,Reverse V max,5.3266,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D5,1N4148WS,Forward I peak,9.33115e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D6,DSK110,Reverse V max,1.05394,100,V,1.1,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D6,DSK110,Forward I peak,0.0198856,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D7,1N4148WS,Reverse V max,0.322502,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D7,1N4148WS,Forward I peak,1.75863e-05,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D8,1N4148WS,Reverse V max,5.27933,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D8,1N4148WS,Forward I peak,5.7817e-07,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,D9,1N4148WS,Reverse V max,0.276145,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,D9,1N4148WS,Forward I peak,1.04029e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,F1,04661.25NRHF,I2t in window,3.87632e-11,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_24V_85C,F1,04661.25NRHF,|I| peak,0.0156097,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,F2,0452002.MRL,I2t in window,0.44877,8.2,A2s,5.5,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_24V_85C,F2,0452002.MRL,|I| peak,203.17,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,LED4,KT-0603R,Forward I peak,3.37046e-13,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,Q1,AONR62818,Vds max,25.8486,80,V,32.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,Q1,AONR62818,Vgs max / min,0.327733,20,V,1.6,PASS,+0.3 / -0.3 V
+S1_hjc_+500V_loadoff_24V_85C,Q1,AONR62818,Id peak,4.74691e-15,525,A,0.0,PASS,100 ns average (instantaneous 6.48e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.148 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_85C,Q1,AONR62818,Tj rise (Zth est.),4.16556e-16,90,K,0.0,PASS,"E = 4.24e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_85C,Q2,AONR62818,Vds max,24.139,80,V,30.2,PASS,
+S1_hjc_+500V_loadoff_24V_85C,Q2,AONR62818,Vgs max / min,0.280322,20,V,1.4,PASS,+0.0 / -0.3 V
+S1_hjc_+500V_loadoff_24V_85C,Q2,AONR62818,Id peak,4.16468e-17,175,A,0.0,PASS,100 ns average (instantaneous 4.28e-17 A); IDM 175 A (10 us) scaled by equal I2t to 295 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_85C,Q2,AONR62818,Tj rise (Zth est.),4.18322e-16,90,K,0.0,PASS,"E = 4.04e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_85C,Q6,HL2310A,Vds max,33.5475,60,V,55.9,PASS,
+S1_hjc_+500V_loadoff_24V_85C,Q6,HL2310A,Vgs max / min,1.54064,20,V,7.7,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadoff_24V_85C,Q6,HL2310A,Id peak,0.00432096,30,A,0.0,PASS,100 ns average (instantaneous 0.00442 A); IDM 10 A (10 us) scaled by equal I2t to 0.365 us width (max 3x)
+S1_hjc_+500V_loadoff_24V_85C,Q6,HL2310A,Tj rise (Zth est.),0.00505938,90,K,0.0,PASS,"E = 5.81e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_24V_85C,R50,1M,|V| max,38.279,50,V,76.6,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_24V_85C,R50,1M,Peak power,0.00146528,0.0625,W,2.3,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_24V_85C,R51,100k,|V| max,3.36034,50,V,6.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_24V_85C,R51,100k,Peak power,0.000112919,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-GND max,41.2806,62,V,66.6,PASS,
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-GND below 0 V,35.2462,60,V,58.7,PASS,min -35.2 V
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-OUT reverse,59.2712,60,V,98.8,PASS,min -59.3 V
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-OUT max,17.2555,62,V,27.8,PASS,
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,OUT-RTN max,59.2712,62,V,95.6,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_24V_85C,U2,TPS26600PWPR,Current peak,14.4837,,A,,INFO,
+S1_hjc_+500V_loadoff_24V_85C,U7,LR8352A-T50,VIN max,23.5934,50,V,47.2,PASS,
+S1_hjc_+500V_loadoff_24V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.34 V
+S1_hjc_+500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_+500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.87158e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09872 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.80099e-05,0.0003,A,32.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09801 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_24V_85C,U9,0603L005/48AR,|V| max,0.036462,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadoff_24V_85C,U9,0603L005/48AR,|I| peak,0.006077,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadoff_26V_25C,C10,47nF,|V| max,9.2477e-05,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_26V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadoff_26V_25C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_26V_25C,C19,1uF 50V,|V| max,38.7747,50,V,77.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_25C,C2,LKMD0901H101MF,|V| max,27.7895,50,V,55.6,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadoff_26V_25C,C20,330pF,|V| max,32.8495,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C21,220pF,|V| max,5.62941,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C22,330pF,|V| max,27.5456,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C24,1uF 50V,|V| max,27.7895,50,V,55.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_25C,C26,330pF,|V| max,26.118,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C27,100pF 50V,|V| max,3.1997,50,V,6.4,PASS,
+S1_hjc_+500V_loadoff_26V_25C,C6,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C7,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,C8,10uF 50V,|V| max,25.4753,50,V,51.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_25C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_25C,D1,5.0SMDJ28CA,Clamp |V| max,38.7747,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D1,5.0SMDJ28CA,I peak,205.757,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7978.17,43569.8,W,18.3,PASS,"E = 152 mJ, eq. width 13.2 us"
+S1_hjc_+500V_loadoff_26V_25C,D10,DSK110,Reverse V max,2.66521,100,V,2.7,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D10,DSK110,Forward I peak,0.0155176,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D2,1N4148WS,Reverse V max,58.236,100,V,58.2,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D2,1N4148WS,Forward I peak,0.00631912,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D3,DSK110,Reverse V max,0.721946,100,V,0.7,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D3,DSK110,Forward I peak,0.00361333,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D4,SMAJ26CA,Clamp |V| max,32.2151,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D4,SMAJ26CA,I peak,0.0189843,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D5,1N4148WS,Reverse V max,5.30729,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D5,1N4148WS,Forward I peak,8.80717e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D6,DSK110,Reverse V max,0.996425,100,V,1.0,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D6,DSK110,Forward I peak,0.018802,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D7,1N4148WS,Reverse V max,0.303604,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D7,1N4148WS,Forward I peak,1.68054e-05,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D8,1N4148WS,Reverse V max,5.2611,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D8,1N4148WS,Forward I peak,5.52696e-07,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,D9,1N4148WS,Reverse V max,0.258247,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_26V_25C,D9,1N4148WS,Forward I peak,1.00245e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,F1,04661.25NRHF,I2t in window,3.44637e-11,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_26V_25C,F1,04661.25NRHF,|I| peak,0.0146747,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,F2,0452002.MRL,I2t in window,0.464043,8.2,A2s,5.7,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_26V_25C,F2,0452002.MRL,|I| peak,205.763,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,LED4,KT-0603R,Forward I peak,3.10534e-13,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,Q1,AONR62818,Vds max,27.8108,80,V,34.8,PASS,
+S1_hjc_+500V_loadoff_26V_25C,Q1,AONR62818,Vgs max / min,0.308282,20,V,1.5,PASS,+0.3 / -0.3 V
+S1_hjc_+500V_loadoff_26V_25C,Q1,AONR62818,Id peak,3.97506e-15,525,A,0.0,PASS,100 ns average (instantaneous 5.7e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.158 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_25C,Q1,AONR62818,Tj rise (Zth est.),4.5281e-16,90,K,0.0,PASS,"E = 4.57e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_25C,Q2,AONR62818,Vds max,26.1382,80,V,32.7,PASS,
+S1_hjc_+500V_loadoff_26V_25C,Q2,AONR62818,Vgs max / min,0.262098,20,V,1.3,PASS,+0.0 / -0.3 V
+S1_hjc_+500V_loadoff_26V_25C,Q2,AONR62818,Id peak,4.15256e-17,175,A,0.0,PASS,100 ns average (instantaneous 4.28e-17 A); IDM 175 A (10 us) scaled by equal I2t to 298 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_25C,Q2,AONR62818,Tj rise (Zth est.),4.54894e-16,90,K,0.0,PASS,"E = 4.4e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_25C,Q6,HL2310A,Vds max,32.8507,60,V,54.8,PASS,
+S1_hjc_+500V_loadoff_26V_25C,Q6,HL2310A,Vgs max / min,1.49745,20,V,7.5,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadoff_26V_25C,Q6,HL2310A,Id peak,0.00193411,30,A,0.0,PASS,100 ns average (instantaneous 0.00198 A); IDM 10 A (10 us) scaled by equal I2t to 0.239 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_25C,Q6,HL2310A,Tj rise (Zth est.),0.00167011,90,K,0.0,PASS,"E = 1.82e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_25C,R50,1M,|V| max,35.8249,50,V,71.6,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_26V_25C,R50,1M,Peak power,0.00128342,0.0625,W,2.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_26V_25C,R51,100k,|V| max,3.1997,50,V,6.4,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_26V_25C,R51,100k,Peak power,0.000102381,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-GND max,38.7747,62,V,62.5,PASS,
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-GND below 0 V,32.7654,60,V,54.6,PASS,min -32.8 V
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-OUT reverse,58.7883,60,V,98.0,PASS,min -58.8 V
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-OUT max,12.7518,62,V,20.6,PASS,
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,OUT-RTN max,58.7883,62,V,94.8,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_26V_25C,U2,TPS26600PWPR,Current peak,13.7672,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_25C,U7,LR8352A-T50,VIN max,25.4753,50,V,51.0,PASS,
+S1_hjc_+500V_loadoff_26V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.32 V
+S1_hjc_+500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_+500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111161,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000103693,0.0003,A,34.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1037 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_26V_25C,U9,0603L005/48AR,|V| max,0.0216801,48,V,0.0,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadoff_26V_25C,U9,0603L005/48AR,|I| peak,0.00361336,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_+500V_loadoff_26V_85C,C10,47nF,|V| max,9.95779e-05,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,C19,1uF 50V,|V| max,41.3215,50,V,82.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_85C,C2,LKMD0901H101MF,|V| max,27.7895,50,V,55.6,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_+500V_loadoff_26V_85C,C20,330pF,|V| max,33.5921,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C21,220pF,|V| max,5.62941,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C22,330pF,|V| max,27.5456,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C24,1uF 50V,|V| max,27.7895,50,V,55.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_85C,C26,330pF,|V| max,26.118,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C27,100pF 50V,|V| max,3.39239,50,V,6.8,PASS,
+S1_hjc_+500V_loadoff_26V_85C,C6,18pF,|V| max,0.00496676,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C7,18pF,|V| max,0.00496676,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,C8,10uF 50V,|V| max,25.501,50,V,51.0,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_85C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_+500V_loadoff_26V_85C,D1,5.0SMDJ28CA,Clamp |V| max,41.3215,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D1,5.0SMDJ28CA,I peak,204.289,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),8441.53,43941.6,W,19.2,PASS,"E = 158 mJ, eq. width 12.9 us"
+S1_hjc_+500V_loadoff_26V_85C,D10,DSK110,Reverse V max,2.66554,100,V,2.7,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D10,DSK110,Forward I peak,0.0155176,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D2,1N4148WS,Reverse V max,60.7336,100,V,60.7,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D2,1N4148WS,Forward I peak,0.00758656,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D3,DSK110,Reverse V max,1.50832,100,V,1.5,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D3,DSK110,Forward I peak,0.00471405,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D4,SMAJ26CA,Clamp |V| max,32.2151,,V,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D4,SMAJ26CA,I peak,0.0189857,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D5,1N4148WS,Reverse V max,5.30717,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D5,1N4148WS,Forward I peak,8.80877e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D6,DSK110,Reverse V max,0.996655,100,V,1.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D6,DSK110,Forward I peak,0.018802,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D7,1N4148WS,Reverse V max,0.30361,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D7,1N4148WS,Forward I peak,1.68019e-05,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D8,1N4148WS,Reverse V max,5.26112,100,V,5.3,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D8,1N4148WS,Forward I peak,5.52971e-07,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,D9,1N4148WS,Reverse V max,0.258267,100,V,0.3,PASS,
+S1_hjc_+500V_loadoff_26V_85C,D9,1N4148WS,Forward I peak,1.00279e-06,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,F1,04661.25NRHF,I2t in window,3.44652e-11,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_26V_85C,F1,04661.25NRHF,|I| peak,0.0146748,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,F2,0452002.MRL,I2t in window,0.454492,8.2,A2s,5.5,PASS,limit = nominal melting I2t
+S1_hjc_+500V_loadoff_26V_85C,F2,0452002.MRL,|I| peak,204.298,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,LED4,KT-0603R,Forward I peak,3.10546e-13,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,Q1,AONR62818,Vds max,27.8108,80,V,34.8,PASS,
+S1_hjc_+500V_loadoff_26V_85C,Q1,AONR62818,Vgs max / min,0.308306,20,V,1.5,PASS,+0.3 / -0.3 V
+S1_hjc_+500V_loadoff_26V_85C,Q1,AONR62818,Id peak,3.97506e-15,525,A,0.0,PASS,100 ns average (instantaneous 5.7e-15 A); IDM 175 A (10 us) scaled by equal I2t to 0.158 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_85C,Q1,AONR62818,Tj rise (Zth est.),4.52817e-16,90,K,0.0,PASS,"E = 4.57e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_85C,Q2,AONR62818,Vds max,26.1382,80,V,32.7,PASS,
+S1_hjc_+500V_loadoff_26V_85C,Q2,AONR62818,Vgs max / min,0.262119,20,V,1.3,PASS,+0.0 / -0.3 V
+S1_hjc_+500V_loadoff_26V_85C,Q2,AONR62818,Id peak,4.15256e-17,175,A,0.0,PASS,100 ns average (instantaneous 4.28e-17 A); IDM 175 A (10 us) scaled by equal I2t to 298 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_85C,Q2,AONR62818,Tj rise (Zth est.),4.54902e-16,90,K,0.0,PASS,"E = 4.4e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_85C,Q6,HL2310A,Vds max,33.5923,60,V,56.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,Q6,HL2310A,Vgs max / min,1.51994,20,V,7.6,PASS,+1.5 / -0.3 V
+S1_hjc_+500V_loadoff_26V_85C,Q6,HL2310A,Id peak,0.00301182,30,A,0.0,PASS,100 ns average (instantaneous 0.00307 A); IDM 10 A (10 us) scaled by equal I2t to 0.296 us width (max 3x)
+S1_hjc_+500V_loadoff_26V_85C,Q6,HL2310A,Tj rise (Zth est.),0.00195238,90,K,0.0,PASS,"E = 3.41e-05 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_+500V_loadoff_26V_85C,R50,1M,|V| max,38.239,50,V,76.5,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_26V_85C,R50,1M,Peak power,0.00146222,0.0625,W,2.3,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_26V_85C,R51,100k,|V| max,3.39239,50,V,6.8,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_+500V_loadoff_26V_85C,R51,100k,Peak power,0.000115083,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-GND max,41.3215,62,V,66.6,PASS,
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-GND below 0 V,35.255,60,V,58.8,PASS,min -35.3 V
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-OUT reverse,61.2778,60,V,102.1,MARGINAL,"min -61.3 V; beyond the -60 V rating for 20.1 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-OUT max,15.2986,62,V,24.7,PASS,
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,OUT-RTN max,61.2778,62,V,98.8,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_+500V_loadoff_26V_85C,U2,TPS26600PWPR,Current peak,13.7672,,A,,INFO,
+S1_hjc_+500V_loadoff_26V_85C,U7,LR8352A-T50,VIN max,25.501,50,V,51.0,PASS,
+S1_hjc_+500V_loadoff_26V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.33 V
+S1_hjc_+500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_+500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000111161,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1112 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000110076,0.0003,A,36.7,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1101 mA to VDD pin 3 (RX)
+S1_hjc_+500V_loadoff_26V_85C,U9,0603L005/48AR,|V| max,0.0282843,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_+500V_loadoff_26V_85C,U9,0603L005/48AR,|I| peak,0.00471405,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadon_24V_25C,C10,47nF,|V| max,1.53671e-05,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,C19,1uF 50V,|V| max,37.7632,50,V,75.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_24V_25C,C2,LKMD0901H101MF,|V| max,32.4003,50,V,64.8,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadon_24V_25C,C20,330pF,|V| max,31.0156,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C21,220pF,|V| max,5.62581,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C22,330pF,|V| max,4.9639,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C24,1uF 50V,|V| max,32.4003,50,V,64.8,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_24V_25C,C26,330pF,|V| max,23.7987,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C27,100pF 50V,|V| max,2.86439,50,V,5.7,PASS,
+S1_hjc_-500V_loadon_24V_25C,C6,18pF,|V| max,0.00496654,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C7,18pF,|V| max,0.00496654,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,C8,10uF 50V,|V| max,23.6081,50,V,47.2,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadon_24V_25C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadon_24V_25C,D1,5.0SMDJ28CA,Clamp |V| max,37.7632,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D1,5.0SMDJ28CA,I peak,177.847,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),6716.06,41028.7,W,16.4,PASS,"E = 145 mJ, eq. width 14.9 us"
+S1_hjc_-500V_loadon_24V_25C,D10,DSK110,Reverse V max,13.9516,100,V,14.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,D10,DSK110,Forward I peak,0.00336959,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D2,1N4148WS,Reverse V max,61.1323,100,V,61.1,PASS,
+S1_hjc_-500V_loadon_24V_25C,D2,1N4148WS,Forward I peak,0.00428135,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D3,DSK110,Reverse V max,1.86194,100,V,1.9,PASS,
+S1_hjc_-500V_loadon_24V_25C,D3,DSK110,Forward I peak,0.0108378,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D4,SMAJ26CA,Clamp |V| max,30.6688,,V,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D4,SMAJ26CA,I peak,0.0112855,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D5,1N4148WS,Reverse V max,0.00944844,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,D5,1N4148WS,Forward I peak,4.30237e-07,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D6,DSK110,Reverse V max,32.3576,100,V,32.4,PASS,
+S1_hjc_-500V_loadon_24V_25C,D6,DSK110,Forward I peak,0.000986236,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D7,1N4148WS,Reverse V max,0.00827223,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,D7,1N4148WS,Forward I peak,4.23649e-07,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D8,1N4148WS,Reverse V max,5.80534,100,V,5.8,PASS,
+S1_hjc_-500V_loadon_24V_25C,D8,1N4148WS,Forward I peak,6.76698e-06,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,D9,1N4148WS,Reverse V max,0.790598,100,V,0.8,PASS,
+S1_hjc_-500V_loadon_24V_25C,D9,1N4148WS,Forward I peak,7.29394e-06,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,F1,04661.25NRHF,I2t in window,0.000255476,0.064,A2s,0.4,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_24V_25C,F1,04661.25NRHF,|I| peak,0.847736,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,F2,0452002.MRL,I2t in window,0.346885,8.2,A2s,4.2,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_24V_25C,F2,0452002.MRL,|I| peak,177.846,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,LED4,KT-0603R,Forward I peak,1.68194e-13,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,Q1,AONR62818,Vds max,0.00570054,80,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_25C,Q1,AONR62818,Vgs max / min,4.96793,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_-500V_loadon_24V_25C,Q1,AONR62818,Id peak,0.837391,175,A,0.5,PASS,100 ns average (instantaneous 0.847 A); IDM 175 A (10 us) scaled by equal I2t to 364 us width (max 3x)
+S1_hjc_-500V_loadon_24V_25C,Q1,AONR62818,Tj rise (Zth est.),0.00166488,90,K,0.0,PASS,"E = 0.00172 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_25C,Q2,AONR62818,Vds max,23.762,80,V,29.7,PASS,
+S1_hjc_-500V_loadon_24V_25C,Q2,AONR62818,Vgs max / min,0.83431,20,V,4.2,PASS,-0.0 / -0.8 V
+S1_hjc_-500V_loadon_24V_25C,Q2,AONR62818,Id peak,1.58677e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.59e-17 A); IDM 175 A (10 us) scaled by equal I2t to 510 us width (max 3x)
+S1_hjc_-500V_loadon_24V_25C,Q2,AONR62818,Tj rise (Zth est.),1.71945e-16,90,K,0.0,PASS,"E = 1.67e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_25C,Q6,HL2310A,Vds max,31.0156,60,V,51.7,PASS,
+S1_hjc_-500V_loadon_24V_25C,Q6,HL2310A,Vgs max / min,1.58477,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadon_24V_25C,Q6,HL2310A,Id peak,0.00913642,22.748,A,0.0,PASS,100 ns average (instantaneous 0.00914 A); IDM 10 A (10 us) scaled by equal I2t to 1.93 us width (max 3x)
+S1_hjc_-500V_loadon_24V_25C,Q6,HL2310A,Tj rise (Zth est.),0.0479643,90,K,0.1,PASS,"E = 0.000502 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_25C,R50,1M,|V| max,31.7841,50,V,63.6,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_24V_25C,R50,1M,Peak power,0.00101023,0.0625,W,1.6,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_24V_25C,R51,100k,|V| max,2.86439,50,V,5.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_24V_25C,R51,100k,Peak power,8.20473e-05,0.0625,W,0.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,IN-GND max,32.5789,62,V,52.5,PASS,
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,IN-GND below 0 V,37.7632,60,V,62.9,PASS,min -37.8 V
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,IN-OUT reverse,60.9645,60,V,101.6,MARGINAL,"min -61.0 V; beyond the -60 V rating for 9.9 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,IN-OUT max,11.8502,62,V,19.1,PASS,
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,OUT-RTN max,60.9645,62,V,98.3,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_24V_25C,U2,TPS26600PWPR,Current peak,64.2214,,A,,INFO,
+S1_hjc_-500V_loadon_24V_25C,U7,LR8352A-T50,VIN max,23.6081,50,V,47.2,PASS,
+S1_hjc_-500V_loadon_24V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.36 V
+S1_hjc_-500V_loadon_24V_25C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_-500V_loadon_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.84442e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09844 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),9.67573e-05,0.0003,A,32.3,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.09676 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_24V_25C,U9,0603L005/48AR,|V| max,0.065027,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadon_24V_25C,U9,0603L005/48AR,|I| peak,0.0108378,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadon_24V_85C,C10,47nF,|V| max,1.64841e-05,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,C19,1uF 50V,|V| max,40.3126,50,V,80.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_24V_85C,C2,LKMD0901H101MF,|V| max,32.4003,50,V,64.8,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadon_24V_85C,C20,330pF,|V| max,33.553,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C21,220pF,|V| max,5.62586,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C22,330pF,|V| max,4.96389,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C24,1uF 50V,|V| max,32.4003,50,V,64.8,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_24V_85C,C26,330pF,|V| max,23.7987,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C27,100pF 50V,|V| max,3.10016,50,V,6.2,PASS,
+S1_hjc_-500V_loadon_24V_85C,C6,18pF,|V| max,0.00496649,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C7,18pF,|V| max,0.00496649,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,C8,10uF 50V,|V| max,23.7718,50,V,47.5,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadon_24V_85C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadon_24V_85C,D1,5.0SMDJ28CA,Clamp |V| max,40.3126,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D1,5.0SMDJ28CA,I peak,176.45,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7113.17,42099.9,W,16.9,PASS,"E = 145 mJ, eq. width 14.1 us"
+S1_hjc_-500V_loadon_24V_85C,D10,DSK110,Reverse V max,13.9516,100,V,14.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,D10,DSK110,Forward I peak,0.00336959,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D2,1N4148WS,Reverse V max,63.6818,100,V,63.7,PASS,
+S1_hjc_-500V_loadon_24V_85C,D2,1N4148WS,Forward I peak,0.00551885,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D3,DSK110,Reverse V max,4.21731,100,V,4.2,PASS,
+S1_hjc_-500V_loadon_24V_85C,D3,DSK110,Forward I peak,0.0136856,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D4,SMAJ26CA,Clamp |V| max,30.6887,,V,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D4,SMAJ26CA,I peak,0.0145895,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D5,1N4148WS,Reverse V max,0.00944844,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,D5,1N4148WS,Forward I peak,4.30237e-07,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D6,DSK110,Reverse V max,32.3576,100,V,32.4,PASS,
+S1_hjc_-500V_loadon_24V_85C,D6,DSK110,Forward I peak,0.000986235,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D7,1N4148WS,Reverse V max,0.00827223,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,D7,1N4148WS,Forward I peak,4.23649e-07,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D8,1N4148WS,Reverse V max,5.80534,100,V,5.8,PASS,
+S1_hjc_-500V_loadon_24V_85C,D8,1N4148WS,Forward I peak,6.76698e-06,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,D9,1N4148WS,Reverse V max,0.790598,100,V,0.8,PASS,
+S1_hjc_-500V_loadon_24V_85C,D9,1N4148WS,Forward I peak,7.29394e-06,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,F1,04661.25NRHF,I2t in window,0.000255468,0.064,A2s,0.4,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_24V_85C,F1,04661.25NRHF,|I| peak,0.847736,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,F2,0452002.MRL,I2t in window,0.338371,8.2,A2s,4.1,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_24V_85C,F2,0452002.MRL,|I| peak,176.452,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,LED4,KT-0603R,Forward I peak,1.68194e-13,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,Q1,AONR62818,Vds max,0.00570054,80,V,0.0,PASS,
+S1_hjc_-500V_loadon_24V_85C,Q1,AONR62818,Vgs max / min,4.96792,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_-500V_loadon_24V_85C,Q1,AONR62818,Id peak,0.837391,175,A,0.5,PASS,100 ns average (instantaneous 0.847 A); IDM 175 A (10 us) scaled by equal I2t to 364 us width (max 3x)
+S1_hjc_-500V_loadon_24V_85C,Q1,AONR62818,Tj rise (Zth est.),0.00166486,90,K,0.0,PASS,"E = 0.00172 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_85C,Q2,AONR62818,Vds max,23.762,80,V,29.7,PASS,
+S1_hjc_-500V_loadon_24V_85C,Q2,AONR62818,Vgs max / min,0.83431,20,V,4.2,PASS,-0.0 / -0.8 V
+S1_hjc_-500V_loadon_24V_85C,Q2,AONR62818,Id peak,1.58677e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.59e-17 A); IDM 175 A (10 us) scaled by equal I2t to 510 us width (max 3x)
+S1_hjc_-500V_loadon_24V_85C,Q2,AONR62818,Tj rise (Zth est.),1.71943e-16,90,K,0.0,PASS,"E = 1.67e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_85C,Q6,HL2310A,Vds max,33.553,60,V,55.9,PASS,
+S1_hjc_-500V_loadon_24V_85C,Q6,HL2310A,Vgs max / min,1.59809,20,V,8.0,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadon_24V_85C,Q6,HL2310A,Id peak,0.0119793,22.9498,A,0.1,PASS,100 ns average (instantaneous 0.012 A); IDM 10 A (10 us) scaled by equal I2t to 1.9 us width (max 3x)
+S1_hjc_-500V_loadon_24V_85C,Q6,HL2310A,Tj rise (Zth est.),0.0627888,90,K,0.1,PASS,"E = 0.000654 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_24V_85C,R50,1M,|V| max,34.3763,50,V,68.8,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_24V_85C,R50,1M,Peak power,0.00118173,0.0625,W,1.9,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_24V_85C,R51,100k,|V| max,3.10016,50,V,6.2,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_24V_85C,R51,100k,Peak power,9.61102e-05,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,IN-GND max,35.0681,62,V,56.6,PASS,
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,IN-GND below 0 V,40.3126,60,V,67.2,PASS,min -40.3 V
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,IN-OUT reverse,63.514,60,V,105.9,MARGINAL,"min -63.5 V; beyond the -60 V rating for 14.6 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,IN-OUT max,13.889,62,V,22.4,PASS,
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,OUT-RTN max,63.514,62,V,102.4,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_24V_85C,U2,TPS26600PWPR,Current peak,64.2214,,A,,INFO,
+S1_hjc_-500V_loadon_24V_85C,U7,LR8352A-T50,VIN max,23.7718,50,V,47.5,PASS,
+S1_hjc_-500V_loadon_24V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.36 V
+S1_hjc_-500V_loadon_24V_85C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_-500V_loadon_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.86044e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.0986 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.37681e-05,0.0003,A,21.3,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06377 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_24V_85C,U9,0603L005/48AR,|V| max,0.082114,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadon_24V_85C,U9,0603L005/48AR,|I| peak,0.0136857,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadon_26V_25C,C10,47nF,|V| max,1.53313e-05,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,C19,1uF 50V,|V| max,37.7222,50,V,75.4,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_26V_25C,C2,LKMD0901H101MF,|V| max,34.4218,50,V,68.8,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadon_26V_25C,C20,330pF,|V| max,32.109,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C21,220pF,|V| max,5.62925,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C22,330pF,|V| max,4.96101,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C24,1uF 50V,|V| max,34.4218,50,V,68.8,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_26V_25C,C26,330pF,|V| max,25.782,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C27,100pF 50V,|V| max,2.86529,50,V,5.7,PASS,
+S1_hjc_-500V_loadon_26V_25C,C6,18pF,|V| max,0.00496661,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C7,18pF,|V| max,0.00496661,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,C8,10uF 50V,|V| max,25.4438,50,V,50.9,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadon_26V_25C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadon_26V_25C,D1,5.0SMDJ28CA,Clamp |V| max,37.7222,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D1,5.0SMDJ28CA,I peak,176.716,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),6666.09,39809.8,W,16.7,PASS,"E = 152 mJ, eq. width 15.8 us"
+S1_hjc_-500V_loadon_26V_25C,D10,DSK110,Reverse V max,13.9705,100,V,14.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,D10,DSK110,Forward I peak,0.00330421,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D2,1N4148WS,Reverse V max,63.0771,100,V,63.1,PASS,
+S1_hjc_-500V_loadon_26V_25C,D2,1N4148WS,Forward I peak,0.00329253,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D3,DSK110,Reverse V max,2.9163,100,V,2.9,PASS,
+S1_hjc_-500V_loadon_26V_25C,D3,DSK110,Forward I peak,0.00943456,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D4,SMAJ26CA,Clamp |V| max,32.1579,,V,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D4,SMAJ26CA,I peak,0.00944066,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D5,1N4148WS,Reverse V max,0.00944603,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,D5,1N4148WS,Forward I peak,5.06727e-07,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D6,DSK110,Reverse V max,34.3754,100,V,34.4,PASS,
+S1_hjc_-500V_loadon_26V_25C,D6,DSK110,Forward I peak,0.000956584,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D7,1N4148WS,Reverse V max,0.00826984,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,D7,1N4148WS,Forward I peak,4.24121e-07,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D8,1N4148WS,Reverse V max,5.79886,100,V,5.8,PASS,
+S1_hjc_-500V_loadon_26V_25C,D8,1N4148WS,Forward I peak,8.56377e-06,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,D9,1N4148WS,Reverse V max,0.784228,100,V,0.8,PASS,
+S1_hjc_-500V_loadon_26V_25C,D9,1N4148WS,Forward I peak,7.96475e-06,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,F1,04661.25NRHF,I2t in window,0.000300836,0.064,A2s,0.5,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_26V_25C,F1,04661.25NRHF,|I| peak,0.909073,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,F2,0452002.MRL,I2t in window,0.343702,8.2,A2s,4.2,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_26V_25C,F2,0452002.MRL,|I| peak,176.717,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,LED4,KT-0603R,Forward I peak,2.45061e-13,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,Q1,AONR62818,Vds max,0.00611789,80,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_25C,Q1,AONR62818,Vgs max / min,4.96538,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_-500V_loadon_26V_25C,Q1,AONR62818,Id peak,0.89873,175,A,0.5,PASS,100 ns average (instantaneous 0.908 A); IDM 175 A (10 us) scaled by equal I2t to 372 us width (max 3x)
+S1_hjc_-500V_loadon_26V_25C,Q1,AONR62818,Tj rise (Zth est.),0.00196167,90,K,0.0,PASS,"E = 0.00202 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_25C,Q2,AONR62818,Vds max,25.7422,80,V,32.2,PASS,
+S1_hjc_-500V_loadon_26V_25C,Q2,AONR62818,Vgs max / min,0.830876,20,V,4.2,PASS,-0.0 / -0.8 V
+S1_hjc_-500V_loadon_26V_25C,Q2,AONR62818,Id peak,1.50012e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.5e-17 A); IDM 175 A (10 us) scaled by equal I2t to 504 us width (max 3x)
+S1_hjc_-500V_loadon_26V_25C,Q2,AONR62818,Tj rise (Zth est.),1.76498e-16,90,K,0.0,PASS,"E = 1.73e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_25C,Q6,HL2310A,Vds max,32.1092,60,V,53.5,PASS,
+S1_hjc_-500V_loadon_26V_25C,Q6,HL2310A,Vgs max / min,1.57473,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadon_26V_25C,Q6,HL2310A,Id peak,0.00774085,22.5276,A,0.0,PASS,100 ns average (instantaneous 0.00774 A); IDM 10 A (10 us) scaled by equal I2t to 1.97 us width (max 3x)
+S1_hjc_-500V_loadon_26V_25C,Q6,HL2310A,Tj rise (Zth est.),0.0417945,90,K,0.0,PASS,"E = 0.000456 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_25C,R50,1M,|V| max,31.725,50,V,63.4,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_26V_25C,R50,1M,Peak power,0.00100647,0.0625,W,1.6,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_26V_25C,R51,100k,|V| max,2.86529,50,V,5.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_26V_25C,R51,100k,Peak power,8.20987e-05,0.0625,W,0.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,IN-GND max,32.5728,62,V,52.5,PASS,
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,IN-GND below 0 V,37.7222,60,V,62.9,PASS,min -37.7 V
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,IN-OUT reverse,62.8988,60,V,104.8,MARGINAL,"min -62.9 V; beyond the -60 V rating for 13.7 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,IN-OUT max,10.2834,62,V,16.6,PASS,
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,OUT-RTN max,62.8988,62,V,101.4,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_26V_25C,U2,TPS26600PWPR,Current peak,64.1533,,A,,INFO,
+S1_hjc_-500V_loadon_26V_25C,U7,LR8352A-T50,VIN max,25.4438,50,V,50.9,PASS,
+S1_hjc_-500V_loadon_26V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.35 V
+S1_hjc_-500V_loadon_26V_25C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_-500V_loadon_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000110686,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1107 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000101391,0.0003,A,33.8,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1014 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_26V_25C,U9,0603L005/48AR,|V| max,0.0566075,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadon_26V_25C,U9,0603L005/48AR,|I| peak,0.00943458,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadon_26V_85C,C10,47nF,|V| max,1.64463e-05,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,C19,1uF 50V,|V| max,40.2717,50,V,80.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_26V_85C,C2,LKMD0901H101MF,|V| max,34.4218,50,V,68.8,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadon_26V_85C,C20,330pF,|V| max,33.5895,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C21,220pF,|V| max,5.6293,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C22,330pF,|V| max,4.96101,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C24,1uF 50V,|V| max,34.4218,50,V,68.8,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadon_26V_85C,C26,330pF,|V| max,25.782,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C27,100pF 50V,|V| max,3.10107,50,V,6.2,PASS,
+S1_hjc_-500V_loadon_26V_85C,C6,18pF,|V| max,0.00496674,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C7,18pF,|V| max,0.00496674,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,C8,10uF 50V,|V| max,25.6443,50,V,51.3,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadon_26V_85C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadon_26V_85C,D1,5.0SMDJ28CA,Clamp |V| max,40.2717,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D1,5.0SMDJ28CA,I peak,175.323,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7060.54,40996.8,W,17.2,PASS,"E = 152 mJ, eq. width 14.9 us"
+S1_hjc_-500V_loadon_26V_85C,D10,DSK110,Reverse V max,13.9705,100,V,14.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,D10,DSK110,Forward I peak,0.00330421,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D2,1N4148WS,Reverse V max,65.6267,100,V,65.6,PASS,
+S1_hjc_-500V_loadon_26V_85C,D2,1N4148WS,Forward I peak,0.00452848,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D3,DSK110,Reverse V max,1.59646,100,V,1.6,PASS,
+S1_hjc_-500V_loadon_26V_85C,D3,DSK110,Forward I peak,0.0121816,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D4,SMAJ26CA,Clamp |V| max,32.1813,,V,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D4,SMAJ26CA,I peak,0.0127009,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D5,1N4148WS,Reverse V max,0.00944603,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,D5,1N4148WS,Forward I peak,5.06727e-07,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D6,DSK110,Reverse V max,34.3754,100,V,34.4,PASS,
+S1_hjc_-500V_loadon_26V_85C,D6,DSK110,Forward I peak,0.000956584,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D7,1N4148WS,Reverse V max,0.00826984,100,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,D7,1N4148WS,Forward I peak,4.24121e-07,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D8,1N4148WS,Reverse V max,5.79886,100,V,5.8,PASS,
+S1_hjc_-500V_loadon_26V_85C,D8,1N4148WS,Forward I peak,8.56377e-06,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,D9,1N4148WS,Reverse V max,0.784228,100,V,0.8,PASS,
+S1_hjc_-500V_loadon_26V_85C,D9,1N4148WS,Forward I peak,7.96475e-06,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,F1,04661.25NRHF,I2t in window,0.00030083,0.064,A2s,0.5,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_26V_85C,F1,04661.25NRHF,|I| peak,0.909073,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,F2,0452002.MRL,I2t in window,0.334952,8.2,A2s,4.1,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadon_26V_85C,F2,0452002.MRL,|I| peak,175.323,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,LED4,KT-0603R,Forward I peak,2.45061e-13,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,Q1,AONR62818,Vds max,0.0061179,80,V,0.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,Q1,AONR62818,Vgs max / min,4.96538,20,V,24.8,PASS,+5.0 / +5.0 V
+S1_hjc_-500V_loadon_26V_85C,Q1,AONR62818,Id peak,0.89873,175,A,0.5,PASS,100 ns average (instantaneous 0.908 A); IDM 175 A (10 us) scaled by equal I2t to 372 us width (max 3x)
+S1_hjc_-500V_loadon_26V_85C,Q1,AONR62818,Tj rise (Zth est.),0.00196165,90,K,0.0,PASS,"E = 0.00202 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_85C,Q2,AONR62818,Vds max,25.7422,80,V,32.2,PASS,
+S1_hjc_-500V_loadon_26V_85C,Q2,AONR62818,Vgs max / min,0.830876,20,V,4.2,PASS,-0.0 / -0.8 V
+S1_hjc_-500V_loadon_26V_85C,Q2,AONR62818,Id peak,1.50011e-17,175,A,0.0,PASS,100 ns average (instantaneous 1.5e-17 A); IDM 175 A (10 us) scaled by equal I2t to 504 us width (max 3x)
+S1_hjc_-500V_loadon_26V_85C,Q2,AONR62818,Tj rise (Zth est.),1.76496e-16,90,K,0.0,PASS,"E = 1.73e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_85C,Q6,HL2310A,Vds max,33.5895,60,V,56.0,PASS,
+S1_hjc_-500V_loadon_26V_85C,Q6,HL2310A,Vgs max / min,1.5896,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadon_26V_85C,Q6,HL2310A,Id peak,0.0104804,22.5871,A,0.0,PASS,100 ns average (instantaneous 0.0105 A); IDM 10 A (10 us) scaled by equal I2t to 1.96 us width (max 3x)
+S1_hjc_-500V_loadon_26V_85C,Q6,HL2310A,Tj rise (Zth est.),0.0575192,90,K,0.1,PASS,"E = 0.000619 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadon_26V_85C,R50,1M,|V| max,34.3441,50,V,68.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_26V_85C,R50,1M,Peak power,0.00117952,0.0625,W,1.9,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_26V_85C,R51,100k,|V| max,3.10107,50,V,6.2,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadon_26V_85C,R51,100k,Peak power,9.61662e-05,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,IN-GND max,35.0619,62,V,56.6,PASS,
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,IN-GND below 0 V,40.2717,60,V,67.1,PASS,min -40.3 V
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,IN-OUT reverse,65.4485,60,V,109.1,MARGINAL,"min -65.4 V; beyond the -60 V rating for 17.6 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,IN-OUT max,12.702,62,V,20.5,PASS,
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,OUT-RTN max,65.4485,62,V,105.6,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadon_26V_85C,U2,TPS26600PWPR,Current peak,64.1533,,A,,INFO,
+S1_hjc_-500V_loadon_26V_85C,U7,LR8352A-T50,VIN max,25.6443,50,V,51.3,PASS,
+S1_hjc_-500V_loadon_26V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.35 V
+S1_hjc_-500V_loadon_26V_85C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_-500V_loadon_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000110878,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1109 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.00010977,0.0003,A,36.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1098 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadon_26V_85C,U9,0603L005/48AR,|V| max,0.0730896,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadon_26V_85C,U9,0603L005/48AR,|I| peak,0.0121816,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadoff_24V_25C,C10,47nF,|V| max,1.54445e-05,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,C19,1uF 50V,|V| max,37.7858,50,V,75.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_25C,C2,LKMD0901H101MF,|V| max,32.5382,50,V,65.1,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadoff_24V_25C,C20,330pF,|V| max,30.9911,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C21,220pF,|V| max,5.62581,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C22,330pF,|V| max,31.3217,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C24,1uF 50V,|V| max,32.5382,50,V,65.1,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_25C,C26,330pF,|V| max,23.9996,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C27,100pF 50V,|V| max,2.86195,50,V,5.7,PASS,
+S1_hjc_-500V_loadoff_24V_25C,C6,18pF,|V| max,0.00496645,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C7,18pF,|V| max,0.00496645,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,C8,10uF 50V,|V| max,23.6683,50,V,47.3,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_25C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_25C,D1,5.0SMDJ28CA,Clamp |V| max,37.7858,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D1,5.0SMDJ28CA,I peak,178.471,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),6743.66,42744.2,W,15.8,PASS,"E = 134 mJ, eq. width 13.7 us"
+S1_hjc_-500V_loadoff_24V_25C,D10,DSK110,Reverse V max,13.7469,100,V,13.7,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D10,DSK110,Forward I peak,0.00336262,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D2,1N4148WS,Reverse V max,61.2453,100,V,61.2,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D2,1N4148WS,Forward I peak,0.00422396,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D3,DSK110,Reverse V max,2.9649,100,V,3.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D3,DSK110,Forward I peak,0.0108097,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D4,SMAJ26CA,Clamp |V| max,30.6686,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D4,SMAJ26CA,I peak,0.011248,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D5,1N4148WS,Reverse V max,5.79636,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D5,1N4148WS,Forward I peak,5.87411e-05,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D6,DSK110,Reverse V max,6.98124,100,V,7.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D6,DSK110,Forward I peak,0.0976759,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D7,1N4148WS,Reverse V max,0.781778,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D7,1N4148WS,Forward I peak,0.000847432,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D8,1N4148WS,Reverse V max,5.78062,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D8,1N4148WS,Forward I peak,6.20046e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,D9,1N4148WS,Reverse V max,0.766311,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_24V_25C,D9,1N4148WS,Forward I peak,7.05118e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,F1,04661.25NRHF,I2t in window,1.09132e-09,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_24V_25C,F1,04661.25NRHF,|I| peak,0.091559,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,F2,0452002.MRL,I2t in window,0.347392,8.2,A2s,4.2,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_24V_25C,F2,0452002.MRL,|I| peak,178.47,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,LED4,KT-0603R,Forward I peak,1.40446e-12,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,Q1,AONR62818,Vds max,32.7151,80,V,40.9,PASS,
+S1_hjc_-500V_loadoff_24V_25C,Q1,AONR62818,Vgs max / min,1.45612,20,V,7.3,PASS,+1.5 / -0.8 V
+S1_hjc_-500V_loadoff_24V_25C,Q1,AONR62818,Id peak,1.25387e-05,525,A,0.0,PASS,100 ns average (instantaneous 5.08e-05 A); IDM 175 A (10 us) scaled by equal I2t to 0.283 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_25C,Q1,AONR62818,Tj rise (Zth est.),2.46691e-15,90,K,0.0,PASS,"E = 4.07e-08 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_25C,Q2,AONR62818,Vds max,23.9996,80,V,30.0,PASS,
+S1_hjc_-500V_loadoff_24V_25C,Q2,AONR62818,Vgs max / min,0.781518,20,V,3.9,PASS,+0.0 / -0.8 V
+S1_hjc_-500V_loadoff_24V_25C,Q2,AONR62818,Id peak,3.00024e-17,175,A,0.0,PASS,100 ns average (instantaneous 3e-17 A); IDM 175 A (10 us) scaled by equal I2t to 567 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_25C,Q2,AONR62818,Tj rise (Zth est.),3.6396e-16,90,K,0.0,PASS,"E = 3.43e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_25C,Q6,HL2310A,Vds max,30.9911,60,V,51.7,PASS,
+S1_hjc_-500V_loadoff_24V_25C,Q6,HL2310A,Vgs max / min,1.58463,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadoff_24V_25C,Q6,HL2310A,Id peak,0.0091085,22.7462,A,0.0,PASS,100 ns average (instantaneous 0.00911 A); IDM 10 A (10 us) scaled by equal I2t to 1.93 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_25C,Q6,HL2310A,Tj rise (Zth est.),0.0468468,90,K,0.1,PASS,"E = 0.0005 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_25C,R50,1M,|V| max,31.7721,50,V,63.5,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_24V_25C,R50,1M,Peak power,0.00100947,0.0625,W,1.6,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_24V_25C,R51,100k,|V| max,2.86195,50,V,5.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_24V_25C,R51,100k,Peak power,8.19073e-05,0.0625,W,0.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-GND max,32.5537,62,V,52.5,PASS,
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-GND below 0 V,37.7858,60,V,63.0,PASS,min -37.8 V
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-OUT reverse,61.3204,60,V,102.2,MARGINAL,"min -61.3 V; beyond the -60 V rating for 10.8 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,IN-OUT max,9.01907,62,V,14.5,PASS,
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,OUT-RTN max,61.3204,62,V,98.9,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_24V_25C,U2,TPS26600PWPR,Current peak,63.1636,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_25C,U7,LR8352A-T50,VIN max,23.6683,50,V,47.3,PASS,
+S1_hjc_-500V_loadoff_24V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.45 V
+S1_hjc_-500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_-500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.84415e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.09844 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_24V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.04797e-05,0.0003,A,20.2,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06048 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_24V_25C,U9,0603L005/48AR,|V| max,0.0648584,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadoff_24V_25C,U9,0603L005/48AR,|I| peak,0.0108097,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadoff_24V_85C,C10,47nF,|V| max,1.65671e-05,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C15,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_24V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadoff_24V_85C,C18,100nF 50V,|V| max,4.99897,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_24V_85C,C19,1uF 50V,|V| max,40.3351,50,V,80.7,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_85C,C2,LKMD0901H101MF,|V| max,32.5382,50,V,65.1,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadoff_24V_85C,C20,330pF,|V| max,33.5257,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C21,220pF,|V| max,5.62586,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C22,330pF,|V| max,31.3217,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C24,1uF 50V,|V| max,32.5382,50,V,65.1,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_85C,C26,330pF,|V| max,23.9996,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C27,100pF 50V,|V| max,3.09769,50,V,6.2,PASS,
+S1_hjc_-500V_loadoff_24V_85C,C6,18pF,|V| max,0.00496642,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C7,18pF,|V| max,0.00496642,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,C8,10uF 50V,|V| max,23.8036,50,V,47.6,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_85C,C9,10uF,|V| max,4.99897,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadoff_24V_85C,D1,5.0SMDJ28CA,Clamp |V| max,40.3351,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D1,5.0SMDJ28CA,I peak,177.072,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7142.19,43680.1,W,16.4,PASS,"E = 136 mJ, eq. width 13.1 us"
+S1_hjc_-500V_loadoff_24V_85C,D10,DSK110,Reverse V max,13.7469,100,V,13.7,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D10,DSK110,Forward I peak,0.00336262,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D2,1N4148WS,Reverse V max,63.7946,100,V,63.8,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D2,1N4148WS,Forward I peak,0.00546183,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D3,DSK110,Reverse V max,6.43533,100,V,6.4,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D3,DSK110,Forward I peak,0.0136542,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D4,SMAJ26CA,Clamp |V| max,30.6885,,V,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D4,SMAJ26CA,I peak,0.0145485,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D5,1N4148WS,Reverse V max,5.79636,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D5,1N4148WS,Forward I peak,5.87411e-05,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D6,DSK110,Reverse V max,6.98124,100,V,7.0,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D6,DSK110,Forward I peak,0.0976759,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D7,1N4148WS,Reverse V max,0.781778,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D7,1N4148WS,Forward I peak,0.000847432,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D8,1N4148WS,Reverse V max,5.78062,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D8,1N4148WS,Forward I peak,6.20046e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,D9,1N4148WS,Reverse V max,0.766311,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_24V_85C,D9,1N4148WS,Forward I peak,7.05118e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,F1,04661.25NRHF,I2t in window,1.09131e-09,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_24V_85C,F1,04661.25NRHF,|I| peak,0.091559,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,F2,0452002.MRL,I2t in window,0.339172,8.2,A2s,4.1,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_24V_85C,F2,0452002.MRL,|I| peak,177.073,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,LED4,KT-0603R,Forward I peak,1.40446e-12,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,Q1,AONR62818,Vds max,32.7151,80,V,40.9,PASS,
+S1_hjc_-500V_loadoff_24V_85C,Q1,AONR62818,Vgs max / min,1.45612,20,V,7.3,PASS,+1.5 / -0.8 V
+S1_hjc_-500V_loadoff_24V_85C,Q1,AONR62818,Id peak,1.25387e-05,525,A,0.0,PASS,100 ns average (instantaneous 5.08e-05 A); IDM 175 A (10 us) scaled by equal I2t to 0.283 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_85C,Q1,AONR62818,Tj rise (Zth est.),2.50625e-15,90,K,0.0,PASS,"E = 4.07e-08 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_85C,Q2,AONR62818,Vds max,23.9996,80,V,30.0,PASS,
+S1_hjc_-500V_loadoff_24V_85C,Q2,AONR62818,Vgs max / min,0.781518,20,V,3.9,PASS,+0.0 / -0.8 V
+S1_hjc_-500V_loadoff_24V_85C,Q2,AONR62818,Id peak,3.00024e-17,175,A,0.0,PASS,100 ns average (instantaneous 3e-17 A); IDM 175 A (10 us) scaled by equal I2t to 567 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_85C,Q2,AONR62818,Tj rise (Zth est.),3.63952e-16,90,K,0.0,PASS,"E = 3.43e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_85C,Q6,HL2310A,Vds max,33.5257,60,V,55.9,PASS,
+S1_hjc_-500V_loadoff_24V_85C,Q6,HL2310A,Vgs max / min,1.59797,20,V,8.0,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadoff_24V_85C,Q6,HL2310A,Id peak,0.0119481,22.9449,A,0.1,PASS,100 ns average (instantaneous 0.0119 A); IDM 10 A (10 us) scaled by equal I2t to 1.9 us width (max 3x)
+S1_hjc_-500V_loadoff_24V_85C,Q6,HL2310A,Tj rise (Zth est.),0.0612775,90,K,0.1,PASS,"E = 0.000653 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_24V_85C,R50,1M,|V| max,34.3736,50,V,68.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_24V_85C,R50,1M,Peak power,0.00118155,0.0625,W,1.9,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_24V_85C,R51,100k,|V| max,3.09769,50,V,6.2,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_24V_85C,R51,100k,Peak power,9.59567e-05,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-GND max,35.0437,62,V,56.5,PASS,
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-GND below 0 V,40.3351,60,V,67.2,PASS,min -40.3 V
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-OUT reverse,63.8697,60,V,106.4,MARGINAL,"min -63.9 V; beyond the -60 V rating for 15.3 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,IN-OUT max,11.509,62,V,18.6,PASS,
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,OUT-RTN max,63.8697,62,V,103.0,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_24V_85C,U2,TPS26600PWPR,Current peak,63.1636,,A,,INFO,
+S1_hjc_-500V_loadoff_24V_85C,U7,LR8352A-T50,VIN max,23.8036,50,V,47.6,PASS,
+S1_hjc_-500V_loadoff_24V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 23.45 V
+S1_hjc_-500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,VDD max,4.99897,6,V,83.3,PASS,
+S1_hjc_-500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),9.86034e-05,0.003,A,3.3,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.0986 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_24V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),4.09321e-05,0.0003,A,13.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.04093 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_24V_85C,U9,0603L005/48AR,|V| max,0.0819252,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadoff_24V_85C,U9,0603L005/48AR,|I| peak,0.0136542,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadoff_26V_25C,C10,47nF,|V| max,1.54176e-05,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_26V_25C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadoff_26V_25C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_26V_25C,C19,1uF 50V,|V| max,37.7465,50,V,75.5,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_25C,C2,LKMD0901H101MF,|V| max,34.4712,50,V,68.9,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadoff_26V_25C,C20,330pF,|V| max,32.1059,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C21,220pF,|V| max,5.62925,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C22,330pF,|V| max,33.3032,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C24,1uF 50V,|V| max,34.4712,50,V,68.9,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_25C,C26,330pF,|V| max,25.9996,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C27,100pF 50V,|V| max,2.86263,50,V,5.7,PASS,
+S1_hjc_-500V_loadoff_26V_25C,C6,18pF,|V| max,0.0049666,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C7,18pF,|V| max,0.0049666,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,C8,10uF 50V,|V| max,25.5314,50,V,51.1,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_25C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_25C,D1,5.0SMDJ28CA,Clamp |V| max,37.7465,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D1,5.0SMDJ28CA,I peak,177.386,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),6695.7,41704.2,W,16.1,PASS,"E = 139 mJ, eq. width 14.4 us"
+S1_hjc_-500V_loadoff_26V_25C,D10,DSK110,Reverse V max,13.6375,100,V,13.6,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D10,DSK110,Forward I peak,0.00330023,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D2,1N4148WS,Reverse V max,63.1994,100,V,63.2,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D2,1N4148WS,Forward I peak,0.00323041,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D3,DSK110,Reverse V max,2.95428,100,V,3.0,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D3,DSK110,Forward I peak,0.00940769,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D4,SMAJ26CA,Clamp |V| max,32.1575,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D4,SMAJ26CA,I peak,0.00939909,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D5,1N4148WS,Reverse V max,5.78633,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D5,1N4148WS,Forward I peak,5.86154e-05,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D6,DSK110,Reverse V max,6.91695,100,V,6.9,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D6,DSK110,Forward I peak,0.0978183,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D7,1N4148WS,Reverse V max,0.771926,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D7,1N4148WS,Forward I peak,0.000797752,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D8,1N4148WS,Reverse V max,5.77061,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D8,1N4148WS,Forward I peak,6.25574e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,D9,1N4148WS,Reverse V max,0.756476,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_26V_25C,D9,1N4148WS,Forward I peak,7.12759e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,F1,04661.25NRHF,I2t in window,1.05917e-09,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_26V_25C,F1,04661.25NRHF,|I| peak,0.0907229,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,F2,0452002.MRL,I2t in window,0.343838,8.2,A2s,4.2,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_26V_25C,F2,0452002.MRL,|I| peak,177.387,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,LED4,KT-0603R,Forward I peak,1.44534e-12,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,Q1,AONR62818,Vds max,34.7287,80,V,43.4,PASS,
+S1_hjc_-500V_loadoff_26V_25C,Q1,AONR62818,Vgs max / min,1.42554,20,V,7.1,PASS,+1.4 / -0.8 V
+S1_hjc_-500V_loadoff_26V_25C,Q1,AONR62818,Id peak,8.62141e-06,525,A,0.0,PASS,100 ns average (instantaneous 4.29e-05 A); IDM 175 A (10 us) scaled by equal I2t to 0.361 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_25C,Q1,AONR62818,Tj rise (Zth est.),1.26261e-15,90,K,0.0,PASS,"E = 2.97e-08 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_25C,Q2,AONR62818,Vds max,25.9996,80,V,32.5,PASS,
+S1_hjc_-500V_loadoff_26V_25C,Q2,AONR62818,Vgs max / min,0.771498,20,V,3.9,PASS,+0.0 / -0.8 V
+S1_hjc_-500V_loadoff_26V_25C,Q2,AONR62818,Id peak,3.01365e-17,175,A,0.0,PASS,100 ns average (instantaneous 3.01e-17 A); IDM 175 A (10 us) scaled by equal I2t to 567 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_25C,Q2,AONR62818,Tj rise (Zth est.),4.02753e-16,90,K,0.0,PASS,"E = 3.8e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_25C,Q6,HL2310A,Vds max,32.1061,60,V,53.5,PASS,
+S1_hjc_-500V_loadoff_26V_25C,Q6,HL2310A,Vgs max / min,1.57457,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadoff_26V_25C,Q6,HL2310A,Id peak,0.00771408,22.5286,A,0.0,PASS,100 ns average (instantaneous 0.00772 A); IDM 10 A (10 us) scaled by equal I2t to 1.97 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_25C,Q6,HL2310A,Tj rise (Zth est.),0.0406277,90,K,0.0,PASS,"E = 0.000454 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_25C,R50,1M,|V| max,31.721,50,V,63.4,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_26V_25C,R50,1M,Peak power,0.00100622,0.0625,W,1.6,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_26V_25C,R51,100k,|V| max,2.86263,50,V,5.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_26V_25C,R51,100k,Peak power,8.19468e-05,0.0625,W,0.1,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-GND max,32.5454,62,V,52.5,PASS,
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-GND below 0 V,37.7465,60,V,62.9,PASS,min -37.7 V
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-OUT reverse,63.2866,60,V,105.5,MARGINAL,"min -63.3 V; beyond the -60 V rating for 14.4 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,IN-OUT max,7.00522,62,V,11.3,PASS,
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,OUT-RTN max,63.2866,62,V,102.1,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_26V_25C,U2,TPS26600PWPR,Current peak,62.8134,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_25C,U7,LR8352A-T50,VIN max,25.5314,50,V,51.1,PASS,
+S1_hjc_-500V_loadoff_26V_25C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.44 V
+S1_hjc_-500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_-500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000110683,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1107 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_26V_25C,U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000100795,0.0003,A,33.6,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.1008 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_26V_25C,U9,0603L005/48AR,|V| max,0.0564463,48,V,0.1,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadoff_26V_25C,U9,0603L005/48AR,|I| peak,0.00940771,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)
+S1_hjc_-500V_loadoff_26V_85C,C10,47nF,|V| max,1.65392e-05,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C15,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_26V_85C,C16,100nF 50V,|V| max,0.00499831,50,V,0.0,PASS,
+S1_hjc_-500V_loadoff_26V_85C,C18,100nF 50V,|V| max,4.99898,50,V,10.0,PASS,
+S1_hjc_-500V_loadoff_26V_85C,C19,1uF 50V,|V| max,40.2958,50,V,80.6,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_85C,C2,LKMD0901H101MF,|V| max,34.4712,50,V,68.9,PASS,"electrolytic 100 uF 50 V, ESR 0.08 ohm (estimate)"
+S1_hjc_-500V_loadoff_26V_85C,C20,330pF,|V| max,33.5584,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C21,220pF,|V| max,5.6293,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C22,330pF,|V| max,33.3032,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C23,2.2uF,|V| max,0.173701,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C24,1uF 50V,|V| max,34.4712,50,V,68.9,PASS,1 uF 0603 at 24 V counted as 0.35 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_85C,C26,330pF,|V| max,25.9996,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C27,100pF 50V,|V| max,3.09838,50,V,6.2,PASS,
+S1_hjc_-500V_loadoff_26V_85C,C6,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C7,18pF,|V| max,0.00496666,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,C8,10uF 50V,|V| max,25.7008,50,V,51.4,PASS,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_85C,C9,10uF,|V| max,4.99898,,V,,INFO,10 uF on 5 V counted as 6 uF (DC bias)
+S1_hjc_-500V_loadoff_26V_85C,D1,5.0SMDJ28CA,Clamp |V| max,40.2958,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D1,5.0SMDJ28CA,I peak,175.989,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D1,5.0SMDJ28CA,Peak power (sqrt-t rating),7091.61,42857.8,W,16.5,PASS,"E = 140 mJ, eq. width 13.6 us"
+S1_hjc_-500V_loadoff_26V_85C,D10,DSK110,Reverse V max,13.6375,100,V,13.6,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D10,DSK110,Forward I peak,0.00330023,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D2,1N4148WS,Reverse V max,65.7487,100,V,65.7,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D2,1N4148WS,Forward I peak,0.0044667,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D3,DSK110,Reverse V max,3.81494,100,V,3.8,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D3,DSK110,Forward I peak,0.0121522,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D4,SMAJ26CA,Clamp |V| max,32.181,,V,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D4,SMAJ26CA,I peak,0.0126575,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D5,1N4148WS,Reverse V max,5.78633,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D5,1N4148WS,Forward I peak,5.86154e-05,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D6,DSK110,Reverse V max,6.91695,100,V,6.9,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D6,DSK110,Forward I peak,0.0978183,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D7,1N4148WS,Reverse V max,0.771926,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D7,1N4148WS,Forward I peak,0.000797752,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D8,1N4148WS,Reverse V max,5.77061,100,V,5.8,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D8,1N4148WS,Forward I peak,6.25574e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,D9,1N4148WS,Reverse V max,0.756476,100,V,0.8,PASS,
+S1_hjc_-500V_loadoff_26V_85C,D9,1N4148WS,Forward I peak,7.12759e-06,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,F1,04661.25NRHF,I2t in window,1.05917e-09,0.064,A2s,0.0,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_26V_85C,F1,04661.25NRHF,|I| peak,0.0907229,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,F2,0452002.MRL,I2t in window,0.335493,8.2,A2s,4.1,PASS,limit = nominal melting I2t
+S1_hjc_-500V_loadoff_26V_85C,F2,0452002.MRL,|I| peak,175.988,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,LED4,KT-0603R,Forward I peak,1.44534e-12,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,Q1,AONR62818,Vds max,34.7287,80,V,43.4,PASS,
+S1_hjc_-500V_loadoff_26V_85C,Q1,AONR62818,Vgs max / min,1.42554,20,V,7.1,PASS,+1.4 / -0.8 V
+S1_hjc_-500V_loadoff_26V_85C,Q1,AONR62818,Id peak,8.62141e-06,525,A,0.0,PASS,100 ns average (instantaneous 4.29e-05 A); IDM 175 A (10 us) scaled by equal I2t to 0.361 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_85C,Q1,AONR62818,Tj rise (Zth est.),1.26276e-15,90,K,0.0,PASS,"E = 2.97e-08 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_85C,Q2,AONR62818,Vds max,25.9996,80,V,32.5,PASS,
+S1_hjc_-500V_loadoff_26V_85C,Q2,AONR62818,Vgs max / min,0.771498,20,V,3.9,PASS,+0.0 / -0.8 V
+S1_hjc_-500V_loadoff_26V_85C,Q2,AONR62818,Id peak,3.01365e-17,175,A,0.0,PASS,100 ns average (instantaneous 3.01e-17 A); IDM 175 A (10 us) scaled by equal I2t to 567 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_85C,Q2,AONR62818,Tj rise (Zth est.),4.02752e-16,90,K,0.0,PASS,"E = 3.8e-16 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_85C,Q6,HL2310A,Vds max,33.5584,60,V,55.9,PASS,
+S1_hjc_-500V_loadoff_26V_85C,Q6,HL2310A,Vgs max / min,1.58948,20,V,7.9,PASS,+1.6 / -0.2 V
+S1_hjc_-500V_loadoff_26V_85C,Q6,HL2310A,Id peak,0.0104511,22.5807,A,0.0,PASS,100 ns average (instantaneous 0.0105 A); IDM 10 A (10 us) scaled by equal I2t to 1.96 us width (max 3x)
+S1_hjc_-500V_loadoff_26V_85C,Q6,HL2310A,Tj rise (Zth est.),0.0558241,90,K,0.1,PASS,"E = 0.000617 mJ, Ppk = 0 W; case 60 degC assumed"
+S1_hjc_-500V_loadoff_26V_85C,R50,1M,|V| max,34.3335,50,V,68.7,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_26V_85C,R50,1M,Peak power,0.00117879,0.0625,W,1.9,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_26V_85C,R51,100k,|V| max,3.09838,50,V,6.2,PASS,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+S1_hjc_-500V_loadoff_26V_85C,R51,100k,Peak power,9.59997e-05,0.0625,W,0.2,PASS,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-GND max,35.0354,62,V,56.5,PASS,
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-GND below 0 V,40.2958,60,V,67.2,PASS,min -40.3 V
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-OUT reverse,65.836,60,V,109.7,MARGINAL,"min -65.8 V; beyond the -60 V rating for 18.5 us; inside -70 V (10 ms, 25 degC only)"
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,IN-OUT max,9.49519,62,V,15.3,PASS,
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,OUT-RTN max,65.836,62,V,106.2,FAIL,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,OUT-RTN below 0 V,0,0.3,V,0.0,PASS,"estimated RTN = min(IN, GND), internal clamp dynamics unknown"
+S1_hjc_-500V_loadoff_26V_85C,U2,TPS26600PWPR,Current peak,62.8134,,A,,INFO,
+S1_hjc_-500V_loadoff_26V_85C,U7,LR8352A-T50,VIN max,25.7008,50,V,51.4,PASS,
+S1_hjc_-500V_loadoff_26V_85C,U7,LR8352A-T50,VIN below 0 V,0,0.3,V,0.0,PASS,min 25.44 V
+S1_hjc_-500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,VDD max,4.99898,6,V,83.3,PASS,
+S1_hjc_-500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (transient),0.000110875,0.003,A,3.7,EXC,to VDD pin 3 (RX). Project limit 3 mA. Peak including junction charging 0.1109 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_26V_85C,U8,PY32F002BF15P6TR,Pin injection current max (normal),6.7563e-05,0.0003,A,22.5,EXC,to VDD pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.06756 mA to VDD pin 3 (RX)
+S1_hjc_-500V_loadoff_26V_85C,U9,0603L005/48AR,|V| max,0.0729134,48,V,0.2,PASS,Vmax applies in the tripped state
+S1_hjc_-500V_loadoff_26V_85C,U9,0603L005/48AR,|I| peak,0.0121522,,A,,INFO,PTC taken as 6 ohm (not tripping in this window)

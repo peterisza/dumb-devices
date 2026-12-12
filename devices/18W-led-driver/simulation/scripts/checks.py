@@ -7,7 +7,7 @@ verdict: PASS (<= limit), FAIL (> limit), INFO (no rating / informational),
 """
 import math
 import numpy as np
-from dd import V, vdiff, net, cur, integ, pulse_width_eff, tvs_allowed, ename
+from dd import V, vdiff, net, cur, integ, pulse_width_eff, tvs_allowed, tvs_current, ename
 from ratings import PARTS, PIN_LIMITS
 
 # Thermal impedance of the MOSFET die, Zth(t) = K * sqrt(t) [K/W] for single pulses
@@ -148,7 +148,7 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
             elif kind == 'tvs':
                 a, k_ = p['nets']
                 xd = ename('X', ref).lower()
-                i1 = cur(d, 'i(@d.%s.d1[id])' % xd)
+                i1 = tvs_current(d, xd)
                 v = vdiff(d, a, k_)
                 pw = np.abs(v * i1)
                 pk, e, w = pulse_width_eff(t, pw)
@@ -158,6 +158,12 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                 if pk > 1:
                     rows.append(row(ref, val, 'Peak power (sqrt-t rating)', pk, allowed, 'W',
                                     note='E = %.3g mJ, eq. width %.1f us' % (e * 1e3, w * 1e6)))
+            elif kind == 'res' and ref in ('R50', 'R51'):
+                peak = np.abs(vdiff(d, *p['nets'])).max()
+                rows.append(row(ref, val, '|V| max', peak, 50, 'V',
+                                note='UNI-ROYAL 0402 maximum working voltage used as a pulse screen'))
+                rows.append(row(ref, val, 'Peak power', peak**2 / p['resistance'], 0.0625, 'W',
+                                note='Nominal resistance, 70 °C continuous rating used as a pulse screen'))
             elif kind == 'cap':
                 a, b = p['nets']; v = np.abs(vdiff(d, a, b))
                 rows.append(row(ref, val, '|V| max', v.max(), p.get('rating'), 'V', note=p.get('note', '')))
@@ -178,7 +184,6 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                 vin = vdiff(d, p['inn'], p['gnd'])
                 vio = vdiff(d, p['inn'], p['out'])
                 vo = vdiff(d, p['out'], p['rtn'])
-                powered = vin > 0
                 rows.append(row(ref, val, 'IN-GND max', vin.max(), lim['in_gnd'][1], 'V'))
                 rows.append(row(ref, val, 'IN-GND below 0 V', max(0.0, -vin.min()), -lim['in_gnd'][0], 'V', note='min %.1f V' % vin.min()))
                 r_rev = row(ref, val, 'IN-OUT reverse', max(0.0, -vio.min()), -lim['in_out'][0], 'V', note='min %.1f V' % vio.min())
@@ -189,10 +194,11 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                         r_rev['note'] += '; beyond the -60 V rating for %.1f us; inside -70 V (10 ms, 25 degC only)' % (over * 1e6)
                 rows.append(r_rev)
                 rows.append(row(ref, val, 'IN-OUT max', vio.max(), lim['in_out'][1], 'V'))
-                if powered.any():
-                    vo_min = vo[powered].min()
-                    rows.append(row(ref, val, 'OUT-RTN below 0 V', max(0.0, -vo_min), 0.3, 'V',
-                                    note='min %.2f V while IN positive; RTN approximated at GND, internal transient clamps unspecified' % vo_min))
+                # TI table 7.1 gives OUT relative to RTN a separate limit.
+                # The 10 ms exception for IN and IN-OUT does not apply here.
+                tracking = 'estimated RTN = min(IN, GND), internal clamp dynamics unknown'
+                rows.append(row(ref, val, 'OUT-RTN max', vo.max(), lim['out_rtn'][1], 'V', note=tracking))
+                rows.append(row(ref, val, 'OUT-RTN below 0 V', max(0.0, -vo.min()), -lim['out_rtn'][0], 'V', note=tracking))
                 ip = cur(d, 'i(v.%s.vs)' % ename('X', ref).lower())
                 rows.append(row(ref, val, 'Current peak', np.abs(ip).max(), None, 'A'))
             elif kind == 'ldo':

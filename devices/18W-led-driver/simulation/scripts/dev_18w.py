@@ -3,7 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'lib'))
 import numpy as np
 from bench import load_cable, surge, esd, short, pullup20mA, surge_source
-from dd import V, vdiff, cur, net
+from dd import tvs_current, V, vdiff, cur, net
 import common
 from common import T0, W
 
@@ -69,6 +69,8 @@ SIG = {
     'I(Q1)': lambda d: cur(d, 'i(@mq1[id])'),
     'Vds(Q1)': lambda d: vdiff(d, 'OUT1', 'GNDPWR'),
     'Vgs(Q1)': lambda d: vdiff(d, 'N_Q1_4', 'GNDPWR'),
+    'UVLO relative to RTN': lambda d: vdiff(d, 'UVLO', 'RTN'),
+    'V(R50)': lambda d: vdiff(d, 'VBUS', 'UVLO'),
     'I(eFuse)': lambda d: cur(d, 'i(v.xu2.vs)'),
     'V(+24V rail)': lambda d: V(d, '+24V'),
     'V(VBUS)': lambda d: V(d, 'VBUS'),
@@ -78,7 +80,7 @@ SIG = {
     'ADAPTIVE LIMIT (mV)': lambda d: 1e3 * V(d, 'ADAPTIVE LIMIT'),
     'I(F1)': lambda d: cur(d, 'i(v.xf1.vs)'),
     'I(F2)': lambda d: cur(d, 'i(v.xf2.vs)'),
-    'I(D1)': lambda d: cur(d, 'i(@d.xd1.d1[id])'),
+    'I(D1)': lambda d: tvs_current(d, 'xd1'),
     'V(DATA)': lambda d: V(d, 'DATA'),
     'Vds(Q6)': lambda d: V(d, 'N_Q6_3'),
     'I(Q6)': lambda d: cur(d, 'i(@mq6[id])'),
@@ -118,7 +120,7 @@ def out_tests():
                       xlim=(T0 - 10e-6, T0 + 5.5e-3)))
     t.append(dict(id='H3_ledplus_to_0V', kind='normal', group='H3', lamp=False, cfg=LOAD_OFF,
                   event=lambda T: short(LEDP, 'GND', T0),
-                  expect={('F1', 'I2t in window'): 'F1 opens from C2 charge; board needs a new fuse (accepted in the design)'},
+                  expect={('F1', 'I2t in window'): 'C2 discharge reaches the nominal F1 melting integral. Interruption remains unverified'},
                   desc='LED+ terminal shorted to bus 0 V (lamp disconnected)', tstop=T0 + 6e-3, tstep=10e-9, maxstep=5e-6,
                   window=W(-5e-6, 5.8e-3), t0=T0, signals=S,
                   plot=[('Currents', ['I(F1)', 'I(eFuse)'], 'A'), ('Rail', ['V(+24V rail)'], 'V')], xlim=(T0 - 10e-6, T0 + 5.5e-3)))

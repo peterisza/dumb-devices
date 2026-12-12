@@ -41,7 +41,7 @@ typedef struct {
     uint8_t  state;      /* LAMP_* */
     uint8_t  error;      /* bus error code: 0, 0x01 overcurrent, 0x07 internal; bit 7 = retrying */
     uint8_t  retries;    /* retries used for the current fault */
-    uint8_t  cause;      /* last cause: 1 break (COMP2), 2 eFuse, 3 MOE refused, 4 integrity, 5 self-test, 6 external */
+    uint8_t  cause;      /* last cause: 1 break (COMP2), 2 eFuse, 3 MOE refused, 4 integrity, 5 self-test, 6 external, 7 current with outputs off */
     uint16_t breaks;     /* faults seen since start */
     uint16_t cold, warm; /* on-time last written, counts */
     /* eFuse FLT episodes with an output on (diagnostics, since start): */
@@ -51,13 +51,17 @@ typedef struct {
     uint16_t flt_max_ms;    /* the longest one, ms (a fault at 2000) */
     uint16_t selftest_limit;    /* start-up ADC reading of PB1 (1 A limit divider) */
     uint16_t selftest_adaptive; /* start-up ADC reading of PA3 (adaptive limit divider) */
+    uint8_t  selftest_step;     /* failed start-up self-test: 0 none, 1 thresholds, 2 break chain, 3 eFuse FLT, 4 SENSE zero */
+    uint16_t sense_zero;        /* start-up ADC reading of SENSE (PB0) with no current */
+    uint16_t sense_off;         /* last SENSE reading with both outputs off */
 } lamp_status_t;
 
 extern volatile lamp_status_t g_lamp;
 
-/* Start-up steps 1, 3-9: comparators, pin locks, the threshold self-test
- * (ddh_init must have run), break routing, TIM1 with LOCK 3, MOE, then the
- * rail. delay_ms must work (the tick is running). Both channels start at 0 %. */
+/* Start-up steps 1, 3-9: comparators, the threshold and eFuse self-tests
+ * (ddh_init must have run), break routing, TIM1 with LOCK 3, the break chain
+ * self-test, pin locks, MOE, then the rail. No self-test switches the rail or
+ * an output on. delay_ms must work (the tick is running). Both channels start at 0 %. */
 void lamp_init(void (*delay_ms)(uint32_t ms), uint32_t now_ms);
 
 /* Switches the outputs and the rail off for good (until reset) with this bus

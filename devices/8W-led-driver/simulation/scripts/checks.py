@@ -7,7 +7,7 @@ verdict: PASS (<= limit), FAIL (> limit), INFO (no rating / informational),
 """
 import math
 import numpy as np
-from dd import V, vdiff, net, cur, integ, pulse_width_eff, tvs_allowed, ename
+from dd import V, vdiff, net, cur, integ, pulse_width_eff, tvs_allowed, tvs_current, ename
 from ratings import PARTS, PIN_LIMITS
 
 # Thermal impedance of the MOSFET die, Zth(t) = K * sqrt(t) [K/W] for single pulses
@@ -150,8 +150,7 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                 xd = ename('X', ref).lower()
                 # The series probe measures the SMAJ26 conduction branch directly.
                 # ngspice can report inconsistent internal diode currents at ESD edges.
-                key = 'i(v.%s.vsense)' if val == 'SMAJ26CA' else 'i(@d.%s.d1[id])'
-                i1 = cur(d, key % xd)
+                i1 = cur(d, 'i(v.%s.vsense)' % xd) if val == 'SMAJ26CA' else tvs_current(d, xd)
                 v = vdiff(d, a, k_)
                 pw = np.abs(v * i1)
                 pk, e, w = pulse_width_eff(t, pw)

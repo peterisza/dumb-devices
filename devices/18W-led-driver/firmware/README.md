@@ -105,6 +105,35 @@ supervision verified with `protection.c`, which stays as the bring-up tool).
   overcurrent limit without anything noticing, so a failed check latches `0x0A`
   (self-test failed) and the lamp never switches on. The readings are kept in
   `g_lamp.selftest_limit` and `g_lamp.selftest_adaptive` for debugging.
+
+  **Self-tests for soldering faults**. None of them
+  switches the rail or an output on; the lamp stays dark throughout.
+  - eFuse: SHDN is still low, so the TPS26600 must hold FLT low (shutdown entry
+    delay 10 µs). FLT high means an open FLT pin, or an eFuse that is on
+    although SHDN is low (open SHDN pin). Skipped when VDD is below 4 V (the
+    board runs from the debugger only and the eFuse has no supply).
+  - Break chain: after TIM1 is set up with the break routed (outputs at 0 %,
+    rail off), PB0 drives the SENSE net high for 1 ms (2.3 mA into R43). Both
+    comparators must report overcurrent and the break must clear MOE. Then
+    50 ms for C23 to recharge, and both comparators must be healthy again.
+    This catches an open SENSE, ADAPTIVE or limit pin, a comparator input
+    bridged to a neighbour, and a dead break path.
+  - SENSE zero: the ADC reading of SENSE with no current (at most 40 counts),
+    kept as the reference for the check below.
+
+  Each failure latches `0x0A`; `g_lamp.selftest_step` says which test (1
+  thresholds, 2 break chain, 3 eFuse FLT, 4 SENSE zero). The pins are locked
+  after these tests. Start-up takes 51 ms longer.
+
+  **Current with both outputs off.** From 20 ms after both outputs went to 0 %,
+  the shunt is read every 500 ms. Three readings in a row more than 15 counts
+  (about 370 mA) above the start-up zero latch `0x01` (cause 7) and switch the
+  eFuse off: a FET conducts without a gate signal (open or floating gate,
+  drain-source short), or an output is shorted to ground. `g_lamp.sense_zero`
+  and `g_lamp.sense_off` hold the readings.
+
+  An open gate is not tested at start-up: charging the gate to time it would
+  switch the FET on for a moment, and a charged C2 could flash the lamp.
 - **Faults:** a TIM1 break (COMP2) switches the outputs and the rail off;
   retries after 1 s, 10 s, 30 s and 1 min; still failing after that, it
   latches until reset. A retry that holds for 1 s clears the error; the

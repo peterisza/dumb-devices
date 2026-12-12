@@ -1,0 +1,13 @@
+(footprint "CAP-TH_BD8.0-P3.50-D0.6-FD"
+ (version 20260206) (generator "pcbnew") (layer "F.Cu")
+ (descr "LKMD0901H101MF radial electrolytic, 8 mm body, 3.5 mm pitch, 9.2 mm courtyard. Nominal model.")
+ (attr through_hole)
+ (fp_circle (center 0 0) (end 4.6 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+ (fp_circle (center 0 0) (end 4 0) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+ (fp_circle (center 0 0) (end 4.15 0) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS"))
+ (fp_line (start -3.48 -2.95) (end -2.68 -2.95) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+ (fp_line (start -3.08 -3.35) (end -3.08 -2.55) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+ (pad "1" thru_hole rect (at -1.75 0) (size 1.6 1.6) (drill 1) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+ (pad "2" thru_hole circle (at 1.75 0) (size 1.6 1.6) (drill 1) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
+ (model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step" (offset (xyz -1.75 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

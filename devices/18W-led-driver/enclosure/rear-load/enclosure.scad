@@ -16,7 +16,9 @@ tallest_height = 11.80;
 component_headroom = 9.50 + 2.00; // Measured C2 height plus clearance, above the PCB top.
 terminal_roof = [0.25,-7.80]; // Gap above the terminal and rear edge of its top.
 terminal_support_x = [-10.00,10.00];
-rear_pads = [[0.50,-3.00,-1.25],[0.55,12.45,14.40]];
+// The strip behind J1 is clear on both PCB layouts.
+// The rail keeps 0.12 mm of overlap after full latch and board travel.
+rear_pads = [[0.68,-0.20,11.80]];
 sticker_size = [30.50,24.00];
 sensor_vent_x = [];
 

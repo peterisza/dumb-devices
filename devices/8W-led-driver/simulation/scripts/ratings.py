@@ -40,6 +40,8 @@ PARTS = {
     'SMAJ26CA':  dict(kind='tvs', vrwm=26, ppk_1000us=400, src='notes'),
     'SMBJ26CA':  dict(kind='tvs', vrwm=26, ppk_1000us=600, src='est (SMBJ series 600 W)'),
     'SMBJ28CA':  dict(kind='tvs', vrwm=28, ppk_1000us=600, src='est (SMBJ series 600 W)'),
+    '0454002.MR': dict(kind='fuse', r=0.0625, i2t_melt=8.20, src='Littelfuse 452/454, 2 A, 300 A at 32 V DC, nominal melting integral at 8 ms'),
+    '0452002.MRL': dict(kind='fuse', r=0.0625, i2t_melt=8.20, src='Littelfuse 452/454, 2 A, 300 A at 32 V DC, nominal melting integral at 8 ms'),
     '1206T 3A63V': dict(kind='fuse', r=0.047, i2t_melt=1.5, src='Hongda 1206T 3 A, C46628515, nominal melting integral'),
     '1206T3A63V': dict(kind='fuse', r=0.025, i2t_melt=2.33, src='notes (Walter 1206T table)'),
     '04661.25NRHF': dict(kind='fuse', r=0.057, i2t_melt=0.064, src='466'),

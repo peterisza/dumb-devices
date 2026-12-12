@@ -84,10 +84,24 @@ def common_tests(dev, sig, plots):
             for corner, vb in (('TYP', 24.0), ('PES', 26.0)):
                 tests.append(dict(id='S1_bus_surge_%s500V_%s_%s' % ('+' if pol > 0 else '-', lname, corner.lower()),
                                   kind='surge', voc=500 * pol, vbus=vb, cfg=dict(lcfg, tvs=corner),
-                                  ics_drop_above=(15.0 if lname == 'loadon' else None), ics={k: vb for k in dev.RAILS24}, group='S1',
+                                  group='S1',
                                   desc='Bus surge %+d V / 2 ohm line to line, outputs %s, TVS %s, bus %g V' % (500 * pol, 'on' if lname == 'loadon' else 'off', corner, vb),
                                   tstop=T0 + 600e-6, tstep=5e-9, maxstep=0.5e-6, window=W(-1e-6, 590e-6), t0=T0, signals=sig,
                                   plot=plots.get('S1') if (lname == 'loadon' and corner == 'PES') else None, xlim=(T0 - 5e-6, T0 + 200e-6)))
+    # S1 uses both measured TVS sample fits at each bus voltage. Retain the
+    # original long-pulse curve cases as a separate comparison group.
+    measured = []
+    for case in tests:
+        case['group'] = 'S1ref'
+        for temp in (25, 85):
+            vb = int(case['vbus'])
+            name = case['id'].rsplit('_', 1)[0].replace('S1_bus_surge_', 'S1_hjc_')
+            measured.append(dict(case, id=f'{name}_{vb}V_{temp}C', group='S1',
+                                 cfg=dict(case['cfg'], hjc_temp=temp), maxstep=50e-9,
+                                 desc=case['desc'].split(', TVS')[0] + f', {vb} V, D1 fit at {temp} °C',
+                                 plot=plots.get('S1') if case['plot'] and temp == 25 else None))
+        case['plot'] = None
+    tests = measured + tests
     # S2 DATA surge
     for pol in (+1, -1):
         for tx in (False, True):

@@ -23,6 +23,26 @@
 #define FLOOR_SCALE      ((((uint32_t)LAMP_PERIOD - LAMP_FLOOR) << 16) / LAMP_PERIOD)
 
 #define PIN(n)           (1UL << (n))
+#define SENSE_PIN        0U     /* PB0, also wired to PA4 */
+
+/* Start-up self-tests that never switch the output on:
+ * the output stays at 0 % throughout.
+ *   - Break chain: PB0 drives the SENSE net high (1.1 mA into R43). Both
+ *     comparators must report overcurrent and the TIM1 break must clear MOE.
+ *     This finds an open SENSE, ADAPTIVE or limit pin, a comparator input
+ *     bridged to a neighbour and a dead break path.
+ *   - SENSE zero: the shunt reading with no current, the reference for the
+ *     check below.
+ * In service, while the output is off: current through the shunt means a FET
+ * that conducts without a gate signal (open or floating gate, drain-source
+ * short) or an output shorted to ground. This board has no switch in front of
+ * the lamp, so the firmware can only latch 0x01 and report it; the lamp
+ * supply's fuse and the overtemperature latch stay the protection. */
+#define SENSE_ZERO_MAX   40U    /* ADC counts (about 50 mV): SENSE must be near 0 V with no current */
+#define OFF_SETTLE_MS    20U    /* output off this long before the shunt is checked */
+#define OFF_CHECK_MS     500U   /* one shunt reading per this many ms while off: 3 hits = about 1.5 s */
+#define OFF_HITS         3U     /* consecutive readings above the limit before latching */
+#define OFF_COUNTS       20U    /* about 50 mA: 2 x 1 Ohm shunt, 5 V ADC reference */
 #define GPIOA_LOCK_MASK  (PIN(0) | PIN(3) | PIN(4)) /* PWM, COMP2 inputs (limit, sense) */
 #define GPIOB_LOCK_MASK  (PIN(0) | PIN(1) | PIN(3)) /* COMP1 inputs (sense, 400 mA limit), COMP1 out */
 
@@ -34,7 +54,7 @@
 #define CFGR2_EXPECT     (SYSCFG_CFGR2_COMP2_BRK_TIM1)
 #define BDTR_EXPECT      (TIM_BDTR_BKE | TIM_BDTR_OSSI | TIM_BDTR_LOCK_3)
 
-enum { CAUSE_BREAK = 1, CAUSE_MOE = 3, CAUSE_INTEGRITY = 4, CAUSE_SELF_TEST = 5, CAUSE_EXTERNAL = 6 };
+enum { CAUSE_BREAK = 1, CAUSE_MOE = 3, CAUSE_INTEGRITY = 4, CAUSE_SELF_TEST = 5, CAUSE_EXTERNAL = 6, CAUSE_OFF_CURRENT = 7 };
 
 /* Start-up self-test of the protection thresholds (ADC, reference VDD): each
  * divider must sit at its designed fraction of VDD. A missing, wrong or badly
@@ -53,6 +73,9 @@ static uint32_t s_hsi_cal;
 static uint32_t s_retry_at; /* next retry */
 static uint32_t s_good_at;  /* a retry counts as good from this ms on */
 static uint32_t s_clean_at; /* the retry schedule starts over from this ms on */
+static uint32_t s_lit_at;   /* last ms the output was on */
+static uint32_t s_off_next; /* next shunt reading while off */
+static uint8_t  s_off_hits; /* consecutive readings above the limit */
 
 static int due(uint32_t now, uint32_t t) { return (int32_t)(now - t) >= 0; }
 
@@ -122,6 +145,45 @@ static int arm(void)
     return (TIM1->BDTR & TIM_BDTR_MOE) != 0;
 }
 
+/* Median of three ADC readings of SENSE (PB0), DDH_ADC_FAIL on a timeout. */
+static uint16_t sense_read(void)
+{
+    uint16_t a = ddh_read(DDH_ADC_PB0), b = ddh_read(DDH_ADC_PB0), c = ddh_read(DDH_ADC_PB0), t;
+    if (a > b) { t = a; a = b; b = t; }
+    if (b > c) { t = b; b = c; c = t; }
+    if (a > b) { t = a; a = b; b = t; }
+    return b;
+}
+
+/* Break chain self-test (see SENSE_PIN). TIM1 is set up with the break routed
+ * and the output at 0 %; the GPIOs are not locked yet. */
+static int break_chain_ok(void (*delay_ms)(uint32_t))
+{
+    int ok;
+
+    TIM1->SR = 0;
+    TIM1->BDTR |= TIM_BDTR_MOE;
+    if (!(TIM1->BDTR & TIM_BDTR_MOE)) return 0;   /* COMP2 already reports a fault */
+    GPIOB->BSRR = PIN(SENSE_PIN);
+    gpio_mode(GPIOB, SENSE_PIN, GPIO_MODE_OUTPUT);
+    delay_ms(1);
+    ok = !(COMP2->CSR & COMP_CSR_OUT) && !(COMP1->CSR & COMP_CSR_OUT) &&
+         (TIM1->SR & TIM_SR_BIF) && !(TIM1->BDTR & TIM_BDTR_MOE);
+    GPIOB->BRR = PIN(SENSE_PIN);
+    gpio_mode(GPIOB, SENSE_PIN, GPIO_MODE_ANALOG);
+    TIM1->BDTR &= ~TIM_BDTR_MOE;
+    delay_ms(C23_CHARGE_MS); /* COMP1 drained the adaptive limit through R42: let C23 recharge */
+    ok = ok && (COMP2->CSR & COMP_CSR_OUT) && (COMP1->CSR & COMP_CSR_OUT);
+    TIM1->SR = 0;
+    return ok;
+}
+
+static void self_test_failed(uint8_t step)
+{
+    g_lamp.selftest_step = step;
+    latch(DDH_ERR_SELF_TEST, CAUSE_SELF_TEST);
+}
+
 void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
 {
     g_lamp.state   = LAMP_INIT;
@@ -130,6 +192,10 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     g_lamp.cause   = 0;
     g_lamp.breaks  = 0;
     g_lamp.duty    = 0;
+    g_lamp.selftest_step = 0;
+    g_lamp.sense_zero    = 0;
+    g_lamp.sense_off     = 0;
+    s_off_hits     = 0;
     s_hsi_cal      = RCC->ICSCR & RCC_ICSCR_HSI_MASK; /* the bus app loaded the factory trim */
     RCC->IOPENR |= RCC_IOPENR_GPIOAEN | RCC_IOPENR_GPIOBEN;
 
@@ -147,17 +213,14 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     COMP1->CSR = COMP1_CSR_EXPECT;
     COMP2->CSR = COMP2_CSR_EXPECT;
 
-    /* COMP1_OUT on PB3 (AF4, open-drain), PWM pin to TIM1, lock. Until TIM1
-     * drives PA0, R14 holds the FET's gate low. */
+    /* COMP1_OUT on PB3 (AF4, open-drain), PWM pin to TIM1. Until TIM1 drives
+     * PA0, R14 holds the FET's gate low. The pins are locked after the break
+     * chain self-test, which drives PB0. */
     GPIOB->OTYPER |= PIN(3);
     gpio_af(GPIOB, 3, 4);
     gpio_mode(GPIOB, 3, GPIO_MODE_AF);
     gpio_af(GPIOA, 0, 2);
     gpio_mode(GPIOA, 0, GPIO_MODE_AF);
-    if (!gpio_lock(GPIOA, GPIOA_LOCK_MASK) || !gpio_lock(GPIOB, GPIOB_LOCK_MASK)) {
-        latch(0x07, CAUSE_INTEGRITY);
-        return;
-    }
 
     /* Let C23 charge, check the thresholds, then COMP2 -> TIM1 break. */
     delay_ms(C23_CHARGE_MS);
@@ -169,7 +232,7 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
         g_lamp.selftest_limit    = limit_raw;
         g_lamp.selftest_adaptive = adaptive_raw;
         if (!ok) {
-            latch(DDH_ERR_SELF_TEST, CAUSE_SELF_TEST);
+            self_test_failed(1);
             return;
         }
     }
@@ -190,6 +253,22 @@ void lamp_init(void (*delay_ms)(uint32_t), uint32_t now)
     TIM1->CR1   = TIM_CR1_ARPE | TIM_CR1_CEN;
     TIM1->BDTR  = BDTR_EXPECT;
     if ((TIM1->BDTR & 0xFF00UL) != BDTR_EXPECT) {
+        latch(0x07, CAUSE_INTEGRITY);
+        return;
+    }
+
+    /* Break chain and SENSE zero self-tests (see SENSE_PIN), then lock the pins. */
+    if (!break_chain_ok(delay_ms)) {
+        self_test_failed(2);
+        return;
+    }
+    now += 1U + C23_CHARGE_MS;
+    g_lamp.sense_zero = sense_read();
+    if (g_lamp.sense_zero > SENSE_ZERO_MAX) {
+        self_test_failed(4);
+        return;
+    }
+    if (!gpio_lock(GPIOA, GPIOA_LOCK_MASK) || !gpio_lock(GPIOB, GPIOB_LOCK_MASK)) {
         latch(0x07, CAUSE_INTEGRITY);
         return;
     }
@@ -225,6 +304,23 @@ void lamp_supervise(uint32_t now)
         if ((TIM1->SR & TIM_SR_BIF) || !(TIM1->BDTR & TIM_BDTR_MOE)) {
             fault(CAUSE_BREAK, now); /* the hardware already cut the gate */
             return;
+        }
+        if (g_lamp.duty != 0U) {
+            s_lit_at   = now;
+            s_off_hits = 0;
+        } else if (due(now, s_lit_at + OFF_SETTLE_MS) && due(now, s_off_next)) {
+            /* Output off: no current may flow through the shunt (see SENSE_PIN). */
+            uint16_t v = sense_read();
+            s_off_next = now + OFF_CHECK_MS;
+            g_lamp.sense_off = v;
+            if (v != DDH_ADC_FAIL && v > g_lamp.sense_zero + OFF_COUNTS) {
+                if (++s_off_hits >= OFF_HITS) {
+                    latch(0x01, CAUSE_OFF_CURRENT);
+                    return;
+                }
+            } else {
+                s_off_hits = 0;
+            }
         }
         if (g_lamp.error && due(now, s_good_at)) g_lamp.error = 0;        /* the retry held */
         if (g_lamp.retries && due(now, s_clean_at)) g_lamp.retries = 0; /* a minute without faults */

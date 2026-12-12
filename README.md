@@ -96,7 +96,7 @@ ordered separately:
 | Part | Supplier | Files | Guide |
 | --- | --- | --- | --- |
 | Assembled boards | JLCPCB, 5 pcs minimum | `production/`: Gerber ZIP, `bom.csv`, `positions.csv` | [Electronics](https://dumbdevices.hu/en/instructions/electronics/) |
-| Enclosures | IN3DTEC, PC-FR | `enclosure/*.stl` | [3D-printed enclosures](https://dumbdevices.hu/en/instructions/3d-printed-enclosures/) |
+| Enclosures | IN3DTEC, PC-FR | For both LED drivers use `enclosure/rear-load/shell.stl` and `enclosure/rear-load/cap.stl`. For other devices see their enclosure guides. | [3D-printed enclosures](https://dumbdevices.hu/en/instructions/3d-printed-enclosures/) |
 | Acrylic fronts (touch panel, presence sensor) | Wooacry | PNG from the [front plate designer](https://dumbdevices.hu/panel-designer/) | [Acrylic fronts](https://dumbdevices.hu/en/instructions/acrylic-fronts/) |
 | DIN-rail enclosures (bus controllers) | Gainta D2MG, D4MG | — | [Standard enclosures](https://dumbdevices.hu/en/instructions/standard-enclosures/) |
 | Firmware | WCH-LinkE adapter | — | [Firmware uploader](https://dumbdevices.hu/en/instructions/firmware/) |

@@ -1,8 +1,16 @@
 # LED driver input protection
 
-The boards now specify Hongda 1206T 3A63V (C46628515). See the [fuse comparison](fuse-options.md), [8 W fault study](../../devices/8W-led-driver/simulation/input-fault/README.md) and [18 W fault study](../../devices/18W-led-driver/simulation/input-fault/README.md). Earlier comparisons below retain their stated reference fuses.
+Both revised boards specify Littelfuse 0452002.MRL (C142852), 2 A, 2410. Use the [new layout and input fault review](layout-review.md) for the selection, surge and fault results and the [18 W UVLO study](uvlo-surge.md) for the new divider.
 
-For the low-cost design, see the [supply and DATA study](headroom.md). It evaluates the fitted 28 V input suppressor, controller voltage drop, a 28 V DATA alternative and a correction to the transmitter model. Use its corrected DATA results in place of the original transmitting cases below. The supply surge results are independent of that correction.
+The [input event study](input-events.md) adds the divider and the IN–UVLO solder bridge to the circuit model. It covers surge recovery, live connection, contact discharge and alternative 2410 fuses. See also the [slow ramp and brownout results](uvlo-ramp.md).
+
+The [8 W](../../devices/8W-led-driver/simulation/input-fault/README.md) and [18 W](../../devices/18W-led-driver/simulation/input-fault/README.md) studies compare the fitted F2 with ten other models. The 452's published 300 A at 32 V DC covers the 26 V, 176 A project target. The downstream Littelfuse 466 fuses need their own interruption assessment, especially F3 in an 8 W C19 short.
+
+For ±500 V/2 Ω on 24 and 26 V, lamp on and off, use the [manufacturer's 8/20 µs sample fits](headroom.md#hongjiacheng-short-pulse-clamp-measurements) for Hongjiacheng 5.0SMDJ28CA. At 25 °C / 85 °C TVS temperature the largest input capacitor voltages across both boards are 38.80 / 41.35 V. The 18 W eFuse reaches 63.29 / 65.84 V OUT−IN. Both meet the project's 70 V transient comparison. [TI](https://www.ti.com/lit/ds/symlink/tps2660.pdf#page=6) specifies that exception at 25 °C for 10 ms. The hot result exceeds the 60 V reverse rating across temperature, and ideal reverse tracking implies OUT−RTN exceeds 62 V at both temperatures.
+
+## Earlier comparison studies
+
+The [1206 fuse comparison](fuse-options.md) and Walter/Hongda tables below describe earlier fixtures. See the [supply and DATA study](headroom.md) for controller voltage drop, the 28 V DATA alternative and the corrected transmitter setup. The corrected DATA results supersede the original transmitting cases below.
 
 The ST **SM30T30CAY** and **SMC30J26CA** provide a documented short-pulse comparison. Both have 26 V standoff. Their cost and availability make them unattractive for this design. The input TVS remains unchanged.
 
@@ -59,11 +67,11 @@ The voltage points in the first ten rows are for 10/1000 µs. I found no equival
 
 The default clause 11.3 supply has 160–176 A prospective current at the terminals. The product safety assessment concerns the consequences of the fault. Requiring a fuse rating that covers the entire envelope is a conservative project check. The prospective rating comparison excludes the fuse's own resistance.
 
-The [Hongda datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf) rates the 1206T3A at 300 A at 24 V and 150 A at 32 V with a battery source and a time constant under 50 µs. Estimate basis: the arc stays alight until its voltage exceeds the supply voltage V. With a resistive source and the arc voltage rising at the same rate in each case, the energy the fuse must absorb is proportional to V² × I. Peak arc power, V × I / 4, is not used: at low arc voltages a lower-voltage, higher-current source can deliver more power than a tested point, so it is not a valid bound. For the 26 V, 176 A endpoint V² × I is about 23% below the 32 V, 150 A point; interpolation between the rated points gives about 250 A at 26 V. This is only an estimate. A breaking-capacity rating applies only up to its stated voltage, so at 26 V the datasheet guarantees 150 A, below the 176 A needed, and the selected fuse does not pass the project rating check. The individual driver fault reports cover the downstream fuse paths.
+The [Hongda datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf) rates the 1206T3A at 300 A at 24 V and 150 A at 32 V with a battery source and a time constant under 50 µs. At 26 V the applicable 150 A falls 26 A short of the target. Interpolating between ratings provides no additional manufacturer guarantee. Both boards now use the [452](layout-review.md).
 
 ## Reproduction
 
-Run `python3 compare.py` here with ngspice 47 and the Python dependencies for the board simulations (NumPy and Matplotlib). Each output can also be regenerated separately.
+Run `python3 compare.py` here with ngspice 47 and the Python dependencies for the board simulations (NumPy and Matplotlib). These commands replay historical fuse and TVS substitutions on the current schematic and overwrite the listed CSVs. The archived tables predate the new divider, powered initial conditions and cable model. For exact historical figures use the matching older checkout. The current HJC sample-fit runs are separate from these comparisons.
 
 - [fuses.csv](fuses.csv) compares both fuses with the fitted TVS across the existing bus, DATA and lamp surge suites. Use `--fuses-only`.
 - [st-suite.csv](st-suite.csv) repeats those suites with Hongda and the ST 26 V clamp at 25 °C. Use `--st-only`. The original case names identify the stimulus and other component corners. Both D1 corners use the same ST upper estimate. The project fuse model checks nominal melting. Its verdict omits the manufacturer's additional repetition margin.

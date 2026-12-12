@@ -2,6 +2,36 @@
 
 Keep the published 20–26 V range while evaluating the existing 28 V input suppressor. There is little material cost in trying a 28 V DATA suppressor on the LED drivers. A higher continuous bus rating would also require checking the other devices, loads, tolerances and faults.
 
+## Hongjiacheng short-pulse clamp measurements
+
+Both boards use the [2 A Littelfuse 0452002.MRL](layout-review.md#new-f2-simulation) in this section. The 18 W simulation includes the 1 MΩ / 100 kΩ divider and 100 pF capacitor.
+
+Hongjiacheng supplied clamp readings for the fitted 5.0SMDJ28CA (C42371727) at 175 A and 200 A. The workbook lists two readings per current and temperature. Its tester photos also give the reverse-direction readings. The data describe the tested samples and leave production spread, repeated-pulse endurance and the time-domain waveform uncharacterized. Manufacturer workbook, received 2026-12-11
+
+| TVS temperature | Pulse peak | Normal-direction clamp | Reverse-direction clamp |
+| --- | ---: | ---: | ---: |
+| 25 °C | 175 A | 37.10 / 37.66 V | 36.51 / 37.04 V |
+| 25 °C | 200 A | 37.73 / 37.73 V | 37.12 / 37.25 V |
+| 85 °C | 175 A | 39.73 / 40.26 V | 39.50 / 39.41 V |
+| 85 °C | 200 A | 40.14 / 39.79 V | 39.91 / 39.30 V |
+
+Use the symmetric sample-based model for the fitted part. It keeps the prior estimated slope of 36.24 mΩ and the 4 nF capacitance. For each temperature it sets the knee to the largest value of `measured voltage − slope × pulse current` across the measured points. This gives 31.318 V at 25 °C and 33.918 V at 85 °C. These knees are fit parameters. The reported voltage spread at a given current prevents a reliable estimate of differential resistance from the two currents.
+
+The focused ngspice reruns cover ±500 V, 2 Ω, 24 V and 26 V, with the lamp on and off on both boards. The positive surge draws up to 206.5 A through the clamp, slightly above the highest sampled current. Only the TVS curve changes between the 25 °C and 85 °C sample models. The following maxima are at 26 V, with the fitted 452 fuse. [All 80 runs with historical comparators](measured-clamp.csv)
+
+| D1 model | 8 W peak \|VBUS\| | 18 W peak \|VBUS\| | 18 W peak OUT − IN | F2 I²t, 8 W / 18 W |
+| --- | ---: | ---: | ---: | ---: |
+| Historical higher-clamp | 55.73 V | 55.88 V | 78.51 V | 0.443 / 0.422 A²s |
+| Prior short-pulse estimate | 41.79 V | 41.82 V | 66.31 V | 0.475 / 0.456 A²s |
+| Manufacturer samples, 25 °C | 38.77 V | 38.80 V | 63.29 V | 0.484 / 0.467 A²s |
+| Manufacturer samples, 85 °C | 41.32 V | 41.35 V | 65.84 V | 0.477 / 0.458 A²s |
+
+The 50 V input capacitors remain below rating with the two sample fits. The highest single-pulse F2 demand reaches 5.90% of the 452's nominal 8.20 A²s. Repetitive endurance needs qualification. Both reverse differentials meet the project's 70 V comparison. [TI](https://www.ti.com/lit/ds/symlink/tps2660.pdf#page=6) specifies the ±70 V transient allowance for 10 ms at 25 °C. The 85 °C TVS result exceeds the 60 V reverse rating across temperature. With ideal tracking of negative IN the simulated [OUT−RTN](uvlo-surge.md) also reaches 63.29 / 65.84 V, above 62 V in both cases. The separate [LED+ short](../../devices/18W-led-driver/simulation/input-fault/README.md) discharges C2 through F1 and requires its own interruption assessment.
+
+Run `python3 simulations/led-driver-input-protection/measured_clamp.py` from the repository with ngspice 47. The script reuses the saved S1 netlists, runs in temporary directories, and checks that VBUS has reached its setpoint before the pulse. The current powered fixtures let the source establish the bus and lamp rails in both load states. Use `--out` to write the resulting CSV elsewhere. [Runner](measured_clamp.py)
+
+For public simulation summaries, the room-temperature result is stated at 25 °C and the 85 °C TVS sweep is kept as a design sensitivity check. IEC 61000-4-5 §§8.2–8.3 specify permitted laboratory conditions and representative equipment operation. IEC 63044-5-1 §§6.1 and 6.2.4 apply the relevant product operating conditions or the main functional mode. The simulated 24 V and 26 V supplies cover nominal and maximum bus voltage. [IEC 61000-4-5](https://www.itu.int/en/ITU-D/Technology/Documents/Events2016/CI_Training_ARB_Tunis_April16/Session8/IEC_61000-4-5_2014.pdf#page=36) · [IEC 63044-5-1](https://webstore.iec.ch/en/publication/31261)
+
 ## Controller voltage drop
 
 The [test controller circuit](reference/netlist/H1_DATA1_to_0V.cir) feeds both pull-ups through F1 and the D7 Schottky. On DATA1, R16 (33 Ω), Q3 and five 100 Ω resistors are in series. Q5 limits current at roughly 19 mA. In the idle state Q3 saturates and the actual line load determines most of the voltage drop. D10 belongs to the transmit pull-down. The controller already uses SMBJ28CA on both DATA connectors, with miswiring given as the reason.
@@ -48,7 +78,7 @@ This study models that release and checks Q6 gate voltage and the initial DATA l
 
 In M2, with 3.8 Ω and the original 50 µs release assumption, Q6 carries 5.86 A at 24 V, 6.35 A at 26 V, 6.60 A at 27 V and 6.85 A at 28 V. Both TVS choices give essentially the same current. The [bus firmware](../../shared/firmware/ddbus/src/phy.cpp) releases the drive on a tick that reads high while driving low. The default tick interval is 50 µs. Verify actual release latency including receiver filtering, tick phase and retries. The simulated fault assumes timely release and does not test indefinite drive, repeated heating or TVS leakage above standoff.
 
-## The 18 W power input
+## Historical 18 W power input comparison
 
 [Negative bus results](negative-bus.csv) use the corrected −500 V / 2 Ω generator, Walter F2, load off and the existing eFuse model. While the output reservoir stays charged, the negative input adds to the voltage across the [TPS26600](https://www.ti.com/lit/ds/symlink/tps2660.pdf). TI lists ±70 V for a 10 ms transient at 25 °C as an absolute maximum. Leave margin for temperature, component spread and measurement error.
 
@@ -59,13 +89,13 @@ In M2, with 3.8 Ω and the original 50 µs release assumption, Q6 carries 5.86 A
 | 27 V | 43.18 V | 71.91 / 79.98 V |
 | 28 V | 42.19 V | 72.87 / 80.93 V |
 
-The fitted [5.0SMDJ28CA](https://datasheet.lcsc.com/datasheet/pdf/ed3360aace4eaeedc72c81f1296b57e1.pdf?productCode=C42371727) specifies 45.4 V at 110.1 A on 10/1000 µs. Our current peaks around 175 A on a much shorter pulse. With a hypothetical 40 mΩ total series resistance and the high breakdown setting, the model gives 68.23 V across the eFuse at 26 V and 70.18 V at 28 V. This illustrates why the missing short-pulse characteristic matters.
+The fitted 5.0SMDJ28CA datasheet specifies 45.4 V at 110.1 A on 10/1000 µs. The negative test current peaks around 175 A on a much shorter pulse. With a hypothetical 40 mΩ total series resistance and the high breakdown setting, the old model gives 68.23 V across the eFuse at 26 V and 70.18 V at 28 V. The sample-based model above covers the specified supply range. [5.0SMDJ28CA datasheet](https://datasheet.lcsc.com/datasheet/pdf/ed3360aace4eaeedc72c81f1296b57e1.pdf?productCode=C42371727)
 
 Measure the differential at the eFuse pins, the input capacitor voltage and D1 current during both polarities. Start with the fitted part at 26 V. Include hot parts, several samples and repeat pulses before deciding on margin. The 50 V capacitor limit and fuse interruption capability remain independent checks.
 
 ## Reproduction
 
-Run `python3 headroom.py` with NumPy and ngspice after generating the device simulation netlists. It uses the controller H1 deck, LED driver S2, S3 and M2 decks, and the [18 W S1 comparison](../../devices/18W-led-driver/simulation/scripts/compare_clamp.py). Run `python3 check_tx.py` with the normal device simulation dependencies to repeat the original 24 V stress checks with corrected TX_OFF. The [8 W](tx-8w.csv) and [18 W](tx-18w.csv) extracts include all Q6 rows and any failed or marginal checks. Both scripts run modified decks in temporary directories and write their results here.
+The archived DATA and Walter comparisons predate the revised input stage and cable model. Replaying a historical comparison with the current fixtures can change the results. Run `python3 headroom.py` with NumPy and ngspice after generating the device simulation netlists. It uses the controller H1 deck, LED driver S2, S3 and M2 decks, and the [18 W S1 comparison](../../devices/18W-led-driver/simulation/scripts/compare_clamp.py). Run `python3 check_tx.py` with the normal device simulation dependencies to repeat the original 24 V stress checks with corrected TX_OFF. The [8 W](tx-8w.csv) and [18 W](tx-18w.csv) extracts include all Q6 rows and any failed or marginal checks. Both scripts run modified decks in temporary directories and write their results here.
 
 ## What the Hongjiacheng curves tell us
 
@@ -81,9 +111,9 @@ These are sensitivity estimates. The calculation interpolates Figure 1 on log ax
 
 Figure 4 suggests roughly 2 nF at zero bias for the bidirectional device. Changing the model from 4 to 2 nF moves the calculated peak eFuse differential by less than 0.01 V. Figure 6 covers forward conduction in unidirectional parts only.
 
-The missing measurement is clamp voltage near 175 A on the short negative pulse. The [TPS26600](https://www.ti.com/lit/ds/symlink/tps2660.pdf) specifies ±70 V IN−OUT as a transient absolute maximum at 25 °C. With OUT at 25.82 V, IN must stay above −44.18 V to have margin. Starting at 34.4 V breakdown, the available rise is 9.78 V, equivalent to about 56 mΩ averaged over 175 A before allowing for layout or tolerances. This is a design target. The sheet's 45.4 V maximum at 110.1 A on 10/1000 µs cannot establish that slope for the much shorter pulse.
+The former short-pulse design target was −44.18 V at IN with OUT at 25.82 V and the 25 °C transient limit of 70 V. Starting at 34.4 V breakdown, the available rise was 9.78 V, equivalent to about 56 mΩ averaged over 175 A before allowing for layout or tolerances. The manufacturer has since supplied the short-pulse sample data above. [TI ratings](https://www.ti.com/lit/ds/symlink/tps2660.pdf#page=6)
 
-## Estimating the short pulse from a comparable part
+## Historical short-pulse estimate from a comparable part
 
 [ST SMC50J28CA, Table 2](https://www.st.com/resource/en/datasheet/smc50j28ca.pdf) is a close comparison. Both are bidirectional 28 V, 5 kW SMC suppressors with a 45.4 V maximum clamp at about 110 A on 10/1000 µs. ST gives 100.9 mΩ for that pulse and 36.6 mΩ for 8/20 µs. ST's [AN316](https://www.st.com/resource/en/application_note/an316-tvs-clamping-protection-mode-stmicroelectronics.pdf) uses a linear clamp estimate from breakdown and pulse-specific resistance.
 

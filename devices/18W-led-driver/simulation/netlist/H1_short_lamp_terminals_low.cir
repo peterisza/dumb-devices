@@ -18,6 +18,7 @@ LCC23 c_C23_m c_C23_n 1e-09
 CC23 c_C23_n 0 2.2e-06
 CC24 _24V 0 3.5e-07
 CC26 N_Q2_4 OUT2 3.3e-10
+CC27 UVLO RTN 1e-10
 CC6 0 N_U8_6 1.8e-11
 CC7 0 N_U8_5 1.8e-11
 RCC8 N_U7_3 c_C8_m 0.005
@@ -37,7 +38,7 @@ DD7 N_Q1_4 N_R41_1 D1N4148
 DD8 N_Q2_4 n5V D1N4148
 DD9 N_Q2_4 N_D9_1 D1N4148
 XF1 _24V N_F1_2 FUSEX params: r=0.057 i2t=0.064
-XF2 n24V_CONN VBUS FUSEX params: r=0.047 i2t=1.5
+XF2 n24V_CONN VBUS FUSEX params: r=0.0625 i2t=8.2
 DLED4 LED N_LED4_2 LEDR
 MQ1 OUT1 N_Q1_4 GNDPWR AONR62818_LOW
 MQ2 OUT2 N_Q2_4 GNDPWR AONR62818_LOW
@@ -64,12 +65,14 @@ RR45 PWM2 N_Q2_4 2200
 RR46 N_D9_1 PWM2 1000
 RR47 0 GNDPWR 0.1
 RR48 0 GNDPWR 0.1
+RR50 VBUS UVLO 1e+06
+RR51 UVLO RTN 100000
 RR53 N_R53_1 N_D2_1 1000
 RR7 RX DATA 120000
 RR8 0 RX 51000
 RR9 0 TX_INV 22000
-XU2 VBUS _24V PWR_EN EFUSE_FAULT 0 N_U2_10 TPS26600 params: ilim=2.14 ifast=4.0 tft=250n
-RU2RTN RTN 0 1
+XU2 VBUS _24V PWR_EN EFUSE_FAULT 0 N_U2_10 UVLO RTN TPS26600 params: ilim=2.14 ifast=4.0 tft=250n
+BU2RTN RTN 0 V=min(V(VBUS,0),0)
 .ic v(xu2.uv)=1 v(xu2.sh)=1 v(xu2.g)=60 v(xu2.ft)=0 v(xu2.lt)=0 v(xu2.cb)=0 v(xu2.cl)=0 v(xu2.rv)=0
 XU7 N_U7_3 n5V 0 LR8352A
 * U8 PY32F002B: clamp diodes on every I/O, driven pins through 40 ohm while running
@@ -181,6 +184,7 @@ Rfl_SWCLK SWCLK 0 1G
 Rfl_SWDIO SWDIO 0 1G
 Rfl_TX_INV TX_INV 0 1G
 Rfl_TX_OFF TX_OFF 0 1G
+Rfl_UVLO UVLO 0 1G
 Rfl_VBUS VBUS 0 1G
 Rfl__24V _24V 0 1G
 Rfl_c_C23_m c_C23_m 0 1G
@@ -234,7 +238,7 @@ LSHT SHT_l SHT_r 1e-08
 RSHT SHT_r OUT1 0.01
 VSHTctl SHT_ctl 0 PWL(0 0 0.0001 0 0.000100001 1)
 .model SWSH SW(Ron=1m Roff=1G Vt=0.5 Vh=0.1)
-.ic v(VBUS)=24 v(_24V)=24 v(N_F1_2)=24 v(n5V)=5 v(N_U7_3)=19.5 v(N_R53_1)=21.8 v(N_D2_1)=23.4 v(ADAPTIVE_LIMIT)=0.1737 v(n1A_LIMIT)=0.0589 v(PWR_EN)=2.5 v(DATA)=23.6 v(n24V_CONN)=24
+.ic v(n5V)=5 v(ADAPTIVE_LIMIT)=0.1737 v(n1A_LIMIT)=0.0589 v(PWR_EN)=2.5
 .save all @DU8_P1H[capcur] @DU8_P1L[capcur] @DU8_P2H[capcur] @DU8_P2L[capcur] @DU8_P3H[capcur] @DU8_P3L[capcur] @DU8_P4H[capcur] @DU8_P4L[capcur] @DU8_P5H[capcur] @DU8_P5L[capcur] @DU8_P6H[capcur] @DU8_P6L[capcur] @DU8_P8H[capcur] @DU8_P8L[capcur] @DU8_P10H[capcur] @DU8_P10L[capcur] @DU8_P11H[capcur] @DU8_P11L[capcur] @DU8_P12H[capcur] @DU8_P12L[capcur] @DU8_P13H[capcur] @DU8_P13L[capcur] @DU8_P14H[capcur] @DU8_P14L[capcur] @DU8_P15H[capcur] @DU8_P15L[capcur] @DU8_P16H[capcur] @DU8_P16L[capcur] @DU8_P17H[capcur] @DU8_P17L[capcur] @DU8_P18H[capcur] @DU8_P18L[capcur] @DU8_P19H[capcur] @DU8_P19L[capcur] @DU8_P20H[capcur] @DU8_P20L[capcur]
 .options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
 .tran 5e-09 0.0016 0 2e-06

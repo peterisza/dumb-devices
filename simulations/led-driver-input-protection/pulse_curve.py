@@ -8,7 +8,7 @@ import re
 import subprocess
 import tempfile
 import numpy as np
-from compare import HERE, DEVICES, write
+from compare import HERE, DEVICES, replace_f2, write
 
 SIM = DEVICES / "18W-led-driver/simulation"
 # Approximate log-log endpoints read from Figure 1. Use only for screening.
@@ -21,8 +21,7 @@ def measure(job):
     source, ambient, cap_nf = job
     text = source.read_text().split(".options")[0]
     # Preserve the Walter baseline of this historical TVS comparison.
-    text = text.replace("XF2 n24V_CONN VBUS FUSEX params: r=0.047 i2t=1.5",
-                        "XF2 n24V_CONN VBUS FUSEX params: r=0.025 i2t=2.33")
+    text = replace_f2(text, "Walter")
     assert 'RSG1 SG_x 0' in text and 'VSUP SUP_s 0 26' in text
     lib = (SIM / 'models/models.lib').read_text()
     # The model's two junctions include a forward diode. Apply the data sheet
@@ -31,6 +30,8 @@ def measure(job):
     sub = re.search(r'(?ms)^\.subckt SMDJ28_PES a k\n.*?^\.ends',lib)[0]
     assert 'BV=33.8' in sub and 'C1 a k 4n' in sub
     updated = sub.replace('BV=33.8', f'BV={33.8+shift}').replace('C1 a k 4n',f'C1 a k {cap_nf}n')
+    if text.count('.include ../models/models.lib') != 1:
+        raise ValueError("Use the packaged model includes for the temperature override")
     text = text.replace('.include ../models/models.lib',lib.replace(sub,updated))
     text = text.replace('XD1 VBUS 0','Vs VBUS clamp 0\nXD1 clamp 0')
     text = re.sub(r'(?m)^\.save .*\n','',text)

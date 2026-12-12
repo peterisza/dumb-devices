@@ -1,57 +1,57 @@
-# DC fault supply and input fuse
+# 8 W LED driver · DC faults and input fuse
 
-**Breaking capacity: estimated, not covered by the datasheet.** The Hongda datasheet rates the 1206T3A, fitted at F2 as C46628515 ("3A63V"), to interrupt 300 A at 24 V DC, 150 A at 32 V DC and 50 A at 63 V DC. The voltage and breaking-capacity cells span every part from 0.63 A to 3 A, so these ratings apply to the 3 A part itself. Its 32 V order code has the same resistance and melting integral. A breaking-capacity rating applies only up to its stated voltage, so at 26 V the datasheet guarantees only the 32 V rating, 150 A, below the 176 A needed. Estimate basis: the arc stays alight until its voltage exceeds the supply voltage V. With a resistive source and the arc voltage rising at the same rate in each case, the energy the fuse must absorb is proportional to V² × I. Peak arc power, V × I / 4, is not used: at low arc voltages a lower-voltage, higher-current source can deliver more power than a tested point, so it is not a valid bound. V² × I is 172 800 at 24 V / 300 A, 153 600 at 32 V / 150 A and 118 976 for the 26 V / 176 A case, about 23% below the weaker tested point. Interpolating V² × I linearly between the rated points gives 168 000 at 26 V, about 250 A, against the 176 A needed. The 32 V point alone gives about 227 A. The model assumes the same arc-voltage rise rate and a source time constant within the datasheet's 50 µs test condition; the project model gives about 7 µs with 1 µH. The interpolation is not a manufacturer rating; the fuse should be replaced by one rated for at least 176 A at 26 V, or confirmed by Hongda and a 26 V, 176 A fault test. The fitted part should carry alpha mark P. [Hongda datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf#page=2) · [Fitted part](https://www.lcsc.com/product-detail/C46628515.html)
+**F2 is a 2 A time-delay [Littelfuse 0452002.MRL](https://www.littelfuse.com/assetdocs/littelfuse_fuse_452_454_datasheet?assetguid=8c87aa93-80a7-4ea8-8749-a19ba03901c2#page=2) in a 2410 package ([C142852](https://www.lcsc.com/product-detail/C142852.html)).** Its 300 A rating at 32 V DC covers the 176 A prospective supply at 26 V. The largest simulated single surge used 5.9% of its nominal melting I²t. The remaining safety questions include how the assembled unit interrupts faults and what happens if a surge arrives after F2 has opened.
 
-With D1 shorted, the current flows from the supply through F2 directly to ground. At 24 V and 160 A available, the model gives a peak of about 123 A through F2 before it reaches its typical pre-arcing I²t at 102 µs with no added loop inductance. Across the sweep the estimate is 85–121 µs. Safe interruption also depends on when current stops and whether the package contains the arc.
+The [0454002.MR (C179005)](https://jlcpcb.com/partdetail/C179005) is a same-rating alternative. The two parts share the 452/454 electrical table and land pattern. The 452 has gold-plated end caps and the 454 silver-plated end caps. The fitted row uses their shared nominal cold resistance of 62.5 mΩ and melting integral of 8.20 A²s.
 
-## Test basis
+## DC faults
 
-[IEC 61347-2-13:2024](https://webstore.iec.ch/en/publication/64713) clause 11 applies [IEC 61347-1:2024](https://webstore.iec.ch/en/publication/64758) clause 11 to LED controlgear. This study covers selected faults using the default supply in clause 11.3, Figure 1. The alternative selectivity arrangement in Figure 2 is outside this study.
+[IEC 61347-2-13:2024](https://webstore.iec.ch/en/publication/64713) clause 11 applies [IEC 61347-1:2024](https://webstore.iec.ch/en/publication/64758) clause 11 to LED controlgear. The [24 runs](fault.csv) use the Figure 1 source in clause 11.3. A link across the source terminals verifies that the prospective current is 160 or 176 A. Current through the driver then depends on the circuit. The one-second guidance concerns source capability. Clause 11.4 assesses the assembled controlgear under fault.
 
-The available current is calibrated with a link across the supply terminals. The driver replaces the link for the fault test. The permitted calibration range is 160–176 A. The connected circuit determines actual current. The one-second guidance concerns source capability. There is no one-second fuse clearing target here.
-
-For the project rating check, the documented DC breaking capacity of F2 must cover the full prospective range at the maximum rated bus voltage. This conservative component criterion is separate from the assembled product assessment in clause 11.4. The installation power limit alone gives no bound on short-circuit current during the first few microseconds.
-
-## Other fault path
-
-With C19 shorted, F3 is in series with F2 and has a much smaller nominal melting integral. At 26 V and 176 A available, the cold resistive supply path would carry about 86 A through both fuses. Local capacitor discharge can increase the peak through F3. F3 (0466.750NRHF) has a documented rating of 50 A at 63 V DC and needs its own interruption assessment.
-
-## Input fuse comparison
-
-Worst single pulse across the eight bus surge cases with the original TVS model. The DC column checks published breaking capacity against 176 A at 26 V. Each percentage uses that part’s own simulated current waveform and nominal melting integral. The [estimated short-pulse TVS results](../short-pulse/README.md) give the additional surge demand if the fitted TVS clamps more strongly.
-
-| F2 | Rating screen at 176 A and 26 V | Worst surge (A²s) | Nominal melting (A²s) | Fraction used |
+| Fault | Fuse | Peak through that fuse | Time to nominal melting I²t | Peak through F2 in the same interval |
 |---|---|---:|---:|---:|
-| Hongda 1206T 3A63V (C46628515, selected) | No: 150 A guaranteed at 26 V; about 250 A estimated | 0.467 | 1.5 | 31.2% |
-| Walter 1206T3A63V (previous) | Unverified | 0.479 | 2.332 | 20.5% |
-| Schurter MGA 3410.0037 3A | Yes | 0.480 | 0.18 | 266.4% |
-| Littelfuse 470 2A | Yes | 0.441 | 0.75625 | 58.4% |
-| Littelfuse 451 1.5A | Yes | 0.458 | 0.853 | 53.7% |
-| Littelfuse 451 1.6A | Yes | 0.462 | 1.06 | 43.6% |
-| Littelfuse 454 2A | Yes | 0.460 | 8.2 | 5.6% |
-| Littelfuse 451 2A | Yes | 0.473 | 0.53 | 89.2% |
-| Littelfuse 451 2.5A | Yes | 0.477 | 1.029 | 46.4% |
-| Littelfuse 451 3A | Yes | 0.480 | 1.65 | 29.1% |
-| Littelfuse 476 3A | Yes | 0.478 | 1.66 | 28.8% |
+| D1 short | F2 | 106.1–124.9 A | 541.5–736.6 µs | 106.1–124.9 A |
+| C19 short | F3 | 147.3–194.4 A | 1.758–9.125 µs | 63.0–78.3 A |
 
-Hongda recommends a melting integral at least four times the surge integral. Its 3 A part therefore has a recommended pulse budget of 0.375 A²s, below the calculated demand.
+A short across D1 connects the fused input to ground. The nominal melting integral of F2 at 8 ms is about 5.5 times the earlier Hongda part's value. This increases the stress on the copper during a hard short. At 4 A the 452 permits 1–60 s to open. A cycling or current-limited source may sustain a fault for longer.
 
-The Littelfuse 470 is a 1206 candidate. Its recommended pad gap is 1.28 mm and the board uses 1.71 mm. Assembly fit needs verification. The larger 451, 454 and 476 require a layout change. A 3 A rating alone gives no assurance of opening within 5 s at 4 A.
+With C19 shorted, F3 ([0466.750NRHF](https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f), 0.0276 A²s) reaches its nominal melting integral first. At 26 V and 176 A available, the cold source path through F2, F3 and a 1 mΩ fault would carry about 82 A. C10 and C11 can discharge directly through F3 and raise the peak further. The cold source estimate alone exceeds F3's published 50 A at 63 V DC. Its ability to interrupt this fault needs separate evidence.
 
-## Reproduction and limits
+## Bus surge with F2 intact
 
-Run `python3 input-fault/check.py` from the simulation folder with ngspice 47 on PATH. The calculations use the board and lamp networks in the supplied netlists. The DC cases replace the ordinary current-limited supply and remove the surge generator.
+The S1 simulations cover ±500 V line-to-line through 2 Ω, 24 and 26 V supply, lamp on and off. D1 is the Hongjiacheng 5.0SMDJ28CA (C42371727). The two curves use its manufacturer's 175 and 200 A, 8/20 µs sample readings, with fitted knees of 31.318 and 33.918 V, 36.24 mΩ slope and 4 nF. The 85 °C sensitivity check changes only the TVS curve. Each column gives its own maximum across eight runs.
 
-- [Fault runs](fault.csv) cover 20, 24 and 26 V, both calibration endpoints and 0 or 1 µH added supply inductance. Each run checks the calibration current and the powered pre-fault voltage. Total source resistance is voltage divided by prospective current, including the 10 mΩ shunt. At 24 V and 160 A that gives 140 mΩ plus the shunt.
-- Each run starts with the lamp commanded on. At 100 µs a single fault develops over 0.5 µs to 1 mΩ. These transition, resistance and inductance choices are modeling assumptions. Both fuses retain their cold resistances. The reported peak ends when the indicated fuse first reaches its nominal melting I²t, integrated from fault onset. The model gives no clearing time or post-melt voltage. Local capacitor discharge can briefly exceed the calibrated supply current. These peaks depend strongly on fault rise time, capacitor ESR, wiring and PCB parasitics.
-- [F2 rating comparison](ratings.csv) uses published DC interruption points for the specific parts. Alternatives require separate layout, overload, temperature and pulse checks.
-- [F2 surge comparison](surge.csv) replays all eight existing ±500 V bus cases with each candidate's nominal cold resistance and F2 held intact. It integrates current squared from 100 to 700 µs. The percentage compares one pulse with nominal melting I²t. Pulse duration, repeated pulses, initial temperature and production spread affect survival. The [Littelfuse selection guide](https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f) discusses repetition. Breaking capacity and overload opening time require independent checks.
+| D1 curve | F2 I²t | Fraction of nominal | Absolute VBUS | D1 peak |
+|---|---:|---:|---:|---:|
+| 25 °C | 0.484 A²s | 5.90% | 38.77 V | 205.6 A |
+| 85 °C | 0.477 A²s | 5.81% | 41.32 V | 204.2 A |
 
-For physical assessment, apply the relevant single faults individually at the most onerous operating conditions, including load and temperature. Evaluate consequential failures, ignition, ejected material, hazardous gases, accessible parts and insulation as applicable under clause 11.4. These simulations cannot establish compliance.
+D1 current slightly exceeds the 200 A sample range. These fits omit manufacturing spread. The [surge comparison](surge.csv) integrates current squared from 100 to 700 µs for 11 fuse options. Each uses its own nominal cold resistance. Comparison fuses remain intact even where demand exceeds 100%. The CSV records each run's maximum time step. A convergence failure at 50 ns triggers retries at 20, 15 and 10 ns as needed. The results describe single-pulse stress. [Repetition](https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f#page=8), temperature, pulse shape and lot spread affect survival.
 
-## Component data
+## F2 comparison
 
-- [Walter 1206T3A63V](https://datasheet.lcsc.com/datasheet/pdf/f3fb840d24f332209c7fc5b527b0a10a.pdf?productCode=C354897) and [Littelfuse 466](https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f)
-- Littelfuse [470](https://www.littelfuse.com/assetdocs/littelfuse-fuse-470-datasheet?assetguid=a59253e9-8e02-42b7-aee0-a18872a38843), [451](https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1), [454](https://www.littelfuse.com/assetdocs/littelfuse_fuse_452_454_datasheet?assetguid=8c87aa93-80a7-4ea8-8749-a19ba03901c2) and [476](https://www.littelfuse.com/assetdocs/littelfuse-fuse-476-datasheet?assetguid=9862ea73-9130-481f-996c-12625fcc7ed2). The 451 comparison uses the manufacturer's 1.650 A²s value for 3 A.
-- LCSC lists C46628515 at 50 A at 63 V DC. The Hongda datasheet lists the 1206T3A at 300 A at 24 V DC, 150 A at 32 V DC and 50 A at 63–125 V DC with a battery source and a time constant below 50 µs. The 26 V, 176 A case is covered by the 32 V, 150 A point, not covered by a datasheet rating; see the top of this page. [C46628515 listing](https://www.lcsc.com/product-detail/C46628515.html?is_substitute=1&original_product_code=C1972473&original_unit_price=0.2112), [Hongda datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf#page=2)
-- [Schurter MGA](https://www.schurter.com/en/datasheet/typ_MGA.pdf) covers the interruption target. The 3 A part has a typical melting integral of 0.18 A²s at four times rated current. The simulated surge demand exceeds that value. The intact model estimates the stress that survival would require. It cannot predict the subsequent arc.
+The [DC screen](ratings.csv) requires one published interruption point to cover both 26 V and 176 A. This is a conservative project criterion. The earlier [Hongda 1206T 3 A](https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf#page=2) gives 300 A at 24 V and 150 A at 32 V. At 26 V the applicable point falls 26 A short. Interpolation gives no additional manufacturer rating. Its recommended fourfold margin also limits a pulse to 0.375 A²s.
+
+| Fuse | DC evidence | Maximum pulse | Nominal melting | Fraction |
+|---|---|---:|---:|---:|
+| Littelfuse 0452002.MRL 2A C142852 (fitted) | covered | 0.484 A²s | 8.2 A²s | 5.9% |
+| Walter 1206T3A63V | insufficient evidence | 0.505 A²s | 2.332 A²s | 21.7% |
+| Hongda 1206T 3A63V C46628515 | insufficient evidence | 0.492 A²s | 1.5 A²s | 32.8% |
+| Schurter MGA 3410.0037 3A | covered | 0.506 A²s | 0.18 A²s | 280.9% |
+| Littelfuse 470 2A | covered | 0.464 A²s | 0.75625 A²s | 61.4% |
+| Littelfuse 451 1.5A | covered | 0.484 A²s | 0.853 A²s | 56.7% |
+| Littelfuse 451 1.6A | covered | 0.486 A²s | 1.06 A²s | 45.9% |
+| Littelfuse 451 2A | covered | 0.498 A²s | 0.53 A²s | 94.0% |
+| Littelfuse 451 2.5A | covered | 0.503 A²s | 1.029 A²s | 48.9% |
+| Littelfuse 451 3A | covered | 0.506 A²s | 1.65 A²s | 30.7% |
+| Littelfuse 476 3A | covered | 0.503 A²s | 1.66 A²s | 30.3% |
+
+These are electrical comparisons. Check land patterns, overload curves and temperature derating separately for any substitution. Sources include [Walter](https://datasheet.lcsc.com/datasheet/pdf/f3fb840d24f332209c7fc5b527b0a10a.pdf?productCode=C354897), [Schurter MGA](https://www.schurter.com/en/datasheet/typ_MGA.pdf) and Littelfuse [470](https://www.littelfuse.com/assetdocs/littelfuse-fuse-470-datasheet?assetguid=a59253e9-8e02-42b7-aee0-a18872a38843), [451](https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1) and [476](https://www.littelfuse.com/assetdocs/littelfuse-fuse-476-datasheet?assetguid=9862ea73-9130-481f-996c-12625fcc7ed2).
+
+## Reproduction and prototype qualification
+
+Run `python3 input-fault/check.py` from the simulation folder with Python 3.9+ and ngspice 47 on PATH. The [script](check.py) reads the supplied netlists and checks the fitted components, source calibration, pre-event voltages and completion of each transient. The repository's shared `simulations/led-driver-input-protection/layout-review.md` also covers a surge after F2 opens.
+
+For DC faults the script removes the surge generator and ordinary bench supply. It uses 20, 24 and 26 V, 0 or 1 µH series inductance and a total resistance of voltage divided by prospective current, including a 10 mΩ shunt. With the lamp commanded on, one fault starts at 100 µs and develops over 0.5 µs to 1 mΩ. Cold fuse resistances remain fixed. Current peaks stop at the first nominal melting estimate. Peaks depend strongly on fault rise time, capacitor ESR and wiring. The model omits PCB parasitics, arcing, clearing time and total let-through energy.
+
+For one-time prototype qualification, verify safe interruption on enclosed units at the most onerous load, supply and temperature. Check current-limited and restarting sources too. Examine copper and solder joints after each fault. Apply both surge polarities separately with an intact and a previously cleared F2. Require no flashover, restrike, ignition, hazardous ejection or loss of required insulation. Assess accessible parts, hazardous gases and consequential failures under clause 11.4. Simulations alone cannot establish conformity.

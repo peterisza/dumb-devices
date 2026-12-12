@@ -1,42 +1,23 @@
-# 20 W PWM LED driver (two channels, 18 W rated): fault, surge and ESD simulations
+# 18 W PWM LED driver (two channels): fault, surge and ESD simulations
 
-Generated 2026-12-09 from `20W-led-driver.kicad_sch` with ngspice 47. The schematic netlist matched the PCB netlist (`production/netlist.ipc`) with no differences.
+Generated 2026-12-12 from `18W-led-driver.kicad_sch`. The schematic netlist matched the PCB netlist (`production/netlist.ipc`) with no differences.
 
-The project screens MCU pin injection at **3 mA during brief events** and **0.3 mA in sustained conditions**. These are project assumptions. The [current calculation](METHOD.md#mcu-pin-injection) separates diode conduction from junction charging.
+Simulator: ngspice 47. Method, models, generators and how limits are judged: [METHOD.md](METHOD.md). Results are simulations with estimated models. They do not establish conformity.
 
-**Input fuse breaking capacity** · The fitted F2 lacks a documented rating for the 160–176 A fault supply. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
+**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The output fuse model stops at nominal melting. Its DC interruption capability remains open. At 24 V with the 25 °C TVS curve, modeled OUT−RTN peaks at 61.32 V against 62 V. At 26 V it reaches 63.29 V even with that same curve. RTN tracking needs hardware confirmation.
 
-Board: 20 W PWM LED driver. TPS26600 eFuse on the bus input, AONR62818 low-side output FET with a hardware comparator that switches the FET off within about 2 us of a short (the break path), F1 on the LED+ output. Load in the output tests: a 32 ohm LED strip on 3 m of cable.
-
-### Negative bus surge
-
-[TI SLVA833D, figures 3-1 and 4-3](https://www.ti.com/lit/pdf/slva833#page=3) shows a 24 V supply, 16 Ω load and SMCJ28CA. TI reports a clamp magnitude up to 44 V and automatic recovery. Our board uses a 5.0SMDJ28CA and 100 µF output reservoir. When IN goes negative, OUT stays positive. The [TPS26600](https://www.ti.com/lit/ds/symlink/tps2660.pdf) specifies a 70 V absolute differential limit for a 10 ms transient at 25 °C.
-
-The table shows peak OUT minus IN for a −500 V surge with the Hongda input fuse. The 16 Ω case uses TI's load across the protected rail. Both TVS curves are estimates.
-
-| Supply and load | Nominal TVS | Higher clamp |
-| --- | ---: | ---: |
-| 20 V, lamps off | 65.0 V | 73.2 V |
-| 24 V, 16 Ω | 68.2 V | 76.2 V |
-| 24 V, lamps off | 68.9 V | 77.0 V |
-| 26 V, lamps off | 70.8 V | 78.9 V |
-| 26.4 V, lamps off | 71.2 V | 79.2 V |
-
-At 26 V with the lamps off, IN reaches −53.0 V while OUT remains at +25.8 V in the higher clamp model. The result depends strongly on the assumed short-pulse TVS resistance. Changing the combined series resistance from 104 to 50 mΩ at the same breakdown setting gives 69.9 V. The fitted part's clamp at roughly 170–175 A needs independent verification. Run `python3 scripts/compare_clamp.py` to reproduce this sensitivity check. The model cannot predict permanent damage or verify automatic recovery.
-
-At 26 V the 70 V limit leaves about 44.2 V for the negative clamp, before allowing any margin. The [fitted TVS](https://datasheet.lcsc.com/datasheet/pdf/ed3360aace4eaeedc72c81f1296b57e1.pdf?productCode=C42371727) specifies 45.4 V maximum at 110.1 A with a much longer 10/1000 µs pulse. Figure 1 shows roughly 18 kW at 20 µs and 25 °C, compared with about 7.9–9.0 kW peak in the two 26 V simulations. This supports single-pulse survival as an estimate. The graph cannot establish the short-pulse clamp voltage or guarantee eFuse margin. The 20–26 V rows cover the specified supply range. The 26.4 V row is an extra sensitivity check.
-
-The lamp surge runs use a 10 ns maximum step. In `S3_lamp_surge_+500V_on`, the 2.22 mA PWM clamp spike was junction charging. Peak modeled injection across the lamp surge cases was 0.041 mA.
-
-**Bus supply surge · Estimated.** With an estimated TVS resistance of 36 mΩ, the input capacitor reaches 41.9 V and the eFuse reaches 66.4 V. The higher-clamp model exceeds the 50 V capacitor and 70 V eFuse transient limits. The eFuse transient rating applies at 25 °C. The worst pulse uses 31% of the fuse’s nominal melting I²t. Hongda recommends at most 25%. Repeated surges need testing. See the [short-pulse comparison](short-pulse/README.md). The summary below uses the original TVS model.
+**Input fuse breaking capacity** · The fitted 2 A 0452002.MRL is rated to interrupt 300 A at 32 V DC. This covers the 160–176 A prospective supply at up to 26 V without interpolation. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
 
 ## Summary
 
-54 simulation runs, 3578 part checks in total. **2 part checks are exceeded or marginal**, listed under Findings.
+70 simulation runs, 5071 part checks in total. **4 part checks are exceeded or marginal**, listed under Findings.
 
 | Group | Test | Runs | Result | Worst stress (percent of its limit) |
 | --- | --- | --- | --- | --- |
-| S1 | Bus power surge | 8 | C19 fail, U2 fail, U2 marginal | U2 IN-OUT reverse: 131 % |
+| S1nom | Bus surge, 24 V, 25 °C D1 fit | 4 | U2 above 60 V, within 25 °C transient limit | U2 IN-OUT reverse: 102 % |
+| S1max | Supply check, 26 V, 25 °C D1 fit | 4 | U2 fail, U2 marginal | U2 IN-OUT reverse: 105 % |
+| S1hot | Sensitivity, 24/26 V, 85 °C D1 fit | 8 | U2 fail, U2 marginal | U2 IN-OUT reverse: 110 % |
+| S1ref | Bus surge sensitivity (older TVS curves) | 8 | C19 fail, R50 fail, U2 fail, U2 marginal | U2 IN-OUT reverse: 131 % |
 | S2 | DATA surge | 4 | pass | U8 VDD max: 83 % |
 | S3 | Output-port surge | 10 | pass | U8 VDD max: 83 % |
 | E1 | ESD | 16 | pass | U8 VDD max: 83 % |
@@ -51,32 +32,14 @@ The lamp surge runs use a 10 ns maximum step. In `S3_lamp_surge_+500V_on`, the 2
 
 ## Findings
 
-- **U2 TPS26600PWPR, IN-OUT reverse: 78.6 V against 60.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_-500V_loadoff_pes`. min -78.6 V.
-- **C19 1uF 50V, |V| max: 56.0 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadon_pes`. 1 uF 0603 at 24 V counted as 0.35 uF (DC bias).
-- **U2 TPS26600PWPR, IN-OUT reverse: 68.7 V against 60.0 V (MARGINAL)** in 4 runs, worst `S1_bus_surge_-500V_loadoff_typ`. min -68.7 V; beyond the -60 V rating for 16.7 us; inside -70 V (10 ms, 25 degC only).
-- **F1 04661.25NRHF, I2t in window: 0.08 A2s against 0.06 A2s (EXPECTED)** in 4 runs, worst `H3_ledplus_to_0V`. limit = nominal melting I2t; fuse OPENED in the simulation; F1 opens from C2 charge; board needs a new fuse (accepted in the design).
+- **U2 TPS26600PWPR, IN-OUT reverse: 78.5 V against 60.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_-500V_loadoff_pes`. min -78.5 V.
+- **U2 TPS26600PWPR, OUT-RTN max: 78.5 V against 62.0 V (FAIL)** in 12 runs, worst `S1_bus_surge_-500V_loadoff_pes`. estimated RTN = min(IN, GND), internal clamp dynamics unknown.
+- **C19 1uF 50V, |V| max: 55.9 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadon_pes`. 1 uF 0603 at 24 V counted as 0.35 uF (DC bias).
+- **R50 1M, |V| max: 52.2 V against 50.0 V (FAIL)** in 2 runs, worst `S1_bus_surge_+500V_loadon_pes`. UNI-ROYAL 0402 maximum working voltage used as a pulse screen.
+- **U2 TPS26600PWPR, IN-OUT reverse: 68.6 V against 60.0 V (MARGINAL)** in 14 runs, worst `S1_bus_surge_-500V_loadoff_typ`. min -68.6 V; beyond the -60 V rating for 16.8 us; inside -70 V (10 ms, 25 degC only).
+- **F1 04661.25NRHF, I2t in window: 0.08 A2s against 0.06 A2s (EXPECTED)** in 4 runs, worst `H3_ledplus_to_0V`. limit = nominal melting I2t; fuse OPENED in the simulation; C2 discharge reaches the nominal F1 melting integral. Interruption remains unverified.
 - Pin injection current max (normal) on PY32F002BF15P6TR reached 0.25 mA against the project limit of 0.30 mA in `S2_data_surge_+1kV_tx` (from VSS pin 3 (RX)).
-- Pin injection current max (transient) on PY32F002BF15P6TR reached 1.34 mA against the project limit of 3.00 mA in `P1_hot_plug_26V` (to VDD pin 2 (TX_OFF)).
-
-### H3 LED+ short to bus 0 V · output ringing
-
-The TPS26600 output has a 100 µF electrolytic before the 1.25 A LED+ fuse. The capacitor's ESR and the fuse's 57 mΩ cold resistance damp the short circuit. In focused ngspice reruns at 24 V with 100 µF and 80 mΩ, the OUT–RTN minimum was +5.54 V for the original 10 nH direct short, +8.24 V for 20 nH, +8.19 V for a 1 m fault path and +5.45 V for a 5 m fault path. The H1 reruns (LED+ to LED−) stayed at or above +18.52 V at the terminals and +21.83 V with the 3 m lamp cable. [TPS26600 ratings](https://www.ti.com/lit/ds/symlink/tps2660.pdf#page=6)
-
-A capacitor corner used 80 µF (the −20% tolerance) and 180 mΩ lumped ESR, using the listed 100 kHz impedance at 25 °C as an approximation. In the 24 V, 5 m case the negative excursion began while the LED+ fuse was still conducting. The rail was at −0.276 V as the fuse reached its nominal melting I²t, then bottomed at −0.384 V with 8.3 A still flowing through the fuse. The rail spent 18 µs below the −0.30 V limit. Keeping the fuse at its cold resistance gave a similar minimum of −0.392 V. This puts the 5 m result close to the limit and makes it sensitive to cable impedance, the capacitor and fuse behavior. [C2 specifications](https://www.lcsc.com/product-detail/C442996.html)
-
-| Supply | Short path | C2 model | F1 model | Minimum OUT–RTN |
-| --- | --- | --- | --- | ---: |
-| 24 V | 1 m · 1 µH, 30 mΩ | 80 µF, 180 mΩ | Nominal | +2.15 V |
-| 26 V | 1 m · 1 µH, 30 mΩ | 80 µF, 180 mΩ | Nominal | +3.04 V |
-| 24 V | 3 m · 3 µH, 90 mΩ | 80 µF, 180 mΩ | Nominal | +0.537 V |
-| 26 V | 3 m · 3 µH, 90 mΩ | 80 µF, 180 mΩ | Nominal | +1.93 V |
-| 26 V | 3 m · 3 µH, 90 mΩ | 80 µF, 180 mΩ | Cold resistance held | −0.282 V |
-| 24 V | 5 m · 5 µH, 150 mΩ | 80 µF, 180 mΩ | Nominal | −0.384 V |
-| 24 V | 5 m · 5 µH, 150 mΩ | 80 µF, 180 mΩ | Cold resistance held | −0.392 V |
-| 26 V | 5 m · 5 µH, 150 mΩ | 80 µF, 180 mΩ | Nominal | +0.448 V |
-| 26 V | 5 m · 5 µH, 150 mΩ | 80 µF, 180 mΩ | Cold resistance held | −0.464 V |
-
-To reproduce, copy [`netlist/H3_ledplus_to_0V.cir`](netlist/H3_ledplus_to_0V.cir) alongside the original deck or update its model include paths. Change `CC2` and `RCC2` for the capacitor, `LSHT` and `RSHT` for the short path, and use a maximum transient step of 1–2 ns. The 24 V, 3 m case used `method=trap` with a 1 ns maximum step. For 26 V set `VSUP`, the `CSUP` initial voltage, and the initial `VBUS`, `_24V`, `N_F1_2` and `n24V_CONN` voltages to 26 V. Set `XF1`'s `i2t` to `1e6` for the cold-resistance comparison. Read `v(_24V)-v(RTN)` while `VBUS` is positive. This local eFuse model approximates RTN as ground and omits the internal negative clamp. The fuse model varies resistance with melting I²t and omits the arc. Use these results for the eFuse-side voltage.
+- Pin injection current max (transient) on PY32F002BF15P6TR reached 1.22 mA against the project limit of 3.00 mA in `P1_hot_plug_26V` (to VDD pin 2 (TX_OFF)).
 
 ## Charts
 
@@ -112,13 +75,13 @@ To reproduce, copy [`netlist/H3_ledplus_to_0V.cir`](netlist/H3_ledplus_to_0V.cir
 
 ![E1_esd_OUT1_+8kV](charts/E1_esd_OUT1_+8kV.png)
 
-**Bus surge +500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V** (`S1_bus_surge_+500V_loadon_pes`)
+**Bus surge +500 V / 2 ohm line to line, outputs on, 26 V, D1 fit at 25 °C** (`S1_hjc_+500V_loadon_26V_25C`)
 
-![S1_bus_surge_+500V_loadon_pes](charts/S1_bus_surge_+500V_loadon_pes.png)
+![S1_hjc_+500V_loadon_26V_25C](charts/S1_hjc_+500V_loadon_26V_25C.png)
 
-**Bus surge -500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V** (`S1_bus_surge_-500V_loadon_pes`)
+**Bus surge -500 V / 2 ohm line to line, outputs on, 26 V, D1 fit at 25 °C** (`S1_hjc_-500V_loadon_26V_25C`)
 
-![S1_bus_surge_-500V_loadon_pes](charts/S1_bus_surge_-500V_loadon_pes.png)
+![S1_hjc_-500V_loadon_26V_25C](charts/S1_hjc_-500V_loadon_26V_25C.png)
 
 **DATA surge +1000 V / 42 ohm to 0 V, transmitter off, TVS PES** (`S2_data_surge_+1kV_idle`)
 
@@ -142,50 +105,56 @@ Highest value of each check over all runs. Full data: [worst_case.csv](worst_cas
 
 | Part | Value | Check | Worst | Limit | % | Verdict | Run |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C2 | LKMD0901H101MF | abs(V) max | 34.0 V | 50.0 V | 68 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
-| C8 | 10uF 50V | abs(V) max | 25.7 V | 50.0 V | 51 | PASS | `S1_bus_surge_-500V_loadon_pes` |
+| C2 | LKMD0901H101MF | abs(V) max | 34.5 V | 50.0 V | 69 | PASS | `S1_hjc_-500V_loadoff_26V_25C` |
+| C8 | 10uF 50V | abs(V) max | 25.8 V | 50.0 V | 52 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
 | C15 | 100nF 50V | abs(V) max | 5.06 V | 50.0 V | 10 | PASS | `H1_short_lamp_terminals_high` |
 | C16 | 100nF 50V | abs(V) max | 0.005 V | 50.0 V | 0 | PASS | `H1_short_lamp_terminals_high` |
 | C18 | 100nF 50V | abs(V) max | 5.06 V | 50.0 V | 10 | PASS | `H1_short_lamp_terminals_high` |
-| C19 | 1uF 50V | abs(V) max | 56.0 V | 50.0 V | 112 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
-| C24 | 1uF 50V | abs(V) max | 34.0 V | 50.0 V | 68 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
-| D1 | 5.0SMDJ28CA | Peak power (sqrt-t rating) | 1.12e+04 W | 4.67e+04 W | 24 | PASS | `S1_bus_surge_+500V_loadon_pes` |
-| D2 | 1N4148WS T4 | Reverse V max | 78.4 V | 100 V | 78 | PASS | `S1_bus_surge_-500V_loadon_pes` |
-| D3 | DSK110 | Forward I peak (pulse-scaled) | 5.37 A | 250 A | 2 | PASS | `E1_esd_DATA_+8kV` |
+| C19 | 1uF 50V | abs(V) max | 55.9 V | 50.0 V | 112 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
+| C24 | 1uF 50V | abs(V) max | 34.5 V | 50.0 V | 69 | PASS | `S1_hjc_-500V_loadoff_26V_25C` |
+| C27 | 100pF 50V | abs(V) max | 4.26 V | 50.0 V | 9 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| D1 | 5.0SMDJ28CA | Peak power (sqrt-t rating) | 1.1e+04 W | 4.66e+04 W | 24 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| D2 | 1N4148WS | Reverse V max | 78.4 V | 100 V | 78 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
+| D3 | DSK110 | Forward I peak (pulse-scaled) | 5.36 A | 250 A | 2 | PASS | `E1_esd_DATA_+8kV` |
 | D3 | DSK110 | Reverse V max | 83.3 V | 100 V | 83 | PASS | `E1_esd_DATA_-8kV` |
-| D4 | SMAJ26CA | Peak power (sqrt-t rating) | 1.01e+03 W | 3.78e+03 W | 27 | PASS | `S2_data_surge_-1kV_tx` |
-| D5 | 1N4148WS | Forward I peak (pulse-scaled) | 1.42 A | 20.0 A | 7 | PASS | `H1_short_lamp_terminals_high` |
+| D4 | SMAJ26CA | Peak power (sqrt-t rating) | 1e+03 W | 3.76e+03 W | 27 | PASS | `S2_data_surge_-1kV_tx` |
+| D5 | 1N4148WS | Forward I peak (pulse-scaled) | 1.32 A | 9.25 A | 14 | PASS | `H2_short_break_dead_high` |
 | D5 | 1N4148WS | Reverse V max | 11.4 V | 100 V | 11 | PASS | `H4_out1_to_0V` |
-| D6 | DSK110 | Forward I peak (pulse-scaled) | 17.9 A | 250 A | 7 | PASS | `H2_short_break_dead_high` |
-| D6 | DSK110 | Reverse V max | 33.3 V | 100 V | 33 | PASS | `S1_bus_surge_-500V_loadon_pes` |
+| D6 | DSK110 | Forward I peak (pulse-scaled) | 19.0 A | 250 A | 8 | PASS | `H2_short_break_dead_typ` |
+| D6 | DSK110 | Reverse V max | 34.4 V | 100 V | 34 | PASS | `S1_hjc_-500V_loadon_26V_25C` |
 | D7 | 1N4148WS | Reverse V max | 4.30 V | 100 V | 4 | PASS | `H4_out1_to_0V` |
 | D8 | 1N4148WS | Reverse V max | 8.97 V | 100 V | 9 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
-| D9 | 1N4148WS | Reverse V max | 3.91 V | 100 V | 4 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
+| D9 | 1N4148WS | Reverse V max | 3.90 V | 100 V | 4 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
 | D10 | DSK110 | Forward I peak (pulse-scaled) | 10.1 A | 250 A | 4 | PASS | `S3_lamp_surge_OUT1-OUT2_-500V_on` |
-| D10 | DSK110 | Reverse V max | 24.5 V | 100 V | 24 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
+| D10 | DSK110 | Reverse V max | 24.4 V | 100 V | 24 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
 | F1 | 04661.25NRHF | I2t in window | 0.08 A2s | 0.06 A2s | 121 | EXPECTED | `H3_ledplus_to_0V` |
-| F2 | 1206T 3A63V | I2t in window | 0.45 A2s | 1.50 A2s | 30 | PASS | `S1_bus_surge_+500V_loadon_typ` |
-| Q1 | AONR62818 | Id peak | 47.7 A | 175 A | 27 | PASS | `H2_short_break_dead_low` |
-| Q1 | AONR62818 | Tj rise (Zth est.) | 51.4 K | 90.0 K | 57 | PASS | `H2_short_break_dead_low` |
-| Q1 | AONR62818 | Vds max | 34.2 V | 80.0 V | 43 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
+| F2 | 0452002.MRL | I2t in window | 0.47 A2s | 8.20 A2s | 6 | PASS | `S1_hjc_+500V_loadon_26V_25C` |
+| Q1 | AONR62818 | Id peak | 47.8 A | 175 A | 27 | PASS | `H2_short_break_dead_low` |
+| Q1 | AONR62818 | Tj rise (Zth est.) | 52.9 K | 90.0 K | 59 | PASS | `H2_short_break_dead_typ` |
+| Q1 | AONR62818 | Vds max | 34.7 V | 80.0 V | 43 | PASS | `S1_hjc_-500V_loadoff_26V_25C` |
 | Q1 | AONR62818 | Vgs max / min | 6.12 V | 20.0 V | 31 | PASS | `H4_out1_to_0V` |
 | Q2 | AONR62818 | Id peak | 1.33e-09 A | 353 A | 0 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
 | Q2 | AONR62818 | Tj rise (Zth est.) | 3.6e-10 K | 90.0 K | 0 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
 | Q2 | AONR62818 | Vds max | 26.2 V | 80.0 V | 33 | PASS | `S3_lamp_surge_OUT1-OUT2_-500V_on` |
 | Q2 | AONR62818 | Vgs max / min | 4.03 V | 20.0 V | 20 | PASS | `S3_lamp_surge_OUT1-OUT2_+500V_on` |
-| Q6 | HL2310A | Id peak | 2.85 A | 22.4 A | 13 | PASS | `S2_data_surge_+1kV_tx` |
-| Q6 | HL2310A | Tj rise (Zth est.) | 16.8 K | 90.0 K | 19 | PASS | `S2_data_surge_+1kV_tx` |
+| Q6 | HL2310A | Id peak | 2.83 A | 22.6 A | 13 | PASS | `S2_data_surge_+1kV_tx` |
+| Q6 | HL2310A | Tj rise (Zth est.) | 16.3 K | 90.0 K | 18 | PASS | `S2_data_surge_+1kV_tx` |
 | Q6 | HL2310A | Vds max | 48.1 V | 60.0 V | 80 | PASS | `S2_data_surge_+1kV_idle` |
-| Q6 | HL2310A | Vgs max / min | 6.42 V | 20.0 V | 32 | PASS | `E1_esd_DATA_+8kV` |
-| U2 | TPS26600PWPR | IN-GND below 0 V | 53.1 V | 60.0 V | 88 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
-| U2 | TPS26600PWPR | IN-GND max | 56.0 V | 62.0 V | 90 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| Q6 | HL2310A | Vgs max / min | 6.65 V | 20.0 V | 33 | PASS | `E1_esd_DATA_+8kV` |
+| R50 | 1M | Peak power | 0.00273 W | 0.06 W | 4 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| R50 | 1M | abs(V) max | 52.2 V | 50.0 V | 104 | FAIL | `S1_bus_surge_+500V_loadon_pes` |
+| R51 | 100k | Peak power | 0.000182 W | 0.06 W | 0 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| R51 | 100k | abs(V) max | 4.26 V | 50.0 V | 9 | PASS | `S1_bus_surge_+500V_loadon_pes` |
+| U2 | TPS26600PWPR | IN-GND below 0 V | 53.0 V | 60.0 V | 88 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
+| U2 | TPS26600PWPR | IN-GND max | 55.9 V | 62.0 V | 90 | PASS | `S1_bus_surge_+500V_loadon_pes` |
 | U2 | TPS26600PWPR | IN-OUT max | 36.6 V | 62.0 V | 59 | PASS | `P1_hot_plug_26V` |
-| U2 | TPS26600PWPR | IN-OUT reverse | 78.6 V | 60.0 V | 131 | FAIL | `S1_bus_surge_-500V_loadoff_pes` |
-| U2 | TPS26600PWPR | OUT-RTN below 0 V | 1.05e-09 V | 0.30 V | 0 | PASS | `H2_short_break_dead_high` |
+| U2 | TPS26600PWPR | IN-OUT reverse | 78.5 V | 60.0 V | 131 | FAIL | `S1_bus_surge_-500V_loadoff_pes` |
+| U2 | TPS26600PWPR | OUT-RTN below 0 V | 1.16e-06 V | 0.30 V | 0 | PASS | `H2_short_break_dead_high` |
+| U2 | TPS26600PWPR | OUT-RTN max | 78.5 V | 62.0 V | 127 | FAIL | `S1_bus_surge_-500V_loadoff_pes` |
 | U7 | LR8352A-T50 | VIN below 0 V | 0.00253 V | 0.30 V | 1 | PASS | `M1_reverse_polarity` |
-| U7 | LR8352A-T50 | VIN max | 25.7 V | 50.0 V | 51 | PASS | `S1_bus_surge_-500V_loadon_pes` |
+| U7 | LR8352A-T50 | VIN max | 25.8 V | 50.0 V | 52 | PASS | `S1_bus_surge_-500V_loadoff_pes` |
 | U8 | PY32F002BF15P6TR | Pin injection current max (normal) | 0.000254 A | 0.0003 A | 85 | EXC | `S2_data_surge_+1kV_tx` |
-| U8 | PY32F002BF15P6TR | Pin injection current max (transient) | 0.00134 A | 0.003 A | 45 | EXC | `P1_hot_plug_26V` |
+| U8 | PY32F002BF15P6TR | Pin injection current max (transient) | 0.00122 A | 0.003 A | 41 | EXC | `P1_hot_plug_26V` |
 | U8 | PY32F002BF15P6TR | VDD max | 5.06 V | 6.00 V | 84 | PASS | `H1_short_lamp_terminals_high` |
 | U9 | 0603L005/48AR | abs(V) max | 31.7 V | 48.0 V | 66 | PASS | `E1_esd_DATA_+8kV` |
 
@@ -194,12 +163,12 @@ Highest value of each check over all runs. Full data: [worst_case.csv](worst_cas
 | Run | Description | Result |
 | --- | --- | --- |
 | `S1_bus_surge_+500V_loadon_typ` | Bus surge +500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V | pass |
-| `S1_bus_surge_+500V_loadon_pes` | Bus surge +500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V | C19 fail, U2 marginal |
+| `S1_bus_surge_+500V_loadon_pes` | Bus surge +500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V | C19 fail, R50 fail, U2 fail, U2 marginal |
 | `S1_bus_surge_+500V_loadoff_typ` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS TYP, bus 24 V | pass |
-| `S1_bus_surge_+500V_loadoff_pes` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | C19 fail, U2 marginal |
-| `S1_bus_surge_-500V_loadon_typ` | Bus surge -500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V | U2 marginal |
+| `S1_bus_surge_+500V_loadoff_pes` | Bus surge +500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | C19 fail, R50 fail, U2 fail, U2 marginal |
+| `S1_bus_surge_-500V_loadon_typ` | Bus surge -500 V / 2 ohm line to line, outputs on, TVS TYP, bus 24 V | U2 fail, U2 marginal |
 | `S1_bus_surge_-500V_loadon_pes` | Bus surge -500 V / 2 ohm line to line, outputs on, TVS PES, bus 26 V | C19 fail, U2 fail |
-| `S1_bus_surge_-500V_loadoff_typ` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS TYP, bus 24 V | U2 marginal |
+| `S1_bus_surge_-500V_loadoff_typ` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS TYP, bus 24 V | U2 fail, U2 marginal |
 | `S1_bus_surge_-500V_loadoff_pes` | Bus surge -500 V / 2 ohm line to line, outputs off, TVS PES, bus 26 V | C19 fail, U2 fail |
 | `S2_data_surge_+1kV_idle` | DATA surge +1000 V / 42 ohm to 0 V, transmitter off, TVS PES | pass |
 | `S2_data_surge_+1kV_tx` | DATA surge +1000 V / 42 ohm to 0 V, transmitter on, TVS PES | pass |

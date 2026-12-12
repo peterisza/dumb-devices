@@ -3,7 +3,7 @@
 Usage (from the repository root): python3 devices/<device>/simulation/scripts/emc_led.py devices/<device>
 Bench: 24 V supply -> two 50 uH / 50 ohm V-AMNs -> bus terminals; DATA idle with the controller pull-up; lamp on
 3 m of cable as in the device's own tests; PWM 1.25 kHz from the MCU pin (the device's TIM1 break logic stays
-active). 10 PWM periods are simulated and the last one is analysed with the CISPR band B receiver emulation.
+active). 20 PWM periods are simulated and the last one is analysed with the CISPR band B receiver emulation.
 """
 import os, sys, json, copy
 import numpy as np

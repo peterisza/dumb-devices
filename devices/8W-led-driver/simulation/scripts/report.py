@@ -5,8 +5,8 @@ import os, sys, json, csv, glob, shutil, re, datetime, importlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
-ORDER = ['S1', 'S2', 'S3', 'E1', 'B1', 'H1', 'H2', 'H3', 'N', 'M1', 'M2', 'M3', 'M4', 'P1']
-GROUP_NAME = {'S1': 'Bus power surge', 'S2': 'DATA surge', 'S3': 'Output-port surge', 'E1': 'ESD', 'B1': 'Burst (EFT) on an actuator cable', 'H1': 'Output hard shorts',
+ORDER = ['S1nom', 'S1max', 'S1hot', 'S1ref', 'S2', 'S3', 'E1', 'B1', 'H1', 'H2', 'H3', 'N', 'M1', 'M2', 'M3', 'M4', 'P1']
+GROUP_NAME = {'S1nom': 'Bus surge, 24 V, 25 °C D1 fit', 'S1max': 'Supply check, 26 V, 25 °C D1 fit', 'S1hot': 'Sensitivity, 24/26 V, 85 °C D1 fit', 'S1ref': 'Bus surge sensitivity (older TVS curves)', 'S2': 'DATA surge', 'S3': 'Output-port surge', 'E1': 'ESD', 'B1': 'Burst (EFT) on an actuator cable', 'H1': 'Output hard shorts',
               'H2': 'Double faults (fast protection dead)', 'H3': 'Output wires to 0 V / 24 V', 'N': 'Normal operation', 'M1': 'Reverse polarity',
               'M2': 'DATA shorted to +24 V while transmitting', 'M3': '24 V and DATA swapped', 'M4': 'DATA and 0 V swapped', 'P1': 'Hot plug'}
 BAD = ('FAIL', 'MARGINAL')
@@ -59,7 +59,7 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
         shutil.copy(f, os.path.join(pkg, 'models', os.path.basename(f)))
     def first(*c):
         return next(x for x in c if os.path.exists(x))
-    for f in ('dd.py', 'bench.py', 'checks.py', 'ratings.py', 'common.py', 'runner.py', 'report.py'):
+    for f in ('dd.py', 'bench.py', 'checks.py', 'ratings.py', 'common.py', 'runner.py', 'report.py', 'emc_led.py', 'receiver.py'):
         shutil.copy(os.path.join(HERE, f), os.path.join(pkg, 'scripts', f))
     shutil.copy(first(os.path.join(HERE, 'kisch.py'), os.path.join(ROOT, 'tools', 'kisch.py')), os.path.join(pkg, 'scripts', 'kisch.py'))
     shutil.copy(sys.modules[mod.__name__].__file__, os.path.join(pkg, 'scripts', os.path.basename(mod.__file__)))
@@ -108,19 +108,20 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
     simulator = re.search(r'ngspice-([0-9.]+)', version)
     label = 'ngspice ' + simulator[1] if simulator else 'ngspice'
     L.append(f'Simulator: {label}. Method, models, generators and how limits are judged: [METHOD.md](METHOD.md). '
-             'Every number below is a simulation result with estimated models; it is not a measurement.')
+             'Results are simulations with estimated models. They do not establish conformity.')
     L.append('')
     if intro:
         L += [intro, '']
     # A partial run may omit bus surges. Only attach reproducible evidence.
     study = os.path.join(ROOT, 'input-fault')
-    if os.path.isdir(study) and len(glob.glob(os.path.join(pkg, 'netlist', 'S1_bus_surge_*.cir'))) == 8:
+    if (os.path.isdir(study) and len(glob.glob(os.path.join(pkg, 'netlist', 'S1_hjc_*.cir'))) == 16
+            and os.path.isfile(os.path.join(pkg, 'netlist', 'S1_bus_surge_+500V_loadon_pes.cir'))):
         target = os.path.join(pkg, 'input-fault')
         os.makedirs(target, exist_ok=True)
         for name in ('README.md', 'check.py'):
             shutil.copy(os.path.join(study, name), target)
         subprocess.run([sys.executable, os.path.join(target, 'check.py')], check=True)
-        L += ['**Input fuse breaking capacity** · The fitted F2 lacks a documented rating for the 160–176 A fault supply. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.', '']
+        L += ['**Input fuse breaking capacity** · The fitted 2 A 0452002.MRL is rated to interrupt 300 A at 32 V DC. This covers the 160–176 A prospective supply at up to 26 V without interpolation. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.', '']
     # summary by group
     nfail = len({(r['ref'], r['quantity']) for r in allrows if r['verdict'] in BAD})
     L.append('## Summary')
@@ -130,8 +131,15 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
     L.append('')
     L.append('| Group | Test | Runs | Result | Worst stress (percent of its limit) |')
     L.append('| --- | --- | --- | --- | --- |')
+    def section(test):
+        if test.get('group') != 'S1':
+            return test.get('group')
+        if test['id'].endswith('_85C'):
+            return 'S1hot'
+        return 'S1nom' if test['id'].endswith('_24V_25C') else 'S1max'
+
     for g in ORDER:
-        gt = [T for T in tests if T.get('group') == g]
+        gt = [T for T in tests if section(T) == g]
         if not gt:
             continue
         rows = [dict(r, run=T['id']) for T in gt for r in runs[T['id']]['rows']]
@@ -140,6 +148,8 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
         judged = [r for r in rows if r['ratio'] is not None and r['verdict'] in ('PASS', 'FAIL', 'MARGINAL', 'AVALANCHE')]
         top = max(judged, key=lambda r: r['ratio']) if judged else None
         res = 'pass' if not bad else '%s' % ', '.join(sorted({'%s %s' % (r['ref'], r['verdict'].lower()) for r in bad}))
+        if g == 'S1nom' and res == 'U2 marginal':
+            res = 'U2 above 60 V, within 25 °C transient limit'
         if notes:
             res += ' (' + ', '.join(sorted({'%s %s' % (r['ref'], r['verdict'].lower()) for r in notes})) + ')'
         L.append('| %s | %s | %d | %s | %s |' % (g, dict(GROUP_NAME, **getattr(mod, 'GROUPS', {})).get(g, g), len(gt), res,

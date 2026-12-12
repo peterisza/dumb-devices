@@ -22,6 +22,17 @@
 * ------------------------------------------------- bidirectional TVS (anti-series)
 * Two anti-series junctions: clamp at about BV + 0.6 V, dynamic resistance 2*RS.
 * TYP = nominal V_BR; PES = maximum V_BR with the datasheet clamp voltage at I_PP.
+* C42371727 sample envelope at 175 and 200 A, 8/20 us only (see short-pulse/README.md).
+.subckt SMDJ28_HJC25 a k
+Vs a clamp 0
+Bclamp clamp k I=(max(V(clamp,k)-31.3178963713,0)+min(V(clamp,k)+31.3178963713,0))/0.0362405921637
+Cclamp a k 4n
+.ends
+.subckt SMDJ28_HJC85 a k
+Vs a clamp 0
+Bclamp clamp k I=(max(V(clamp,k)-33.9178963713,0)+min(V(clamp,k)+33.9178963713,0))/0.0362405921637
+Cclamp a k 4n
+.ends
 .subckt SMDJ28_TYP a k
 D1 a m DT1
 D2 k m DT1

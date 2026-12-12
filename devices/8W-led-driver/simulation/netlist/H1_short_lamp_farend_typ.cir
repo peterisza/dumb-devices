@@ -33,7 +33,7 @@ DD3 DATA N_D3_1 DSK110
 XD4 DATA 0 SMAJ26_TYP
 XD5 OUT 0 SMAJ26_TYP
 DD8 N_D8_2 n5V D1N4148
-XF2 n24V_CONN VBUS FUSEX params: r=0.047 i2t=1.5
+XF2 n24V_CONN VBUS FUSEX params: r=0.0625 i2t=8.2
 XF3 VBUS _24V FUSEX params: r=0.106 i2t=0.0276
 DLED4 LED N_LED4_2 LEDR
 QQ1 NRST N_R33_1 0 MMBT3904
@@ -210,7 +210,7 @@ LSHT SHT_l SHT_r 1e-08
 RSHT SHT_r lampn 0.01
 VSHTctl SHT_ctl 0 PWL(0 0 0.0001 0 0.000100001 1)
 .model SWSH SW(Ron=1m Roff=1G Vt=0.5 Vh=0.1)
-.ic v(VBUS)=24 v(_24V)=24 v(n24V_CONN)=24 v(n5V)=5 v(N_U7_3)=18.4 v(N_R53_1)=21 v(N_R53_2)=23.4 v(ADAPTIVE_LIMIT)=0.4918 v(n400mA_LIMIT)=0.2041 v(NRST)=5 v(DATA)=23.6
+.ic v(n5V)=5 v(ADAPTIVE_LIMIT)=0.4918 v(n400mA_LIMIT)=0.2041 v(NRST)=5
 .save all @DU8_P1H[capcur] @DU8_P1L[capcur] @DU8_P2H[capcur] @DU8_P2L[capcur] @DU8_P3H[capcur] @DU8_P3L[capcur] @DU8_P4H[capcur] @DU8_P4L[capcur] @DU8_P5H[capcur] @DU8_P5L[capcur] @DU8_P6H[capcur] @DU8_P6L[capcur] @DU8_P8H[capcur] @DU8_P8L[capcur] @DU8_P10H[capcur] @DU8_P10L[capcur] @DU8_P11H[capcur] @DU8_P11L[capcur] @DU8_P12H[capcur] @DU8_P12L[capcur] @DU8_P13H[capcur] @DU8_P13L[capcur] @DU8_P14H[capcur] @DU8_P14L[capcur] @DU8_P15H[capcur] @DU8_P15L[capcur] @DU8_P16H[capcur] @DU8_P16L[capcur] @DU8_P17H[capcur] @DU8_P17L[capcur] @DU8_P18H[capcur] @DU8_P18L[capcur] @DU8_P19H[capcur] @DU8_P19L[capcur] @DU8_P20H[capcur] @DU8_P20L[capcur]
 .options savecurrents reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear itl4=60 chgtol=1e-15
 .tran 5e-09 0.0016 0 2e-06

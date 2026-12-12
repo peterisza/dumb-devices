@@ -1,8 +1,11 @@
 # 8 W LED driver enclosure
 
-The default print is the [two-piece rear-loading enclosure](rear-load/README.md).
+Use the [two-piece rear-loading enclosure](rear-load/README.md) for the
+27 × 28 mm PCB with square corners. Print the shell and rear cap as a matching pair.
 
 ## Earlier slide-and-drop versions
+
+These versions fit the earlier 27 mm deep PCB.
 
 | Version | Hold-down | Print file |
 | --- | --- | --- |
@@ -42,4 +45,4 @@ openscad --backend CGAL --export-format binstl -D 'retainer="connector"' -o conn
 Print the [terminal label](label.svg) at actual size (100%). Face the tick
 marks toward the wire entries.
 
-[Shared enclosure guide](../../../shared/junction-box-enclosures/README.md) ·
+[Shared enclosure guide](../../../shared/junction-box-enclosures/README.md)

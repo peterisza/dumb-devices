@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LED_Driver")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/led-driver/LED_Driver.pretty")(options "")(descr ""))
+  (lib (name "Shared_SMD")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/EasyEDA.pretty")(options "")(descr ""))
+  (lib (name "BusController_Passives")(type "KiCad")(uri "${KIPRJMOD}/../../shared/kicad/bus-controller/BusController_Passives.pretty")(options "")(descr ""))
+)

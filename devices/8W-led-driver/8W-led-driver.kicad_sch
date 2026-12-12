@@ -736,7 +736,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:0466.500NRHF"
+		(symbol "EasyEDA:0466.750NRHF"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -752,7 +752,7 @@
 					)
 				)
 			)
-			(property "Value" "0466.500NRHF"
+			(property "Value" "0466.750NRHF"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -762,7 +762,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:F1206"
+			(property "Footprint" "LED_Driver:F1206"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -773,7 +773,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Surface-Mount-Fuses_Littelfuse_0466-500NRHF_Littelfuse-0466-500NRHF_C151133.html"
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -806,7 +806,7 @@
 					)
 				)
 			)
-			(property "MPN" "0466.500NRHF"
+			(property "MPN" "0466.750NRHF"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -817,7 +817,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C151133"
+			(property "LCSC Part" "C187594"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -839,7 +839,7 @@
 					)
 				)
 			)
-			(symbol "0466.500NRHF_0_1"
+			(symbol "0466.750NRHF_0_1"
 				(rectangle
 					(start -2.54 1.02)
 					(end 2.54 -1.02)
@@ -863,7 +863,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -881,7 +881,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -928,7 +928,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:F0603"
+			(property "Footprint" "Shared_SMD:F0603"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1054,7 +1054,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -1.27 0)
 					(length 5.08)
 					(name "1"
@@ -1072,7 +1072,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 -1.27 180)
 					(length 5.08)
 					(name "2"
@@ -1093,7 +1093,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Bus_Protection:Hongda_1206T_3A63V"
+		(symbol "Bus_Protection:Littelfuse_0452002_MRL"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1109,7 +1109,7 @@
 					)
 				)
 			)
-			(property "Value" "1206T 3A63V"
+			(property "Value" "0452002.MRL"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1119,7 +1119,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:F1206"
+			(property "Footprint" "LED_Driver:Fuse_0452002.MRL"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1130,7 +1130,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf"
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_452_454_datasheet?assetguid=8c87aa93-80a7-4ea8-8749-a19ba03901c2"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1141,7 +1141,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Littelfuse 0452002.MRL, 2 A time-delay 2410 fuse, 125 V AC/DC, 300 A interruption at 32 V DC, gold-plated terminals"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1152,7 +1152,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Hongda"
+			(property "Manufacturer" "Littelfuse"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1163,7 +1163,7 @@
 					)
 				)
 			)
-			(property "MPN" "1206T 3A63V"
+			(property "MPN" "0452002.MRL"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1174,7 +1174,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C46628515"
+			(property "LCSC Part" "C142852"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1196,7 +1196,7 @@
 					)
 				)
 			)
-			(symbol "Hongda_1206T_3A63V_0_1"
+			(symbol "Littelfuse_0452002_MRL_0_1"
 				(rectangle
 					(start -2.54 1.02)
 					(end 2.54 -1.02)
@@ -1220,7 +1220,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -1238,7 +1238,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -1275,7 +1275,7 @@
 					)
 				)
 			)
-			(property "Value" "1N4148WS T4"
+			(property "Value" "1N4148WS"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1285,7 +1285,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SOD-323_L1.8-W1.3-LS2.5-RD"
+			(property "Footprint" "Shared_SMD:SOD-323_L1.8-W1.3-LS2.5-RD"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1387,7 +1387,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
 					(name "K"
@@ -1405,7 +1405,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
 					(name "A"
@@ -1452,7 +1452,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SMC_L6.9-W5.9-LS7.9-BI"
+			(property "Footprint" "Shared_SMD:SMC_L6.9-W5.9-LS7.9-BI"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1555,7 +1555,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "K"
@@ -1573,7 +1573,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "A"
@@ -1620,7 +1620,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:CONN-TH_5P-P5.00-L8.0-W25.0"
+			(property "Footprint" "LED_Driver:CONN-TH_5P-P5.00-L8.0-W25.0"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1720,7 +1720,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 5.08 0)
 					(length 2.54)
 					(name "1"
@@ -1738,7 +1738,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 2.54 0)
 					(length 2.54)
 					(name "2"
@@ -1756,7 +1756,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
 					(name "3"
@@ -1774,7 +1774,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 -2.54 0)
 					(length 2.54)
 					(name "4"
@@ -1792,7 +1792,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 -5.08 0)
 					(length 2.54)
 					(name "5"
@@ -1839,7 +1839,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SOD-123FL_L2.8-W1.9-LS3.7-RD"
+			(property "Footprint" "Shared_SMD:SOD-123FL_L2.8-W1.9-LS3.7-RD"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1965,7 +1965,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "K"
@@ -1983,7 +1983,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "A"
@@ -2030,7 +2030,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
+			(property "Footprint" "Shared_SMD:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2119,7 +2119,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -10.16 1.27 0)
 					(length 2.54)
 					(name "GND"
@@ -2137,7 +2137,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at -10.16 -1.27 0)
 					(length 2.54)
 					(name "VOUT"
@@ -2155,7 +2155,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 10.16 -1.27 180)
 					(length 2.54)
 					(name "VIN"
@@ -2202,7 +2202,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:LED-SMD_L1.6-W0.8-R-RD"
+			(property "Footprint" "LED_Driver:LED-SMD_L1.6-W0.8-R-RD"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2352,7 +2352,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 -1.27 180)
 					(length 3.81)
 					(name "A"
@@ -2370,7 +2370,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "K"
@@ -2417,7 +2417,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(property "Footprint" "LED_Driver:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2543,7 +2543,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -2.54 0 0)
 					(length 2.54)
 					(name "B"
@@ -2561,7 +2561,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "E"
@@ -2579,7 +2579,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "C"
@@ -2626,7 +2626,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL_ST"
+			(property "Footprint" "LED_Driver:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL_ST"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2726,7 +2726,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 11.43 0)
 					(length 2.54)
 					(name "PA5"
@@ -2744,7 +2744,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 8.89 0)
 					(length 2.54)
 					(name "PA6"
@@ -2762,7 +2762,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 6.35 0)
 					(length 2.54)
 					(name "PA7"
@@ -2780,7 +2780,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 3.81 0)
 					(length 2.54)
 					(name "PC0-NRST"
@@ -2798,7 +2798,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 1.27 0)
 					(length 2.54)
 					(name "PC1"
@@ -2816,7 +2816,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 -1.27 0)
 					(length 2.54)
 					(name "PB7"
@@ -2834,7 +2834,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -17.78 -3.81 0)
 					(length 2.54)
 					(name "VSS"
@@ -2852,7 +2852,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 -6.35 0)
 					(length 2.54)
 					(name "PB6-SWD"
@@ -2870,7 +2870,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -17.78 -8.89 0)
 					(length 2.54)
 					(name "VCC"
@@ -2888,7 +2888,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -17.78 -11.43 0)
 					(length 2.54)
 					(name "PB5"
@@ -2906,7 +2906,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 -11.43 180)
 					(length 2.54)
 					(name "PB4"
@@ -2924,7 +2924,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 -8.89 180)
 					(length 2.54)
 					(name "PB3"
@@ -2942,7 +2942,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 -6.35 180)
 					(length 2.54)
 					(name "PB2"
@@ -2960,7 +2960,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 -3.81 180)
 					(length 2.54)
 					(name "PB1"
@@ -2978,7 +2978,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 -1.27 180)
 					(length 2.54)
 					(name "PB0"
@@ -2996,7 +2996,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 1.27 180)
 					(length 2.54)
 					(name "PA0"
@@ -3014,7 +3014,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 3.81 180)
 					(length 2.54)
 					(name "PA1"
@@ -3032,7 +3032,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 6.35 180)
 					(length 2.54)
 					(name "PA2-SWC"
@@ -3050,7 +3050,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 8.89 180)
 					(length 2.54)
 					(name "PA3"
@@ -3068,7 +3068,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 17.78 11.43 180)
 					(length 2.54)
 					(name "PA4"
@@ -3115,7 +3115,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:SMA_L4.4-W2.8-LS5.1-BI"
+			(property "Footprint" "LED_Driver:SMA_L4.4-W2.8-LS5.1-BI"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3229,7 +3229,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -3247,7 +3247,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -4024,6 +4024,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -4304,6 +4419,30 @@
 		)
 	)
 	(junction
+		(at 185.42 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abc05e2a-1549-5695-8a91-3ef870e78ebe")
+	)
+	(junction
+		(at 142.24 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bc280b7-edee-5303-bdda-6cb52f497b80")
+	)
+	(junction
+		(at 257.81 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54e26ada-0e86-5223-ad7e-2de15592346c")
+	)
+	(junction
+		(at 74.93 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e730e08-8fc9-5974-84dd-6f40f2b3ae99")
+	)
+	(junction
 		(at 109.22 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4518,6 +4657,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc6abb7e-cc87-4aab-bb5e-ebbcd7aac550")
+	)
+	(no_connect
+		(at 200.66 73.66)
+		(uuid "31e84f81-30fd-5e45-ad7c-737313a40453")
+	)
+	(no_connect
+		(at 200.66 76.2)
+		(uuid "614ce907-90a4-5c80-aca0-9a4d7f872d7b")
+	)
+	(no_connect
+		(at 200.66 96.52)
+		(uuid "046e18d7-806d-5ff2-b65b-8e4849d4445c")
 	)
 	(wire
 		(pts
@@ -4881,13 +5032,23 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 26.67) (xy 87.63 26.67)
+			(xy 63.5 26.67) (xy 74.93 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4b6d4d3f-ab37-4d82-aa6c-3e9f34f0752e")
+	)
+	(wire
+		(pts
+			(xy 74.93 26.67) (xy 87.63 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f080f5b-a377-570a-ad7e-ee95ce91c6d2")
 	)
 	(wire
 		(pts
@@ -5141,13 +5302,23 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 26.67) (xy 190.5 26.67)
+			(xy 181.61 26.67) (xy 185.42 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6e8b7d4e-db96-4451-b99f-ffc63f2bc155")
+	)
+	(wire
+		(pts
+			(xy 185.42 26.67) (xy 190.5 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860a006d-c67b-59ed-9f8b-fc78b956cce6")
 	)
 	(wire
 		(pts
@@ -5731,13 +5902,23 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 38.1) (xy 269.24 38.1)
+			(xy 245.11 38.1) (xy 257.81 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba17cb1b-def3-4285-a1d5-66103bc5c5ef")
+	)
+	(wire
+		(pts
+			(xy 257.81 38.1) (xy 269.24 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72178ad-6c07-5177-9e1f-c0fc4423badb")
 	)
 	(wire
 		(pts
@@ -5991,13 +6172,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 124.46) (xy 148.59 124.46)
+			(xy 133.35 124.46) (xy 142.24 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e9620e78-5f6e-40f5-bc1a-58b307268249")
+	)
+	(wire
+		(pts
+			(xy 142.24 124.46) (xy 148.59 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efe5fe9f-f428-520d-931d-ce01356d7455")
 	)
 	(wire
 		(pts
@@ -7204,7 +7395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "BusController_Passives:C_0805_2012Metric_Murata_GRM21BR61H106KE43"
 			(at 154.94 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7724,7 +7915,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "BusController_Passives:R_0603_1608Metric_UNI_ROYAL"
 			(at 87.63 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7892,7 +8083,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "BusController_Passives:R_0603_1608Metric_UNI_ROYAL"
 			(at 36.83 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8153,7 +8344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "BusController_Passives:C_0805_2012Metric_Murata_GRM21BR61H106KE43"
 			(at 160.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8242,7 +8433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL_ST"
+		(property "Footprint" "LED_Driver:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL_ST"
 			(at 218.44 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9122,7 +9313,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
+		(property "Footprint" "Shared_SMD:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
 			(at 259.08 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -9308,7 +9499,7 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:0466.500NRHF")
+		(lib_id "EasyEDA:0466.750NRHF")
 		(at 176.53 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -9339,7 +9530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:F1206"
+		(property "Footprint" "LED_Driver:F1206"
 			(at 176.53 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9350,7 +9541,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Surface-Mount-Fuses_Littelfuse_0466-500NRHF_Littelfuse-0466-500NRHF_C151133.html"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f"
 			(at 176.53 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9453,7 +9644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "BusController_Passives:R_1206_3216Metric_UNI_ROYAL"
 			(at 233.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10140,7 +10331,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "BusController_Passives:R_1206_3216Metric_UNI_ROYAL"
 			(at 240.03 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10199,7 +10390,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Bus_Protection:Hongda_1206T_3A63V")
+		(lib_id "Bus_Protection:Littelfuse_0452002_MRL")
 		(at 58.42 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -10220,7 +10411,7 @@
 				)
 			)
 		)
-		(property "Value" "1206T 3A63V"
+		(property "Value" "0452002.MRL"
 			(at 58.42 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10230,7 +10421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:F1206"
+		(property "Footprint" "LED_Driver:Fuse_0452002.MRL"
 			(at 58.42 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10241,7 +10432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_452_454_datasheet?assetguid=8c87aa93-80a7-4ea8-8749-a19ba03901c2"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10252,7 +10443,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Littelfuse 0452002.MRL, 2 A time-delay 2410 fuse, 125 V AC/DC, 300 A interruption at 32 V DC, gold-plated terminals"
 			(at 58.42 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10263,7 +10454,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hongda"
+		(property "Manufacturer" "Littelfuse"
 			(at 58.42 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10274,7 +10465,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206T 3A63V"
+		(property "MPN" "0452002.MRL"
 			(at 58.42 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10285,7 +10476,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C46628515"
+		(property "LCSC Part" "C142852"
 			(at 58.42 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10499,7 +10690,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOD-323_L1.8-W1.3-LS2.5-RD"
+		(property "Footprint" "Shared_SMD:SOD-323_L1.8-W1.3-LS2.5-RD"
 			(at 223.52 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -10614,7 +10805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOD-323_L1.8-W1.3-LS2.5-RD"
+		(property "Footprint" "Shared_SMD:SOD-323_L1.8-W1.3-LS2.5-RD"
 			(at 53.34 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -10726,7 +10917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOD-123FL_L2.8-W1.9-LS3.7-RD"
+		(property "Footprint" "Shared_SMD:SOD-123FL_L2.8-W1.9-LS3.7-RD"
 			(at 59.69 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11256,7 +11447,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EasyEDA:LED-SMD_L1.6-W0.8-R-RD"
+		(property "Footprint" "LED_Driver:LED-SMD_L1.6-W0.8-R-RD"
 			(at 267.97 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11681,7 +11872,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+		(property "Footprint" "LED_Driver:PinHeader_1x05_P2.54mm_Vertical"
 			(at 224.79 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -11961,7 +12152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Shared_SMD:SOT-23_HL2310A"
 			(at 68.58 161.925 0)
 			(hide yes)
 			(show_name no)
@@ -12614,7 +12805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "BusController_Passives:C_0805_2012Metric_Murata_GRM21BR61H106KE43"
 			(at 245.11 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12706,7 +12897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+		(property "Footprint" "LED_Driver:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 			(at 177.8 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -13018,7 +13209,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EasyEDA:SMC_L6.9-W5.9-LS7.9-BI"
+		(property "Footprint" "Shared_SMD:SMC_L6.9-W5.9-LS7.9-BI"
 			(at 139.7 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13133,7 +13324,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:CONN-TH_5P-P5.00-L8.0-W25.0"
+		(property "Footprint" "LED_Driver:CONN-TH_5P-P5.00-L8.0-W25.0"
 			(at 121.92 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13257,7 +13448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Shared_SMD:SOT-23_HL2310A"
 			(at 85.09 50.165 0)
 			(hide yes)
 			(show_name no)
@@ -13678,7 +13869,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:F0603"
+		(property "Footprint" "Shared_SMD:F0603"
 			(at 73.66 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13869,7 +14060,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "BusController_Passives:R_0603_1608Metric_UNI_ROYAL"
 			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14206,7 +14397,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EasyEDA:SMA_L4.4-W2.8-LS5.1-BI"
+		(property "Footprint" "LED_Driver:SMA_L4.4-W2.8-LS5.1-BI"
 			(at 92.71 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -14410,7 +14601,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EasyEDA:SMA_L4.4-W2.8-LS5.1-BI"
+		(property "Footprint" "LED_Driver:SMA_L4.4-W2.8-LS5.1-BI"
 			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14755,7 +14946,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "BusController_Passives:R_0603_1608Metric_UNI_ROYAL"
 			(at 109.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14977,6 +15168,166 @@
 			(project "8W-led-driver"
 				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 74.93 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17327d3e-c8f1-5a94-a1e8-6a6bc54b8316")
+		(property "Reference" "#FLG01"
+			(at 74.93 26.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 74.93 22.86 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(pin "1"
+			(uuid "4f4ffa3e-65b0-5f86-b8a7-d10d2f4fae43")
+		)
+		(instances
+			(project "8W-led-driver"
+				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 257.81 38.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74db2221-1fff-5cb9-a0ea-2146e060040f")
+		(property "Reference" "#FLG02"
+			(at 257.81 38.1 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 257.81 41.91 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(pin "1"
+			(uuid "67aea352-e1e3-5a2b-82fd-0217c817e44e")
+		)
+		(instances
+			(project "8W-led-driver"
+				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 245.11 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b144811c-6cb3-527f-a580-75a36833456e")
+		(property "Reference" "#FLG03"
+			(at 245.11 26.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 247.65 22.86 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(pin "1"
+			(uuid "6bc4281b-e2a7-55f4-bf45-75c076c3e2aa")
+		)
+		(instances
+			(project "8W-led-driver"
+				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 142.24 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3166962-b210-5f76-8010-29d2bf5ffa5f")
+		(property "Reference" "#FLG04"
+			(at 142.24 124.46 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 142.24 120.65 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(pin "1"
+			(uuid "22742e21-83b5-51c5-a281-1baada913786")
+		)
+		(instances
+			(project "8W-led-driver"
+				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 185.42 26.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae34fb5b-fae4-5717-92ff-36dda76328c0")
+		(property "Reference" "#FLG05"
+			(at 185.42 26.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 182.88 30.48 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(pin "1"
+			(uuid "78db08de-a2b2-5742-b550-e8103efc1df7")
+		)
+		(instances
+			(project "8W-led-driver"
+				(path "/444c8e30-74d5-4f29-aaf6-13b8bdc6ee29"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)

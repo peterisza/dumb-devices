@@ -1,27 +1,20 @@
-# Bus supply surge at 25 °C
+# 8 W bus surge study
 
-**Estimated.** With an estimated TVS resistance of 36 mΩ, the 50 V input capacitors reach 41.9 V, compared with 55.9 V in the higher-clamp model. The fitted TVS’s clamping voltage still needs measurement.
+The nominal check uses **24 V and the 25 °C curve for D1**. The supply sweep to 26 V and the 85 °C TVS curve are additional design checks. Only the diode curve changes with temperature. There is no 85 °C chamber or full-board thermal simulation.
 
-## TVS assumption
+The circuit includes Littelfuse 0452002.MRL (C142852) at F2. Both polarities of the ±500 V combination wave use a 2 Ω source. The table takes the largest stress across both polarities and both lamp states. Numbers in a row can come from different runs.
 
-The [fitted Hongjiacheng 5.0SMDJ28CA](https://datasheet.lcsc.com/lcsc/2410291540_hongjiacheng-5-0SMDJ28CA_C42371727.pdf) specifies a maximum clamp of 45.4 V at 110.1 A on a 10/1000 µs pulse. Its maximum breakdown is 34.4 V. These values give a slope of about 100 mΩ. The sheet lacks a clamp specification for the much shorter bus surge.
+| Supply | D1 curve | Peak input magnitude | F2 I²t | Share of 8.20 A²s |
+|---:|---:|---:|---:|---:|
+| 24 V | 25 °C | 38.73 V | 0.4777 A²s | 5.83% |
+| 26 V | 25 °C | 38.77 V | 0.4836 A²s | 5.90% |
+| 24 V | 85 °C | 41.28 V | 0.4708 A²s | 5.74% |
+| 26 V | 85 °C | 41.32 V | 0.4766 A²s | 5.81% |
 
-A comparable 28 V, 5 kW device, the [ST SMC50J28CA](https://www.st.com/resource/en/datasheet/smc50j28ca.pdf#page=3), has the same long-pulse clamp at 110 A. ST gives 100.9 mΩ for 10/1000 µs and 36.6 mΩ for 8/20 µs. Applying that ratio to the fitted part gives 36.2 mΩ. Similar long-pulse ratings do not establish identical short-pulse behavior.
+## Diode evidence
 
-The alternative model uses a symmetric linear clamp starting at 34.4 V, with a slope of 36.2 mΩ and the original 4 nF capacitance. Both TVS corners use this single estimate. The main and comparison runs use the same Hongda 1206T 3 A 63 V input fuse and ±500 V, 2 Ω test pulses. Each set covers both load states and polarities at 24 V and 26 V. The [component checks](checks.csv) retain any marginal flags. Where a TPS26600 is fitted, excursions beyond 60 V use the 70 V transient absolute maximum specified at 25 °C.
+Hongjiacheng supplied 8/20 µs measurements for 5.0SMDJ28CA (C42371727) at 175 and 200 A. The larger reading at each current was 37.66 and 37.73 V at 25 °C, and 40.26 and 40.14 V at 85 °C. The symmetric fit uses 36.2406 mΩ and 4 nF. The knee is the largest measured voltage minus the slope times the corresponding current, 31.318 or 33.918 V. Peak currents slightly exceed the 200 A sampling range. Production spread and repetitive pulse endurance remain unknown.
 
-## Input fuse
+The [S1 checks](checks.csv) use these fits. The [five-curve comparison](measured-clamp.csv) includes earlier estimates. The older PES model, based on a much longer pulse, reaches 55.75 V against the input capacitors’ 50 V rating. The [fuse study](../input-fault/README.md) covers fault current and the separate limits of the output fuse. The [event runs](input-events.csv) include hot plug and contact discharge. The 8/20 µs data do not characterize a nanosecond ESD edge.
 
-The largest modeled integral through F2 is 0.485 A²s (32.3% of the typical 1.5 A²s melting integral). The original TVS model gives 0.467 A²s (31.1%). [Hongda](<https://atta.szlcsc.com/upload/public/pdf/source/20250320/3E31F42E62080041DF0621930ABD2E53.pdf#page=2>) recommends a pulse integral at most 25% of the typical melting integral, or 0.375 A²s for this fuse.
-
-Both models keep the fuse below nominal melting during individual pulses. Verify repeated pulses, temperature, layout overshoot and part variation on hardware. DC fault interruption requires its own test.
-
-## Reproduction
-
-Run in the matching hardware checkout with the same dependencies as the device simulation.
-
-```
-python3 tools/check-bus-clamp.py devices/8W-led-driver/simulation
-```
-
-The download includes the comparison script. The schematic and production netlist are in the hardware repository.
+Reproduce the sample-based runs with `python3 scripts/run.py S1_hjc_` in the simulation directory of a hardware checkout, or run the supplied S1_hjc decks inside `netlist/` with ngspice. The [comparison scripts](https://github.com/peterisza/dumb-devices/tree/main/simulations/led-driver-input-protection) generate the supplementary tables.

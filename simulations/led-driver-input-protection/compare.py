@@ -73,9 +73,17 @@ def original_suite(watts, fuse, work):
         use_st_clamp(dd, ratings, work)
         fuse = "Hongda"
     r, melt = FUSES[fuse]
-    ratings.PARTS["1206T 3A63V"].update(r=r, i2t_melt=melt)
+    # The current schematic uses a 2410. Override only F2 in this process.
+    value = {"Walter": "1206T3A63V", "Hongda": "1206T 3A63V"}[fuse]
+    ratings.PARTS[value].update(r=r, i2t_melt=melt)
     board = importlib.import_module("dev_" + name.split("-")[0].lower())
-    results, _ = runner.run_tests(board, str(work), only=["S1", "S2", "S3"])
+    board.BASE.setdefault("value_override", {})["F2"] = value
+    # Keep the original suite distinct from the additional HJC sample fits.
+    results, _ = runner.run_tests(board, str(work), only=["S1_bus_surge_", "S2", "S3"])
+    for case in results:
+        deck = (work / name / "netlist" / (case + ".cir")).read_text()
+        if replace_f2(deck, fuse) != deck:
+            raise ValueError(f"{case}: F2 override did not reach the simulated circuit")
     assert results and all("rows" in run for run in results.values())
     (work / "results.json").write_text(json.dumps(results, default=float))
 
@@ -101,6 +109,18 @@ def fuse_rows(st=False):
                            failed=flags("FAIL"), marginal=flags("MARGINAL"))
 
 
+def replace_f2(deck, fuse, *, resistive=False):
+    """Apply a historical candidate irrespective of the fitted fuse's value."""
+    ohm, melt = FUSES[fuse]
+    part = (f"VF2 n24V_CONN fs 0\nRF2 fs VBUS {ohm}" if resistive else
+            f"XF2 n24V_CONN VBUS FUSEX params: r={ohm} i2t={melt}")
+    edited, count = re.subn(r"(?m)^XF2 n24V_CONN VBUS FUSEX params: r=\S+ i2t=\S+$",
+                            part, deck)
+    if count != 1:
+        raise ValueError("Check input-fuse model and net names")
+    return edited
+
+
 def replay(job):
     watts, case, fuse, part, temp = job
     deck = case.read_text().split(".control")[0]
@@ -114,12 +134,8 @@ def replay(job):
     deck = deck.replace("XD1 VBUS 0 SMDJ28_PES", f"""Vtvs VBUS tv 0
 Btvs tv 0 I=(max(V(tv)-{vbr},0)+min(V(tv)+{vbr},0))/{slope}
 Ctvs VBUS 0 4n""")
-    r, melt = FUSES[fuse]
-    old = "XF2 n24V_CONN VBUS FUSEX params: r=0.025 i2t=2.33"
-    if old not in deck:
-        old = "XF2 n24V_CONN VBUS FUSEX params: r=0.047 i2t=1.5"
-    assert deck.count(old) == 1
-    deck = deck.replace(old, f"VF2 n24V_CONN fs 0\nRF2 fs VBUS {r}")
+    _, melt = FUSES[fuse]
+    deck = replace_f2(deck, fuse, resistive=True)
     deck = re.sub(r"(?m)^\.include ../models/(\S+)$",
                   lambda m: '.include "' + str(case.parents[1] / 'models' / m[1]) + '"', deck)
     deck = re.sub(r"(?m)^\.save .*\n", "", deck)
@@ -127,7 +143,10 @@ Ctvs VBUS 0 4n""")
     for step in ("50n", "20n", "10n"):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "case.cir"
-            path.write_text(deck.replace("0.0007 0 5e-07", "0.0007 0 " + step) + f"""
+            adjusted, count = re.subn(r"(?m)^\.tran \S+ 0\.0007 0 \S+$", f".tran 5n 700u 0 {step}", deck)
+            if count != 1:
+                raise ValueError(f"{case.name}: check the transient window")
+            path.write_text(adjusted + f"""
 .control
 set wr_singlescale
 set numdgt=12
@@ -147,6 +166,8 @@ quit
                     break
     else:
         raise RuntimeError(str(job) + proc.stdout[-800:])
+    if abs(data[data[:, 0] < 99.9e-6][-1, 1] - 26) > .6:
+        raise ValueError(f"{case.name}: unsettled supply")
     t, v, i, current, out = data[data[:, 0] >= .0001].T
     integrate = getattr(np, "trapezoid", None) or np.trapz
     demand = integrate(current**2, t)

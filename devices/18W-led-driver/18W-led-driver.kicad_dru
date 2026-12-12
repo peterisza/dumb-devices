@@ -1,0 +1,9 @@
+(version 1)
+# Fine signal escapes use 0.16 mm traces and tented 0.52/0.30 mm vias.
+(rule "Signal routing"
+    (condition "(A.Type == 'Track' && A.Width <= 0.16mm) || (B.Type == 'Track' && B.Width <= 0.16mm) || A.Type == 'Via' || B.Type == 'Via'")
+    (constraint clearance (min 0.155mm)))
+# An open F2 disconnects the TVS from the terminal.
+(rule "Unclamped input clearance"
+    (condition "A.NetName == '24V_CONN' || B.NetName == '24V_CONN'")
+    (constraint clearance (min 1.20mm)))

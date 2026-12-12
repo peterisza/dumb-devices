@@ -47,8 +47,12 @@ def run_tests(mod, outdir, only=None):
         bench = mod.bench(T, cfg)
         ics = {} if T.get('unpowered') else dict(mod.ICS)
         ics.update(T.get('ics', {}))
-        if T.get('ics_drop_above') is not None:      # let the operating point solve the supplied rails
-            ics = {k: v for k, v in ics.items() if '.' in k or abs(v) <= T['ics_drop_above']}
+        # Let the source, cable and load establish the powered rails. Forcing
+        # ideal rail voltages at both ends of a cable can start a run with
+        # an open fuse or a spurious current in the decoupling inductors.
+        powered = not T.get('unpowered') and T['t0'] > 0
+        if powered:
+            ics = {k: v for k, v in ics.items() if abs(v) <= 15}
         allines = ['* ---- board (generated from %s)' % os.path.basename(src['sch'])] + lines + ['* ---- test bench: ' + T['desc']] + bench
         if ics:
             allines.append(dd_ic(ics))
@@ -62,8 +66,19 @@ def run_tests(mod, outdir, only=None):
                 if d['time'][-1] < 0.999 * T['tstop']:
                     d = None
                     raise RuntimeError('simulation stopped before tstop')
-                solver = dict(opts, maxstep_factor=ms); break
+                solver = dict(opts, maxstep_factor=ms)
+                if powered:
+                    i = np.searchsorted(d['time'], T['t0'] - 100e-9) - 1
+                    if i < 0:
+                        raise ValueError('Missing pre-event operating point')
+                    bus = float(dd.V(d, 'VBUS')[i])
+                    logic = float(dd.V(d, '5V')[i])
+                    solver.update(pre_VBUS=bus, pre_VDD=logic)
+                    if abs(bus - T.get('vbus', 24)) > 0.6 or abs(logic - 5) > 0.25:
+                        raise ValueError(f'Unpowered fixture: VBUS={bus:.3f}, VDD={logic:.3f}')
+                break
             except Exception as e:
+                d = None
                 err = str(e)
         if d is None:
             results[T['id']] = dict(test={k: v for k, v in T.items() if not callable(v) and k not in ('signals', 'cfg', 'measure', 'expect', 'accept')}, error=err[-2000:])
@@ -71,7 +86,7 @@ def run_tests(mod, outdir, only=None):
         shutil.copy(os.path.join(work, T['id'] + '.cir'), os.path.join(dout, 'netlist', T['id'] + '.cir'))
         # Only the stimulus window gets the transient allowance. Keep the
         # lower limit for sustained faults and the traces before and after it.
-        transient = T.get('group') in ('S1', 'S2', 'S3', 'E1', 'P1', 'B1')
+        transient = T.get('group') in ('S1', 'S1ref', 'S2', 'S3', 'E1', 'P1', 'B1')
         injection_event = (T['t0'], T['window'][1]) if transient else None
         if T.get('group', '').startswith('H') or T.get('group') == 'M2':
             # Treat only the first 10 us of fault onset as a brief event.
@@ -106,8 +121,10 @@ def run_tests(mod, outdir, only=None):
         fails = [r for r in rows if r['verdict'] == 'FAIL']
         print('%-28s %5.1fs  %d rows, %d FAIL %s' % (T['id'], time.time() - t0, len(rows), len(fails),
               '; '.join('%s %s %.3g/%s' % (r['ref'], r['quantity'], r['value'], r['limit']) for r in fails[:4])))
-    if not any("error" in r for r in results.values()):
-        shutil.rmtree(work, ignore_errors=True)
+    failed = [name for name, result in results.items() if 'error' in result]
+    if failed:
+        raise RuntimeError(f'Incomplete simulations: {failed}')
+    shutil.rmtree(work, ignore_errors=True)
     return results, src
 
 def dd_ic(ics):

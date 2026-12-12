@@ -98,7 +98,10 @@ def load(path):
             if mir == 'x': ry = -ry
             if mir == 'y': rx = -rx
             p = (R(x0 + rx), R(y0 + ry))
-            if lib['power']:
+            if lib_id == 'power:PWR_FLAG':
+                # This pin tells ERC a supply is driven. It never names a net.
+                points.append((p, 'junction', None))
+            elif lib['power']:
                 points.append((p, 'label', props.get('Value')))
             else:
                 points.append((p, 'pin', (ref, num, nm)))

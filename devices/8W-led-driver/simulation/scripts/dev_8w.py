@@ -2,7 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'lib'))
 from bench import load_cable, surge, short, pullup20mA
-from dd import V, vdiff, cur
+from dd import tvs_current, V, vdiff, cur
 import common
 from common import T0, W
 
@@ -59,7 +59,7 @@ SIG = {
     'ADAPTIVE LIMIT (mV)': lambda d: 1e3 * V(d, 'ADAPTIVE LIMIT'),
     'I(F3)': lambda d: cur(d, 'i(v.xf3.vs)'),
     'I(F2)': lambda d: cur(d, 'i(v.xf2.vs)'),
-    'I(D1)': lambda d: cur(d, 'i(@d.xd1.d1[id])'),
+    'I(D1)': lambda d: tvs_current(d, 'xd1'),
     'I(D5)': lambda d: cur(d, 'i(@d.xd5.d1[id])'),
     'V(DATA)': lambda d: V(d, 'DATA'),
     'Vds(Q6)': lambda d: V(d, 'N_R10_1'),

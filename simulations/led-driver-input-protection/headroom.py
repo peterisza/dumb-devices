@@ -74,9 +74,13 @@ def surge(job):
     if data:
         body, count = re.subn(r"(?m)^(RU9 \S+ \S+ )\S+$", r"\g<1>" + str(resistance), body)
         assert count == 1
-    assert f"X{ref} {node} 0 SMAJ26_PES" in body and "VSUP SUP_s 0 24" in body
-    body = body.replace("VSUP SUP_s 0 24", f"VSUP SUP_s 0 {supply}")
-    body = re.sub(r"=24(?=\s)", f"={supply}", body)
+    assert f"X{ref} {node} 0 SMAJ26_PES" in body
+    # The present fixture includes cable impedance in both conductors.
+    body, count = re.subn(r"(?m)^(VSUP SUP_s (?:0|supret) |CSUP .* IC=)24$",
+                          rf"\g<1>{supply}", body)
+    if count != 2:
+        raise ValueError(f"{source}: check the supply source and reservoir")
+    body = re.sub(r"v\((VBUS|_24V|N_F1_2|n24V_CONN)\)=24(?=\s)", rf"v(\1)={supply}", body)
     body = body.replace("v(DATA)=23.6", f"v(DATA)={supply-0.4}")
     body = re.sub(r"(?m)^\.save .*\n", "", body).replace("savecurrents ", "")
     # Keep the project's 2 x 0.535 ohm series resistance fixed. Only shift

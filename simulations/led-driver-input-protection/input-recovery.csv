@@ -1,0 +1,9 @@
+board_W,mode,case,supply_V,D1,time_ms,VBUS_end_V,OUT_end_V,OUT_IN_end_mV,UVLO_RTN_end_V,VDD_end_V,lock_end,enabled_end
+18,intact,S1_bus_surge_+500V_loadoff_pes,26,samples_85C,20,25.999671,26.024556,24.885,2.363392,4.99895,1,0
+18,intact,S1_bus_surge_+500V_loadon_pes,26,samples_85C,20,25.931855,25.809105,-122.75,2.35705,4.99895,1,1
+18,intact,S1_bus_surge_-500V_loadoff_pes,26,samples_85C,20,25.999674,25.573161,-426.513,2.363392,4.99895,1,1
+18,intact,S1_bus_surge_-500V_loadon_pes,26,samples_85C,20,25.984327,25.864263,-120.064,2.361984,4.99895,1,1
+18,bridge,S1_bus_surge_+500V_loadoff_pes,26,samples_85C,20,25.999642,26.024523,24.881,25.999642,4.99895,1,0
+18,bridge,S1_bus_surge_+500V_loadon_pes,26,samples_85C,20,25.931831,25.809083,-122.748,25.931831,4.99895,1,1
+18,bridge,S1_bus_surge_-500V_loadoff_pes,26,samples_85C,20,25.999645,25.573122,-426.523,25.999645,4.99895,1,1
+18,bridge,S1_bus_surge_-500V_loadon_pes,26,samples_85C,20,25.98427,25.864206,-120.063,25.98427,4.99895,1,1

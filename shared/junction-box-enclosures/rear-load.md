@@ -1,13 +1,17 @@
 # Rear-loading back-box enclosures
 
-The standard two-piece enclosures use the same populated boards as the
-earlier slide-in enclosures. Each has a closed wire-entry face, an inset rear cap, a sticker
-recess, and separate access holes for the terminal screws.
+Use the matching shell and cap for each PCB. The 27 × 28 mm 8 W LED driver
+needs the deeper rear-loading shell. The 31 × 31 mm 18 W LED driver keeps
+the previous rear-loading shell and uses the revised cap. Each enclosure has
+a closed wire-entry face, a sticker recess and separate terminal screw holes.
 
 Print the shell with its wire-entry face on the bed. Print the cap with its
 U-shape on the bed, so the backplate edge, arms and roof tongue touch the
 build plate. The supplied STL orientations are intended for printing without
 supports.
+
+The side windows add 0.42 mm at each diamond tip relative to the buttons.
+The profile is constant through the wall.
 
 1. Slide the PCB in flat, terminal block first, until it reaches the front
    stop.
