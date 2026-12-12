@@ -49,7 +49,7 @@ module mount_groove_keepouts() {
 
 module front_screw_sleeve_profile(x, y) {
     intersection() {
-        circle(r = rear_inner_radius - front_sleeve_clip_clearance);
+        circle(r = rear_inner_radius - 0.25);
         translate([x, y]) circle(d = front_sleeve_diameter, $fn = 48);
     }
 }
@@ -75,10 +75,6 @@ module board_clamps() {
             translate([x, y, frame_back_z + 0.8])
                 cylinder(d = front_screw_pilot_diameter,
                          h = screw_sleeve_end_z - frame_back_z, $fn = 40);
-            translate([x, y, screw_sleeve_end_z - front_screw_pilot_lead_in])
-                cylinder(d1 = front_screw_pilot_diameter,
-                         d2 = front_screw_pilot_diameter + 2 * (front_screw_pilot_lead_in + eps),
-                         h = front_screw_pilot_lead_in + eps, $fn = 40);
         }
 }
 

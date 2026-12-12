@@ -22,10 +22,8 @@ box_size = rear_inner_size + 2 * rear_wall;
 box_radius = rear_inner_radius + rear_wall;
 corner_pitch = 17.7;
 front_clamp_width = 6.8;
-front_sleeve_diameter = 4.8;
-front_sleeve_clip_clearance = 0.15; // Clearance to the circular inner wall of the rear shell.
-front_screw_pilot_diameter = 1.85;
-front_screw_pilot_lead_in = 0.10; // Small 45-degree entry chamfer.
+front_sleeve_diameter = 4.5;
+front_screw_pilot_diameter = 1.7;
 rear_support_width = 8.9;
 rear_sleeve_pocket_diameter = 5.2;
 
