@@ -1,0 +1,7 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,VBUS,103.50,77.45,0.50,A,Fused bus voltage after F2
+TP2,B,GND,103.50,75.95,0.50,A,Local ground for TP1
+TP3,B,Net-(D2-K),96.00,75.15,0.50,B,U7 input after the series resistors and D2
+TP4,B,GND,96.00,73.65,0.50,B,Local ground for TP3
+TP5,B,5V,95.50,81.00,0.50,C,5 V regulator output during startup and sensor activity
+TP6,B,GND,97.00,81.00,0.50,C,Local ground for TP5

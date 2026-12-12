@@ -59,7 +59,7 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
         shutil.copy(f, os.path.join(pkg, 'models', os.path.basename(f)))
     def first(*c):
         return next(x for x in c if os.path.exists(x))
-    for f in ('dd.py', 'bench.py', 'checks.py', 'ratings.py', 'common.py', 'runner.py', 'report.py'):
+    for f in ('dd.py', 'bench.py', 'checks.py', 'ratings.py', 'common.py', 'runner.py', 'report.py', 'check_uvlo.py'):
         shutil.copy(os.path.join(HERE, f), os.path.join(pkg, 'scripts', f))
     shutil.copy(first(os.path.join(HERE, 'kisch.py'), os.path.join(ROOT, 'tools', 'kisch.py')), os.path.join(pkg, 'scripts', 'kisch.py'))
     shutil.copy(first(os.path.join(HERE, 'pcbnet.py'), os.path.join(ROOT, 'tools', 'pcbnet.py')), os.path.join(pkg, 'scripts', 'pcbnet.py'))

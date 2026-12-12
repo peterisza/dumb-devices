@@ -4,7 +4,7 @@
   "scope": "Current PCB connectivity and geometry audit. The transient model represents each isolated bus channel and its local isolator I/O. USB electrical signaling, host-side parasitics and enclosure performance are outside the model.",
   "current_sources": {
     "schematic_sha256": "baafa01391b5e7b98c164acca5904d79ce4b4dacd42a62b85002a7f691c6e2eb",
-    "pcb_sha256": "1d014d72b783e8f1f1eba7829a0fbf0f2391e0604c15e94fc1c0ac77e794c3d3",
+    "pcb_sha256": "50846ddf7f65ad2d6f28ca3a768455e7ca11fa237bd40ea2bcd548b0de0fbd3b",
     "production_ipc_sha256": "d12259439f6c4b38f75d43bb44a12b5370dbcfec5e31ca58c337725a83425ec8"
   },
   "connectivity": {
@@ -102,5 +102,5 @@
       }
     }
   },
-  "scope_note": "The ES2JW substitution changed hidden PCB part fields. Pads, routing, filled copper, drill data and USB geometry are identical to the preceding layout."
+  "scope_note": "The lab revision exposes line and USB supply measurements. Short sections of the USB supply rails were widened. The D+ and D− routes, sampled opposing GNDD, USB shell clearances, footprints and drill locations are unchanged. KiCad DRC and IPC were checked again. The transient results retain the original electrical model."
 }

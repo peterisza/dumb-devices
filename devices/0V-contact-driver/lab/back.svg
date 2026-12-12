@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+<title>0V-contact-driver  /  back view</title>
+<rect width="1000" height="750" fill="#faf9f5"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#202c31">
+<text x="26" y="35" font-size="24" font-weight="bold">0V-contact-driver  /  back view</text>
+<path d="M170.00,684.86 830.00,684.86 830.00,65.14 170.00,65.14Z" fill="#104841" fill-rule="evenodd"/>
+<circle cx="678.98" cy="104.29" r="3.36" fill="#549182"/>
+<circle cx="628.64" cy="262.02" r="3.36" fill="#549182"/>
+<circle cx="611.86" cy="85.27" r="3.36" fill="#549182"/>
+<circle cx="802.03" cy="351.51" r="3.36" fill="#549182"/>
+<circle cx="488.81" cy="108.76" r="3.36" fill="#549182"/>
+<circle cx="802.03" cy="312.36" r="3.36" fill="#549182"/>
+<circle cx="762.88" cy="138.97" r="3.36" fill="#549182"/>
+<circle cx="316.54" cy="133.37" r="3.36" fill="#549182"/>
+<circle cx="223.69" cy="84.15" r="3.36" fill="#549182"/>
+<circle cx="643.19" cy="363.81" r="3.36" fill="#549182"/>
+<circle cx="354.38" cy="160.22" r="3.36" fill="#549182"/>
+<circle cx="354.58" cy="194.90" r="3.36" fill="#549182"/>
+<circle cx="229.29" cy="255.31" r="3.36" fill="#549182"/>
+<circle cx="572.71" cy="172.53" r="3.36" fill="#549182"/>
+<circle cx="653.25" cy="189.31" r="3.36" fill="#549182"/>
+<circle cx="321.02" cy="99.81" r="3.36" fill="#549182"/>
+<circle cx="404.92" cy="262.02" r="3.36" fill="#549182"/>
+<circle cx="253.90" cy="183.71" r="3.36" fill="#549182"/>
+<circle cx="491.05" cy="159.10" r="3.36" fill="#549182"/>
+<circle cx="342.27" cy="173.64" r="3.36" fill="#549182"/>
+<circle cx="381.42" cy="146.80" r="3.36" fill="#549182"/>
+<circle cx="576.07" cy="143.44" r="3.36" fill="#549182"/>
+<circle cx="243.83" cy="84.71" r="3.36" fill="#549182"/>
+<circle cx="744.98" cy="353.75" r="3.36" fill="#549182"/>
+<circle cx="699.12" cy="232.93" r="3.36" fill="#549182"/>
+<circle cx="488.81" cy="193.78" r="3.36" fill="#549182"/>
+<circle cx="764.00" cy="179.24" r="3.36" fill="#549182"/>
+<circle cx="563.76" cy="377.24" r="3.36" fill="#549182"/>
+<circle cx="762.88" cy="310.12" r="3.36" fill="#549182"/>
+<circle cx="634.24" cy="146.80" r="3.36" fill="#549182"/>
+<circle cx="346.19" cy="98.69" r="3.36" fill="#549182"/>
+<circle cx="318.78" cy="166.93" r="3.36" fill="#549182"/>
+<circle cx="489.93" cy="217.83" r="3.36" fill="#549182"/>
+<circle cx="371.36" cy="201.61" r="3.36" fill="#549182"/>
+<circle cx="617.46" cy="108.76" r="3.36" fill="#549182"/>
+<circle cx="360.17" cy="87.51" r="3.36" fill="#549182"/>
+<circle cx="527.97" cy="342.78" r="11.19" fill="#eef1e8"/>
+<circle cx="527.97" cy="285.96" r="11.19" fill="#eef1e8"/>
+<circle cx="527.97" cy="229.13" r="11.19" fill="#eef1e8"/>
+<circle cx="527.97" cy="172.30" r="11.19" fill="#eef1e8"/>
+<circle cx="527.97" cy="115.47" r="11.19" fill="#eef1e8"/>
+<circle cx="774.07" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="695.76" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="617.46" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="539.15" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="460.85" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="382.54" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="304.24" cy="603.20" r="15.66" fill="#eef1e8"/>
+<circle cx="225.93" cy="603.20" r="15.66" fill="#eef1e8"/>
+<text x="22" y="299.00" font-size="18" font-weight="bold">TP1</text>
+<text x="22" y="317.00" font-size="15">VBUS</text>
+<polygon points="745.46,334.69 769.48,344.64 768.53,346.95 744.50,337.00" fill="#ffca42"/>
+<circle cx="769.00" cy="345.80" r="12" fill="#ffca42"/>
+<text x="769.00" y="350.80" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">1</text>
+<text x="22" y="373.00" font-size="18" font-weight="bold">TP2</text>
+<text x="22" y="391.00" font-size="15">GND</text>
+<polygon points="711.90,337.00 687.88,346.95 686.92,344.64 710.95,334.69" fill="#ffca42"/>
+<circle cx="687.40" cy="345.80" r="12" fill="#ffca42"/>
+<text x="687.40" y="350.80" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">2</text>
+<text x="22" y="447.00" font-size="18" font-weight="bold">TP3</text>
+<text x="22" y="465.00" font-size="15">5V</text>
+<polygon points="244.99,107.17 254.94,131.19 252.63,132.14 242.68,108.12" fill="#ffca42"/>
+<circle cx="253.78" cy="131.66" r="12" fill="#ffca42"/>
+<text x="253.78" y="136.66" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">3</text>
+<text x="848" y="299.00" font-size="18" font-weight="bold">TP4</text>
+<text x="848" y="317.00" font-size="15">GND</text>
+<polygon points="276.91,106.49 300.93,96.54 301.89,98.85 277.87,108.80" fill="#ffca42"/>
+<circle cx="301.41" cy="97.69" r="12" fill="#ffca42"/>
+<text x="301.41" y="102.69" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">4</text>
+<text x="848" y="373.00" font-size="18" font-weight="bold">TP5</text>
+<text x="848" y="391.00" font-size="15">DATA</text>
+<polygon points="764.48,218.43 740.46,228.38 739.50,226.07 763.52,216.12" fill="#ffca42"/>
+<circle cx="739.98" cy="227.22" r="12" fill="#ffca42"/>
+<text x="739.98" y="232.22" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">5</text>
+<text x="848" y="447.00" font-size="18" font-weight="bold">TP6</text>
+<text x="848" y="465.00" font-size="15">GND</text>
+<polygon points="798.71,217.75 788.76,241.77 786.45,240.81 796.40,216.79" fill="#ffca42"/>
+<circle cx="787.61" cy="241.29" r="12" fill="#ffca42"/>
+<text x="787.61" y="246.29" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">6</text>
+<circle cx="744.98" cy="335.85" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="711.42" cy="335.85" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="243.83" cy="107.64" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="277.39" cy="107.64" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="764.00" cy="217.27" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="797.56" cy="217.27" r="5.59" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<text x="26" y="730" font-size="17">Back viewed directly, KiCad X increases to the left. Use points.csv for dimensions.</text>
+</g></svg>

@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+<title>4ch-bus-controller  /  back view</title>
+<rect width="1000" height="750" fill="#faf9f5"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#202c31">
+<text x="26" y="35" font-size="24" font-weight="bold">4ch-bus-controller  /  back view</text>
+<path d="M258.14,685.00 741.86,685.00 741.86,65.00 258.14,65.00Z" fill="#104841" fill-rule="evenodd"/>
+<circle cx="328.93" cy="272.19" r="1.07" fill="#549182"/>
+<circle cx="305.52" cy="353.38" r="1.07" fill="#549182"/>
+<circle cx="643.91" cy="339.51" r="1.07" fill="#549182"/>
+<circle cx="641.55" cy="407.46" r="1.07" fill="#549182"/>
+<circle cx="626.82" cy="316.77" r="1.07" fill="#549182"/>
+<circle cx="645.05" cy="525.75" r="1.07" fill="#549182"/>
+<circle cx="699.17" cy="450.35" r="1.07" fill="#549182"/>
+<circle cx="684.04" cy="292.67" r="1.07" fill="#549182"/>
+<circle cx="673.09" cy="380.36" r="1.07" fill="#549182"/>
+<circle cx="631.31" cy="289.91" r="1.07" fill="#549182"/>
+<circle cx="670.48" cy="300.24" r="1.07" fill="#549182"/>
+<circle cx="633.20" cy="541.17" r="1.07" fill="#549182"/>
+<circle cx="702.55" cy="464.40" r="1.07" fill="#549182"/>
+<circle cx="636.09" cy="432.86" r="1.07" fill="#549182"/>
+<circle cx="485.09" cy="464.40" r="1.07" fill="#549182"/>
+<circle cx="418.62" cy="432.86" r="1.07" fill="#549182"/>
+<circle cx="415.74" cy="541.17" r="1.07" fill="#549182"/>
+<circle cx="532.82" cy="407.46" r="1.07" fill="#549182"/>
+<circle cx="518.09" cy="316.77" r="1.07" fill="#549182"/>
+<circle cx="575.31" cy="292.67" r="1.07" fill="#549182"/>
+<circle cx="535.17" cy="339.51" r="1.07" fill="#549182"/>
+<circle cx="564.35" cy="380.36" r="1.07" fill="#549182"/>
+<circle cx="536.32" cy="525.75" r="1.07" fill="#549182"/>
+<circle cx="590.44" cy="450.35" r="1.07" fill="#549182"/>
+<circle cx="522.99" cy="353.38" r="1.07" fill="#549182"/>
+<circle cx="546.39" cy="272.19" r="1.07" fill="#549182"/>
+<circle cx="530.89" cy="212.20" r="1.07" fill="#549182"/>
+<circle cx="600.60" cy="123.15" r="1.07" fill="#549182"/>
+<circle cx="651.61" cy="193.21" r="1.07" fill="#549182"/>
+<circle cx="317.36" cy="190.09" r="1.07" fill="#549182"/>
+<circle cx="547.98" cy="172.73" r="1.07" fill="#549182"/>
+<circle cx="565.82" cy="178.44" r="1.07" fill="#549182"/>
+<circle cx="415.37" cy="212.20" r="1.07" fill="#549182"/>
+<circle cx="568.67" cy="160.60" r="1.07" fill="#549182"/>
+<circle cx="588.97" cy="172.30" r="1.07" fill="#549182"/>
+<circle cx="523.90" cy="143.48" r="1.07" fill="#549182"/>
+<circle cx="464.68" cy="191.28" r="1.07" fill="#549182"/>
+<circle cx="570.28" cy="118.51" r="1.07" fill="#549182"/>
+<circle cx="543.16" cy="117.08" r="1.07" fill="#549182"/>
+<circle cx="694.78" cy="203.07" r="1.07" fill="#549182"/>
+<circle cx="540.85" cy="204.48" r="1.07" fill="#549182"/>
+<circle cx="479.33" cy="197.26" r="1.07" fill="#549182"/>
+<circle cx="544.77" cy="160.60" r="1.07" fill="#549182"/>
+<circle cx="444.34" cy="139.03" r="1.07" fill="#549182"/>
+<circle cx="588.97" cy="156.61" r="1.07" fill="#549182"/>
+<circle cx="568.49" cy="203.07" r="1.07" fill="#549182"/>
+<circle cx="438.60" cy="199.72" r="1.07" fill="#549182"/>
+<circle cx="397.26" cy="119.88" r="1.07" fill="#549182"/>
+<circle cx="575.11" cy="212.20" r="1.07" fill="#549182"/>
+<circle cx="458.51" cy="212.69" r="1.07" fill="#549182"/>
+<circle cx="476.37" cy="135.68" r="1.07" fill="#549182"/>
+<circle cx="580.26" cy="116.01" r="1.07" fill="#549182"/>
+<circle cx="588.83" cy="135.63" r="1.07" fill="#549182"/>
+<circle cx="469.31" cy="213.39" r="1.07" fill="#549182"/>
+<circle cx="321.49" cy="198.06" r="1.07" fill="#549182"/>
+<circle cx="456.38" cy="198.06" r="1.07" fill="#549182"/>
+<circle cx="512.61" cy="135.68" r="1.07" fill="#549182"/>
+<circle cx="341.50" cy="212.69" r="1.07" fill="#549182"/>
+<circle cx="693.96" cy="212.69" r="1.07" fill="#549182"/>
+<circle cx="563.18" cy="205.54" r="1.07" fill="#549182"/>
+<circle cx="408.10" cy="139.03" r="1.07" fill="#549182"/>
+<circle cx="343.75" cy="189.68" r="1.07" fill="#549182"/>
+<circle cx="673.94" cy="198.56" r="1.07" fill="#549182"/>
+<circle cx="466.57" cy="292.67" r="1.07" fill="#549182"/>
+<circle cx="426.44" cy="339.51" r="1.07" fill="#549182"/>
+<circle cx="409.35" cy="316.77" r="1.07" fill="#549182"/>
+<circle cx="455.62" cy="380.36" r="1.07" fill="#549182"/>
+<circle cx="427.58" cy="525.75" r="1.07" fill="#549182"/>
+<circle cx="424.09" cy="407.46" r="1.07" fill="#549182"/>
+<circle cx="481.70" cy="450.35" r="1.07" fill="#549182"/>
+<circle cx="437.66" cy="272.19" r="1.07" fill="#549182"/>
+<circle cx="414.25" cy="353.38" r="1.07" fill="#549182"/>
+<circle cx="432.64" cy="339.02" r="1.07" fill="#549182"/>
+<circle cx="474.53" cy="347.10" r="1.07" fill="#549182"/>
+<circle cx="431.54" cy="274.33" r="1.07" fill="#549182"/>
+<circle cx="477.38" cy="273.68" r="1.07" fill="#549182"/>
+<circle cx="323.90" cy="339.02" r="1.07" fill="#549182"/>
+<circle cx="322.81" cy="274.33" r="1.07" fill="#549182"/>
+<circle cx="365.80" cy="347.10" r="1.07" fill="#549182"/>
+<circle cx="368.65" cy="273.68" r="1.07" fill="#549182"/>
+<circle cx="678.72" cy="193.99" r="1.07" fill="#549182"/>
+<circle cx="543.51" cy="149.47" r="1.07" fill="#549182"/>
+<circle cx="691.99" cy="347.10" r="1.07" fill="#549182"/>
+<circle cx="650.10" cy="339.02" r="1.07" fill="#549182"/>
+<circle cx="649.01" cy="274.33" r="1.07" fill="#549182"/>
+<circle cx="694.85" cy="273.68" r="1.07" fill="#549182"/>
+<circle cx="300.62" cy="316.77" r="1.07" fill="#549182"/>
+<circle cx="317.71" cy="339.51" r="1.07" fill="#549182"/>
+<circle cx="318.85" cy="525.75" r="1.07" fill="#549182"/>
+<circle cx="315.36" cy="407.46" r="1.07" fill="#549182"/>
+<circle cx="357.84" cy="292.67" r="1.07" fill="#549182"/>
+<circle cx="346.89" cy="380.36" r="1.07" fill="#549182"/>
+<circle cx="372.97" cy="450.35" r="1.07" fill="#549182"/>
+<circle cx="625.86" cy="571.06" r="1.07" fill="#549182"/>
+<circle cx="696.70" cy="563.43" r="1.07" fill="#549182"/>
+<circle cx="557.43" cy="205.55" r="1.07" fill="#549182"/>
+<circle cx="549.23" cy="109.23" r="1.07" fill="#549182"/>
+<circle cx="541.37" cy="339.02" r="1.07" fill="#549182"/>
+<circle cx="583.26" cy="347.10" r="1.07" fill="#549182"/>
+<circle cx="540.28" cy="274.33" r="1.07" fill="#549182"/>
+<circle cx="586.12" cy="273.68" r="1.07" fill="#549182"/>
+<circle cx="318.41" cy="416.77" r="1.07" fill="#549182"/>
+<circle cx="353.78" cy="419.02" r="1.07" fill="#549182"/>
+<circle cx="306.58" cy="527.54" r="1.07" fill="#549182"/>
+<circle cx="310.81" cy="347.49" r="1.07" fill="#549182"/>
+<circle cx="293.74" cy="497.29" r="1.07" fill="#549182"/>
+<circle cx="351.66" cy="407.55" r="1.07" fill="#549182"/>
+<circle cx="328.06" cy="356.73" r="1.07" fill="#549182"/>
+<circle cx="329.48" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="338.04" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="346.61" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="329.48" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="342.32" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="346.61" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="333.76" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="333.76" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="338.04" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="342.32" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="413.84" cy="289.91" r="1.07" fill="#549182"/>
+<circle cx="453.02" cy="300.24" r="1.07" fill="#549182"/>
+<circle cx="655.12" cy="272.19" r="1.07" fill="#549182"/>
+<circle cx="631.72" cy="353.38" r="1.07" fill="#549182"/>
+<circle cx="593.82" cy="464.40" r="1.07" fill="#549182"/>
+<circle cx="527.36" cy="432.86" r="1.07" fill="#549182"/>
+<circle cx="524.47" cy="541.17" r="1.07" fill="#549182"/>
+<circle cx="427.14" cy="416.77" r="1.07" fill="#549182"/>
+<circle cx="462.51" cy="419.02" r="1.07" fill="#549182"/>
+<circle cx="419.54" cy="347.49" r="1.07" fill="#549182"/>
+<circle cx="402.47" cy="497.29" r="1.07" fill="#549182"/>
+<circle cx="415.31" cy="527.54" r="1.07" fill="#549182"/>
+<circle cx="376.36" cy="464.40" r="1.07" fill="#549182"/>
+<circle cx="307.01" cy="541.17" r="1.07" fill="#549182"/>
+<circle cx="309.89" cy="432.86" r="1.07" fill="#549182"/>
+<circle cx="587.97" cy="563.43" r="1.07" fill="#549182"/>
+<circle cx="517.12" cy="571.06" r="1.07" fill="#549182"/>
+<circle cx="651.25" cy="204.13" r="1.07" fill="#549182"/>
+<circle cx="676.58" cy="204.13" r="1.07" fill="#549182"/>
+<circle cx="610.73" cy="94.25" r="1.07" fill="#549182"/>
+<circle cx="522.58" cy="289.91" r="1.07" fill="#549182"/>
+<circle cx="561.75" cy="300.24" r="1.07" fill="#549182"/>
+<circle cx="524.04" cy="527.54" r="1.07" fill="#549182"/>
+<circle cx="511.20" cy="497.29" r="1.07" fill="#549182"/>
+<circle cx="528.27" cy="347.49" r="1.07" fill="#549182"/>
+<circle cx="637.00" cy="347.49" r="1.07" fill="#549182"/>
+<circle cx="632.78" cy="527.54" r="1.07" fill="#549182"/>
+<circle cx="619.93" cy="497.29" r="1.07" fill="#549182"/>
+<circle cx="536.32" cy="126.00" r="1.07" fill="#549182"/>
+<circle cx="436.43" cy="128.14" r="1.07" fill="#549182"/>
+<circle cx="370.51" cy="563.43" r="1.07" fill="#549182"/>
+<circle cx="299.66" cy="571.06" r="1.07" fill="#549182"/>
+<circle cx="654.26" cy="356.73" r="1.07" fill="#549182"/>
+<circle cx="677.86" cy="407.55" r="1.07" fill="#549182"/>
+<circle cx="659.96" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="664.24" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="655.68" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="664.24" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="668.52" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="655.68" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="659.96" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="672.80" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="672.80" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="668.52" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="344.29" cy="300.24" r="1.07" fill="#549182"/>
+<circle cx="305.11" cy="289.91" r="1.07" fill="#549182"/>
+<circle cx="479.24" cy="563.43" r="1.07" fill="#549182"/>
+<circle cx="408.39" cy="571.06" r="1.07" fill="#549182"/>
+<circle cx="559.00" cy="104.95" r="1.07" fill="#549182"/>
+<circle cx="416.88" cy="102.81" r="1.07" fill="#549182"/>
+<circle cx="580.98" cy="130.64" r="1.07" fill="#549182"/>
+<circle cx="372.65" cy="130.64" r="1.07" fill="#549182"/>
+<circle cx="581.83" cy="124.22" r="1.07" fill="#549182"/>
+<circle cx="525.33" cy="93.54" r="1.07" fill="#549182"/>
+<circle cx="564.57" cy="102.81" r="1.07" fill="#549182"/>
+<circle cx="679.97" cy="419.02" r="1.07" fill="#549182"/>
+<circle cx="644.60" cy="416.77" r="1.07" fill="#549182"/>
+<circle cx="545.53" cy="356.73" r="1.07" fill="#549182"/>
+<circle cx="569.13" cy="407.55" r="1.07" fill="#549182"/>
+<circle cx="571.24" cy="419.02" r="1.07" fill="#549182"/>
+<circle cx="535.87" cy="416.77" r="1.07" fill="#549182"/>
+<circle cx="451.06" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="438.21" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="446.78" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="455.34" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="455.34" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="442.49" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="438.21" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="451.06" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="442.49" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="446.78" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="460.40" cy="407.55" r="1.07" fill="#549182"/>
+<circle cx="436.79" cy="356.73" r="1.07" fill="#549182"/>
+<circle cx="469.32" cy="135.13" r="1.07" fill="#549182"/>
+<circle cx="536.39" cy="137.99" r="1.07" fill="#549182"/>
+<circle cx="618.08" cy="168.95" r="1.07" fill="#549182"/>
+<circle cx="577.77" cy="141.13" r="1.07" fill="#549182"/>
+<circle cx="613.30" cy="163.96" r="1.07" fill="#549182"/>
+<circle cx="595.75" cy="141.70" r="1.07" fill="#549182"/>
+<circle cx="564.07" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="546.95" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="551.23" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="546.95" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="559.79" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="551.23" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="564.07" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="559.79" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="555.51" cy="469.18" r="1.07" fill="#549182"/>
+<circle cx="555.51" cy="464.54" r="1.07" fill="#549182"/>
+<circle cx="373.15" cy="105.31" r="3.64" fill="#eef1e8"/>
+<circle cx="355.02" cy="105.31" r="3.64" fill="#eef1e8"/>
+<circle cx="336.90" cy="105.31" r="3.64" fill="#eef1e8"/>
+<circle cx="318.78" cy="105.31" r="3.64" fill="#eef1e8"/>
+<circle cx="300.66" cy="105.31" r="3.64" fill="#eef1e8"/>
+<circle cx="481.88" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="445.63" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="409.39" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="373.15" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="336.90" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="300.66" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="699.34" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="663.10" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="626.85" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="590.61" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="554.37" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="518.12" cy="644.69" r="5.35" fill="#eef1e8"/>
+<circle cx="680.15" cy="174.59" r="3.28" fill="#eef1e8"/>
+<circle cx="662.31" cy="174.59" r="3.28" fill="#eef1e8"/>
+<circle cx="662.31" cy="160.32" r="3.28" fill="#eef1e8"/>
+<circle cx="680.15" cy="160.32" r="3.28" fill="#eef1e8"/>
+<circle cx="628.28" cy="141.06" r="8.20" fill="#eef1e8"/>
+<circle cx="714.18" cy="141.06" r="8.20" fill="#eef1e8"/>
+<text x="22" y="125.50" font-size="18" font-weight="bold">TP1</text>
+<text x="22" y="143.50" font-size="15">Net-(D2-K)</text>
+<polygon points="637.32,569.90 661.34,579.85 660.38,582.16 636.36,572.21" fill="#ffca42"/>
+<circle cx="660.86" cy="581.01" r="12" fill="#ffca42"/>
+<text x="660.86" y="586.01" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">1</text>
+<text x="22" y="170.50" font-size="18" font-weight="bold">TP2</text>
+<text x="22" y="188.50" font-size="15">GND_1</text>
+<polygon points="636.36,554.09 612.34,544.14 613.30,541.83 637.32,551.78" fill="#ffca42"/>
+<circle cx="612.82" cy="542.99" r="12" fill="#ffca42"/>
+<text x="612.82" y="547.99" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">2</text>
+<text x="22" y="215.50" font-size="18" font-weight="bold">TP3</text>
+<text x="22" y="233.50" font-size="15">Net-(Q3-C-Pad2)</text>
+<polygon points="654.49,518.32 678.51,508.37 679.46,510.68 655.44,520.63" fill="#ffca42"/>
+<circle cx="678.99" cy="509.53" r="12" fill="#ffca42"/>
+<text x="678.99" y="514.53" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">3</text>
+<text x="22" y="260.50" font-size="18" font-weight="bold">TP4</text>
+<text x="22" y="278.50" font-size="15">GND_1</text>
+<polygon points="635.69,519.95 625.74,495.93 628.05,494.98 638.00,519.00" fill="#ffca42"/>
+<circle cx="626.89" cy="495.46" r="12" fill="#ffca42"/>
+<text x="626.89" y="500.46" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">4</text>
+<text x="22" y="305.50" font-size="18" font-weight="bold">TP5</text>
+<text x="22" y="323.50" font-size="15">DATA1</text>
+<polygon points="618.24,520.63 594.22,510.68 595.18,508.37 619.20,518.32" fill="#ffca42"/>
+<circle cx="594.70" cy="509.53" r="12" fill="#ffca42"/>
+<text x="594.70" y="514.53" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">5</text>
+<text x="22" y="350.50" font-size="18" font-weight="bold">TP6</text>
+<text x="22" y="368.50" font-size="15">Net-(D5-K)</text>
+<polygon points="528.59,569.90 552.61,579.85 551.65,582.16 527.63,572.21" fill="#ffca42"/>
+<circle cx="552.13" cy="581.01" r="12" fill="#ffca42"/>
+<text x="552.13" y="586.01" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">6</text>
+<text x="22" y="395.50" font-size="18" font-weight="bold">TP7</text>
+<text x="22" y="413.50" font-size="15">GND_2</text>
+<polygon points="528.11,554.19 502.11,554.19 502.11,551.69 528.11,551.69" fill="#ffca42"/>
+<circle cx="502.11" cy="552.94" r="12" fill="#ffca42"/>
+<text x="502.11" y="557.94" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">7</text>
+<text x="22" y="440.50" font-size="18" font-weight="bold">TP8</text>
+<text x="22" y="458.50" font-size="15">Net-(Q2-C-Pad2)</text>
+<polygon points="547.39,519.00 557.34,543.02 555.03,543.98 545.08,519.95" fill="#ffca42"/>
+<circle cx="556.18" cy="543.50" r="12" fill="#ffca42"/>
+<text x="556.18" y="548.50" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">8</text>
+<text x="22" y="485.50" font-size="18" font-weight="bold">TP9</text>
+<text x="22" y="503.50" font-size="15">GND_2</text>
+<polygon points="526.96,519.95 517.01,495.93 519.32,494.98 529.27,519.00" fill="#ffca42"/>
+<circle cx="518.16" cy="495.46" r="12" fill="#ffca42"/>
+<text x="518.16" y="500.46" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">9</text>
+<text x="22" y="530.50" font-size="18" font-weight="bold">TP10</text>
+<text x="22" y="548.50" font-size="15">DATA2</text>
+<polygon points="509.99,520.73 483.99,520.73 483.99,518.23 509.99,518.23" fill="#ffca42"/>
+<circle cx="483.99" cy="519.48" r="12" fill="#ffca42"/>
+<text x="483.99" y="524.48" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">10</text>
+<text x="22" y="575.50" font-size="18" font-weight="bold">TP11</text>
+<text x="22" y="593.50" font-size="15">Net-(D15-K)</text>
+<polygon points="420.53,570.58 430.48,594.60 428.17,595.56 418.22,571.54" fill="#ffca42"/>
+<circle cx="429.33" cy="595.08" r="12" fill="#ffca42"/>
+<text x="429.33" y="600.08" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">11</text>
+<text x="22" y="620.50" font-size="18" font-weight="bold">TP12</text>
+<text x="22" y="638.50" font-size="15">GND_3</text>
+<polygon points="419.38,551.69 445.38,551.69 445.38,554.19 419.38,554.19" fill="#ffca42"/>
+<circle cx="445.38" cy="552.94" r="12" fill="#ffca42"/>
+<text x="445.38" y="557.94" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">12</text>
+<text x="848" y="125.50" font-size="18" font-weight="bold">TP13</text>
+<text x="848" y="143.50" font-size="15">Net-(Q8-C-Pad2)</text>
+<polygon points="436.35,519.95 426.40,495.93 428.71,494.98 438.66,519.00" fill="#ffca42"/>
+<circle cx="427.55" cy="495.46" r="12" fill="#ffca42"/>
+<text x="427.55" y="500.46" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">13</text>
+<text x="848" y="170.50" font-size="18" font-weight="bold">TP14</text>
+<text x="848" y="188.50" font-size="15">GND_3</text>
+<polygon points="420.26,520.36 396.22,544.40 394.45,542.63 418.49,518.59" fill="#ffca42"/>
+<circle cx="395.34" cy="543.52" r="12" fill="#ffca42"/>
+<text x="395.34" y="548.52" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">14</text>
+<text x="848" y="215.50" font-size="18" font-weight="bold">TP15</text>
+<text x="848" y="233.50" font-size="15">DATA3</text>
+<polygon points="400.37,520.36 381.99,501.98 383.76,500.21 402.14,518.59" fill="#ffca42"/>
+<circle cx="382.87" cy="501.09" r="12" fill="#ffca42"/>
+<text x="382.87" y="506.09" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">15</text>
+<text x="848" y="260.50" font-size="18" font-weight="bold">TP16</text>
+<text x="848" y="278.50" font-size="15">Net-(D20-K)</text>
+<polygon points="311.80,570.58 321.75,594.60 319.44,595.56 309.49,571.54" fill="#ffca42"/>
+<circle cx="320.60" cy="595.08" r="12" fill="#ffca42"/>
+<text x="320.60" y="600.08" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">16</text>
+<text x="848" y="305.50" font-size="18" font-weight="bold">TP17</text>
+<text x="848" y="323.50" font-size="15">GND_4</text>
+<polygon points="310.65,551.69 336.65,551.69 336.65,554.19 310.65,554.19" fill="#ffca42"/>
+<circle cx="336.65" cy="552.94" r="12" fill="#ffca42"/>
+<text x="336.65" y="557.94" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">17</text>
+<text x="848" y="350.50" font-size="18" font-weight="bold">TP18</text>
+<text x="848" y="368.50" font-size="15">Net-(Q13-C-Pad2)</text>
+<polygon points="327.61,519.95 317.66,495.93 319.97,494.98 329.92,519.00" fill="#ffca42"/>
+<circle cx="318.82" cy="495.46" r="12" fill="#ffca42"/>
+<text x="318.82" y="500.46" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">18</text>
+<text x="848" y="395.50" font-size="18" font-weight="bold">TP19</text>
+<text x="848" y="413.50" font-size="15">GND_4</text>
+<polygon points="311.53,520.36 287.49,544.40 285.72,542.63 309.76,518.59" fill="#ffca42"/>
+<circle cx="286.61" cy="543.52" r="12" fill="#ffca42"/>
+<text x="286.61" y="548.52" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">19</text>
+<text x="848" y="440.50" font-size="18" font-weight="bold">TP20</text>
+<text x="848" y="458.50" font-size="15">DATA4</text>
+<polygon points="291.37,519.95 281.42,495.93 283.73,494.98 293.68,519.00" fill="#ffca42"/>
+<circle cx="282.57" cy="495.46" r="12" fill="#ffca42"/>
+<text x="282.57" y="500.46" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">20</text>
+<text x="848" y="485.50" font-size="18" font-weight="bold">TP21</text>
+<text x="848" y="503.50" font-size="15">Net-(USB1-VBUS)</text>
+<polygon points="619.98,105.27 601.59,86.88 603.36,85.11 621.74,103.50" fill="#ffca42"/>
+<circle cx="602.48" cy="86.00" r="12" fill="#ffca42"/>
+<text x="602.48" y="91.00" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">21</text>
+<text x="848" y="530.50" font-size="18" font-weight="bold">TP22</text>
+<text x="848" y="548.50" font-size="15">GNDD</text>
+<polygon points="639.46,103.23 663.48,113.18 662.53,115.49 638.50,105.54" fill="#ffca42"/>
+<circle cx="663.00" cy="114.33" r="12" fill="#ffca42"/>
+<text x="663.00" y="119.33" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">22</text>
+<text x="848" y="575.50" font-size="18" font-weight="bold">TP23</text>
+<text x="848" y="593.50" font-size="15">+5VD</text>
+<polygon points="603.22,132.15 579.20,142.10 578.24,139.79 602.26,129.84" fill="#ffca42"/>
+<circle cx="578.72" cy="140.95" r="12" fill="#ffca42"/>
+<text x="578.72" y="145.95" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">23</text>
+<text x="848" y="620.50" font-size="18" font-weight="bold">TP24</text>
+<text x="848" y="638.50" font-size="15">GNDD</text>
+<polygon points="602.26,114.03 570.85,101.02 571.81,98.71 603.22,111.72" fill="#ffca42"/>
+<circle cx="571.33" cy="99.86" r="12" fill="#ffca42"/>
+<text x="571.33" y="104.86" font-size="15" font-weight="bold" text-anchor="middle" fill="#10252e">24</text>
+<circle cx="636.84" cy="571.06" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="636.84" cy="552.94" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="654.96" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="636.84" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="618.72" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="528.11" cy="571.06" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="528.11" cy="552.94" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="546.23" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="528.11" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="509.99" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="419.38" cy="571.06" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="419.38" cy="552.94" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="437.50" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="419.38" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="401.26" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="310.65" cy="571.06" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="310.65" cy="552.94" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="328.77" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="310.65" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="292.52" cy="519.48" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="620.86" cy="104.38" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="638.98" cy="104.38" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="602.74" cy="131.00" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<circle cx="602.74" cy="112.87" r="3.00" fill="#ffca42" stroke="#ffffff" stroke-width="1"/>
+<text x="26" y="730" font-size="17">Back viewed directly, KiCad X increases to the left. Use points.csv for dimensions.</text>
+</g></svg>

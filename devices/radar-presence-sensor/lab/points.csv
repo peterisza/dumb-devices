@@ -1,0 +1,5 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,VBUS,154.30,84.00,0.50,A,Fused bus voltage after F2
+TP2,B,GND,154.30,82.50,0.50,A,Local ground for TP1
+TP3,B,3.3V,158.30,87.55,0.50,B,3.3 V regulator output during radar activity
+TP4,B,GND,158.30,86.05,0.50,B,Local ground for TP3

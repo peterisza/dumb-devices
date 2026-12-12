@@ -96,7 +96,7 @@ def out_tests():
                       plot=[('Currents', ['I(Q7)', 'I(F3)'], 'A'), ('Reset latch', ['V(NRST)', 'Vgs(Q7)'], 'V')] if c == 'typ' else None,
                       xlim=(T0 - 10e-6, T0 + 400e-6)))
     t.append(dict(id='H3_ledplus_to_0V', kind='normal', group='H3', lamp=False, cfg=LOAD_OFF, event=lambda T: short(LEDP, 'GND', T0),
-                  expect={('F3', 'I2t in window'): 'F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse)'},
+                  expect={('F3', 'I2t in window'): 'F3 supplies LED+. Interruption remains unverified'},
                   desc='LED+ terminal shorted to bus 0 V (lamp disconnected)', tstop=T0 + 3e-3, tstep=10e-9, maxstep=2e-6,
                   window=W(-5e-6, 2.9e-3), t0=T0, signals=S, plot=[('Currents', ['I(F3)', 'I(F2)'], 'A'), ('Rails', ['V(VBUS)', 'V(+24V)'], 'V')],
                   xlim=(T0 - 5e-6, T0 + 300e-6)))

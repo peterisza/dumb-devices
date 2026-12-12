@@ -1,0 +1,7 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,VBUS,47.55,58.30,0.50,A,Fused bus voltage at the D9 branch
+TP2,B,GND,49.05,58.30,0.50,A,Fused bus reference
+TP3,B,5V,69.95,48.10,0.50,B,Logic supply at U8 during relay switching
+TP4,B,GND,68.45,48.10,0.50,B,Logic return near U8
+TP5,B,DATA,46.70,53.00,0.50,C,DATA at the U10 branch during transmission
+TP6,B,GND,45.20,53.00,0.50,C,Local DATA return

@@ -6,6 +6,8 @@ The [0454002.MR (C179005)](https://jlcpcb.com/partdetail/C179005) is a same-rati
 
 ## DC faults
 
+The [post-melt sensitivity study](post_melt.md) follows the LED+ fault for 100 µs beyond the nominal melting threshold under four assumptions about continued conduction.
+
 [IEC 61347-2-13:2024](https://webstore.iec.ch/en/publication/64713) clause 11 applies [IEC 61347-1:2024](https://webstore.iec.ch/en/publication/64758) clause 11 to LED controlgear. The [24 runs](fault.csv) use the Figure 1 source in clause 11.3. A link across the source terminals verifies that the prospective current is 160 or 176 A. Current through the driver then depends on the circuit. The one-second guidance concerns source capability. Clause 11.4 assesses the assembled controlgear under fault.
 
 | Fault | Fuse | Peak through that fuse | Time to nominal melting I²t | Peak through F2 in the same interval |
@@ -16,6 +18,8 @@ The [0454002.MR (C179005)](https://jlcpcb.com/partdetail/C179005) is a same-rati
 A short across D1 connects the fused input to ground. The nominal melting integral of F2 at 8 ms is about 5.5 times the earlier Hongda part's value. This increases the stress on the copper during a hard short. At 4 A the 452 permits 1–60 s to open. A cycling or current-limited source may sustain a fault for longer.
 
 With C19 shorted, F3 ([0466.750NRHF](https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f), 0.0276 A²s) reaches its nominal melting integral first. At 26 V and 176 A available, the cold source path through F2, F3 and a 1 mΩ fault would carry about 82 A. C10 and C11 can discharge directly through F3 and raise the peak further. The cold source estimate alone exceeds F3's published 50 A at 63 V DC. Its ability to interrupt this fault needs separate evidence.
+
+The Figure 1 test source replaces the ordinary supply at U1 pins 1 and 2. Shorting C19 joins LED+ to bus 0 V within the driver. This differs from shorting the two lamp wires together. The [4 A supply sensitivity](limited.md) compares a current-limited source with and without a reservoir at the cable input. It uses a different source from the IEC comparison.
 
 ## Bus surge with F2 intact
 

@@ -379,7 +379,7 @@ H3_ledplus_to_0V,D8,1N4148WS,Reverse V max,4.99891,100,V,5.0,PASS,
 H3_ledplus_to_0V,D8,1N4148WS,Forward I peak,-2.52285e-09,,A,,INFO,
 H3_ledplus_to_0V,F2,0452002.MRL,I2t in window,0.0424113,8.2,A2s,0.5,PASS,limit = nominal melting I2t
 H3_ledplus_to_0V,F2,0452002.MRL,|I| peak,88.5248,,A,,INFO,
-H3_ledplus_to_0V,F3,0466.750NRHF,I2t in window,0.0330066,0.0276,A2s,119.6,EXPECTED,limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse)
+H3_ledplus_to_0V,F3,0466.750NRHF,I2t in window,0.0330066,0.0276,A2s,119.6,EXPECTED,limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F3 supplies LED+. Interruption remains unverified
 H3_ledplus_to_0V,F3,0466.750NRHF,|I| peak,187.612,,A,,INFO,
 H3_ledplus_to_0V,LED4,KT-0603R,Forward I peak,2.52769e-15,,A,,INFO,
 H3_ledplus_to_0V,Q1,MMBT3904-C20526,|Vce| max,4.99998,40,V,12.5,PASS,

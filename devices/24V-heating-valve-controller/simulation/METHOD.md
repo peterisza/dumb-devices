@@ -55,7 +55,7 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 | HL2309 (P-FET) | VDMOS | JLCPCB part data |
 | TVS 5.0SMDJ28CA, SMAJ26CA, SMBJ26CA, SMBJ28CA | two anti-series junctions. TYP and PES use estimated breakdown voltages and fixed series resistances | datasheet VBR and VC |
 | Diodes DSK110, 1N4148WS, SS14, SM4007, BZT52C9V1 | SPICE diode models | typical datasheet curves |
-| TPS26600 eFuse | Behavioural model with UVLO 14.9 V, OVP 32.6 V, soft start 2.5 V/ms, current limit 12 / R_ILIM(k), fast trip at about 1.87 x I_LIM after 250 ns, estimated current-loop response and off interval, 4 ms circuit breaker (MODE open), reverse comparator 1.5 µs and IMON 78.28 µA/A. During powered operation the negative OUT branch uses a 0.610 V knee and 0.500 Ω slope resistance to RTN plus 0.057 Ω from RTN to ground. | TI SLVSDG2G nominal timing and [fit to the TI macro-model at 24 V](README.md#local-model-calibration-and-output-damping) |
+| TPS26600 eFuse | Behavioural model with external UVLO (1.19 V rising, 1.10 V falling relative to RTN), OVP 32.6 V, soft start 2.5 V/ms, current limit 12 / R_ILIM(k), fast trip at about 1.87 x I_LIM after 250 ns, estimated current-loop response and off interval, 4 ms circuit breaker (MODE open), reverse comparator 1.5 µs and IMON 78.28 µA/A. During powered operation the negative OUT branch uses a 0.610 V knee and 0.500 Ω slope resistance to RTN plus 0.057 Ω from RTN to ground. | TI SLVSDG2G nominal timing and [fit to the TI macro-model at 24 V](README.md#local-model-calibration-and-output-damping) |
 | AT8236 | behavioural H-bridge: 0.1 ohm per switch saturating at about 12 A (estimate; the datasheet gives a 6 A peak rating and 7 A OCP), body diodes, current regulation at VREF / (10 x R_ISEN) with 25 us off time, OCP at 7 A after about 1 us, 3 ms retry, UVLO 4.7 V | AT8236 datasheet |
 | TLP175A | LED + resistive output, 25 ohm (typ) / 50 ohm (max), 10 pF off | Toshiba datasheet |
 | LR8352A-T50 LDO | behavioural regulator, 5.0 V, 4 uA quiescent, 100 mA current limit (until 20 Nov 2026: HT7150S-TD, 2.5 uA, 200 mA) | LR8352 datasheet Dec-2024 REV.A (50 V input) |
@@ -66,6 +66,14 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 | PTC 0603L005/48AR | fixed resistor (3.8 to 30 ohm); tripping is slower than every window simulated | project notes |
 | MLCCs | DC-bias derating: 1 uF 0603 at 24 V = 0.35 uF, 1 uF 0805 = 0.5 uF, 10 uF 50 V 0805 at 24 V = 3.5 uF, 10 uF on 5 V = 6 uF; 5 mOhm ESR, 1 nH ESL | typical curves |
 
+## U7 undervoltage sensing
+
+U7 pin 3 uses R54 (1 MΩ from VBUS), R55 (100 kΩ to RTN) and C33 (100 pF across R55). The nominal DC rising and falling thresholds are 13.09 and 12.10 V at IN, before distribution losses. The divider time constant is 9.09 µs. A 6 µs first-order supervisory filter and a nominal 4.00/3.725 V power-on reset follow the divider in the model. OVP stays at its factory setting. These nominal runs omit resistor drift, capacitor tolerance and input leakage.
+
+RTN is a single driven node in the U7 subcircuit. When IN is positive, the fitted internal negative-OUT conduction shifts RTN by −57 mV per ampere of that branch. When IN is negative, RTN follows IN immediately. The latter approximation omits internal return dynamics and parasitics. The 24 V TI short-circuit calibration covers powered negative OUT only. The model uses a separate 1.5 µs reverse comparator estimate during input reversal.
+
+Run `python3 scripts/check_uvlo.py` from the simulation directory to isolate the fitted U7 and divider from a saved S1 deck. The test holds SHDN high with a 1 kΩ load, ramps IN at 1 V/ms, then checks the filtered supervisory state and steady UVLO voltage relative to RTN. It repeats with a 1 mΩ IN–UVLO bridge. This tests the model independently of cold-start firmware and actuator behavior.
+
 ## How limits are judged (`scripts/checks.py`, ratings in `scripts/ratings.py`)
 
 | Part | Checks |
@@ -75,7 +83,8 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 | TVS | peak power against the 10/1000 us rating scaled by sqrt(1000 us / pulse width) |
 | Capacitors | voltage against the rating written in the schematic value |
 | Fuses | I2t in the window against the nominal melting I2t |
-| TPS26600 | IN, OUT and IN-OUT voltages; IN-OUT beyond -60 V but within -70 V is reported as MARGINAL (the -70 V figure is a 10 ms, 25 degC rating only) |
+| TPS26600 | IN–GND and IN–OUT use −60 to +62 V. A brief reverse differential beyond −60 V but within −70 V is flagged MARGINAL because [TI §7.1](https://www.ti.com/lit/ds/symlink/tps2660.pdf#page=6) specifies ±70 V only at 25 °C for 10 ms. OUT–RTN and UVLO–RTN each use −0.30 to +62 V independently. |
+| R54, R55 | [1 MΩ](https://jlcpcb.com/partdetail/C26083) and [100 kΩ](https://jlcpcb.com/partdetail/C25741) UNI-ROYAL 0402 resistors. Compare peak voltage with 50 V and peak power at nominal resistance with 62.5 mW continuous at 70 °C. These are screening thresholds, with no transient overload credit. |
 | AT8236 | VM <= 40 V, ISEN within -0.3...0.5 V, output peak <= 6 A |
 | LM393 | input current below -0.3 V (<= 50 mA) and inputs <= 36 V |
 | PY32F002B | VDD ≤ 6 V. The project limits peak injection per pin to 0.3 mA in sustained conditions and 3 mA during brief events. |
@@ -83,6 +92,8 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 Checks named "below 0 V" or "reverse" report the magnitude of the negative voltage. Verdicts: PASS, FAIL, MARGINAL, AVALANCHE (above the voltage rating but within the avalanche energy rating), EXPECTED (a fuse opening where that is the designed outcome), EXC (accepted exception), INFO (no rating to compare with).
 
 ## Bus TVS
+
+For S1 use the [measured 8/20 µs sample fits](short-pulse/README.md) at 25 °C and 85 °C TVS temperature. The two settings change D1 alone. The main 82-case suite retains TYP and PES for historical comparison.
 
 The [R+O 5.0SMDJ28CA datasheet, revision 2.2](https://datasheet.lcsc.com/datasheet/pdf/ed3360aace4eaeedc72c81f1296b57e1.pdf?productCode=C42371727) specifies 45.4 V maximum at 110.1 A for 10/1000 µs. Figure 1 gives pulse power versus duration. It supplies no maximum 8/20 µs clamp voltage at the simulated current. The square-root power scaling in the results is a screening estimate. Use the manufacturer's curve and temperature derating when assessing pulse survival. Check clamp voltage separately.
 

@@ -113,14 +113,14 @@ def out_tests():
     for c in ('typ', 'low', 'high'):
         t.append(dict(id='H2_short_break_dead_%s' % c, kind='normal', group='H2', brk_dead=True, cfg=dict(LOAD_ON, corner=c),
                       event=lambda T: short(LEDP, 'OUT1', T0),
-                      expect={('F1', 'I2t in window'): 'double fault: F1 may open, both outcomes safe (design decision)'},
+                      expect={('F1', 'I2t in window'): 'F1 under a double fault. Interruption and component survival remain unverified'},
                       desc='Double fault: hard short LED+ to OUT1 with comparators/break dead (gate held on), FET %s' % c,
                       tstop=T0 + 6e-3, tstep=10e-9, maxstep=5e-6, window=W(-5e-6, 5.8e-3), t0=T0, signals=S,
                       plot=[('Currents', ['I(Q1)', 'I(F1)', 'I(eFuse)'], 'A'), ('Rail', ['V(+24V rail)', 'V(VBUS)'], 'V')] if c == 'typ' else None,
                       xlim=(T0 - 10e-6, T0 + 5.5e-3)))
     t.append(dict(id='H3_ledplus_to_0V', kind='normal', group='H3', lamp=False, cfg=LOAD_OFF,
                   event=lambda T: short(LEDP, 'GND', T0),
-                  expect={('F1', 'I2t in window'): 'C2 discharge reaches the nominal F1 melting integral. Interruption remains unverified'},
+                  expect={('F1', 'I2t in window'): 'C2 discharges through F1. Interruption remains unverified'},
                   desc='LED+ terminal shorted to bus 0 V (lamp disconnected)', tstop=T0 + 6e-3, tstep=10e-9, maxstep=5e-6,
                   window=W(-5e-6, 5.8e-3), t0=T0, signals=S,
                   plot=[('Currents', ['I(F1)', 'I(eFuse)'], 'A'), ('Rail', ['V(+24V rail)'], 'V')], xlim=(T0 - 10e-6, T0 + 5.5e-3)))

@@ -28,8 +28,6 @@ wire_d = 3.60;
 screw_y = -9.45 - 0.05;
 screw_r = 2.00;
 
-sticker_size = [27,20];
-sticker_y = 4.70; // Keep the label registered to the screw openings.
 sticker_radius = 1.20;
 sticker_depth = 0.30;
 sticker_bevel = 0.42;
@@ -37,6 +35,15 @@ sticker_bevel = 0.42;
 cap_y = board_rear + 0.40;
 cap_end = cap_y + 2.10;
 mouth_y = cap_end + 0.35;
+
+// Fix the edge by the screws and use the shared rear-load setback at the back.
+sticker_front = -5.30;
+sticker_rear = mouth_y - 1.35;
+sticker_size = [27, sticker_rear - sticker_front];
+sticker_y = (sticker_front + sticker_rear)/2;
+assert(sticker_front - sticker_bevel > screw_y + sqrt(2)*screw_r,
+       "Sticker recess overlaps the screwdriver openings");
+
 plate_half_x = inner_x - 0.22;
 plate_bottom = floor_z + 0.25;
 rail_stop_y = cap_y - 0.10;

@@ -106,7 +106,7 @@ def build(comps, cfg):
         if ref.startswith('R'):
             r = num(v)
             L.append('%s %s %s %g' % (ename('R', ref), net(p['1']), net(p['2']), max(r, 1e-4)))
-            meta['parts'][ref] = dict(kind='res', value=v, nets=[p['1'], p['2']])
+            meta['parts'][ref] = dict(kind='res', value=v, resistance=r, nets=[p['1'], p['2']])
         elif ref.startswith('C'):
             cv, esr, esl, note = cap_eff(c, [p['1'], p['2']])
             a, b = net(p['1']), net(p['2'])
@@ -163,16 +163,12 @@ def build(comps, cfg):
                 ef = dict(ilim=2.14, ifast=4.0, tft='250n')
                 ef.update(cfg.get('efuse', {}))
                 imon = byn['IMON'][0]
-                L.append('%s %s %s %s %s %s %s TPS26600 params: %s' % (
+                L.append('%s %s %s %s %s %s %s %s %s TPS26600 params: %s' % (
                     ename('X', ref), net(byn['IN'][0]), net(byn['OUT'][0]), net(byn['~{SHDN}'][0]),
-                    net(byn['~{FLT}'][0]), net(byn['GND'][0]), net(imon),
+                    net(byn['~{FLT}'][0]), net(byn['GND'][0]), net(imon), net(byn['UVLO'][0]), net(byn['RTN'][0]),
                     ' '.join('%s=%s' % kv for kv in ef.items())))
-                # Set the schematic reference to GND. Stress checks apply the
-                # macro-model's separate internal RTN shift for negative OUT.
-                rtn = byn['RTN'][0]
-                L.append('%s %s %s 1' % (ename('R', ref + 'RTN'), net(rtn), net(byn['GND'][0])))
                 meta['parts'][ref] = dict(kind='efuse', value=v, inn=byn['IN'][0], out=byn['OUT'][0],
-                                          gnd=byn['GND'][0], rtn=rtn)
+                                          gnd=byn['GND'][0], rtn=byn['RTN'][0], uvlo=byn['UVLO'][0])
                 xs = ename('X', ref).lower()
                 st = cfg.get('efuse_state', dict(uv=1, sh=1, g=60))
                 if st is not None:

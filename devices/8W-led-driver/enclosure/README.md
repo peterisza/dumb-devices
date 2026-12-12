@@ -42,7 +42,7 @@ openscad --backend CGAL --export-format binstl -o slide-in-shell.stl enclosure.s
 openscad --backend CGAL --export-format binstl -D 'retainer="connector"' -o connector-step-shell.stl enclosure.scad
 ```
 
-Print the [terminal label](label.svg) at actual size (100%). Face the tick
-marks toward the wire entries.
+For these earlier shells use the [short label](label-27mm.svg) at actual size
+(26.5 × 19.5 mm). Face the terminal marks toward the wire entries.
 
 [Shared enclosure guide](../../../shared/junction-box-enclosures/README.md)

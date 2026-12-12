@@ -2,9 +2,11 @@
 
 The default print is the [two-piece rear-loading enclosure](rear-load/README.md).
 
+The current 30.05 × 30.05 mm PCB has square corners at the wire entries. The PCB fits the same rear-loading enclosure.
+
 ## Earlier slide-in version
 
-[enclosure.scad](enclosure.scad) adapts the shared slide-in shell to the routed
+[enclosure.scad](enclosure.scad) adapts the shared slide-in shell to the earlier
 30.05 × 30.05 mm PCB with the inboard J1 header and two 2.00 mm, 45° corner
 chamfers at the wire-entry end. The
 [print-ready STL](slide-in-shell.stl) is oriented rear-face-down. The installed

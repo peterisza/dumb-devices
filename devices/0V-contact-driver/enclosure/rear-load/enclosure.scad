@@ -5,7 +5,8 @@ board_rear = 13.85;
 terminal_front = -13.90;
 // U4 pin 4 (NC) is covered at the wire-entry face and at the roof.
 terminal_x = [-12.00,-8.50,-5.00,2.00,5.50,9.00,12.50];
-screw_y = -10.20;
+// Set back from the pad row to match the first print fit.
+screw_y = -9.55;
 screw_r = 1.50;
 wire_height = 3.70;
 wire_d = 2.80;

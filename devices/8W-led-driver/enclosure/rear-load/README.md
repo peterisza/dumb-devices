@@ -37,10 +37,13 @@ with a tongue under the shell roof to brace the cap vertically.
   terminal's wire-entry height.
   A 0.20 mm contact strip above the wire entries supports the terminal face
   when the PCB is pushed forward. The terminal screw access ports are on the roof.
-- The roof has a 27 × 20 mm sticker recess behind the screw ports.
+- The roof has a 27 × 21.3 mm sticker recess behind the screw ports.
   The recess is 0.30 mm deep with 1.20 mm corner radii at its floor.
   The roof is 1.20 mm thick and 0.90 mm thick under the recess.
-  Print the [label](../label.svg) at actual size (26.5 × 19.5 mm).
+  Print the [label](../label.svg) at actual size (26.5 × 20.8 mm).
+  Centre it with the terminal marks facing the screws. Its edges sit 0.25 mm
+  inside the recess on all sides. The recess ends 1.35 mm from the rear edge
+  of the shell, leaving 1.60 mm from the label to that edge.
 - Each arm extends 18.15 mm from the inside of the cap and has a 1.70 mm
   thick beam, a flared root, and a diamond button. The leading edge cams
   the arm inward during insertion. The full-depth rear flank catches the

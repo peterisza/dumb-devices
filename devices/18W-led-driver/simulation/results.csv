@@ -324,7 +324,7 @@ H2_short_break_dead_typ,D8,1N4148WS,Reverse V max,5.33523,100,V,5.3,PASS,
 H2_short_break_dead_typ,D8,1N4148WS,Forward I peak,0.00176591,,A,,INFO,
 H2_short_break_dead_typ,D9,1N4148WS,Reverse V max,0.330241,100,V,0.3,PASS,
 H2_short_break_dead_typ,D9,1N4148WS,Forward I peak,0.00139153,,A,,INFO,
-H2_short_break_dead_typ,F1,04661.25NRHF,I2t in window,0.0771466,0.064,A2s,120.5,EXPECTED,"limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+H2_short_break_dead_typ,F1,04661.25NRHF,I2t in window,0.0771466,0.064,A2s,120.5,EXPECTED,"limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
 H2_short_break_dead_typ,F1,04661.25NRHF,|I| peak,62.4679,,A,,INFO,
 H2_short_break_dead_typ,F2,0452002.MRL,I2t in window,0.0184728,8.2,A2s,0.2,PASS,limit = nominal melting I2t
 H2_short_break_dead_typ,F2,0452002.MRL,|I| peak,4.89495,,A,,INFO,
@@ -396,7 +396,7 @@ H2_short_break_dead_low,D8,1N4148WS,Reverse V max,5.43592,100,V,5.4,PASS,
 H2_short_break_dead_low,D8,1N4148WS,Forward I peak,0.000231363,,A,,INFO,
 H2_short_break_dead_low,D9,1N4148WS,Reverse V max,0.429189,100,V,0.4,PASS,
 H2_short_break_dead_low,D9,1N4148WS,Forward I peak,0.00154271,,A,,INFO,
-H2_short_break_dead_low,F1,04661.25NRHF,I2t in window,0.0769813,0.064,A2s,120.3,EXPECTED,"limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+H2_short_break_dead_low,F1,04661.25NRHF,I2t in window,0.0769813,0.064,A2s,120.3,EXPECTED,"limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
 H2_short_break_dead_low,F1,04661.25NRHF,|I| peak,69.3305,,A,,INFO,
 H2_short_break_dead_low,F2,0452002.MRL,I2t in window,0.0106283,8.2,A2s,0.1,PASS,limit = nominal melting I2t
 H2_short_break_dead_low,F2,0452002.MRL,|I| peak,5.23826,,A,,INFO,
@@ -468,7 +468,7 @@ H2_short_break_dead_high,D8,1N4148WS,Reverse V max,5.26072,100,V,5.3,PASS,
 H2_short_break_dead_high,D8,1N4148WS,Forward I peak,0.000701543,,A,,INFO,
 H2_short_break_dead_high,D9,1N4148WS,Reverse V max,0.255047,100,V,0.3,PASS,
 H2_short_break_dead_high,D9,1N4148WS,Forward I peak,0.0012102,,A,,INFO,
-H2_short_break_dead_high,F1,04661.25NRHF,I2t in window,0.0694992,0.064,A2s,108.6,EXPECTED,"limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+H2_short_break_dead_high,F1,04661.25NRHF,I2t in window,0.0694992,0.064,A2s,108.6,EXPECTED,"limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
 H2_short_break_dead_high,F1,04661.25NRHF,|I| peak,55.9529,,A,,INFO,
 H2_short_break_dead_high,F2,0452002.MRL,I2t in window,0.0184115,8.2,A2s,0.2,PASS,limit = nominal melting I2t
 H2_short_break_dead_high,F2,0452002.MRL,|I| peak,4.47714,,A,,INFO,
@@ -541,7 +541,7 @@ H3_ledplus_to_0V,D8,1N4148WS,Reverse V max,7.86606,100,V,7.9,PASS,
 H3_ledplus_to_0V,D8,1N4148WS,Forward I peak,1.72386e-06,,A,,INFO,
 H3_ledplus_to_0V,D9,1N4148WS,Reverse V max,2.81613,100,V,2.8,PASS,
 H3_ledplus_to_0V,D9,1N4148WS,Forward I peak,2.25943e-06,,A,,INFO,
-H3_ledplus_to_0V,F1,04661.25NRHF,I2t in window,0.077167,0.064,A2s,120.6,EXPECTED,limit = nominal melting I2t; fuse OPENED in the simulation; C2 discharge reaches the nominal F1 melting integral. Interruption remains unverified
+H3_ledplus_to_0V,F1,04661.25NRHF,I2t in window,0.077167,0.064,A2s,120.6,EXPECTED,limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); C2 discharges through F1. Interruption remains unverified
 H3_ledplus_to_0V,F1,04661.25NRHF,|I| peak,159.39,,A,,INFO,
 H3_ledplus_to_0V,F2,0452002.MRL,I2t in window,0.0024339,8.2,A2s,0.0,PASS,limit = nominal melting I2t
 H3_ledplus_to_0V,F2,0452002.MRL,|I| peak,12.8062,,A,,INFO,

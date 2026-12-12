@@ -65,7 +65,7 @@ def cap_rating(value):
 # IC pin windows (abs max), relative to the IC's own ground
 PIN_LIMITS = {
     'TPS26600PWPR': dict(in_gnd=(-60, 62), in_out=(-60, 62), in_out_10ms_25C=(-70, 70),
-                         out_gnd=(-0.3, 62), src='TPS26600'),
+                         out_rtn=(-0.3, 62), uvlo_rtn=(-0.3, 62), src='TPS26600'),
     'LR8352A-T50': dict(vin=(-0.3, 50), src='LR8352 datasheet Dec-2024 REV.A (50 V abs max); negative input not specified, -0.3 V assumed'),
     'PY32F002BF15P6TR': dict(vdd=(-0.3, 6.0), io=(-0.3, 'VDD+0.3'), src='est (PY32F002B datasheet family values)'),
     'LM393DR2G': dict(vcc=(-0.3, 36), inp=(-0.3, 36), src='est (LM393 family)'),

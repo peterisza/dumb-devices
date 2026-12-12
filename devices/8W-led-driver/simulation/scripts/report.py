@@ -12,6 +12,11 @@ GROUP_NAME = {'S1nom': 'Bus surge, 24 V, 25 °C D1 fit', 'S1max': 'Supply check,
 BAD = ('FAIL', 'MARGINAL')
 NOTE_V = ('AVALANCHE', 'EXPECTED')
 
+def result_label(row):
+    if row['verdict'] == 'EXPECTED' and row['quantity'] == 'I2t in window':
+        return row['ref'] + ' nominal melting I²t exceeded. Interruption unverified'
+    return '%s %s' % (row['ref'], row['verdict'].lower())
+
 def fmt(v, unit=''):
     if v is None:
         return ''
@@ -151,7 +156,11 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
         if g == 'S1nom' and res == 'U2 marginal':
             res = 'U2 above 60 V, within 25 °C transient limit'
         if notes:
-            res += ' (' + ', '.join(sorted({'%s %s' % (r['ref'], r['verdict'].lower()) for r in notes})) + ')'
+            detail = ', '.join(sorted({result_label(r) for r in notes}))
+            if not bad and any(r['verdict'] == 'EXPECTED' for r in notes):
+                res = detail
+            else:
+                res += ' (' + detail + ')'
         L.append('| %s | %s | %d | %s | %s |' % (g, dict(GROUP_NAME, **getattr(mod, 'GROUPS', {})).get(g, g), len(gt), res,
                  '' if not top else '%s %s: %.0f %%' % (top['ref'], top['quantity'], 100 * top['ratio'])))
     L.append('')
@@ -222,7 +231,7 @@ def build(mod, outroot, pkgroot, src, comments=None, intro=None):
     for g in ORDER:
         for T in [T for T in tests if T.get('group') == g]:
             rows = runs[T['id']]['rows']
-            bad = sorted({'%s %s' % (r['ref'], r['verdict'].lower()) for r in rows if r['verdict'] in BAD + NOTE_V})
+            bad = sorted({result_label(r) for r in rows if r['verdict'] in BAD + NOTE_V})
             extra = runs[T['id']].get('extra') or {}
             ex = '; '.join('%s = %s' % (k, fmt(v)) for k, v in extra.items())
             L.append('| `%s` | %s | %s%s |' % (T['id'], T['desc'], ', '.join(bad) if bad else 'pass', ('; ' + ex) if ex else ''))

@@ -561,8 +561,9 @@ def contact_input():
 
 
 def led_8w():
-    L = Label('LED driver', 26.5, 19.5, 'ROCKS - LED driver', DESC_SLIDE)
-    header(L, 26.5, top=0.82, name_cap=2.48, spec='24 V · 8 W · dimmable only', spec_cap=1.18, left=1.1, mark=2.9)
+    # 28 mm rear-load board, 27 × 21.30 mm recess with 0.25 mm per edge.
+    L = Label('LED driver', 26.5, 20.8, 'ROCKS - LED driver', DESC_SLIDE)
+    header(L, 26.5, top=1.02, name_cap=2.60, spec='24 V · 8 W · dimmable only', spec_cap=1.18, left=1.1, mark=2.9)
     xs = [3.255, 8.255, 13.255, 18.255, 23.255]
     draw_terminals(L, [
         bus_group(xs[:3], pad=1.85, cap=2.15, pin_w=4.1),

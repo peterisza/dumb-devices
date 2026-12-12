@@ -1,0 +1,15 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,Net-(D2-K),125.51,95.53,0.50,A,Line 1 fused supply at D2
+TP2,B,GND_1,125.51,92.99,0.50,A,Line 1 supply clamp return
+TP3,B,Net-(Q3-C-Pad2),122.97,88.30,0.50,B,Line 1 pull-up collector Q3
+TP4,B,GND_1,125.51,88.30,0.50,B,Line 1 DATA return
+TP5,B,DATA1,128.05,88.30,0.50,B,Line 1 DATA at pull-up output
+TP6,B,Net-(D5-K),140.75,95.53,0.50,C,Line 2 fused supply at D5
+TP7,B,GND_2,140.75,92.99,0.50,C,Line 2 supply clamp return
+TP8,B,Net-(Q2-C-Pad2),138.21,88.30,0.50,D,Line 2 pull-up collector Q2
+TP9,B,GND_2,140.75,88.30,0.50,D,Line 2 DATA return
+TP10,B,DATA2,143.29,88.30,0.50,D,Line 2 DATA at pull-up output
+TP11,B,Net-(USB1-VBUS),121.70,41.49,0.50,E,USB VBUS before PTC U9
+TP12,B,GNDD,119.16,41.49,0.50,E,USB input return
+TP13,B,+5VD,128.65,44.60,0.50,F,USB 5 V after PTC U9
+TP14,B,GNDD,131.19,44.60,0.50,F,USB protected rail return

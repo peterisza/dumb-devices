@@ -16755,6 +16755,72 @@
 			(justify mirror)
 		)
 	)
+	(gr_circle
+		(center 63.574 29)
+		(end 63.824 29)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "3df51300-aaf2-5ddf-8c5c-b1008f20c27f")
+	)
+	(gr_circle
+		(center 65.074 29)
+		(end 65.324 29)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "8f9f79ec-d80a-5d30-8e3e-86806a01be30")
+	)
+	(gr_circle
+		(center 60.05 60)
+		(end 60.3 60)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "79bee4b0-7fec-5095-812e-d20b03d6694e")
+	)
+	(gr_circle
+		(center 61.55 60)
+		(end 61.8 60)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "43578bbe-aca5-5f95-bd53-cc0b38cfa2ff")
+	)
+	(gr_circle
+		(center 65.5 59.6)
+		(end 65.75 59.6)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "a96e1c2a-7521-5261-b7eb-366a25265bb5")
+	)
+	(gr_circle
+		(center 67 59.6)
+		(end 67.25 59.6)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "2f03b136-6754-5986-abd2-b296e91c20c2")
+	)
 	(segment
 		(start 62.955 55.975)
 		(end 62.955 57.145)

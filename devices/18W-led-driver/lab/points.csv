@@ -1,0 +1,7 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,+24V,86.10,87.42,0.50,A,eFuse OUT relative to RTN
+TP2,B,RTN,86.10,88.69,0.50,A,eFuse OUT reference
+TP3,B,VBUS,85.95,92.60,0.50,B,eFuse IN relative to RTN
+TP4,B,RTN,85.95,91.33,0.50,B,eFuse IN reference
+TP5,B,RTN,89.34,88.60,0.50,C,eFuse RTN relative to GND
+TP6,B,GND,90.61,88.60,0.50,C,Bus return reference

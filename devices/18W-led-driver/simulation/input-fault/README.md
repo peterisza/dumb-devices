@@ -6,6 +6,8 @@ The [0454002.MR (C179005)](https://jlcpcb.com/partdetail/C179005) is a same-rati
 
 ## DC faults
 
+The [post-melt sensitivity study](post_melt.md) follows the LED+ fault for 100 µs beyond the nominal melting threshold under four assumptions about continued conduction.
+
 [IEC 61347-2-13:2024](https://webstore.iec.ch/en/publication/64713) clause 11 applies [IEC 61347-1:2024](https://webstore.iec.ch/en/publication/64758) clause 11 to LED controlgear. The [24 runs](fault.csv) use the Figure 1 source in clause 11.3. A link across the source terminals verifies that the prospective current is 160 or 176 A. Current through the driver then depends on the circuit. The one-second guidance concerns source capability. Clause 11.4 assesses the assembled controlgear under fault.
 
 | Fault | Fuse | Peak through that fuse | Time to nominal melting I²t | Peak through F2 in the same interval |

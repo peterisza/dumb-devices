@@ -1,0 +1,10 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,F,VBUS,117.3800,74.9000,0.50,A,After F2 at the D9 supply clamp
+TP2,F,GND,118.8500,77.3000,0.50,A,Supply return near U4 pin 2
+TP3,B,RX,121.4000,74.5776,0.50,B,DATA receive divider at U8 pin 3
+TP4,B,GND,121.4000,72.0376,0.50,B,Receive reference
+TP5,B,IN1_MCU,128.4000,67.9350,0.50,C,Input 1 divider at U8 pin 19
+TP6,B,GND,130.4000,70.4750,0.50,C,Contact scan reference
+TP7,B,PU,132.2100,68.6500,0.50,C,Switched pull-up rail
+TP8,B,PU_EN,134.5935,64.0000,0.50,D,Pull-up enable from U8 pin 17
+TP9,B,GND,134.5935,66.5400,0.50,D,Pull-up enable reference

@@ -31,7 +31,7 @@ position with a paper print before applying the adhesive label.
 
 | Board | Recess floor | Label artwork at print size |
 | --- | --- | --- |
-| 8 W LED driver | 27.5 × 19.72 mm | [27 × 19.2 mm](../../devices/8W-led-driver/enclosure/label.svg) |
+| 8 W LED driver | 27.5 × 19.72 mm | [26.5 × 19.5 mm](../../devices/8W-led-driver/enclosure/label-27mm.svg) |
 | 18 W dual-white LED driver | 30.5 × 24.18 mm | [30 × 23.7 mm](../../devices/18W-led-driver/enclosure/label.svg) |
 | 2-channel contact relay | 29.5 × 21.53 mm | [29 × 21.0 mm](../../devices/0V-contact-driver/enclosure/label.svg) |
 

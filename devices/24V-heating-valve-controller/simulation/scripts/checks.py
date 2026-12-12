@@ -160,6 +160,12 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                 if pk > 1:
                     rows.append(row(ref, val, 'Peak power (sqrt-t rating)', pk, allowed, 'W',
                                     note='E = %.3g mJ, eq. width %.1f us' % (e * 1e3, w * 1e6)))
+            elif kind == 'res' and ref in ('R54', 'R55'):
+                peak = np.abs(vdiff(d, *p['nets'])).max()
+                rows.append(row(ref, val, '|V| max', peak, 50, 'V',
+                                note='UNI-ROYAL 0402 maximum working voltage used as a pulse screen'))
+                rows.append(row(ref, val, 'Peak power', peak**2 / p['resistance'], 0.0625, 'W',
+                                note='Nominal resistance, 70 °C continuous rating used as a pulse screen'))
             elif kind == 'cap':
                 a, b = p['nets']; v = np.abs(vdiff(d, a, b))
                 rows.append(row(ref, val, '|V| max', v.max(), p.get('rating'), 'V', note=p.get('note', '')))
@@ -179,12 +185,7 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                 lim = PIN_LIMITS['TPS26600PWPR']
                 vin = vdiff(d, p['inn'], p['gnd'])
                 vio = vdiff(d, p['inn'], p['out'])
-                inst = ename('X', ref).lower()
-                rtn_shift = d.get('v(%s.rtn_delta)' % inst)
                 vo = vdiff(d, p['out'], p['rtn'])
-                if rtn_shift is not None:
-                    vo = vo - rtn_shift
-                powered = vin > 0
                 rows.append(row(ref, val, 'IN-GND max', vin.max(), lim['in_gnd'][1], 'V'))
                 rows.append(row(ref, val, 'IN-GND below 0 V', max(0.0, -vin.min()), -lim['in_gnd'][0], 'V', note='min %.1f V' % vin.min()))
                 r_rev = row(ref, val, 'IN-OUT reverse', max(0.0, -vio.min()), -lim['in_out'][0], 'V', note='min %.1f V' % vio.min())
@@ -195,13 +196,15 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
                         r_rev['note'] += '; beyond the -60 V rating for %.1f us; inside -70 V (10 ms, 25 degC only)' % (over * 1e6)
                 rows.append(r_rev)
                 rows.append(row(ref, val, 'IN-OUT max', vio.max(), lim['in_out'][1], 'V'))
-                if powered.any():
-                    vo_min = vo[powered].min()
-                    rtn_note = ('negative OUT conduction and RTN shift fitted to the TI macro-model'
-                                if rtn_shift is not None else 'RTN approximated at GND')
-                    rows.append(row(ref, val, 'OUT-RTN below 0 V', max(0.0, -vo_min), 0.3, 'V',
-                                    note='min %.2f V while IN positive; %s' % (vo_min, rtn_note)))
-                ip = cur(d, 'i(v.%s.vs)' % inst)
+                # TI table 7.1 gives OUT relative to RTN a separate limit.
+                # The 10 ms exception for IN and IN-OUT does not apply here.
+                tracking = 'RTN tracks negative IN ideally, powered negative OUT uses TI model fit'
+                rows.append(row(ref, val, 'OUT-RTN max', vo.max(), lim['out_rtn'][1], 'V', note=tracking))
+                rows.append(row(ref, val, 'OUT-RTN below 0 V', max(0.0, -vo.min()), -lim['out_rtn'][0], 'V', note=tracking))
+                uv = vdiff(d, p['uvlo'], p['rtn'])
+                rows.append(row(ref, val, 'UVLO-RTN max', uv.max(), lim['uvlo_rtn'][1], 'V', note=tracking))
+                rows.append(row(ref, val, 'UVLO-RTN below 0 V', max(0.0, -uv.min()), -lim['uvlo_rtn'][0], 'V', note=tracking))
+                ip = cur(d, 'i(v.%s.vs)' % ename('X', ref).lower())
                 rows.append(row(ref, val, 'Current peak', np.abs(ip).max(), None, 'A'))
             elif kind == 'ldo':
                 v = vdiff(d, p['vin'], p['gnd'])

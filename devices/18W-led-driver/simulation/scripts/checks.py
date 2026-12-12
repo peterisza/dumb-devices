@@ -170,9 +170,9 @@ def stress(d, meta, window=None, skip=(), expect=None, accept=None, injection_ev
             elif kind == 'fuse':
                 i = cur(d, 'i(v.%s.vs)' % ename('X', ref).lower())
                 i2t = integ(t, i * i)
-                opened = ('v(%s.m)' % ename('X', ref).lower()) in d and d['v(%s.m)' % ename('X', ref).lower()].max() > 1.0
+                melt_threshold_exceeded = ('v(%s.m)' % ename('X', ref).lower()) in d and d['v(%s.m)' % ename('X', ref).lower()].max() > 1.0
                 rows.append(row(ref, val, 'I2t in window', i2t, rt['i2t_melt'], 'A2s',
-                                note='limit = nominal melting I2t' + ('; fuse OPENED in the simulation' if opened else '')))
+                                note='limit = nominal melting I2t' + ('; model crossed the nominal melting threshold (m > 1)' if melt_threshold_exceeded else '')))
                 rows.append(row(ref, val, '|I| peak', np.abs(i).max(), None, 'A'))
             elif kind == 'ptc':
                 a, b = p['nets']; v = np.abs(vdiff(d, a, b))

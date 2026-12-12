@@ -122,9 +122,10 @@ Rs1 oct 0 1G
 .model DBODY D(IS=1e-12 N=1.05 RS=0.02 CJO=200p TT=30n)
 .ends
 
-* ------------------------------------------------------------ fuse that opens
-* Cold resistance r; melts when the integral of i^2 reaches i2t (nominal melting I2t),
-* then opens over about 5 us (arcing is not modelled; voltage is limited by the circuit).
+* ------------------------------------------------------------ fuse stress model
+* m tracks I^2 t divided by nominal melting I^2 t with a 1 s decay time.
+* Above m=1 the main conductance tapers from 1/r to zero at m=1.2.
+* Current can persist. No clearing timer, arc or latched open state.
 .subckt FUSEX a b params: r=0.025 i2t=2.33
 Vs a a2 0
 Bf a2 b I=V(a2,b)/{r}*min(1,max(0,(1.2-V(m))/0.2)) + 1n*V(a2,b)

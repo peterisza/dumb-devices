@@ -33,7 +33,7 @@ D8,1N4148WS,Forward I peak (pulse-scaled),1.81892,2,A,90.9,PASS,H2_short_break_d
 D8,1N4148WS,Reverse V max,23.9422,100,V,23.9,PASS,H4_out_to_0V,
 F2,0452002.MRL,I2t in window,0.48363,8.2,A2s,5.9,PASS,S1_hjc_+500V_loadon_26V_25C,limit = nominal melting I2t
 F2,0452002.MRL,|I| peak,4.25866,,A,,INFO,H1_short_lamp_terminals_typ,
-F3,0466.750NRHF,I2t in window,0.0330066,0.0276,A2s,119.6,EXPECTED,H3_ledplus_to_0V,limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse)
+F3,0466.750NRHF,I2t in window,0.0330066,0.0276,A2s,119.6,EXPECTED,H3_ledplus_to_0V,limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F3 supplies LED+. Interruption remains unverified
 F3,0466.750NRHF,|I| peak,4.60268,,A,,INFO,H1_short_lamp_terminals_typ,
 LED4,KT-0603R,Forward I peak,1.08792e-07,,A,,INFO,H1_short_lamp_terminals_typ,
 Q1,MMBT3904-C20526,|Ic| peak,0.097604,0.2,A,48.8,PASS,H2_short_break_dead_low,

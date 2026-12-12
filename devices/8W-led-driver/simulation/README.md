@@ -4,7 +4,7 @@ Generated 2026-12-12 from `8W-led-driver.kicad_sch`. The schematic netlist match
 
 Simulator: ngspice 47. Method, models, generators and how limits are judged: [METHOD.md](METHOD.md). Results are simulations with estimated models. They do not establish conformity.
 
-**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The output fuse model stops at nominal melting. Its DC interruption capability remains open.
+**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The [DC fault study](input-fault/README.md) reports through the first nominal melting threshold. The main suite continues with reduced fuse conductance. Current can persist in this model, and safe interruption remains unverified.
 
 **Input fuse breaking capacity** · The fitted 2 A 0452002.MRL is rated to interrupt 300 A at 32 V DC. This covers the 160–176 A prospective supply at up to 26 V without interpolation. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
 
@@ -23,7 +23,7 @@ Simulator: ngspice 47. Method, models, generators and how limits are judged: [ME
 | E1 | ESD | 16 | pass | U8 VDD max: 86 % |
 | H1 | Output hard shorts | 4 | pass | U8 VDD max: 85 % |
 | H2 | Double faults (fast protection dead) | 3 | pass | Q7 Tj rise (Zth est.): 95 % |
-| H3 | Output wires to 0 V / 24 V | 3 | pass (F3 expected) | Q7 Vgs max / min: 86 % |
+| H3 | Output wires to 0 V / 24 V | 3 | F3 nominal melting I²t exceeded. Interruption unverified | Q7 Vgs max / min: 86 % |
 | M1 | Reverse polarity | 1 | pass | C10 abs(V) max: 52 % |
 | M2 | DATA shorted to +24 V while transmitting | 2 | pass | U8 VDD max: 83 % |
 | M3 | 24 V and DATA swapped | 1 | pass | U8 VDD max: 83 % |
@@ -35,7 +35,7 @@ Simulator: ngspice 47. Method, models, generators and how limits are judged: [ME
 - **C10 10uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
 - **C11 10uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 10 uF 50 V at 24 V counted as 3.5 uF (DC bias).
 - **C19 1uF 50V, |V| max: 55.7 V against 50.0 V (FAIL)** in 4 runs, worst `S1_bus_surge_+500V_loadoff_pes`. 1 uF 0603 at 24 V counted as 0.35 uF (DC bias).
-- **F3 0466.750NRHF, I2t in window: 0.03 A2s against 0.03 A2s (EXPECTED)** in 1 run, worst `H3_ledplus_to_0V`. limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse).
+- **F3 0466.750NRHF, I2t in window: 0.03 A2s against 0.03 A2s (EXPECTED)** in 1 run, worst `H3_ledplus_to_0V`. limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F3 supplies LED+. Interruption remains unverified.
 - Pin injection current max (normal) on PY32F002BF15P6TR reached 0.25 mA against the project limit of 0.30 mA in `S2_data_surge_+1kV_idle` (from VSS pin 3 (RX)).
 - Pin injection current max (transient) on PY32F002BF15P6TR reached 1.42 mA against the project limit of 3.00 mA in `P1_hot_plug_26V` (to VDD pin 13 (TX_OFF)).
 
@@ -172,7 +172,7 @@ Highest value of each check over all runs. Full data: [worst_case.csv](worst_cas
 | `H2_short_break_dead_typ` | Double fault: hard short LED+ to OUT with the TIM1 break dead; only the NRST latch (Q1) acts, FET typ | pass |
 | `H2_short_break_dead_low` | Double fault: hard short LED+ to OUT with the TIM1 break dead; only the NRST latch (Q1) acts, FET low | pass |
 | `H2_short_break_dead_high` | Double fault: hard short LED+ to OUT with the TIM1 break dead; only the NRST latch (Q1) acts, FET high | pass |
-| `H3_ledplus_to_0V` | LED+ terminal shorted to bus 0 V (lamp disconnected) | F3 expected |
+| `H3_ledplus_to_0V` | LED+ terminal shorted to bus 0 V (lamp disconnected) | F3 nominal melting I²t exceeded. Interruption unverified |
 | `H4_out_to_0V` | OUT shorted to bus 0 V (FET bypassed): lamp runs at full current | pass |
 | `H5_out_to_24V` | OUT shorted to the bus 24 V terminal (bypasses F2 and F3), channel on | pass |
 | `M1_reverse_polarity` | Reverse polarity: bus 0 V on the 24 V terminal, bus +26 V on the 0 V terminal (steady state, 1 ms) | pass |

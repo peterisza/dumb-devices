@@ -63,7 +63,7 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 | LM393 | behavioural open-collector comparator with input substrate diodes | LM393 family |
 | CA-IS3721 | input clamps and a driven output | project notes |
 | PY32F002B | clamp diodes on every pin, driven pins through 40 ohm to at most VDD, pins released while the MCU is unpowered or in reset | estimate |
-| Fuses | resistance + I2t integrator: the fuse opens when the nominal melting I2t is reached (arcing not modelled) | Littelfuse 452/454 and 466 tables. F2 is 0452002.MRL, 62.5 mΩ and 8.20 A²s |
+| Fuses | FUSEX uses cold resistance until its normalised I²t state exceeds 1. Its main conductance then decreases linearly with that state to zero at 1.2. The state decays with a 1 s time constant. Current can persist after the threshold crossing. | Littelfuse 452/454 and 466 tables. F2 is 0452002.MRL, 62.5 mΩ and 8.20 A²s |
 | PTC 0603L005/48AR | fixed resistor (3.8 to 30 ohm); tripping is slower than every window simulated | project notes |
 | MLCCs | DC-bias derating: 1 uF 0603 at 24 V = 0.35 uF, 1 uF 0805 = 0.5 uF, 10 uF 50 V 0805 at 24 V = 3.5 uF, 10 uF on 5 V = 6 uF; 5 mOhm ESR, 1 nH ESL | typical curves |
 
@@ -81,7 +81,7 @@ The reverse voltage check for the fitted [JSCJ 1N4148WS](https://file.thegioiic.
 | LM393 | input current below -0.3 V (<= 50 mA) and inputs <= 36 V |
 | PY32F002B | VDD ≤ 6 V. The project limits peak injection per pin to 0.3 mA in sustained conditions and 3 mA during brief events. |
 
-Checks named "below 0 V" or "reverse" report the magnitude of the negative voltage. Verdicts: PASS, FAIL, MARGINAL, AVALANCHE (above the voltage rating but within the avalanche energy rating), EXPECTED (a fuse opening where that is the designed outcome), EXC (accepted exception), INFO (no rating to compare with).
+Checks named "below 0 V" or "reverse" report the magnitude of the negative voltage. Verdicts: PASS, FAIL, MARGINAL, AVALANCHE (above the voltage rating but within the avalanche energy rating), EXPECTED (the fuse exceeded its nominal melting I²t in a fault where that was anticipated), EXC (accepted exception), INFO (no rating to compare with).
 
 ## Bus TVS
 
@@ -102,7 +102,7 @@ For each upper and lower pin clamp, the scripts subtract ngspice junction chargi
 - Temperature dependence of parts, except through the FET threshold corners and the two D1 sample curves.
 - Long-term effects: PTC trip cycles, fuse ageing, repeated surges.
 - The USB side of the bus controller (isolated, not exposed to bus tests).
-- Arcing inside an opening fuse.
+- Fuse arcing, clearing time and safe interruption. A nominal melting threshold crossing alone cannot establish isolation.
 - Firmware behaviour beyond what each test states (the fast hardware paths are modelled; slow firmware reactions are not relied on).
 
 ## Earlier C17 latch study

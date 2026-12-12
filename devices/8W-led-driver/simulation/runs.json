@@ -4500,7 +4500,7 @@
     "unit": "A2s",
     "ratio": 1.1958902949732413,
     "verdict": "EXPECTED",
-    "note": "limit = nominal melting I2t; fuse OPENED in the simulation; F3 is the LED+ fuse; it opens and isolates the short (board needs a new fuse)"
+    "note": "limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F3 supplies LED+. Interruption remains unverified"
    },
    {
     "ref": "F3",

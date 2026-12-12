@@ -34,6 +34,8 @@ Website: [dumbdevices.hu](https://dumbdevices.hu/en/) · [Ordering guide](https:
 
 ## Devices
 
+The [lab measurement guide](devices/lab-test-points.md) links to the probe maps and type-test plans for each board.
+
 | Device | Folder | What it does |
 | --- | --- | --- |
 | 2-channel bus controller | [devices/2ch-bus-controller](devices/2ch-bus-controller) | USB interface between the host and 2 independently powered bus lines. DIN rail. |

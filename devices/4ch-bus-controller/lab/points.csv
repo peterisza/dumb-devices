@@ -1,0 +1,25 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,Net-(D2-K),127.77,95.53,0.50,A,Line 1 fused supply at D2
+TP2,B,GND_1,127.77,92.99,0.50,A,Line 1 supply clamp return
+TP3,B,Net-(Q3-C-Pad2),125.23,88.30,0.50,B,Line 1 pull-up collector Q3
+TP4,B,GND_1,127.77,88.30,0.50,B,Line 1 DATA return
+TP5,B,DATA1,130.31,88.30,0.50,B,Line 1 DATA at pull-up output
+TP6,B,Net-(D5-K),143.01,95.53,0.50,C,Line 2 fused supply at D5
+TP7,B,GND_2,143.01,92.99,0.50,C,Line 2 supply clamp return
+TP8,B,Net-(Q2-C-Pad2),140.47,88.30,0.50,D,Line 2 pull-up collector Q2
+TP9,B,GND_2,143.01,88.30,0.50,D,Line 2 DATA return
+TP10,B,DATA2,145.55,88.30,0.50,D,Line 2 DATA at pull-up output
+TP11,B,Net-(D15-K),158.25,95.53,0.50,E,Line 3 fused supply at D15
+TP12,B,GND_3,158.25,92.99,0.50,E,Line 3 supply clamp return
+TP13,B,Net-(Q8-C-Pad2),155.71,88.30,0.50,F,Line 3 pull-up collector Q8
+TP14,B,GND_3,158.25,88.30,0.50,F,Line 3 DATA return
+TP15,B,DATA3,160.79,88.30,0.50,F,Line 3 DATA at pull-up output
+TP16,B,Net-(D20-K),173.49,95.53,0.50,G,Line 4 fused supply at D20
+TP17,B,GND_4,173.49,92.99,0.50,G,Line 4 supply clamp return
+TP18,B,Net-(Q13-C-Pad2),170.95,88.30,0.50,H,Line 4 pull-up collector Q13
+TP19,B,GND_4,173.49,88.30,0.50,H,Line 4 DATA return
+TP20,B,DATA4,176.03,88.30,0.50,H,Line 4 DATA at pull-up output
+TP21,B,Net-(USB1-VBUS),130.01,30.12,0.50,I,USB VBUS before PTC U9
+TP22,B,GNDD,127.47,30.12,0.50,I,USB input return
+TP23,B,+5VD,132.55,33.85,0.50,J,USB 5 V after PTC U9
+TP24,B,GNDD,132.55,31.31,0.50,J,USB protected rail return

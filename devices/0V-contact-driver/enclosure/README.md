@@ -2,6 +2,8 @@
 
 The default print is the [two-piece rear-loading enclosure](rear-load/README.md).
 
+The current 29.50 × 27.70 mm PCB has square corners at the wire entries. The PCB fits the same rear-loading enclosure.
+
 ## Earlier slide-in version
 
 Print [slide-in-shell.stl](slide-in-shell.stl) rear-face-down as supplied.

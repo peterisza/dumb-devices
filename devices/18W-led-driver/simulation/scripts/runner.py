@@ -49,7 +49,7 @@ def run_tests(mod, outdir, only=None):
         ics.update(T.get('ics', {}))
         # Let the source, cable and load establish the powered rails. Forcing
         # ideal rail voltages at both ends of a cable can start a run with
-        # an open fuse or a spurious current in the decoupling inductors.
+        # a spurious fuse threshold crossing or decoupling inductor current.
         powered = not T.get('unpowered') and T['t0'] > 0
         if powered:
             ics = {k: v for k, v in ics.items() if abs(v) <= 15}

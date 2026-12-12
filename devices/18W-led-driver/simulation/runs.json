@@ -3776,7 +3776,7 @@
     "unit": "A2s",
     "ratio": 1.2054152037416732,
     "verdict": "EXPECTED",
-    "note": "limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+    "note": "limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
    },
    {
     "ref": "F1",
@@ -4603,7 +4603,7 @@
     "unit": "A2s",
     "ratio": 1.2028334493439439,
     "verdict": "EXPECTED",
-    "note": "limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+    "note": "limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
    },
    {
     "ref": "F1",
@@ -5429,7 +5429,7 @@
     "unit": "A2s",
     "ratio": 1.085925444585254,
     "verdict": "EXPECTED",
-    "note": "limit = nominal melting I2t; fuse OPENED in the simulation; double fault: F1 may open, both outcomes safe (design decision)"
+    "note": "limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); F1 under a double fault. Interruption and component survival remain unverified"
    },
    {
     "ref": "F1",
@@ -6283,7 +6283,7 @@
     "unit": "A2s",
     "ratio": 1.2057349448304295,
     "verdict": "EXPECTED",
-    "note": "limit = nominal melting I2t; fuse OPENED in the simulation; C2 discharge reaches the nominal F1 melting integral. Interruption remains unverified"
+    "note": "limit = nominal melting I2t; model crossed the nominal melting threshold (m > 1); C2 discharges through F1. Interruption remains unverified"
    },
    {
     "ref": "F1",

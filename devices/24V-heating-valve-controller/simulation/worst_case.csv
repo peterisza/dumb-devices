@@ -3,103 +3,111 @@ C1,22nF,|V| max,5.29327,,V,,INFO,H1_short_actuator_terminals_typ,
 C3,22nF,|V| max,5.14458,,V,,INFO,H1_short_actuator_terminals_typ,
 C4,22nF,|V| max,5.14458,,V,,INFO,H1_short_actuator_terminals_typ,
 C5,22nF,|V| max,5.14458,,V,,INFO,H1_short_actuator_terminals_typ,
-C6,18pF,|V| max,0.00497159,,V,,INFO,H1_short_actuator_terminals_typ,
-C7,18pF,|V| max,0.00497159,,V,,INFO,H1_short_actuator_terminals_typ,
-C8,22nF,|V| max,0.102838,,V,,INFO,H1_short_actuator_terminals_typ,
-C9,22nF,|V| max,0.102838,,V,,INFO,H1_short_actuator_terminals_typ,
-C10,47nF,|V| max,3.91309e-10,,V,,INFO,H1_short_actuator_terminals_typ,
-C11,22nF,|V| max,0.102838,,V,,INFO,H1_short_actuator_terminals_typ,
-C12,10uF 50V,|V| max,25.7424,50,V,51.5,PASS,S1_bus_surge_-500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-C13,10uF,|V| max,4.99915,,V,,INFO,H1_short_actuator_terminals_typ,10 uF on 5 V counted as 6 uF (DC bias)
-C14,22nF,|V| max,0.102838,,V,,INFO,H1_short_actuator_terminals_typ,
-C15,100nF 50V,|V| max,4.99916,50,V,10.0,PASS,H1_short_actuator_terminals_high,
-C16,10uF 50V,|V| max,41.8354,50,V,83.7,PASS,S3_actuator_surge_-500V_off,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
-C17,100nF 50V,|V| max,0.992972,50,V,2.0,PASS,S1_bus_surge_+500V_loadon_pes,
-C18,100nF 50V,|V| max,0.00499832,50,V,0.0,PASS,H1_short_actuator_terminals_high,
-C19,1uF 50V,|V| max,56.0819,50,V,112.2,FAIL,S1_bus_surge_+500V_loadon_pes,1 uF at 24 V counted as 0.5 uF (DC bias)
-C20,330pF,|V| max,25.7801,,V,,INFO,H1_short_actuator_terminals_typ,
-C21,220pF,|V| max,5.61263,,V,,INFO,H1_short_actuator_terminals_typ,
-C22,100pF,|V| max,1.06855,,V,,INFO,H1_short_actuator_terminals_typ,
-C23,100nF 50V,|V| max,41.8354,50,V,83.7,PASS,S3_actuator_surge_-500V_off,
-C24,100nF 50V,|V| max,41.8354,50,V,83.7,PASS,S3_actuator_surge_-500V_off,
-C25,100nF 100V,|V| max,67.5943,100,V,67.6,PASS,S3_actuator_surge_+500V_off,
-C26,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C27,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C28,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C29,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C30,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C31,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-C32,100nF 100V,|V| max,41.4396,100,V,41.4,PASS,S3_actuator_surge_-500V_off,
-D1,5.0SMDJ28CA,Clamp |V| max,30.5452,,V,,INFO,H1_short_actuator_terminals_typ,
-D1,5.0SMDJ28CA,I peak,3.14283e-11,,A,,INFO,H1_short_actuator_terminals_typ,
-D1,5.0SMDJ28CA,Peak power (sqrt-t rating),11197.4,46725.9,W,24.0,PASS,S1_bus_surge_+500V_loadon_pes,"E = 186 mJ, eq. width 11.5 us"
-D6,SMAJ26CA,Clamp |V| max,26.3005,,V,,INFO,H1_short_actuator_terminals_typ,
-D6,SMAJ26CA,I peak,2.71884e-11,,A,,INFO,H1_short_actuator_terminals_typ,
+C6,18pF,|V| max,0.00497112,,V,,INFO,H1_short_actuator_terminals_typ,
+C7,18pF,|V| max,0.00497112,,V,,INFO,H1_short_actuator_terminals_typ,
+C8,22nF,|V| max,0.102842,,V,,INFO,H1_short_actuator_terminals_typ,
+C9,22nF,|V| max,0.102842,,V,,INFO,H1_short_actuator_terminals_typ,
+C10,47nF,|V| max,0,,V,,INFO,H1_short_actuator_terminals_typ,
+C11,22nF,|V| max,0.102842,,V,,INFO,H1_short_actuator_terminals_typ,
+C12,10uF 50V,|V| max,25.7422,50,V,51.5,PASS,S1_bus_surge_-500V_loadon_pes,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C13,10uF,|V| max,4.99914,,V,,INFO,H1_short_actuator_terminals_typ,10 uF on 5 V counted as 6 uF (DC bias)
+C14,22nF,|V| max,0.102842,,V,,INFO,H1_short_actuator_terminals_typ,
+C15,100nF 50V,|V| max,4.99916,50,V,10.0,PASS,H1_short_actuator_terminals_refmin,
+C16,10uF 50V,|V| max,41.8546,50,V,83.7,PASS,S3_actuator_surge_-500V_off,10 uF 50 V at 24 V counted as 3.5 uF (DC bias)
+C17,100nF 50V,|V| max,0.992873,50,V,2.0,PASS,S1_bus_surge_+500V_loadon_pes,
+C18,100nF 50V,|V| max,0.00499832,50,V,0.0,PASS,H1_short_actuator_terminals_refmin,
+C19,1uF 50V,|V| max,56.0812,50,V,112.2,FAIL,S1_bus_surge_+500V_loadon_pes,1 uF at 24 V counted as 0.5 uF (DC bias)
+C20,330pF,|V| max,25.8666,,V,,INFO,H1_short_actuator_terminals_typ,
+C21,220pF,|V| max,5.6131,,V,,INFO,H1_short_actuator_terminals_typ,
+C22,100pF,|V| max,1.0682,,V,,INFO,H1_short_actuator_terminals_typ,
+C23,100nF 50V,|V| max,41.8546,50,V,83.7,PASS,S3_actuator_surge_-500V_off,
+C24,100nF 50V,|V| max,41.8546,50,V,83.7,PASS,S3_actuator_surge_-500V_off,
+C25,100nF 100V,|V| max,67.594,100,V,67.6,PASS,S3_actuator_surge_+500V_off,
+C26,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C27,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C28,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C29,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C30,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C31,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C32,100nF 100V,|V| max,41.4599,100,V,41.5,PASS,S3_actuator_surge_-500V_off,
+C33,100pF 50V,|V| max,4.27606,50,V,8.6,PASS,S1_bus_surge_+500V_loadon_pes,
+D1,5.0SMDJ28CA,Clamp |V| max,30.5893,,V,,INFO,H1_short_actuator_terminals_typ,
+D1,5.0SMDJ28CA,I peak,3.14724e-11,,A,,INFO,H1_short_actuator_terminals_typ,
+D1,5.0SMDJ28CA,Peak power (sqrt-t rating),11196.9,46749.7,W,24.0,PASS,S1_bus_surge_+500V_loadon_pes,"E = 186 mJ, eq. width 11.4 us"
+D6,SMAJ26CA,Clamp |V| max,26.4146,,V,,INFO,H1_short_actuator_terminals_typ,
+D6,SMAJ26CA,I peak,2.73024e-11,,A,,INFO,H1_short_actuator_terminals_typ,
 D6,SMAJ26CA,Peak power (sqrt-t rating),1008.67,3766.68,W,26.8,PASS,S2_data_surge_-1kV_idle,"E = 16.5 mJ, eq. width 11.3 us"
-D7,DSK110,Forward I peak,0.000685481,,A,,INFO,H1_short_actuator_terminals_typ,
-D7,DSK110,Forward I peak (pulse-scaled),7.38465,250,A,3.0,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.61 us width (max 10x)
-D7,DSK110,Reverse V max,82.246,100,V,82.2,PASS,E1_esd_DATA_-8kV,
-D8,1N4148WS,Forward I peak,0.00543754,,A,,INFO,H1_short_actuator_terminals_typ,
-D8,1N4148WS,Reverse V max,78.3208,100,V,78.3,PASS,S1_bus_surge_-500V_loadon_pes,
-D9,SS56,Forward I peak,0.00468492,,A,,INFO,H1_short_actuator_terminals_typ,
-D9,SS56,Forward I peak (pulse-scaled),233.438,1200,A,19.5,PASS,H3_rail_to_0V_dead_short,IFSM 120 A at 8.3 ms scaled by equal I2t to 0.38 us width (max 10x)
-D9,SS56,Reverse V max,41.8354,60,V,69.7,PASS,S3_actuator_surge_-500V_off,
-D11,1N4148WS,Forward I peak,0.000469447,,A,,INFO,H1_short_actuator_terminals_typ,
-D11,1N4148WS,Reverse V max,3.36423,100,V,3.4,PASS,E1_esd_DATA_-8kV,
-F4,1206T 3A63V,I2t in window,0.449402,1.5,A2s,30.0,PASS,S1_bus_surge_+500V_loadon_typ,limit = nominal melting I2t
-F4,1206T 3A63V,|I| peak,7.76143,,A,,INFO,H1_short_actuator_terminals_typ,
-F5,1206T 3A63V,I2t in window,0.0207246,1.5,A2s,1.4,PASS,H2_short_break_dead_low,limit = nominal melting I2t
-F5,1206T 3A63V,|I| peak,25.6867,,A,,INFO,H1_short_actuator_terminals_typ,
-LED4,KT-0603R,Forward I peak,2.89087e-10,,A,,INFO,H1_short_actuator_terminals_typ,
-Q1,AON7264E,Id peak,31.8319,80,A,39.8,PASS,H2_short_break_dead_low,100 ns average (instantaneous 48.1 A); IDM 80 A (10 us) scaled by equal I2t to 20.4 us width (max 3x)
+D7,DSK110,Forward I peak,0.000691237,,A,,INFO,H1_short_actuator_terminals_typ,
+D7,DSK110,Forward I peak (pulse-scaled),7.38466,250,A,3.0,PASS,S2_data_surge_+1kV_tx,IFSM 25 A at 8.3 ms scaled by equal I2t to 15.61 us width (max 10x)
+D7,DSK110,Reverse V max,82.9649,100,V,83.0,PASS,E1_esd_DATA_-8kV,
+D8,1N4148WS,Forward I peak,0.00545951,,A,,INFO,H1_short_actuator_terminals_typ,
+D8,1N4148WS,Reverse V max,78.3229,100,V,78.3,PASS,S1_bus_surge_-500V_loadon_pes,
+D9,SS56,Forward I peak,0.00468572,,A,,INFO,H1_short_actuator_terminals_typ,
+D9,SS56,Forward I peak (pulse-scaled),228.753,1200,A,19.1,PASS,H3_rail_to_0V_dead_short,IFSM 120 A at 8.3 ms scaled by equal I2t to 0.38 us width (max 10x)
+D9,SS56,Reverse V max,41.8546,60,V,69.8,PASS,S3_actuator_surge_-500V_off,
+D11,1N4148WS,Forward I peak,0.000474121,,A,,INFO,H1_short_actuator_terminals_typ,
+D11,1N4148WS,Reverse V max,3.37772,100,V,3.4,PASS,E1_esd_DATA_-8kV,
+F4,1206T 3A63V,I2t in window,0.449403,1.5,A2s,30.0,PASS,S1_bus_surge_+500V_loadon_typ,limit = nominal melting I2t
+F4,1206T 3A63V,|I| peak,8.09422,,A,,INFO,H1_short_actuator_terminals_typ,
+F5,1206T 3A63V,I2t in window,0.0207224,1.5,A2s,1.4,PASS,H2_short_break_dead_low,limit = nominal melting I2t
+F5,1206T 3A63V,|I| peak,25.6876,,A,,INFO,H1_short_actuator_terminals_typ,
+LED4,KT-0603R,Forward I peak,2.73932e-10,,A,,INFO,H1_short_actuator_terminals_typ,
+Q1,AON7264E,Id peak,31.8883,80,A,39.9,PASS,H2_short_break_dead_low,100 ns average (instantaneous 48.1 A); IDM 80 A (10 us) scaled by equal I2t to 20.3 us width (max 3x)
 Q1/Q5,AON7264E,"Output state disturbed, longest (us)",0,1,us,0.0,PASS,B1_burst_+0.5kV_ch1_on,time an on output spends below VGS(th) max 2.4 V or an off output above VGS(th) min 1.4 V; nanosecond blips do not change the actuator state
-Q1,AON7264E,Tj rise (Zth est.),103.281,90,K,114.8,FAIL,H5_out1_to_bus24V_1m,"E = 4.94 mJ, Ppk = 720 W; case 60 degC assumed"
-Q1,AON7264E,Vds max,66.7379,60,V,111.2,AVALANCHE,S3_actuator_surge_+500V_off,avalanche energy 1.56e-21 mJ vs EAS 43 mJ
-Q1,AON7264E,Vgs max / min,5.98685,20,V,29.9,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
-Q2,AON7264E,Id peak,1.31203,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.32 A); IDM 80 A (10 us) scaled by equal I2t to 152 us width (max 3x)
-Q2,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q2,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q2,AON7264E,Vgs max / min,5.98982,20,V,29.9,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
-Q3,AON7264E,Id peak,1.29199,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.3 A); IDM 80 A (10 us) scaled by equal I2t to 157 us width (max 3x)
-Q3,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q3,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q3,AON7264E,Vgs max / min,5.98982,20,V,29.9,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
-Q4,AON7264E,Id peak,1.27802,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.28 A); IDM 80 A (10 us) scaled by equal I2t to 160 us width (max 3x)
-Q4,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q4,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q4,AON7264E,Vgs max / min,5.98982,20,V,29.9,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
-Q5,AON7264E,Id peak,3.60429,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.81 A); IDM 80 A (10 us) scaled by equal I2t to 0.114 us width (max 3x)
-Q5,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q5,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q5,AON7264E,Vgs max / min,2.88662,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
-Q6,HL2310A,Id peak,7.38443,10,A,73.8,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.38 A); IDM 10 A (10 us) scaled by equal I2t to 15.6 us width (max 3x)
-Q6,HL2310A,Tj rise (Zth est.),16.562,90,K,18.4,PASS,S2_data_surge_+1kV_idle,"E = 0.268 mJ, Ppk = 93 W; case 60 degC assumed"
+Q1,AON7264E,Tj rise (Zth est.),103.252,90,K,114.7,FAIL,H5_out1_to_bus24V_1m,"E = 4.94 mJ, Ppk = 721 W; case 60 degC assumed"
+Q1,AON7264E,Vds max,66.7379,60,V,111.2,AVALANCHE,S3_actuator_surge_+500V_off,avalanche energy 1.54e-21 mJ vs EAS 43 mJ
+Q1,AON7264E,Vgs max / min,5.98706,20,V,29.9,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
+Q2,AON7264E,Id peak,1.31204,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.32 A); IDM 80 A (10 us) scaled by equal I2t to 152 us width (max 3x)
+Q2,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q2,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q2,AON7264E,Vgs max / min,5.99007,20,V,30.0,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
+Q3,AON7264E,Id peak,1.29396,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.3 A); IDM 80 A (10 us) scaled by equal I2t to 156 us width (max 3x)
+Q3,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q3,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q3,AON7264E,Vgs max / min,5.99007,20,V,30.0,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
+Q4,AON7264E,Id peak,1.28723,80,A,1.6,PASS,N1_switch_4ch_staggered_low,100 ns average (instantaneous 1.29 A); IDM 80 A (10 us) scaled by equal I2t to 158 us width (max 3x)
+Q4,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q4,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q4,AON7264E,Vgs max / min,5.99007,20,V,30.0,PASS,E1_esd_OUT1_-8kV,+6.0 / +4.9 V
+Q5,AON7264E,Id peak,3.51334,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.77 A); IDM 80 A (10 us) scaled by equal I2t to 0.12 us width (max 3x)
+Q5,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q5,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q5,AON7264E,Vgs max / min,2.88833,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
+Q6,HL2310A,Id peak,7.38442,10,A,73.8,PASS,S2_data_surge_+1kV_tx,100 ns average (instantaneous 7.38 A); IDM 10 A (10 us) scaled by equal I2t to 15.6 us width (max 3x)
+Q6,HL2310A,Tj rise (Zth est.),16.5621,90,K,18.4,PASS,S2_data_surge_+1kV_idle,"E = 0.268 mJ, Ppk = 93 W; case 60 degC assumed"
 Q6,HL2310A,Vds max,47.2224,60,V,78.7,PASS,S2_data_surge_+1kV_idle,
-Q6,HL2310A,Vgs max / min,6.63847,20,V,33.2,PASS,E1_esd_DATA_+8kV,+6.6 / -0.0 V
-Q7,AON7264E,Id peak,3.60429,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.81 A); IDM 80 A (10 us) scaled by equal I2t to 0.114 us width (max 3x)
-Q7,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q7,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q7,AON7264E,Vgs max / min,2.88662,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
-Q8,AON7264E,Id peak,3.60429,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.81 A); IDM 80 A (10 us) scaled by equal I2t to 0.114 us width (max 3x)
-Q8,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q8,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q8,AON7264E,Vgs max / min,2.88662,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
-Q9,AON7264E,Id peak,3.60429,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.81 A); IDM 80 A (10 us) scaled by equal I2t to 0.114 us width (max 3x)
-Q9,AON7264E,Tj rise (Zth est.),2.5598,90,K,2.8,PASS,H4_out1_to_0V,"E = 0.00876 mJ, Ppk = 262 W; case 60 degC assumed"
-Q9,AON7264E,Vds max,41.4396,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
-Q9,AON7264E,Vgs max / min,2.88662,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
-U7,TPS26600PWPR,Current peak,17.4323,,A,,INFO,H1_short_actuator_terminals_typ,
-U7,TPS26600PWPR,IN-GND below 0 V,53.1069,60,V,88.5,PASS,S1_bus_surge_-500V_loadoff_pes,min -53.1 V
-U7,TPS26600PWPR,IN-GND max,56.0819,62,V,90.5,PASS,S1_bus_surge_+500V_loadon_pes,
-U7,TPS26600PWPR,IN-OUT max,36.7977,62,V,59.4,PASS,P1_hot_plug_26V,
-U7,TPS26600PWPR,IN-OUT reverse,69.5507,60,V,115.9,MARGINAL,S1_bus_surge_-500V_loadoff_pes,"min -69.6 V; beyond the -60 V rating for 14.0 us; inside -70 V (10 ms, 25 degC only)"
-U7,TPS26600PWPR,OUT-RTN below 0 V,4.64713,0.3,V,1549.0,FAIL,H3_rail_to_0V_dead_short,min -4.65 V while IN positive; negative OUT conduction and RTN shift fitted to the TI macro-model
+Q6,HL2310A,Vgs max / min,6.64784,20,V,33.2,PASS,E1_esd_DATA_+8kV,+6.6 / -0.0 V
+Q7,AON7264E,Id peak,3.51334,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.77 A); IDM 80 A (10 us) scaled by equal I2t to 0.12 us width (max 3x)
+Q7,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q7,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q7,AON7264E,Vgs max / min,2.88833,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
+Q8,AON7264E,Id peak,3.51334,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.77 A); IDM 80 A (10 us) scaled by equal I2t to 0.12 us width (max 3x)
+Q8,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q8,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q8,AON7264E,Vgs max / min,2.88833,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
+Q9,AON7264E,Id peak,3.51334,240,A,1.5,PASS,H4_out1_to_0V,100 ns average (instantaneous 9.77 A); IDM 80 A (10 us) scaled by equal I2t to 0.12 us width (max 3x)
+Q9,AON7264E,Tj rise (Zth est.),2.46815,90,K,2.7,PASS,H4_out1_to_0V,"E = 0.00875 mJ, Ppk = 260 W; case 60 degC assumed"
+Q9,AON7264E,Vds max,41.4599,60,V,69.1,PASS,S3_actuator_surge_-500V_off,
+Q9,AON7264E,Vgs max / min,2.88833,20,V,14.4,PASS,H4_out1_to_0V,+2.9 / -0.1 V
+R54,1M,Peak power,0.00274477,0.0625,W,4.4,PASS,S1_bus_surge_+500V_loadon_pes,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+R54,1M,|V| max,52.3905,50,V,104.8,FAIL,S1_bus_surge_+500V_loadon_pes,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+R55,100k,Peak power,0.000182847,0.0625,W,0.3,PASS,S1_bus_surge_+500V_loadon_pes,"Nominal resistance, 70 °C continuous rating used as a pulse screen"
+R55,100k,|V| max,4.27606,50,V,8.6,PASS,S1_bus_surge_+500V_loadon_pes,UNI-ROYAL 0402 maximum working voltage used as a pulse screen
+U7,TPS26600PWPR,Current peak,17.4314,,A,,INFO,H1_short_actuator_terminals_typ,
+U7,TPS26600PWPR,IN-GND below 0 V,53.1107,60,V,88.5,PASS,S1_bus_surge_-500V_loadoff_pes,min -53.1 V
+U7,TPS26600PWPR,IN-GND max,56.0812,62,V,90.5,PASS,S1_bus_surge_+500V_loadon_pes,
+U7,TPS26600PWPR,IN-OUT max,36.7966,62,V,59.3,PASS,P1_hot_plug_26V,
+U7,TPS26600PWPR,IN-OUT reverse,69.5517,60,V,115.9,MARGINAL,S1_bus_surge_-500V_loadoff_pes,"min -69.6 V; beyond the -60 V rating for 14.1 us; inside -70 V (10 ms, 25 degC only)"
+U7,TPS26600PWPR,OUT-RTN below 0 V,4.65714,0.3,V,1552.4,FAIL,H3_rail_to_0V_dead_short,"RTN tracks negative IN ideally, powered negative OUT uses TI model fit"
+U7,TPS26600PWPR,OUT-RTN max,69.5517,62,V,112.2,FAIL,S1_bus_surge_-500V_loadoff_pes,"RTN tracks negative IN ideally, powered negative OUT uses TI model fit"
+U7,TPS26600PWPR,UVLO-RTN below 0 V,0,0.3,V,0.0,PASS,H1_short_actuator_terminals_typ,"RTN tracks negative IN ideally, powered negative OUT uses TI model fit"
+U7,TPS26600PWPR,UVLO-RTN max,4.27606,62,V,6.9,PASS,S1_bus_surge_+500V_loadon_pes,"RTN tracks negative IN ideally, powered negative OUT uses TI model fit"
 U8,PY32F002B COMP2,Break latch tripped (1 = all outputs off),0,0.5,,0.0,PASS,N1_switch_4ch_staggered_typ,a trip switches every output off
-U8,PY32F002B COMP2,"PWR_BREAK peak (mV, trip 141...235 mV)",93.8207,141,mV,66.5,PASS,N1_switch_4ch_staggered_low,"lowest trip threshold (internal 2/16 x 1.5 V, -25 %)"
+U8,PY32F002B COMP2,"PWR_BREAK peak (mV, trip 141...235 mV)",93.8537,141,mV,66.6,PASS,N1_switch_4ch_staggered_low,"lowest trip threshold (internal 2/16 x 1.5 V, -25 %)"
 U8,PY32F002BF15P6TR,Pin injection current max (normal),0.000254271,0.0003,A,84.8,EXC,S2_data_surge_+1kV_tx,from VSS pin 3 (RX). Project limit 0.3 mA. Peak including junction charging 0.2543 mA from VSS pin 3 (RX)
-U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00099687,0.003,A,33.2,EXC,P1_hot_plug_26V,to VDD pin 13 (TX_INV). Project limit 3 mA. Peak including junction charging 0.8781 mA to VDD pin 13 (TX_INV)
-U8,PY32F002BF15P6TR,VDD max,4.99916,6,V,83.3,PASS,H1_short_actuator_terminals_high,
-U14,0603L005/48AR,|I| peak,0.000685507,,A,,INFO,H1_short_actuator_terminals_typ,PTC taken as 6 ohm (not tripping in this window)
+U8,PY32F002BF15P6TR,Pin injection current max (transient),0.00074663,0.003,A,24.9,EXC,P1_hot_plug_26V,to VDD pin 13 (TX_INV). Project limit 3 mA. Peak including junction charging 0.7657 mA to VDD pin 13 (TX_INV)
+U8,PY32F002BF15P6TR,VDD max,4.99916,6,V,83.3,PASS,H1_short_actuator_terminals_refmin,
+U14,0603L005/48AR,|I| peak,0.000691263,,A,,INFO,H1_short_actuator_terminals_typ,PTC taken as 6 ohm (not tripping in this window)
 U14,0603L005/48AR,|V| max,44.3079,48,V,92.3,PASS,S2_data_surge_+1kV_tx,Vmax applies in the tripped state
 U16,LR8352A-T50,VIN below 0 V,0.00253332,0.3,V,0.8,PASS,M1_reverse_polarity,min -0.00 V
-U16,LR8352A-T50,VIN max,25.7424,50,V,51.5,PASS,S1_bus_surge_-500V_loadon_pes,
+U16,LR8352A-T50,VIN max,25.7422,50,V,51.5,PASS,S1_bus_surge_-500V_loadon_pes,

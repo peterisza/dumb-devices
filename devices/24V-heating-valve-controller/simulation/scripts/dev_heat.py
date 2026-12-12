@@ -66,6 +66,8 @@ SIG = {
     'I(eFuse)': lambda d: cur(d, 'i(v.xu7.vs)'),
     'V(+24V rail)': lambda d: V(d, '+24V'),
     'V(VBUS)': lambda d: V(d, 'VBUS'),
+    'UVLO-RTN(eFuse)': lambda d: vdiff(d, 'UVLO', 'RTN'),
+    'OUT-RTN(eFuse)': lambda d: vdiff(d, '+24V', 'RTN'),
     'IN-OUT(eFuse)': lambda d: vdiff(d, 'VBUS', '+24V'),
     'V(5V)': lambda d: V(d, '5V'),
     'PWR_BREAK (mV)': lambda d: 1e3 * V(d, 'PWR_BREAK'),
@@ -79,7 +81,7 @@ SIG = {
     'V(24V terminal)': lambda d: V(d, '24V_CONN'),
 }
 PLOTS = {
-    'S1': [('Bus input', ['V(24V terminal)', 'V(VBUS)', 'V(+24V rail)'], 'V'), ('eFuse IN-OUT', ['IN-OUT(eFuse)'], 'V'), ('TVS D1', ['I(D1)'], 'A')],
+    'S1': [('Bus input', ['V(24V terminal)', 'V(VBUS)', 'V(+24V rail)'], 'V'), ('eFuse pin stress', ['IN-OUT(eFuse)', 'OUT-RTN(eFuse)', 'UVLO-RTN(eFuse)'], 'V'), ('TVS D1', ['I(D1)'], 'A')],
     'S2': [('DATA', ['V(DATA)', 'Vds(Q6)'], 'V'), ('Transmit FET', ['I(Q6)'], 'A')],
     'E1': [('Pins', ['V(DATA)', 'Vds(Q6)', 'V(5V)'], 'V')],
     'M2': [('Transmit FET', ['I(Q6)'], 'A'), ('Drain', ['Vds(Q6)'], 'V')],

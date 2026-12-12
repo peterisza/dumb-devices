@@ -1,0 +1,7 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,+24V,107.56,56.25,0.50,A,LED supply after F3
+TP2,B,GND,107.56,57.75,0.50,A,LED supply reference
+TP3,B,VBUS,102.85,57.75,0.50,B,Bus voltage between F2 and F3
+TP4,B,GND,102.85,56.25,0.50,B,F3 input reference
+TP5,B,GNDPWR,113.92,47.60,0.50,C,Q7 current return near R49
+TP6,B,GND,112.42,47.60,0.50,C,Shunt reference near R49

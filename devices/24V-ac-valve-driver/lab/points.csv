@@ -1,0 +1,7 @@
+id,side,net,x_mm,y_mm,diameter_mm,pair,purpose
+TP1,B,Net-(D2-A),63.574,29.000,0.50,A,Q1 output feeding D2 and D5
+TP2,B,GND,65.074,29.000,0.50,A,Local ground for TP1
+TP3,B,VPP,60.050,60.000,0.50,B,Bridge supply beside U1
+TP4,B,GND,61.550,60.000,0.50,B,Local ground for TP3
+TP5,B,ISEN,65.500,59.600,0.50,C,Shared bridge current-sense line
+TP6,B,GND,67.000,59.600,0.50,C,Local ground for TP5
