@@ -1,0 +1,18 @@
+* Empirical return pin during a negative input pulse with the 18 W divider.
+* Use instead of BU2RTN. Calibration and limits in short-pulse/tina/README.md.
+* An ideal monitor avoids drawing extra current from the surge source.
+.subckt TPS26600_RTN in rtn gnd
+Bmon mon gnd V=V(in,gnd)
+Rlag mon lag 1
+Clag lag gnd 1n
+* The brief RTN bump at the fast falling zero crossing is empirical.
+* Keep the bump out of slow ramp / DC operation. A 1 ns lag estimates dVin/dt.
+Btarget target gnd V=min(V(in,gnd)+0.6064,
++ min(1,max(0,V(lag,in)/0.17))*min(0.607,max(0,0.304*(2-V(in,gnd)))))
+* Follow the negative excursion, then slew up at ~3.2 V/us until IN
+* pulls the return along. State and output use the same moving lower bound.
+Btrack gnd hold I=min(min(0,V(target,gnd))-V(hold,gnd),max(0.0032,min(0,V(in,gnd)-2.01)-V(hold,gnd)))
+Chold hold gnd 1n
+Bref ref gnd V=max(0,V(target,gnd))+min(0,min(V(target,gnd),max(V(hold,gnd),min(0,V(in,gnd)-2.01))))
+Rreturn ref rtn 0.0562428
+.ends TPS26600_RTN

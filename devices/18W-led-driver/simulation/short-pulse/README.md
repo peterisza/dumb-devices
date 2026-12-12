@@ -2,6 +2,8 @@
 
 The nominal check uses **24 V and the 25 °C curve for D1**. The supply sweep to 26 V and the 85 °C TVS curve are additional design checks. Only the diode curve changes with temperature. There is no 85 °C chamber or full-board thermal simulation.
 
+The [TI waveform comparison](tina/README.md) revises the reverse switch and return voltage for this study. At 24 V the revised board estimate is 60.96 V OUT−RTN, at 26 V it is 62.92 V. The TI model also shows IN−RTN below −0.30 V at 24 V. The table below preserves the original 1.5 µs timing and ideal return for comparison.
+
 The circuit includes Littelfuse 0452002.MRL (C142852) at F2. Both polarities of the ±500 V combination wave use a 2 Ω source. The table takes the largest stress across both polarities and both lamp states. Numbers in a row can come from different runs.
 
 | Supply | D1 curve | Peak input magnitude | F2 I²t | Share of 8.20 A²s | Peak OUT−RTN |

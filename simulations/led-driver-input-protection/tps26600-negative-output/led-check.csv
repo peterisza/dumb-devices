@@ -1,0 +1,7 @@
+case,mode,out_rtn_min_V,out_rtn_max_V,out_in_max_V,uvlo_rtn_pre_V
+H3_ledplus_to_0V,before,5.541869,23.999961,1.271403,2.181616
+H3_ledplus_to_0V,after,5.542059,23.99996,1.271548,2.181616
+S1_hjc_-500V_loadoff_26V_25C,before,20.046046,63.286657,63.286657,2.363416
+S1_hjc_-500V_loadoff_26V_25C,after,20.046004,63.286651,63.286651,2.363416
+S1_hjc_-500V_loadoff_26V_85C,before,20.046046,65.836013,65.836013,2.363416
+S1_hjc_-500V_loadoff_26V_85C,after,20.046004,65.836007,65.836007,2.363416

@@ -4,7 +4,7 @@ Generated 2026-12-12 from `18W-led-driver.kicad_sch`. The schematic netlist matc
 
 Simulator: ngspice 47. Method, models, generators and how limits are judged: [METHOD.md](METHOD.md). Results are simulations with estimated models. They do not establish conformity.
 
-**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The output fuse model stops at nominal melting. Its DC interruption capability remains open. At 24 V with the 25 °C TVS curve, modeled OUT−RTN peaks at 61.32 V against 62 V. At 26 V it reaches 63.29 V even with that same curve. RTN tracking needs hardware confirmation.
+**Prototype** · See the [bus surge study](short-pulse/README.md), [PWM estimate](emc/README.md) and [DATA traffic estimate](emc/data/README.md). The S1 runs use the fitted TVS sample curves. S1ref shows sensitivity to the older estimates. The output fuse model stops at nominal melting. Its DC interruption capability remains open. With the 25 °C TVS curve the original model gives 61.32 V OUT−RTN at 24 V and 63.29 V at 26 V. The [TI-calibrated comparison](short-pulse/tina/README.md) gives 60.96 and 62.92 V respectively against 62 V. IN−RTN also falls below −0.30 V in the TI model at 24 V. The pin excursions remain open for hardware verification.
 
 **Input fuse breaking capacity** · The fitted 2 A 0452002.MRL is rated to interrupt 300 A at 32 V DC. This covers the 160–176 A prospective supply at up to 26 V without interpolation. See the [DC fault study](input-fault/README.md) for the IEC 61347-1:2024 clause 11.3 setup, individual fault results and fuse comparisons.
 

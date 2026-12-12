@@ -9,7 +9,11 @@
 *   fast trip at IFAST after TFT, then a short off interval and current-limit recovery
 *   circuit breaker: TCB in limit -> off (retry after 0.54 s, beyond our windows)
 *   reverse comparator: blocks after TREV of OUT > IN
-.subckt TPS26600 in out shdn flt gnd imon uvlo rtn params: ilim=2.14 ifast=4.0 tft=250n ron=0.15 slew=2.5e3 thold=5u tlim=1u tcb=4m trev=1.5u
+*   revfit=1 selects the 24 V TINA replay reverse conduction curve.
+*   Pair with trev=996n and TPS26600_RTN from tps26600_rtn_fit.lib.
+*   Default keeps the nominal datasheet timing and resistive path.
+*   Fit applies to one reverse edge only. See short-pulse/tina/README.md.
+.subckt TPS26600 in out shdn flt gnd imon uvlo rtn params: ilim=2.14 ifast=4.0 tft=250n ron=0.15 slew=2.5e3 thold=5u tlim=1u tcb=4m trev=1.5u revfit=0
 Vs in in2 0
 * --- supervisory filters (node = 1 V when the condition holds); 1 Meg x C
 * External UVLO and POR hysteresis. 1 ns smoothing of internal states.
@@ -45,7 +49,9 @@ Cg   g 0 1n
 Breq req 0 V=max(0,min(V(in2,gnd),V(g))-V(out,gnd))/{ron}
 Bhead 0 head I=1n/{tlim}*(((V(g)>V(in,gnd)+1)&&(V(en)>0.5)&&(V(lt)<0.05)&&(V(req)<{ilim}))-V(head))
 Chead head 0 1n
-Bpass in2 out I=(V(in2,out)>=0) ? (min({ilim},V(req))+max(0,V(req)-{ilim})*min(1,max(0,V(head))))*min(1,max(0,V(g)/2))*min(1,max(0,(0.52-V(lt))/0.02)) : (((V(g)>V(out,gnd)+1)&&(V(rv)<1)) ? V(in2,out)/{ron} : 1n*V(in2,out))
+Bpass in2 out I=(V(in2,out)>=0) ? (min({ilim},V(req))+max(0,V(req)-{ilim})*min(1,max(0,V(head))))*min(1,max(0,V(g)/2))*min(1,max(0,(0.52-V(lt))/0.02)) : (((V(g)>V(out,gnd)+1)&&(V(rv)<1)) ?
++ (({revfit}>0.5) ? -52.5*tanh(V(out,in2)/(3+(52.5*{ron}-3)/(1+max(0,V(out,in2))/0.62)))
++ : V(in2,out)/{ron}) : 1n*V(in2,out))
 * --- outputs: FLT open drain (100 ohm), IMON 78.28 uA/A
 Bflt flt gnd I=((V(en)<0.5) || (V(lt)>0.5) || (i(Vs)>0.95*{ilim})) ? V(flt,gnd)/100 : 0
 Bimon gnd imon I=78.28u*max(0,i(Vs))*min(1,max(0,(5-V(imon,gnd))/0.5))
